@@ -1,0 +1,60 @@
+{
+  "set: new drawer": {
+    "output": "* A\n:PROPERTIES:\n:KEY:      value\n:END:\n‸body\n"
+  },
+  "set: from deep in the body": {
+    "output": "* A\nSCHEDULED: <2027-01-06 Wed>\n:PROPERTIES:\n:KEY:      value\n:END:\n\ntext\nmore‸\n"
+  },
+  "set: add to a drawer": {
+    "output": "* A\n:PROPERTIES:\n:A:        1\n:B:        2\n:END:\n‸"
+  },
+  "set: replace a value": {
+    "output": "* A‸\n:PROPERTIES:\n:a:        2\n:END:\n"
+  },
+  "set: same value": {
+    "output": "* A‸\n:PROPERTIES:\n:A: 1\n:END:\n"
+  },
+  "set: nested entry": {
+    "output": "* A\n** B\n:PROPERTIES:\n:K:        v\n:END:\ntext‸\n** C\n"
+  },
+  "set: before the first heading": {
+    "output": "# comment\n:PROPERTIES:\n:K:        v\n:END:\nintro‸\n* A\n"
+  },
+  "set: empty file": {
+    "output": "‸:PROPERTIES:\n:K:        v\n:END:\n"
+  },
+  "set: value is trimmed": {
+    "output": "* A‸\n:PROPERTIES:\n:K:        v\n:END:\n"
+  },
+  "set: invalid name": {
+    "output": "* A‸\n",
+    "error": "Invalid property name: \"bad key\""
+  },
+  "set: long key": {
+    "output": "* A‸\n:PROPERTIES:\n:A_RATHER_LONG_KEY: v\n:END:\n"
+  },
+  "delete: one of two": {
+    "output": "* A‸\n:PROPERTIES:\n:B: 2\n:END:\n",
+    "message": "Property \"A\" deleted"
+  },
+  "delete: the last one": {
+    "output": "* A\nbody‸\n",
+    "message": "Property \"A\" deleted"
+  },
+  "delete: ignores case": {
+    "output": "* A‸\n:PROPERTIES:\n:B: 2\n:END:\n",
+    "message": "Property \"a\" deleted"
+  },
+  "delete: missing": {
+    "output": "* A‸\n:PROPERTIES:\n:A: 1\n:END:\n",
+    "message": "Property \"Z\" deleted"
+  },
+  "delete: no drawer": {
+    "output": "* A‸\n",
+    "message": "Property \"Z\" deleted"
+  },
+  "delete globally": {
+    "output": "* One‸\n:PROPERTIES:\n:B: 2\n:END:\n** Two\n* Three\n:PROPERTIES:\n:B: 4\n:END:\n",
+    "message": "Property \"A\" removed from 3 entries"
+  }
+}

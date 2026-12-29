@@ -1,0 +1,439 @@
+[
+ {
+  "name": "set: on a plain heading",
+  "command": "priority",
+  "form": "(org-priority ?A)",
+  "input": "* Tit‸le\n",
+  "args": [
+   {
+    "value": "A"
+   }
+  ]
+ },
+ {
+  "name": "set: after the keyword",
+  "command": "priority",
+  "form": "(org-priority ?B)",
+  "input": "* TODO Tit‸le\n",
+  "args": [
+   {
+    "value": "B"
+   }
+  ]
+ },
+ {
+  "name": "set: replaces the cookie",
+  "command": "priority",
+  "form": "(org-priority ?C)",
+  "input": "* TODO [#A] Tit‸le\n",
+  "args": [
+   {
+    "value": "C"
+   }
+  ]
+ },
+ {
+  "name": "set: lower case",
+  "command": "priority",
+  "form": "(org-priority ?a)",
+  "input": "* Tit‸le\n",
+  "args": [
+   {
+    "value": "a"
+   }
+  ]
+ },
+ {
+  "name": "set: out of range",
+  "command": "priority",
+  "form": "(org-priority ?D)",
+  "input": "* Tit‸le\n",
+  "args": [
+   {
+    "value": "D"
+   }
+  ]
+ },
+ {
+  "name": "set: from the body",
+  "command": "priority",
+  "form": "(org-priority ?A)",
+  "input": "* Title\nbody‸\n",
+  "args": [
+   {
+    "value": "A"
+   }
+  ]
+ },
+ {
+  "name": "set: nested entry",
+  "command": "priority",
+  "form": "(org-priority ?A)",
+  "input": "* A\n** B\ntext‸\n** C\n",
+  "args": [
+   {
+    "value": "A"
+   }
+  ]
+ },
+ {
+  "name": "set: before the first heading",
+  "command": "priority",
+  "form": "(org-priority ?A)",
+  "input": "intro‸\n* A\n",
+  "args": [
+   {
+    "value": "A"
+   }
+  ]
+ },
+ {
+  "name": "set: realigns tags",
+  "command": "priority",
+  "form": "(org-priority ?A)",
+  "input": "* TODO Title‸                                                           :a:b:\n",
+  "args": [
+   {
+    "value": "A"
+   }
+  ]
+ },
+ {
+  "name": "set: cursor at title start",
+  "command": "priority",
+  "form": "(org-priority ?A)",
+  "input": "* ‸Title\n",
+  "args": [
+   {
+    "value": "A"
+   }
+  ]
+ },
+ {
+  "name": "set: cursor at line start",
+  "command": "priority",
+  "form": "(org-priority ?A)",
+  "input": "‸* Title\n",
+  "args": [
+   {
+    "value": "A"
+   }
+  ]
+ },
+ {
+  "name": "set: cursor after keyword",
+  "command": "priority",
+  "form": "(org-priority ?A)",
+  "input": "* TODO‸ Title\n",
+  "args": [
+   {
+    "value": "A"
+   }
+  ]
+ },
+ {
+  "name": "set: cursor before title after keyword",
+  "command": "priority",
+  "form": "(org-priority ?A)",
+  "input": "* TODO ‸Title\n",
+  "args": [
+   {
+    "value": "A"
+   }
+  ]
+ },
+ {
+  "name": "set: empty title",
+  "command": "priority",
+  "form": "(org-priority ?A)",
+  "input": "* ‸\n",
+  "args": [
+   {
+    "value": "A"
+   }
+  ],
+  "differs": true
+ },
+ {
+  "name": "set: keyword and empty title",
+  "command": "priority",
+  "form": "(org-priority ?A)",
+  "input": "* TODO‸\n",
+  "args": [
+   {
+    "value": "A"
+   }
+  ],
+  "cursor": false
+ },
+ {
+  "name": "set: no trailing newline",
+  "command": "priority",
+  "form": "(org-priority ?A)",
+  "input": "* Tit‸le",
+  "args": [
+   {
+    "value": "A"
+   }
+  ]
+ },
+ {
+  "name": "set: commented heading",
+  "command": "priority",
+  "form": "(org-priority ?A)",
+  "input": "* COMMENT Tit‸le\n",
+  "args": [
+   {
+    "value": "A"
+   }
+  ]
+ },
+ {
+  "name": "remove: cookie",
+  "command": "priority",
+  "form": "(org-priority 'remove)",
+  "input": "* TODO [#A] Tit‸le\n",
+  "args": [
+   "remove"
+  ]
+ },
+ {
+  "name": "remove: cookie without keyword",
+  "command": "priority",
+  "form": "(org-priority 'remove)",
+  "input": "* [#A] Tit‸le\n",
+  "args": [
+   "remove"
+  ]
+ },
+ {
+  "name": "remove: no cookie",
+  "command": "priority",
+  "form": "(org-priority 'remove)",
+  "input": "* Tit‸le\n",
+  "args": [
+   "remove"
+  ]
+ },
+ {
+  "name": "remove: realigns tags",
+  "command": "priority",
+  "form": "(org-priority 'remove)",
+  "input": "* [#A] Title‸                                                           :a:b:\n",
+  "args": [
+   "remove"
+  ]
+ },
+ {
+  "name": "up: from none starts at the default",
+  "command": "priority",
+  "form": "(let ((this-command 'org-priority-up) (last-command 'other)) (org-priority-up))",
+  "input": "* Tit‸le\n",
+  "args": [
+   "up"
+  ]
+ },
+ {
+  "name": "up: B to A",
+  "command": "priority",
+  "form": "(let ((this-command 'org-priority-up) (last-command 'other)) (org-priority-up))",
+  "input": "* [#B] Tit‸le\n",
+  "args": [
+   "up"
+  ]
+ },
+ {
+  "name": "up: C to B",
+  "command": "priority",
+  "form": "(let ((this-command 'org-priority-up) (last-command 'other)) (org-priority-up))",
+  "input": "* TODO [#C] Tit‸le\n",
+  "args": [
+   "up"
+  ]
+ },
+ {
+  "name": "up: past the highest removes",
+  "command": "priority",
+  "form": "(let ((this-command 'org-priority-up) (last-command 'other)) (org-priority-up))",
+  "input": "* [#A] Tit‸le\n",
+  "args": [
+   "up"
+  ]
+ },
+ {
+  "name": "up: repeated from none wraps to lowest",
+  "command": "priority",
+  "form": "(let ((this-command 'org-priority-up) (last-command 'org-priority-up)) (org-priority-up))",
+  "input": "* Tit‸le\n",
+  "args": [
+   "up",
+   {
+    "repeated": true
+   }
+  ]
+ },
+ {
+  "name": "up: from the body",
+  "command": "priority",
+  "form": "(let ((this-command 'org-priority-up) (last-command 'other)) (org-priority-up))",
+  "input": "* [#B] Title\nbody‸\n",
+  "args": [
+   "up"
+  ]
+ },
+ {
+  "name": "down: from none starts at the default",
+  "command": "priority",
+  "form": "(let ((this-command 'org-priority-down) (last-command 'other)) (org-priority-down))",
+  "input": "* Tit‸le\n",
+  "args": [
+   "down"
+  ]
+ },
+ {
+  "name": "down: B to C",
+  "command": "priority",
+  "form": "(let ((this-command 'org-priority-down) (last-command 'other)) (org-priority-down))",
+  "input": "* [#B] Tit‸le\n",
+  "args": [
+   "down"
+  ]
+ },
+ {
+  "name": "down: past the lowest removes",
+  "command": "priority",
+  "form": "(let ((this-command 'org-priority-down) (last-command 'other)) (org-priority-down))",
+  "input": "* [#C] Tit‸le\n",
+  "args": [
+   "down"
+  ]
+ },
+ {
+  "name": "down: repeated from none wraps to highest",
+  "command": "priority",
+  "form": "(let ((this-command 'org-priority-down) (last-command 'org-priority-down)) (org-priority-down))",
+  "input": "* Tit‸le\n",
+  "args": [
+   "down",
+   {
+    "repeated": true
+   }
+  ]
+ },
+ {
+  "name": "file range: set E",
+  "command": "priority",
+  "form": "(org-priority ?E)",
+  "input": "#+PRIORITIES: A E C\n* Tit‸le\n",
+  "args": [
+   {
+    "value": "E"
+   }
+  ]
+ },
+ {
+  "name": "file range: default is C",
+  "command": "priority",
+  "form": "(let ((this-command 'org-priority-up) (last-command 'other)) (org-priority-up))",
+  "input": "#+PRIORITIES: A E C\n* Tit‸le\n",
+  "args": [
+   "up"
+  ]
+ },
+ {
+  "name": "file range: down to E then off",
+  "command": "priority",
+  "form": "(let ((this-command 'org-priority-down) (last-command 'other)) (org-priority-down))",
+  "input": "#+PRIORITIES: A E C\n* [#E] Tit‸le\n",
+  "args": [
+   "down"
+  ]
+ },
+ {
+  "name": "file range: out of range",
+  "command": "priority",
+  "form": "(org-priority ?F)",
+  "input": "#+PRIORITIES: A E C\n* Tit‸le\n",
+  "args": [
+   {
+    "value": "F"
+   }
+  ]
+ },
+ {
+  "name": "numbers: default",
+  "command": "priority",
+  "form": "(let ((this-command 'org-priority-up) (last-command 'other)) (org-priority-up))",
+  "input": "#+PRIORITIES: 1 5 3\n* Tit‸le\n",
+  "args": [
+   "up"
+  ]
+ },
+ {
+  "name": "numbers: up",
+  "command": "priority",
+  "form": "(let ((this-command 'org-priority-up) (last-command 'other)) (org-priority-up))",
+  "input": "#+PRIORITIES: 1 5 3\n* [#3] Tit‸le\n",
+  "args": [
+   "up"
+  ]
+ },
+ {
+  "name": "numbers: set",
+  "command": "priority",
+  "form": "(org-priority 4)",
+  "input": "#+PRIORITIES: 1 5 3\n* Tit‸le\n",
+  "args": [
+   {
+    "value": "4"
+   }
+  ]
+ },
+ {
+  "name": "numbers: past the highest removes",
+  "command": "priority",
+  "form": "(let ((this-command 'org-priority-up) (last-command 'other)) (org-priority-up))",
+  "input": "#+PRIORITIES: 1 5 3\n* [#1] Tit‸le\n",
+  "args": [
+   "up"
+  ]
+ },
+ {
+  "name": "configured: default",
+  "command": "priority",
+  "form": "(let ((this-command 'org-priority-down) (last-command 'other)) (org-priority-down))",
+  "input": "* Tit‸le\n",
+  "args": [
+   "down"
+  ],
+  "vars": {
+   "org-priority-highest": "?A",
+   "org-priority-lowest": "?D",
+   "org-priority-default": "?C"
+  },
+  "config": {
+   "priorityHighest": "A",
+   "priorityLowest": "D",
+   "priorityDefault": "C"
+  }
+ },
+ {
+  "name": "configured: lowest",
+  "command": "priority",
+  "form": "(let ((this-command 'org-priority-down) (last-command 'other)) (org-priority-down))",
+  "input": "* [#C] Tit‸le\n",
+  "args": [
+   "down"
+  ],
+  "vars": {
+   "org-priority-highest": "?A",
+   "org-priority-lowest": "?D",
+   "org-priority-default": "?C"
+  },
+  "config": {
+   "priorityHighest": "A",
+   "priorityLowest": "D",
+   "priorityDefault": "C"
+  }
+ }
+]

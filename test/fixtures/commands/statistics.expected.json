@@ -1,0 +1,38 @@
+{
+  "heading: counts checkboxes": {
+    "output": "* Tasks [1/2]‸\n- [X] a\n- [ ] b\n"
+  },
+  "heading: counts TODO children": {
+    "output": "* Project [1/2]‸ [50%]\n** DONE a\n** TODO b\n** c\n"
+  },
+  "heading: checkboxes win over children": {
+    "output": "* Project [1/1]‸\n- [X] a\n** TODO b\n"
+  },
+  "heading: todo cookie data picks children": {
+    "output": "* Project [1/1]‸\n:PROPERTIES:\n:COOKIE_DATA: todo\n:END:\n- [X] a\n** DONE b\n"
+  },
+  "heading: nothing to count": {
+    "output": "* Project [0/0]‸ [100%]\ntext\n"
+  },
+  "heading: with tags": {
+    "output": "* Project [1/1]‸                                                         :tag:\n** DONE a\n"
+  },
+  "body: counts checkboxes of the entry": {
+    "output": "* Tasks [1/2]\ntext‸\n- [X] a\n- [ ] b\n"
+  },
+  "item: counts its sub-items": {
+    "output": "- [-] parent [1/2]‸\n  - [X] a\n  - [ ] b\n"
+  },
+  "item: unboxed parent still counts": {
+    "output": "- parent [33%]‸\n  - [X] a\n  - [ ] b\n  - [ ] c\n"
+  },
+  "no heading: counts the list": {
+    "output": "Progress [2/2]‸\n- [X] a\n- [X] b\n"
+  },
+  "all: every entry": {
+    "output": "Top [1/1]\n- [X] x\n* A [1/2]‸\n- [X] a\n- [ ] b\n* B [50%]\n** DONE b1\n** TODO b2\n* C [0/0]\n"
+  },
+  "all: nested todo counts": {
+    "output": "* A [1/2]‸\n** TODO a1 [2/2]\n*** DONE x\n*** DONE y\n** DONE a2\n"
+  }
+}

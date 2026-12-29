@@ -1,0 +1,80 @@
+[
+ {
+  "name": "heading: counts checkboxes",
+  "command": "updateStatistics",
+  "form": "(org-update-statistics-cookies nil)",
+  "input": "* Tasks [/]‸\n- [X] a\n- [ ] b\n"
+ },
+ {
+  "name": "heading: counts TODO children",
+  "command": "updateStatistics",
+  "form": "(org-update-statistics-cookies nil)",
+  "input": "* Project [/]‸ [%]\n** DONE a\n** TODO b\n** c\n"
+ },
+ {
+  "name": "heading: checkboxes win over children",
+  "command": "updateStatistics",
+  "form": "(org-update-statistics-cookies nil)",
+  "input": "* Project [/]‸\n- [X] a\n** TODO b\n"
+ },
+ {
+  "name": "heading: todo cookie data picks children",
+  "command": "updateStatistics",
+  "form": "(org-update-statistics-cookies nil)",
+  "input": "* Project [/]‸\n:PROPERTIES:\n:COOKIE_DATA: todo\n:END:\n- [X] a\n** DONE b\n"
+ },
+ {
+  "name": "heading: nothing to count",
+  "command": "updateStatistics",
+  "form": "(org-update-statistics-cookies nil)",
+  "input": "* Project [3/4]‸ [50%]\ntext\n"
+ },
+ {
+  "name": "heading: with tags",
+  "command": "updateStatistics",
+  "form": "(org-update-statistics-cookies nil)",
+  "input": "* Project [/]‸                                                         :tag:\n** DONE a\n"
+ },
+ {
+  "name": "body: counts checkboxes of the entry",
+  "command": "updateStatistics",
+  "form": "(org-update-statistics-cookies nil)",
+  "input": "* Tasks [/]\ntext‸\n- [X] a\n- [ ] b\n"
+ },
+ {
+  "name": "item: counts its sub-items",
+  "command": "updateStatistics",
+  "form": "(org-update-statistics-cookies nil)",
+  "input": "- [-] parent [/]‸\n  - [X] a\n  - [ ] b\n"
+ },
+ {
+  "name": "item: unboxed parent still counts",
+  "command": "updateStatistics",
+  "form": "(org-update-statistics-cookies nil)",
+  "input": "- parent [%]‸\n  - [X] a\n  - [ ] b\n  - [ ] c\n"
+ },
+ {
+  "name": "no heading: counts the list",
+  "command": "updateStatistics",
+  "form": "(org-update-statistics-cookies nil)",
+  "input": "Progress [/]‸\n- [X] a\n- [X] b\n"
+ },
+ {
+  "name": "all: every entry",
+  "command": "updateStatistics",
+  "form": "(org-update-statistics-cookies t)",
+  "input": "Top [/]\n- [X] x\n* A [/]‸\n- [X] a\n- [ ] b\n* B [%]\n** DONE b1\n** TODO b2\n* C [/]\n",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "all: nested todo counts",
+  "command": "updateStatistics",
+  "form": "(org-update-statistics-cookies t)",
+  "input": "* A [/]‸\n** TODO a1 [/]\n*** DONE x\n*** DONE y\n** DONE a2\n",
+  "args": [
+   true
+  ]
+ }
+]

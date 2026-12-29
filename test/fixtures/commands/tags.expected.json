@@ -1,0 +1,54 @@
+{
+  "set: on a plain heading": {
+    "output": "* Tit‸le                                                                 :a:b:\n"
+  },
+  "set: from the body": {
+    "output": "* Title                                                                   :a:\nbody‸\n"
+  },
+  "set: nested entry": {
+    "output": "* A\n** B                                                                      :x:\ntext‸\n** C\n"
+  },
+  "set: replaces tags": {
+    "output": "* TODO [#A] Title                                                         :c:\n‸body\n"
+  },
+  "set: removes tags": {
+    "output": "* Title‸\n"
+  },
+  "set: cursor at end of line": {
+    "output": "* Title‸                                                                   :a:\n"
+  },
+  "set: cursor in tags": {
+    "output": "* Title‸                                                               :a:b:c:\n"
+  },
+  "set: long title pushes tags out": {
+    "output": "* A very long title that runs all the way out to the column where tags go and past‸ :tag:\n"
+  },
+  "set: no trailing newline": {
+    "output": "* Tit‸le                                                                   :a:"
+  },
+  "set: before the first heading": {
+    "output": "intro‸\n* A\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "set: special characters": {
+    "output": "* Tit‸le                                                   :@home:a_b:x#1:50%:\n"
+  },
+  "set: empty title": {
+    "output": "*‸                                                                         :a:\n"
+  },
+  "set: commented heading": {
+    "output": "* COMMENT Tit‸le                                                           :a:\n"
+  },
+  "region: every heading": {
+    "output": "* A                                                                       :x:\n** B                                                                      :x:\ntext\n‸* C\n"
+  },
+  "configured column": {
+    "output": "* Tit‸le                              :a:\n"
+  },
+  "positive column": {
+    "output": "* Tit‸le                       :a:\n"
+  },
+  "zero column": {
+    "output": "* Tit‸le :a:b:\n"
+  }
+}

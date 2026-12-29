@@ -1,0 +1,168 @@
+[
+ {
+  "name": "set: new drawer",
+  "command": "setEntryProperty",
+  "args": [
+   "KEY",
+   "value"
+  ],
+  "form": "(org-set-property \"KEY\" \"value\")",
+  "input": "* A\n‸body\n"
+ },
+ {
+  "name": "set: from deep in the body",
+  "command": "setEntryProperty",
+  "args": [
+   "KEY",
+   "value"
+  ],
+  "form": "(org-set-property \"KEY\" \"value\")",
+  "input": "* A\nSCHEDULED: <2027-01-06 Wed>\n\ntext\nmore‸\n"
+ },
+ {
+  "name": "set: add to a drawer",
+  "command": "setEntryProperty",
+  "args": [
+   "B",
+   "2"
+  ],
+  "form": "(org-set-property \"B\" \"2\")",
+  "input": "* A\n:PROPERTIES:\n:A:        1\n:END:\n‸"
+ },
+ {
+  "name": "set: replace a value",
+  "command": "setEntryProperty",
+  "args": [
+   "a",
+   "2"
+  ],
+  "form": "(org-set-property \"a\" \"2\")",
+  "input": "* A‸\n:PROPERTIES:\n:A:        1\n:END:\n"
+ },
+ {
+  "name": "set: same value",
+  "command": "setEntryProperty",
+  "args": [
+   "A",
+   "1"
+  ],
+  "form": "(org-set-property \"A\" \"1\")",
+  "input": "* A‸\n:PROPERTIES:\n:A: 1\n:END:\n"
+ },
+ {
+  "name": "set: nested entry",
+  "command": "setEntryProperty",
+  "args": [
+   "K",
+   "v"
+  ],
+  "form": "(org-set-property \"K\" \"v\")",
+  "input": "* A\n** B\ntext‸\n** C\n"
+ },
+ {
+  "name": "set: before the first heading",
+  "command": "setEntryProperty",
+  "args": [
+   "K",
+   "v"
+  ],
+  "form": "(org-set-property \"K\" \"v\")",
+  "input": "# comment\nintro‸\n* A\n"
+ },
+ {
+  "name": "set: empty file",
+  "command": "setEntryProperty",
+  "args": [
+   "K",
+   "v"
+  ],
+  "form": "(org-set-property \"K\" \"v\")",
+  "input": "‸",
+  "cursor": false
+ },
+ {
+  "name": "set: value is trimmed",
+  "command": "setEntryProperty",
+  "args": [
+   "K",
+   "  v  "
+  ],
+  "form": "(org-set-property \"K\" \"  v  \")",
+  "input": "* A‸\n"
+ },
+ {
+  "name": "set: invalid name",
+  "command": "setEntryProperty",
+  "args": [
+   "bad key",
+   "v"
+  ],
+  "form": "(org-set-property \"bad key\" \"v\")",
+  "input": "* A‸\n"
+ },
+ {
+  "name": "set: long key",
+  "command": "setEntryProperty",
+  "args": [
+   "A_RATHER_LONG_KEY",
+   "v"
+  ],
+  "form": "(org-set-property \"A_RATHER_LONG_KEY\" \"v\")",
+  "input": "* A‸\n"
+ },
+ {
+  "name": "delete: one of two",
+  "command": "deleteEntryProperty",
+  "args": [
+   "A"
+  ],
+  "form": "(org-delete-property \"A\")",
+  "input": "* A‸\n:PROPERTIES:\n:A: 1\n:B: 2\n:END:\n"
+ },
+ {
+  "name": "delete: the last one",
+  "command": "deleteEntryProperty",
+  "args": [
+   "A"
+  ],
+  "form": "(org-delete-property \"A\")",
+  "input": "* A\n:PROPERTIES:\n:A: 1\n:END:\nbody‸\n"
+ },
+ {
+  "name": "delete: ignores case",
+  "command": "deleteEntryProperty",
+  "args": [
+   "a"
+  ],
+  "form": "(org-delete-property \"a\")",
+  "input": "* A‸\n:PROPERTIES:\n:A: 1\n:B: 2\n:END:\n"
+ },
+ {
+  "name": "delete: missing",
+  "command": "deleteEntryProperty",
+  "args": [
+   "Z"
+  ],
+  "form": "(org-delete-property \"Z\")",
+  "input": "* A‸\n:PROPERTIES:\n:A: 1\n:END:\n"
+ },
+ {
+  "name": "delete: no drawer",
+  "command": "deleteEntryProperty",
+  "args": [
+   "Z"
+  ],
+  "form": "(org-delete-property \"Z\")",
+  "input": "* A‸\n"
+ },
+ {
+  "name": "delete globally",
+  "command": "deletePropertyGlobally",
+  "args": [
+   "A"
+  ],
+  "form": "(org-delete-property-globally \"A\")",
+  "input": ":PROPERTIES:\n:A: 0\n:END:\n* One‸\n:PROPERTIES:\n:A: 1\n:B: 2\n:END:\n** Two\n:PROPERTIES:\n:A: 3\n:END:\n* Three\n:PROPERTIES:\n:B: 4\n:END:\n",
+  "cursor": false
+ }
+]

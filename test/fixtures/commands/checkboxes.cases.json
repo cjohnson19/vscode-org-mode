@@ -1,0 +1,507 @@
+[
+ {
+  "name": "single: check",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [ ] one‸\n"
+ },
+ {
+  "name": "single: uncheck",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [X] one‸\n"
+ },
+ {
+  "name": "single: partial becomes checked",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [-] one‸\n"
+ },
+ {
+  "name": "single: item without a box",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- one‸\n"
+ },
+ {
+  "name": "single: cursor at line start",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "‸- [ ] one\n"
+ },
+ {
+  "name": "single: cursor before the box",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- ‸[ ] one\n"
+ },
+ {
+  "name": "single: cursor after the box",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [ ] ‸one\n"
+ },
+ {
+  "name": "single: ordered item",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "1. [ ] one‸\n2. [ ] two\n"
+ },
+ {
+  "name": "single: plus bullet",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "+ [ ] one‸\n"
+ },
+ {
+  "name": "single: indented star bullet",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "  * [ ] one‸\n"
+ },
+ {
+  "name": "single: with a counter",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [@5] [ ] one‸\n"
+ },
+ {
+  "name": "single: description item",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [ ] term :: text‸\n"
+ },
+ {
+  "name": "single: second item",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [ ] one\n- [ ] two‸\n- [ ] three\n"
+ },
+ {
+  "name": "single: on a continuation line",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [ ] one\n  more‸ text\n"
+ },
+ {
+  "name": "single: on plain text",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "text‸\n- [ ] one\n"
+ },
+ {
+  "name": "single: no trailing newline",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [ ] one‸"
+ },
+ {
+  "name": "single: inside a quote block",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "#+begin_quote\n- [ ] one‸\n#+end_quote\n"
+ },
+ {
+  "name": "single: under a heading",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "* H\n- [ ] one‸\n* I\n- [ ] two\n"
+ },
+ {
+  "name": "presence: add a box",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox '(4))",
+  "input": "- one‸\n",
+  "args": [
+   "presence"
+  ]
+ },
+ {
+  "name": "presence: remove a box",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox '(4))",
+  "input": "- [X] one‸\n",
+  "args": [
+   "presence"
+  ]
+ },
+ {
+  "name": "presence: add after a counter",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox '(4))",
+  "input": "- [@5] one‸\n",
+  "args": [
+   "presence"
+  ]
+ },
+ {
+  "name": "presence: remove after a counter",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox '(4))",
+  "input": "- [@5] [ ] one‸\n",
+  "args": [
+   "presence"
+  ]
+ },
+ {
+  "name": "presence: add to an ordered item",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox '(4))",
+  "input": "1. one‸\n",
+  "args": [
+   "presence"
+  ]
+ },
+ {
+  "name": "presence: add to an empty item",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox '(4))",
+  "input": "- ‸\n",
+  "args": [
+   "presence"
+  ],
+  "cursor": false
+ },
+ {
+  "name": "presence: remove with extra spaces",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox '(4))",
+  "input": "-   [ ] one‸\n",
+  "args": [
+   "presence"
+  ]
+ },
+ {
+  "name": "presence: cursor after the bullet",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox '(4))",
+  "input": "- ‸one\n",
+  "args": [
+   "presence"
+  ]
+ },
+ {
+  "name": "partial: set",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox '(16))",
+  "input": "- [ ] one‸\n",
+  "args": [
+   "partial"
+  ]
+ },
+ {
+  "name": "partial: on a checked box",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox '(16))",
+  "input": "- [X] one‸\n",
+  "args": [
+   "partial"
+  ]
+ },
+ {
+  "name": "partial: item without a box",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox '(16))",
+  "input": "- one‸\n",
+  "args": [
+   "partial"
+  ]
+ },
+ {
+  "name": "parents: one child checked",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [ ] parent\n  - [ ] a‸\n  - [ ] b\n"
+ },
+ {
+  "name": "parents: last child checked",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [-] parent\n  - [X] a\n  - [ ] b‸\n"
+ },
+ {
+  "name": "parents: child unchecked",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [X] parent\n  - [X] a‸\n  - [X] b\n"
+ },
+ {
+  "name": "parents: all children unchecked",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [-] parent\n  - [X] a‸\n  - [ ] b\n"
+ },
+ {
+  "name": "parents: toggling a parent with open children",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [ ] parent‸\n  - [ ] a\n  - [ ] b\n"
+ },
+ {
+  "name": "parents: toggling a parent with done children",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [X] parent‸\n  - [X] a\n  - [X] b\n"
+ },
+ {
+  "name": "parents: parent without a box",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- parent\n  - [ ] a‸\n  - [ ] b\n"
+ },
+ {
+  "name": "parents: three levels",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [ ] top\n  - [ ] mid\n    - [ ] leaf‸\n  - [ ] other\n"
+ },
+ {
+  "name": "parents: three levels all done",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [-] top\n  - [-] mid\n    - [X] leaf1\n    - [ ] leaf2‸\n  - [X] other\n"
+ },
+ {
+  "name": "parents: unboxed child ignored",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [ ] parent\n  - plain\n  - [ ] a‸\n"
+ },
+ {
+  "name": "parents: wrong parent box is repaired",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [X] parent\n  - [ ] a\n  - [ ] b\n- [ ] other‸\n"
+ },
+ {
+  "name": "parents: children with partial",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [ ] parent\n  - [-] a\n    - [X] a1\n    - [ ] a2\n  - [ ] b‸\n"
+ },
+ {
+  "name": "cookies: on the parent item",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [ ] parent [0/2]\n  - [ ] a‸\n  - [ ] b\n"
+ },
+ {
+  "name": "cookies: percent on the parent item",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [ ] parent [0%]\n  - [ ] a‸\n  - [ ] b\n  - [ ] c\n"
+ },
+ {
+  "name": "cookies: empty cookies",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [ ] parent [/] [%]\n  - [ ] a‸\n  - [ ] b\n"
+ },
+ {
+  "name": "cookies: on the heading",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "* Tasks [0/2]\n- [ ] a‸\n- [ ] b\n"
+ },
+ {
+  "name": "cookies: heading counts top-level items only",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "* Tasks [0/0]\n- [ ] a\n  - [ ] a1‸\n  - [ ] a2\n- [ ] b\n"
+ },
+ {
+  "name": "cookies: heading and item",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "* Tasks [0/0] [0%]\n- [ ] a [0/0]\n  - [ ] a1‸\n  - [ ] a2\n- [X] b\n"
+ },
+ {
+  "name": "cookies: recursive",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "* Tasks [0/0]\n:PROPERTIES:\n:COOKIE_DATA: checkbox recursive\n:END:\n- [ ] a\n  - [ ] a1‸\n  - [ ] a2\n- [ ] b\n"
+ },
+ {
+  "name": "cookies: todo cookie data is left alone",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "* Tasks [0/0]\n:PROPERTIES:\n:COOKIE_DATA: todo\n:END:\n- [ ] a‸\n"
+ },
+ {
+  "name": "cookies: in a paragraph of the entry",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "* Tasks\nProgress: [0/0]\n\n- [ ] a‸\n- [X] b\n"
+ },
+ {
+  "name": "cookies: before the first heading",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "Progress [0/0]\n- [ ] a‸\n- [ ] b\n"
+ },
+ {
+  "name": "cookies: two lists in one entry",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "* Tasks [0/0]\n- [ ] a‸\n\ntext\n\n- [X] b\n- [ ] c\n"
+ },
+ {
+  "name": "cookies: heading with tags",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "* Tasks [9/10]                                                      :tag:\n- [X] 1\n- [X] 2\n- [X] 3\n- [X] 4\n- [X] 5\n- [X] 6\n- [X] 7\n- [X] 8\n- [X] 9\n- [ ] 10‸\n"
+ },
+ {
+  "name": "cookies: parent heading is not counted",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "* Top [0/0]\n** Tasks [0/0]\n- [ ] a‸\n"
+ },
+ {
+  "name": "cookies: cookie in a source block",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "* Tasks\n#+begin_src text\n[0/0]\n#+end_src\n- [ ] a‸\n"
+ },
+ {
+  "name": "cookies: item cookie deeper",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [ ] a [0/0]\n  - [ ] a1 [0/0]\n    - [ ] x‸\n    - [ ] y\n  - [ ] a2\n"
+ },
+ {
+  "name": "cookies: percent rounds down",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [ ] p [0%]\n  - [ ] a‸\n  - [ ] b\n  - [ ] c\n"
+ },
+ {
+  "name": "cookies: unchecked again",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "* Tasks [2/2] [100%]\n- [X] a‸\n- [X] b\n"
+ },
+ {
+  "name": "cookies: not hierarchical counts every level",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "* T [0/0]\n- [ ] a [0/0]\n  - [ ] a1‸\n  - [ ] a2\n    - [ ] deep\n- [ ] b\n",
+  "vars": {
+   "org-checkbox-hierarchical-statistics": "nil"
+  },
+  "config": {
+   "checkboxHierarchicalStatistics": false
+  }
+ },
+ {
+  "name": "heading: checks every box",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "* Tasks‸\n- [ ] a\n- [X] b\n  - [ ] b1\n"
+ },
+ {
+  "name": "heading: unchecks when the first is checked",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "* Tasks‸ [2/2]\n- [X] a\n- [X] b\n"
+ },
+ {
+  "name": "heading: after planning and drawer",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "* Tasks‸\nSCHEDULED: <2027-01-06 Wed>\n:PROPERTIES:\n:K: 1\n:END:\n- [ ] a\n- [ ] b\n"
+ },
+ {
+  "name": "heading: subheading items untouched",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "* Tasks‸\n- [ ] a\n** Sub\n- [ ] b\n"
+ },
+ {
+  "name": "heading: no items",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "* Tasks‸\ntext\n** Sub\n- [ ] b\n"
+ },
+ {
+  "name": "heading: adds boxes",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox '(4))",
+  "input": "* Tasks‸\n- a\n- b\n",
+  "args": [
+   "presence"
+  ]
+ },
+ {
+  "name": "heading: unboxed items stay",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "* Tasks‸\n- [ ] a\n- b\n"
+ },
+ {
+  "name": "region: all items",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "⁁- [ ] a\n- [X] b\n- [ ] c\n‸"
+ },
+ {
+  "name": "region: part of a list",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [ ] a\n⁁- [ ] b\n- [ ] c‸\n- [ ] d\n"
+ },
+ {
+  "name": "region: first item checked",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "⁁- [X] a\n- [ ] b\n‸"
+ },
+ {
+  "name": "region: starts mid-item",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [ ] ⁁a\n- [ ] b\n- [ ] c‸\n"
+ },
+ {
+  "name": "region: two lists",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "⁁- [ ] a\n\ntext\n\n- [ ] b\n‸"
+ },
+ {
+  "name": "region: adds boxes",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox '(4))",
+  "input": "⁁- a\n- b\n‸",
+  "args": [
+   "presence"
+  ]
+ },
+ {
+  "name": "region: removes boxes",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox '(4))",
+  "input": "⁁- [ ] a\n- [X] b\n- c\n‸",
+  "args": [
+   "presence"
+  ]
+ },
+ {
+  "name": "region: no item",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "⁁text\nmore‸\n- [ ] a\n"
+ },
+ {
+  "name": "region: with parents",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "- [ ] p [0/2]\n⁁  - [ ] a\n  - [ ] b\n‸"
+ },
+ {
+  "name": "region: across headings",
+  "command": "toggleCheckbox",
+  "form": "(org-toggle-checkbox)",
+  "input": "⁁* A [0/1]\n- [ ] a\n* B [0/1]\n- [ ] b\n‸"
+ }
+]
