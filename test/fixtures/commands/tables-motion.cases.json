@@ -1,0 +1,516 @@
+[
+ {
+  "name": "next field: from first field",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a‸ | bb |\n|ccc|d|\n"
+ },
+ {
+  "name": "next field: from last field of a row",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a | b‸b |\n|ccc|d|\n"
+ },
+ {
+  "name": "next field: from last field of the table",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a | bb |\n|ccc|d‸|\n"
+ },
+ {
+  "name": "next field: from before the first bar",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "‸| a | bb |\n|ccc|d|\n"
+ },
+ {
+  "name": "next field: from after the last bar",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a | bb |‸\n|ccc|d|\n"
+ },
+ {
+  "name": "next field: from after the last bar of the table",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a | bb |\n|ccc|d|‸\n"
+ },
+ {
+  "name": "next field: cursor right before a bar",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a ‸| bb |\n|ccc|d|\n"
+ },
+ {
+  "name": "next field: cursor right after a bar",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a |‸ bb |\n|ccc|d|\n"
+ },
+ {
+  "name": "next field: jumps over a rule",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a | bb‸ |\n|---+----|\n| c | d |\n"
+ },
+ {
+  "name": "next field: does not jump over a rule when told",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a | bb‸ |\n|---+----|\n| c | d |\n",
+  "vars": {
+   "org-table-tab-jumps-over-hlines": "nil"
+  },
+  "config": {
+   "tableTabJumpsOverHlines": false
+  }
+ },
+ {
+  "name": "next field: rule at the end",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a | bb‸ |\n|---+----|\n"
+ },
+ {
+  "name": "next field: two rules at the end",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a | bb‸ |\n|---+----|\n|---+----|\n"
+ },
+ {
+  "name": "next field: on a rule",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a | bb |\n|--‸-+----|\n| c | d |\n"
+ },
+ {
+  "name": "next field: on the last rule",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a | bb |\n|--‸-+----|\n"
+ },
+ {
+  "name": "next field: on a rule before a rule",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a | bb |\n|--‸-+----|\n|---+----|\n| c | d |\n"
+ },
+ {
+  "name": "next field: table of one rule",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "|--‸-+----|\n"
+ },
+ {
+  "name": "next field: single cell",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a‸ |\n"
+ },
+ {
+  "name": "next field: no final newline",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a | bb |\n| ccc | d‸ |"
+ },
+ {
+  "name": "next field: no final newline, mid table",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a‸ | bb |\n| ccc | d  |"
+ },
+ {
+  "name": "next field: no final newline, cursor at end",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a | bb |\n| ccc | d  |‸"
+ },
+ {
+  "name": "next field: indented",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "  | a | bb‸ |\n  |ccc|d|\n"
+ },
+ {
+  "name": "next field: indented new row",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "  | a | bb |\n  |ccc|d‸|\n"
+ },
+ {
+  "name": "next field: ragged row",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a | b | c |\n| d‸ |\n"
+ },
+ {
+  "name": "next field: empty field next",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a‸ |   | c |\n"
+ },
+ {
+  "name": "next field: unaligned empty field next",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "|a‸||c|\n"
+ },
+ {
+  "name": "next field: recalc marker row",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| # | a‸ |\n"
+ },
+ {
+  "name": "next field: text after the table",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a | b‸ |\nafter\n"
+ },
+ {
+  "name": "next field: formula line after the table",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a | b |\n| 1 | 2‸ |\n#+TBLFM: @2$2=@1$1\n"
+ },
+ {
+  "name": "next field: new row keeps number alignment",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| n |\n| 10‸ |\n"
+ },
+ {
+  "name": "next field: wide characters",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| 日本‸ | a |\n| x | y |\n"
+ },
+ {
+  "name": "previous field: from second field",
+  "command": "previousField",
+  "form": "(org-table-previous-field)",
+  "input": "| a | b‸b |\n|ccc|d|\n"
+ },
+ {
+  "name": "previous field: from first field of second row",
+  "command": "previousField",
+  "form": "(org-table-previous-field)",
+  "input": "| a | bb |\n|c‸cc|d|\n"
+ },
+ {
+  "name": "previous field: from first field of the table",
+  "command": "previousField",
+  "form": "(org-table-previous-field)",
+  "input": "| a‸ | bb |\n|ccc|d|\n"
+ },
+ {
+  "name": "previous field: from before the first bar of row two",
+  "command": "previousField",
+  "form": "(org-table-previous-field)",
+  "input": "| a | bb |\n‸|ccc|d|\n"
+ },
+ {
+  "name": "previous field: from after the last bar",
+  "command": "previousField",
+  "form": "(org-table-previous-field)",
+  "input": "| a | bb |‸\n|ccc|d|\n"
+ },
+ {
+  "name": "previous field: over a rule",
+  "command": "previousField",
+  "form": "(org-table-previous-field)",
+  "input": "| a | bb |\n|---+----|\n| c‸ | d |\n"
+ },
+ {
+  "name": "previous field: over two rules",
+  "command": "previousField",
+  "form": "(org-table-previous-field)",
+  "input": "| a | bb |\n|---+----|\n|---+----|\n| c‸ | d |\n"
+ },
+ {
+  "name": "previous field: rule at the top",
+  "command": "previousField",
+  "form": "(org-table-previous-field)",
+  "input": "|---+----|\n| c‸ | d |\n"
+ },
+ {
+  "name": "previous field: on a rule",
+  "command": "previousField",
+  "form": "(org-table-previous-field)",
+  "input": "| a | bb |\n|--‸-+----|\n| c | d |\n"
+ },
+ {
+  "name": "previous field: no final newline",
+  "command": "previousField",
+  "form": "(org-table-previous-field)",
+  "input": "| a | bb |\n| ccc | d‸ |"
+ },
+ {
+  "name": "previous field: indented",
+  "command": "previousField",
+  "form": "(org-table-previous-field)",
+  "input": "  | a | bb |\n  |c‸cc|d|\n"
+ },
+ {
+  "name": "previous field: empty fields",
+  "command": "previousField",
+  "form": "(org-table-previous-field)",
+  "input": "|  |  ‸ |\n"
+ },
+ {
+  "name": "next row: to the next row",
+  "command": "nextRow",
+  "form": "(org-table-next-row)",
+  "input": "| a | b‸b |\n|ccc|d|\n"
+ },
+ {
+  "name": "next row: first column",
+  "command": "nextRow",
+  "form": "(org-table-next-row)",
+  "input": "| a‸ | bb |\n|ccc|d|\n"
+ },
+ {
+  "name": "next row: from the last row",
+  "command": "nextRow",
+  "form": "(org-table-next-row)",
+  "input": "| a | bb |\n|ccc|d‸|\n"
+ },
+ {
+  "name": "next row: before a rule",
+  "command": "nextRow",
+  "form": "(org-table-next-row)",
+  "input": "| a | bb‸ |\n|---+----|\n| c | d |\n"
+ },
+ {
+  "name": "next row: on a rule",
+  "command": "nextRow",
+  "form": "(org-table-next-row)",
+  "input": "| a | bb |\n|---‸+----|\n| c | d |\n"
+ },
+ {
+  "name": "next row: on the last rule",
+  "command": "nextRow",
+  "form": "(org-table-next-row)",
+  "input": "| a | bb |\n|---‸+----|\n"
+ },
+ {
+  "name": "next row: no final newline",
+  "command": "nextRow",
+  "form": "(org-table-next-row)",
+  "input": "| a | bb |\n| ccc | d‸ |"
+ },
+ {
+  "name": "next row: no final newline, mid table",
+  "command": "nextRow",
+  "form": "(org-table-next-row)",
+  "input": "| a | b‸b |\n| ccc | d  |"
+ },
+ {
+  "name": "next row: before the first bar",
+  "command": "nextRow",
+  "form": "(org-table-next-row)",
+  "input": "‸| a | bb |\n|ccc|d|\n"
+ },
+ {
+  "name": "next row: in the indentation",
+  "command": "nextRow",
+  "form": "(org-table-next-row)",
+  "input": " ‸ | a | bb |\n  |ccc|d|\n"
+ },
+ {
+  "name": "next row: after the last bar",
+  "command": "nextRow",
+  "form": "(org-table-next-row)",
+  "input": "| a | bb |‸\n|ccc|d|\n"
+ },
+ {
+  "name": "next row: ragged next row",
+  "command": "nextRow",
+  "form": "(org-table-next-row)",
+  "input": "| a | b | c‸ |\n| d |\n"
+ },
+ {
+  "name": "next row: text after the table",
+  "command": "nextRow",
+  "form": "(org-table-next-row)",
+  "input": "| a | b‸ |\nafter\n"
+ },
+ {
+  "name": "next row: formula line after the table",
+  "command": "nextRow",
+  "form": "(org-table-next-row)",
+  "input": "| a | b |\n| 1 | 2‸ |\n#+TBLFM: @2$2=@1$1\n"
+ },
+ {
+  "name": "next row: indented",
+  "command": "nextRow",
+  "form": "(org-table-next-row)",
+  "input": "  | a | bb‸ |\n"
+ },
+ {
+  "name": "return: in a field",
+  "command": "returnInTable",
+  "form": "(org-return)",
+  "input": "| a | b‸b |\n|ccc|d|\n"
+ },
+ {
+  "name": "return: at the end of a row",
+  "command": "returnInTable",
+  "form": "(org-return)",
+  "input": "| a | bb |‸\n|ccc|d|\n",
+  "differs": true
+ },
+ {
+  "name": "return: before the first bar",
+  "command": "returnInTable",
+  "form": "(org-return)",
+  "input": "‸| a | bb |\n|ccc|d|\n",
+  "differs": true
+ },
+ {
+  "name": "return: in the indentation",
+  "command": "returnInTable",
+  "form": "(org-return)",
+  "input": "  ‸  | a | bb |\n    |ccc|d|\n",
+  "differs": true
+ },
+ {
+  "name": "return: after trailing space",
+  "command": "returnInTable",
+  "form": "(org-return)",
+  "input": "| a | bb | ‸ \n|ccc|d|\n",
+  "differs": true
+ },
+ {
+  "name": "return: on a rule",
+  "command": "returnInTable",
+  "form": "(org-return)",
+  "input": "| a | bb |\n|---‸+----|\n| c | d |\n"
+ },
+ {
+  "name": "return: last row",
+  "command": "returnInTable",
+  "form": "(org-return)",
+  "input": "| a | b‸b |\n"
+ },
+ {
+  "name": "next field: in a list item",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "- item\n  | a‸ | bb |\n  |ccc|d|\n- next\n"
+ },
+ {
+  "name": "next field: last field in a list item",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "- item\n  | a | bb |\n  |ccc|d‸|\n- next\n"
+ },
+ {
+  "name": "next field: right-aligned numbers",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| n | m |\n| 1‸ | 22 |\n"
+ },
+ {
+  "name": "next field: field with a right cookie",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| <r> | b |\n| a‸ | long |\n"
+ },
+ {
+  "name": "next field: first row of a ragged table",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a‸ |\n| b | c | d |\n"
+ },
+ {
+  "name": "next field: bare bar row",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a | b |\n|‸\n"
+ },
+ {
+  "name": "next field: two tables",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a | b‸ |\n\n| c | d |\n"
+ },
+ {
+  "name": "previous field: in a list item",
+  "command": "previousField",
+  "form": "(org-table-previous-field)",
+  "input": "- item\n  | a | bb |\n  |c‸cc|d|\n"
+ },
+ {
+  "name": "previous field: ragged rows",
+  "command": "previousField",
+  "form": "(org-table-previous-field)",
+  "input": "| a |\n| b‸ | c | d |\n"
+ },
+ {
+  "name": "next row: in a list item",
+  "command": "nextRow",
+  "form": "(org-table-next-row)",
+  "input": "- item\n  | a | b‸b |\n- next\n"
+ },
+ {
+  "name": "next row: two tables",
+  "command": "nextRow",
+  "form": "(org-table-next-row)",
+  "input": "| a | b‸ |\n\n| c | d |\n"
+ },
+ {
+  "name": "next row: bare bar row next",
+  "command": "nextRow",
+  "form": "(org-table-next-row)",
+  "input": "| a | b‸ |\n|\n"
+ },
+ {
+  "name": "next field: new row after a field with a tab keeps the row's shape",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "| a\tb | é‸ |\n"
+ },
+ {
+  "name": "next field: from a field with no width",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "|‸|x y|\n|a|b|\n"
+ },
+ {
+  "name": "next field: bare bar at the end of the text",
+  "command": "nextField",
+  "form": "(org-table-next-field)",
+  "input": "text\n    |  ‸"
+ },
+ {
+  "name": "previous field: from a field with no width",
+  "command": "previousField",
+  "form": "(org-table-previous-field)",
+  "input": "||1|‸|0x1F|\n"
+ },
+ {
+  "name": "next row: on a rule goes to the first column",
+  "command": "nextRow",
+  "form": "(org-table-next-row)",
+  "input": "| a | b |\n|---+-‸--|\n| c | d |\n"
+ },
+ {
+  "name": "next row: on a rule before a rule",
+  "command": "nextRow",
+  "form": "(org-table-next-row)",
+  "input": "| 3.5 |\n|--+--+--‸|\n|--+--+--|\n"
+ },
+ {
+  "name": "next row: from a field with no width",
+  "command": "nextRow",
+  "form": "(org-table-next-row)",
+  "input": "|a|‸|c|\n|d|e|f|\n"
+ },
+ {
+  "name": "next row: new row after a field with a tab",
+  "command": "nextRow",
+  "form": "(org-table-next-row)",
+  "input": "| a\tb | é‸ |\n"
+ }
+]

@@ -1,0 +1,913 @@
+[
+ {
+  "name": "insert column: first column",
+  "command": "insertColumn",
+  "form": "(org-table-insert-column)",
+  "input": "| a‸ | bb | c |\n| ddd | e | ff |\n"
+ },
+ {
+  "name": "insert column: middle column",
+  "command": "insertColumn",
+  "form": "(org-table-insert-column)",
+  "input": "| a | b‸b | c |\n| ddd | e | ff |\n"
+ },
+ {
+  "name": "insert column: last column",
+  "command": "insertColumn",
+  "form": "(org-table-insert-column)",
+  "input": "| a | bb | c‸ |\n| ddd | e | ff |\n"
+ },
+ {
+  "name": "insert column: before the first bar",
+  "command": "insertColumn",
+  "form": "(org-table-insert-column)",
+  "input": "‸| a | bb | c |\n| ddd | e | ff |\n"
+ },
+ {
+  "name": "insert column: after the last bar",
+  "command": "insertColumn",
+  "form": "(org-table-insert-column)",
+  "input": "| a | bb | c |‸\n| ddd | e | ff |\n"
+ },
+ {
+  "name": "insert column: with rules",
+  "command": "insertColumn",
+  "form": "(org-table-insert-column)",
+  "input": "| a | bb |\n|---+----|\n| d‸ | e |\n|---+----|\n"
+ },
+ {
+  "name": "insert column: on a rule",
+  "command": "insertColumn",
+  "form": "(org-table-insert-column)",
+  "input": "| a | bb |\n|---+--‸--|\n| d | e |\n"
+ },
+ {
+  "name": "insert column: on the last rule",
+  "command": "insertColumn",
+  "form": "(org-table-insert-column)",
+  "input": "| a | bb |\n|---+--‸--|\n",
+  "cursor": false
+ },
+ {
+  "name": "insert column: ragged rows",
+  "command": "insertColumn",
+  "form": "(org-table-insert-column)",
+  "input": "| a | b | c |\n| d‸ |\n| e | f |\n"
+ },
+ {
+  "name": "insert column: ragged rows, wide column",
+  "command": "insertColumn",
+  "form": "(org-table-insert-column)",
+  "input": "| a | b | c‸ |\n| d |\n| e | f |\n"
+ },
+ {
+  "name": "insert column: unaligned",
+  "command": "insertColumn",
+  "form": "(org-table-insert-column)",
+  "input": "|a|b‸|\n|ccc|d|\n"
+ },
+ {
+  "name": "insert column: missing closing bar",
+  "command": "insertColumn",
+  "form": "(org-table-insert-column)",
+  "input": "| a | b‸\n| c | d |\n"
+ },
+ {
+  "name": "insert column: no final newline",
+  "command": "insertColumn",
+  "form": "(org-table-insert-column)",
+  "input": "| a | b‸b |\n| ddd | e |"
+ },
+ {
+  "name": "insert column: no final newline, cursor at end",
+  "command": "insertColumn",
+  "form": "(org-table-insert-column)",
+  "input": "| a | bb |\n| ddd | e |‸"
+ },
+ {
+  "name": "insert column: indented",
+  "command": "insertColumn",
+  "form": "(org-table-insert-column)",
+  "input": "  | a | b‸b |\n  | ddd | e |\n"
+ },
+ {
+  "name": "insert column: formulas shift",
+  "command": "insertColumn",
+  "form": "(org-table-insert-column)",
+  "input": "| a | b | c |\n| 1 | 2‸ | 3 |\n#+TBLFM: $3=$1+$2::@2$1=5::$2=remote(other, $2)\n"
+ },
+ {
+  "name": "insert column: formulas before the column stay",
+  "command": "insertColumn",
+  "form": "(org-table-insert-column)",
+  "input": "| a | b | c |\n| 1 | 2 | 3‸ |\n#+TBLFM: $3=$1+$2\n"
+ },
+ {
+  "name": "insert column: two formula lines",
+  "command": "insertColumn",
+  "form": "(org-table-insert-column)",
+  "input": "| a | b |\n| 1‸ | 2 |\n#+TBLFM: $2=$1\n#+tblfm: $1=$2\n"
+ },
+ {
+  "name": "delete column: first column",
+  "command": "deleteColumn",
+  "form": "(org-table-delete-column)",
+  "input": "| a‸ | bb | c |\n| ddd | e | ff |\n"
+ },
+ {
+  "name": "delete column: middle column",
+  "command": "deleteColumn",
+  "form": "(org-table-delete-column)",
+  "input": "| a | b‸b | c |\n| ddd | e | ff |\n"
+ },
+ {
+  "name": "delete column: last column",
+  "command": "deleteColumn",
+  "form": "(org-table-delete-column)",
+  "input": "| a | bb | c‸ |\n| ddd | e | ff |\n"
+ },
+ {
+  "name": "delete column: after the last bar",
+  "command": "deleteColumn",
+  "form": "(org-table-delete-column)",
+  "input": "| a | bb | c |‸\n| ddd | e | ff |\n"
+ },
+ {
+  "name": "delete column: before the first bar",
+  "command": "deleteColumn",
+  "form": "(org-table-delete-column)",
+  "input": "‸| a | bb | c |\n| ddd | e | ff |\n"
+ },
+ {
+  "name": "delete column: only column",
+  "command": "deleteColumn",
+  "form": "(org-table-delete-column)",
+  "input": "| a‸ |\n| b |\n"
+ },
+ {
+  "name": "delete column: with rules",
+  "command": "deleteColumn",
+  "form": "(org-table-delete-column)",
+  "input": "| a | bb |\n|---+----|\n| d | e‸ |\n"
+ },
+ {
+  "name": "delete column: on a rule",
+  "command": "deleteColumn",
+  "form": "(org-table-delete-column)",
+  "input": "| a | bb |\n|---+--‸--|\n| d | e |\n"
+ },
+ {
+  "name": "delete column: on the last rule",
+  "command": "deleteColumn",
+  "form": "(org-table-delete-column)",
+  "input": "| a | bb |\n|---+--‸--|\n",
+  "cursor": false
+ },
+ {
+  "name": "delete column: ragged rows",
+  "command": "deleteColumn",
+  "form": "(org-table-delete-column)",
+  "input": "| a | b | c‸ |\n| d |\n| e | f |\n"
+ },
+ {
+  "name": "delete column: empty fields",
+  "command": "deleteColumn",
+  "form": "(org-table-delete-column)",
+  "input": "| a |  | c |\n| d | ‸ | f |\n"
+ },
+ {
+  "name": "delete column: unaligned empty fields",
+  "command": "deleteColumn",
+  "form": "(org-table-delete-column)",
+  "input": "|a||c|\n|d|e‸|f|\n"
+ },
+ {
+  "name": "delete column: no final newline",
+  "command": "deleteColumn",
+  "form": "(org-table-delete-column)",
+  "input": "| a | b‸b |\n| ddd | e |"
+ },
+ {
+  "name": "delete column: indented",
+  "command": "deleteColumn",
+  "form": "(org-table-delete-column)",
+  "input": "  | a | b‸b |\n  | ddd | e |\n"
+ },
+ {
+  "name": "delete column: formulas shift",
+  "command": "deleteColumn",
+  "form": "(org-table-delete-column)",
+  "input": "| a | b | c |\n| 1‸ | 2 | 3 |\n#+TBLFM: $3=$2*2::$2=7\n"
+ },
+ {
+  "name": "delete column: formula of the column goes",
+  "command": "deleteColumn",
+  "form": "(org-table-delete-column)",
+  "input": "| a | b | c |\n| 1 | 2‸ | 3 |\n#+TBLFM: $3=$1*2::$2=7::@2$2=1\n"
+ },
+ {
+  "name": "delete column: formula range breaks",
+  "command": "deleteColumn",
+  "form": "(org-table-delete-column)",
+  "input": "| a | b | c |\n| 1 | 2‸ | 3 |\n#+TBLFM: $3=vsum($1..$2)\n"
+ },
+ {
+  "name": "delete column: formula on a range end",
+  "command": "deleteColumn",
+  "form": "(org-table-delete-column)",
+  "input": "| a | b | c |\n| 1 | 2 | 3‸ |\n#+TBLFM: @1$1..@2$3=1\n"
+ },
+ {
+  "name": "move column left: middle column",
+  "command": "moveColumnLeft",
+  "form": "(org-table-move-column-left)",
+  "input": "| a | b‸b | c |\n| ddd | e | ff |\n"
+ },
+ {
+  "name": "move column left: first column",
+  "command": "moveColumnLeft",
+  "form": "(org-table-move-column-left)",
+  "input": "| a‸ | bb | c |\n| ddd | e | ff |\n"
+ },
+ {
+  "name": "move column left: last column",
+  "command": "moveColumnLeft",
+  "form": "(org-table-move-column-left)",
+  "input": "| a | bb | c‸ |\n| ddd | e | ff |\n"
+ },
+ {
+  "name": "move column left: after the last bar",
+  "command": "moveColumnLeft",
+  "form": "(org-table-move-column-left)",
+  "input": "| a | bb | c |‸\n| ddd | e | ff |\n"
+ },
+ {
+  "name": "move column left: before the first bar",
+  "command": "moveColumnLeft",
+  "form": "(org-table-move-column-left)",
+  "input": "‸| a | bb | c |\n| ddd | e | ff |\n"
+ },
+ {
+  "name": "move column left: with rules",
+  "command": "moveColumnLeft",
+  "form": "(org-table-move-column-left)",
+  "input": "| a | bb |\n|---+----|\n| d | e‸ |\n"
+ },
+ {
+  "name": "move column left: on a rule",
+  "command": "moveColumnLeft",
+  "form": "(org-table-move-column-left)",
+  "input": "| a | bb |\n|---+--‸--|\n| d | e |\n"
+ },
+ {
+  "name": "move column left: empty field",
+  "command": "moveColumnLeft",
+  "form": "(org-table-move-column-left)",
+  "input": "| a |  | c |\n| d | e | f‸ |\n"
+ },
+ {
+  "name": "move column left: unaligned empty field",
+  "command": "moveColumnLeft",
+  "form": "(org-table-move-column-left)",
+  "input": "|a||c|\n|d|e|f‸|\n"
+ },
+ {
+  "name": "move column left: ragged rows",
+  "command": "moveColumnLeft",
+  "form": "(org-table-move-column-left)",
+  "input": "| a | b | c‸ |\n| d |\n| e | f |\n"
+ },
+ {
+  "name": "move column left: no final newline",
+  "command": "moveColumnLeft",
+  "form": "(org-table-move-column-left)",
+  "input": "| a | b‸b |\n| ddd | e |"
+ },
+ {
+  "name": "move column left: formulas swap",
+  "command": "moveColumnLeft",
+  "form": "(org-table-move-column-left)",
+  "input": "| a | b | c |\n| 1 | 2‸ | 3 |\n#+TBLFM: $3=$1+$2::$1=4\n"
+ },
+ {
+  "name": "move column right: middle column",
+  "command": "moveColumnRight",
+  "form": "(org-table-move-column-right)",
+  "input": "| a | b‸b | c |\n| ddd | e | ff |\n"
+ },
+ {
+  "name": "move column right: first column",
+  "command": "moveColumnRight",
+  "form": "(org-table-move-column-right)",
+  "input": "| a‸ | bb | c |\n| ddd | e | ff |\n"
+ },
+ {
+  "name": "move column right: last column",
+  "command": "moveColumnRight",
+  "form": "(org-table-move-column-right)",
+  "input": "| a | bb | c‸ |\n| ddd | e | ff |\n"
+ },
+ {
+  "name": "move column right: cursor before a bar",
+  "command": "moveColumnRight",
+  "form": "(org-table-move-column-right)",
+  "input": "| a | bb ‸| c |\n| ddd | e | ff |\n"
+ },
+ {
+  "name": "move column right: with rules",
+  "command": "moveColumnRight",
+  "form": "(org-table-move-column-right)",
+  "input": "| a | bb |\n|---+----|\n| d‸ | e |\n"
+ },
+ {
+  "name": "move column right: ragged rows",
+  "command": "moveColumnRight",
+  "form": "(org-table-move-column-right)",
+  "input": "| a‸ | b | c |\n| d |\n| e | f |\n"
+ },
+ {
+  "name": "move column right: indented",
+  "command": "moveColumnRight",
+  "form": "(org-table-move-column-right)",
+  "input": "  | a‸ | bb |\n  | ddd | e |\n"
+ },
+ {
+  "name": "move column right: formulas swap",
+  "command": "moveColumnRight",
+  "form": "(org-table-move-column-right)",
+  "input": "| a | b | c |\n| 1 | 2‸ | 3 |\n#+TBLFM: $3=$1+$2::$1=4\n"
+ },
+ {
+  "name": "insert row: above the first row",
+  "command": "insertRow",
+  "form": "(org-table-insert-row)",
+  "input": "| a‸ | bb |\n| ddd | e |\n"
+ },
+ {
+  "name": "insert row: above a middle row",
+  "command": "insertRow",
+  "form": "(org-table-insert-row)",
+  "input": "| a | bb |\n| ddd | e‸ |\n"
+ },
+ {
+  "name": "insert row: above a rule",
+  "command": "insertRow",
+  "form": "(org-table-insert-row)",
+  "input": "| a | bb |\n|---‸+----|\n| ddd | e |\n"
+ },
+ {
+  "name": "insert row: unaligned",
+  "command": "insertRow",
+  "form": "(org-table-insert-row)",
+  "input": "|a|bb|\n|ddd|e‸|\n"
+ },
+ {
+  "name": "insert row: missing closing bar",
+  "command": "insertRow",
+  "form": "(org-table-insert-row)",
+  "input": "| a | bb |\n| ddd | e‸\n"
+ },
+ {
+  "name": "insert row: recalc marker",
+  "command": "insertRow",
+  "form": "(org-table-insert-row)",
+  "input": "| # | a‸ | bb |\n"
+ },
+ {
+  "name": "insert row: no final newline",
+  "command": "insertRow",
+  "form": "(org-table-insert-row)",
+  "input": "| a | bb |\n| ddd | e‸ |"
+ },
+ {
+  "name": "insert row: no final newline, cursor at end",
+  "command": "insertRow",
+  "form": "(org-table-insert-row)",
+  "input": "| a | bb |\n| ddd | e |‸"
+ },
+ {
+  "name": "insert row: indented",
+  "command": "insertRow",
+  "form": "(org-table-insert-row)",
+  "input": "  | a | bb |\n  | ddd‸ | e |\n"
+ },
+ {
+  "name": "insert row: wide characters",
+  "command": "insertRow",
+  "form": "(org-table-insert-row)",
+  "input": "| 日本 | a‸ |\n"
+ },
+ {
+  "name": "insert row: before the first bar",
+  "command": "insertRow",
+  "form": "(org-table-insert-row)",
+  "input": "| a | bb |\n‸| ddd | e |\n"
+ },
+ {
+  "name": "insert row: formulas shift",
+  "command": "insertRow",
+  "form": "(org-table-insert-row)",
+  "input": "| a | b |\n| 1‸ | 2 |\n| 3 | 4 |\n#+TBLFM: @2$2=@1$1::@3$1=@2$1\n"
+ },
+ {
+  "name": "insert row: formulas with a rule",
+  "command": "insertRow",
+  "form": "(org-table-insert-row)",
+  "input": "| a | b |\n|---+---|\n| 1‸ | 2 |\n#+TBLFM: @2$2=@1$1::@3$1=@2$1\n"
+ },
+ {
+  "name": "insert row below: below a row",
+  "command": "insertRowBelow",
+  "form": "(org-table-insert-row t)",
+  "input": "| a‸ | bb |\n| ddd | e |\n"
+ },
+ {
+  "name": "insert row below: below the last row",
+  "command": "insertRowBelow",
+  "form": "(org-table-insert-row t)",
+  "input": "| a | bb |\n| ddd | e‸ |\n"
+ },
+ {
+  "name": "insert row below: below a rule",
+  "command": "insertRowBelow",
+  "form": "(org-table-insert-row t)",
+  "input": "| a | bb |\n|---‸+----|\n| ddd | e |\n"
+ },
+ {
+  "name": "insert row below: no final newline",
+  "command": "insertRowBelow",
+  "form": "(org-table-insert-row t)",
+  "input": "| a | bb |\n| ddd | e‸ |"
+ },
+ {
+  "name": "insert row below: no final newline, first row",
+  "command": "insertRowBelow",
+  "form": "(org-table-insert-row t)",
+  "input": "| a‸ | bb |\n| ddd | e |"
+ },
+ {
+  "name": "insert row below: formulas shift",
+  "command": "insertRowBelow",
+  "form": "(org-table-insert-row t)",
+  "input": "| a | b |\n| 1‸ | 2 |\n| 3 | 4 |\n#+TBLFM: @2$2=@1$1::@3$1=@2$1\n"
+ },
+ {
+  "name": "kill row: first row",
+  "command": "killRow",
+  "form": "(org-table-kill-row)",
+  "input": "| a‸ | bb |\n| ddd | e |\n"
+ },
+ {
+  "name": "kill row: middle row",
+  "command": "killRow",
+  "form": "(org-table-kill-row)",
+  "input": "| a | bb |\n| ddd | e‸ |\n| f | g |\n"
+ },
+ {
+  "name": "kill row: last row",
+  "command": "killRow",
+  "form": "(org-table-kill-row)",
+  "input": "| a | bb |\n| ddd | e‸ |\n"
+ },
+ {
+  "name": "kill row: last row before text",
+  "command": "killRow",
+  "form": "(org-table-kill-row)",
+  "input": "| a | bb |\n| ddd | e‸ |\nafter\n"
+ },
+ {
+  "name": "kill row: only row",
+  "command": "killRow",
+  "form": "(org-table-kill-row)",
+  "input": "before\n| a‸ |\nafter\n"
+ },
+ {
+  "name": "kill row: only row at the top",
+  "command": "killRow",
+  "form": "(org-table-kill-row)",
+  "input": "| a‸ |\nafter\n"
+ },
+ {
+  "name": "kill row: only row of the text",
+  "command": "killRow",
+  "form": "(org-table-kill-row)",
+  "input": "| a‸ |\n"
+ },
+ {
+  "name": "kill row: a rule",
+  "command": "killRow",
+  "form": "(org-table-kill-row)",
+  "input": "| a | bb |\n|---+--‸--|\n| ddd | e |\n"
+ },
+ {
+  "name": "kill row: cursor in a long row",
+  "command": "killRow",
+  "form": "(org-table-kill-row)",
+  "input": "| a long field here‸ | b |\n| c | d |\n"
+ },
+ {
+  "name": "kill row: cursor before the first bar",
+  "command": "killRow",
+  "form": "(org-table-kill-row)",
+  "input": "| a | bb |\n‸| ddd | e |\n| f | g |\n"
+ },
+ {
+  "name": "kill row: no final newline",
+  "command": "killRow",
+  "form": "(org-table-kill-row)",
+  "input": "| a | bb |\n| ddd | e‸ |"
+ },
+ {
+  "name": "kill row: no final newline, first row",
+  "command": "killRow",
+  "form": "(org-table-kill-row)",
+  "input": "| a‸ | bb |\n| ddd | e |"
+ },
+ {
+  "name": "kill row: wide characters",
+  "command": "killRow",
+  "form": "(org-table-kill-row)",
+  "input": "| 日本語‸ | a |\n| xyz | b |\n"
+ },
+ {
+  "name": "kill row: formulas shift",
+  "command": "killRow",
+  "form": "(org-table-kill-row)",
+  "input": "| a | b |\n| 1‸ | 2 |\n| 3 | 4 |\n#+TBLFM: @3$2=@2$1::@1$1=0::@2$2=9\n"
+ },
+ {
+  "name": "move row up: middle row",
+  "command": "moveRowUp",
+  "form": "(org-table-move-row-up)",
+  "input": "| a | bb |\n| ddd | e‸ |\n| f | g |\n"
+ },
+ {
+  "name": "move row up: first row",
+  "command": "moveRowUp",
+  "form": "(org-table-move-row-up)",
+  "input": "| a‸ | bb |\n| ddd | e |\n"
+ },
+ {
+  "name": "move row up: first row under text",
+  "command": "moveRowUp",
+  "form": "(org-table-move-row-up)",
+  "input": "text\n| a‸ | bb |\n| ddd | e |\n"
+ },
+ {
+  "name": "move row up: over a rule",
+  "command": "moveRowUp",
+  "form": "(org-table-move-row-up)",
+  "input": "| a | bb |\n|---+----|\n| ddd | e‸ |\n"
+ },
+ {
+  "name": "move row up: a rule",
+  "command": "moveRowUp",
+  "form": "(org-table-move-row-up)",
+  "input": "| a | bb |\n|---+--‸--|\n| ddd | e |\n"
+ },
+ {
+  "name": "move row up: to a shorter row",
+  "command": "moveRowUp",
+  "form": "(org-table-move-row-up)",
+  "input": "| a |\n| ddd | e | ff‸ |\n"
+ },
+ {
+  "name": "move row up: no final newline",
+  "command": "moveRowUp",
+  "form": "(org-table-move-row-up)",
+  "input": "| a | bb |\n| ddd | e‸ |"
+ },
+ {
+  "name": "move row up: identical rows, no final newline",
+  "command": "moveRowUp",
+  "form": "(org-table-move-row-up)",
+  "input": "| a | b |\n| a | b‸ |"
+ },
+ {
+  "name": "move row up: formulas swap",
+  "command": "moveRowUp",
+  "form": "(org-table-move-row-up)",
+  "input": "| a | b |\n| 1 | 2 |\n| 3‸ | 4 |\n#+TBLFM: @3$2=@2$1::@1$1=0\n"
+ },
+ {
+  "name": "move row up: formulas with a rule",
+  "command": "moveRowUp",
+  "form": "(org-table-move-row-up)",
+  "input": "| a | b |\n|---+---|\n| 3‸ | 4 |\n#+TBLFM: @2$2=@1$1\n"
+ },
+ {
+  "name": "move row down: middle row",
+  "command": "moveRowDown",
+  "form": "(org-table-move-row-down)",
+  "input": "| a | bb |\n| ddd | e‸ |\n| f | g |\n"
+ },
+ {
+  "name": "move row down: last row",
+  "command": "moveRowDown",
+  "form": "(org-table-move-row-down)",
+  "input": "| a | bb |\n| ddd | e‸ |\n"
+ },
+ {
+  "name": "move row down: last row before text",
+  "command": "moveRowDown",
+  "form": "(org-table-move-row-down)",
+  "input": "| a | bb |\n| ddd | e‸ |\ntext\n"
+ },
+ {
+  "name": "move row down: over a rule",
+  "command": "moveRowDown",
+  "form": "(org-table-move-row-down)",
+  "input": "| a | b‸b |\n|---+----|\n| ddd | e |\n"
+ },
+ {
+  "name": "move row down: no final newline",
+  "command": "moveRowDown",
+  "form": "(org-table-move-row-down)",
+  "input": "| a | b‸b |\n| ddd | e |"
+ },
+ {
+  "name": "move row down: last row, no final newline",
+  "command": "moveRowDown",
+  "form": "(org-table-move-row-down)",
+  "input": "| a | bb |\n| ddd | e‸ |"
+ },
+ {
+  "name": "move row down: formulas swap",
+  "command": "moveRowDown",
+  "form": "(org-table-move-row-down)",
+  "input": "| a | b |\n| 1‸ | 2 |\n| 3 | 4 |\n#+TBLFM: @3$2=@2$1::@1$1=0\n"
+ },
+ {
+  "name": "insert rule: below a row",
+  "command": "insertHline",
+  "form": "(org-table-insert-hline)",
+  "input": "| a | b‸b |\n| ddd | e |\n"
+ },
+ {
+  "name": "insert rule: below the last row",
+  "command": "insertHline",
+  "form": "(org-table-insert-hline)",
+  "input": "| a | bb |\n| ddd | e‸ |\n"
+ },
+ {
+  "name": "insert rule: below a rule",
+  "command": "insertHline",
+  "form": "(org-table-insert-hline)",
+  "input": "| a | bb |\n|---‸+----|\n| ddd | e |\n"
+ },
+ {
+  "name": "insert rule: unaligned",
+  "command": "insertHline",
+  "form": "(org-table-insert-hline)",
+  "input": "|a|b‸b|\n|ddd|e|\n"
+ },
+ {
+  "name": "insert rule: missing closing bar",
+  "command": "insertHline",
+  "form": "(org-table-insert-hline)",
+  "input": "| a | b‸b\n| ddd | e |\n"
+ },
+ {
+  "name": "insert rule: empty fields",
+  "command": "insertHline",
+  "form": "(org-table-insert-hline)",
+  "input": "| a |  | c‸ |\n"
+ },
+ {
+  "name": "insert rule: zero-width field",
+  "command": "insertHline",
+  "form": "(org-table-insert-hline)",
+  "input": "|a‸||c|\n"
+ },
+ {
+  "name": "insert rule: no final newline",
+  "command": "insertHline",
+  "form": "(org-table-insert-hline)",
+  "input": "| a | bb |\n| ddd | e‸ |",
+  "differs": true
+ },
+ {
+  "name": "insert rule: no final newline, cursor at end",
+  "command": "insertHline",
+  "form": "(org-table-insert-hline)",
+  "input": "| a | bb |\n| ddd | e |‸"
+ },
+ {
+  "name": "insert rule: no final newline, first row",
+  "command": "insertHline",
+  "form": "(org-table-insert-hline)",
+  "input": "| a | b‸b |\n| ddd | e |"
+ },
+ {
+  "name": "insert rule: indented",
+  "command": "insertHline",
+  "form": "(org-table-insert-hline)",
+  "input": "  | a | b‸b |\n  | ddd | e |\n"
+ },
+ {
+  "name": "insert rule: wide characters",
+  "command": "insertHline",
+  "form": "(org-table-insert-hline)",
+  "input": "| 日本 | a‸ |\n"
+ },
+ {
+  "name": "insert rule: before the first bar",
+  "command": "insertHline",
+  "form": "(org-table-insert-hline)",
+  "input": "‸| a | bb |\n"
+ },
+ {
+  "name": "insert rule above: above a row",
+  "command": "insertHlineAbove",
+  "form": "(org-table-insert-hline t)",
+  "input": "| a | bb |\n| ddd | e‸ |\n"
+ },
+ {
+  "name": "insert rule above: above the first row",
+  "command": "insertHlineAbove",
+  "form": "(org-table-insert-hline t)",
+  "input": "| a | b‸b |\n| ddd | e |\n"
+ },
+ {
+  "name": "insert rule above: no final newline",
+  "command": "insertHlineAbove",
+  "form": "(org-table-insert-hline t)",
+  "input": "| a | bb |\n| ddd | e‸ |"
+ },
+ {
+  "name": "rule and move: mid table",
+  "command": "hlineAndMove",
+  "form": "(org-table-hline-and-move)",
+  "input": "| a | b‸b |\n| ddd | e |\n"
+ },
+ {
+  "name": "rule and move: last row",
+  "command": "hlineAndMove",
+  "form": "(org-table-hline-and-move)",
+  "input": "| a | bb |\n| ddd | e‸ |\n"
+ },
+ {
+  "name": "rule and move: before a rule",
+  "command": "hlineAndMove",
+  "form": "(org-table-hline-and-move)",
+  "input": "| a | b‸b |\n|---+----|\n| ddd | e |\n"
+ },
+ {
+  "name": "rule and move: no final newline",
+  "command": "hlineAndMove",
+  "form": "(org-table-hline-and-move)",
+  "input": "| a | bb |\n| ddd | e‸ |",
+  "differs": true
+ },
+ {
+  "name": "rule and move: unaligned",
+  "command": "hlineAndMove",
+  "form": "(org-table-hline-and-move)",
+  "input": "|a|b‸b|\n|ddd|e|\n"
+ },
+ {
+  "name": "rule and move: text after the table",
+  "command": "hlineAndMove",
+  "form": "(org-table-hline-and-move)",
+  "input": "| a | b‸b |\nafter\n"
+ },
+ {
+  "name": "rule and move, same column: mid table",
+  "command": "hlineAndMoveSameColumn",
+  "form": "(org-table-hline-and-move t)",
+  "input": "| a | b‸b |\n| ddd | e |\n"
+ },
+ {
+  "name": "rule and move, same column: last row",
+  "command": "hlineAndMoveSameColumn",
+  "form": "(org-table-hline-and-move t)",
+  "input": "| a | bb |\n| ddd | e‸ |\n"
+ },
+ {
+  "name": "insert column: in a list item",
+  "command": "insertColumn",
+  "form": "(org-table-insert-column)",
+  "input": "- item\n  | a | b‸b |\n  | ddd | e |\n"
+ },
+ {
+  "name": "delete column: zero-width table",
+  "command": "deleteColumn",
+  "form": "(org-table-delete-column)",
+  "input": "|‸|\n||\n"
+ },
+ {
+  "name": "move column left: wide characters",
+  "command": "moveColumnLeft",
+  "form": "(org-table-move-column-left)",
+  "input": "| 日本 | a‸ |\n| x | yy |\n"
+ },
+ {
+  "name": "move column right: on a rule",
+  "command": "moveColumnRight",
+  "form": "(org-table-move-column-right)",
+  "input": "| a | bb |\n|-‸--+----|\n| d | e |\n"
+ },
+ {
+  "name": "move column right: after the last bar",
+  "command": "moveColumnRight",
+  "form": "(org-table-move-column-right)",
+  "input": "| a | bb | c |‸\n| ddd | e | ff |\n"
+ },
+ {
+  "name": "kill row: in a list item",
+  "command": "killRow",
+  "form": "(org-table-kill-row)",
+  "input": "- item\n  | a‸ | bb |\n  | ddd | e |\n- next\n"
+ },
+ {
+  "name": "kill row: tab indentation",
+  "command": "killRow",
+  "form": "(org-table-kill-row)",
+  "input": "\t| a‸ | bb |\n\t| ddd | e |\n"
+ },
+ {
+  "name": "move row up: ragged",
+  "command": "moveRowUp",
+  "form": "(org-table-move-row-up)",
+  "input": "|a|\n|ddd|e‸|\n"
+ },
+ {
+  "name": "move row down: a rule",
+  "command": "moveRowDown",
+  "form": "(org-table-move-row-down)",
+  "input": "| a | bb |\n|---+--‸--|\n| ddd | e |\n"
+ },
+ {
+  "name": "insert row: in a list item",
+  "command": "insertRow",
+  "form": "(org-table-insert-row)",
+  "input": "- item\n  | a | b‸b |\n- next\n"
+ },
+ {
+  "name": "insert row: two formula marks",
+  "command": "insertRow",
+  "form": "(org-table-insert-row)",
+  "input": "| $ | a‸ |\n| * | b |\n"
+ },
+ {
+  "name": "insert rule: in a list item",
+  "command": "insertHline",
+  "form": "(org-table-insert-hline)",
+  "input": "- item\n  | a | b‸b |\n- next\n"
+ },
+ {
+  "name": "insert rule: tab in a field",
+  "command": "insertHline",
+  "form": "(org-table-insert-hline)",
+  "input": "| a\tb | c‸ |\n"
+ },
+ {
+  "name": "rule and move: on a rule",
+  "command": "hlineAndMove",
+  "form": "(org-table-hline-and-move)",
+  "input": "| a | bb |\n|---‸+----|\n| ddd | e |\n"
+ },
+ {
+  "name": "rule and move: does not jump over a rule when told",
+  "command": "hlineAndMove",
+  "form": "(org-table-hline-and-move)",
+  "input": "| a | b‸b |\n|---+----|\n| ddd | e |\n",
+  "vars": {
+   "org-table-tab-jumps-over-hlines": "nil"
+  },
+  "config": {
+   "tableTabJumpsOverHlines": false
+  }
+ },
+ {
+  "name": "rule and move: formulas shift",
+  "command": "hlineAndMove",
+  "form": "(org-table-hline-and-move)",
+  "input": "| a | b |\n| 1 | 2‸ |\n#+TBLFM: @2$2=@1$1\n"
+ },
+ {
+  "name": "kill row: only row, formulas stay",
+  "command": "killRow",
+  "form": "(org-table-kill-row)",
+  "input": "| a‸ |\n#+TBLFM: @1$1=3::@2$1=4\n"
+ },
+ {
+  "name": "kill row: only row under a blank line, formulas stay",
+  "command": "killRow",
+  "form": "(org-table-kill-row)",
+  "input": "\n| a‸ |\n#+TBLFM: @1$1=3::@2$1=4\n"
+ },
+ {
+  "name": "kill row: only row under text",
+  "command": "killRow",
+  "form": "(org-table-kill-row)",
+  "input": "text\n| a‸ |\n#+TBLFM: @1$1=3::@2$1=4\n",
+  "differs": true
+ },
+ {
+  "name": "insert row: line with a tab in a field",
+  "command": "insertRow",
+  "form": "(org-table-insert-row)",
+  "input": "| a\t‸b |\n| c |\n"
+ }
+]
