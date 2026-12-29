@@ -1,0 +1,45 @@
+#+TODO: TODO(t) WAIT(w@/!) | DONE(d!) DROPPED
+#+PRIORITIES: 1 5 3
+#+FILETAGS: :t:u:
+
+* TODO Call bank 10:15
+* TODO Lunch 12pm with team                                          :food:
+SCHEDULED: <2027-01-05 Tue>
+* WAIT Midnight 12am job
+DEADLINE: <2027-01-05 Tue>
+* TODO Review 9:00am-10:30am                                             :t:
+SCHEDULED: <2027-01-05 Tue>
+* TODO [#1] Numeric top priority
+SCHEDULED: <2027-01-05 Tue>
+* TODO [#5] Numeric low priority
+SCHEDULED: <2027-01-05 Tue>
+* TODO Delayed first occurrence only
+SCHEDULED: <2027-01-03 Sun +1w --2d>
+* TODO Delayed every occurrence
+SCHEDULED: <2027-01-03 Sun +1w -2d>
+* TODO Deadline with time and warning
+DEADLINE: <2027-01-08 Fri 15:00 -5d>
+* TODO Deadline repeating monthly
+DEADLINE: <2026-12-10 Thu +1m>
+* TODO Scheduled with catch-up repeater
+SCHEDULED: <2026-12-01 Tue ++1w>
+* TODO Scheduled restart repeater
+SCHEDULED: <2027-01-02 Sat .+3d>
+* DROPPED Dropped with schedule
+SCHEDULED: <2027-01-05 Tue>
+* DONE Done before
+SCHEDULED: <2027-01-04 Mon>
+* Hourly check <2027-01-05 Tue 08:00 +6h>
+* Every other day <2027-01-02 Sat 07:00 +2d>
+* Yearly on leap day <2024-02-29 Thu +1y>
+* Parent                                                              :p:
+** TODO Child with parent tag                                         :c:
+SCHEDULED: <2027-01-06 Wed 09:00>
+*** Grandchild <2027-01-06 Wed>                                       :p:
+* Evening range <2027-01-05 Tue 19:00>--<2027-01-05 Tue 21:30>
+* Two day event with times
+  <2027-01-05 Tue 20:00>--<2027-01-06 Wed 02:00>
+* 14:30 Heading that starts with a time <2027-01-05 Tue>
+* Heading with tags and time 16:45 <2027-01-05 Tue>                   :late:
+* TODO Trailing spaces after keyword <2027-01-05 Tue>   
+* Stamp with repeater and no time <2027-01-04 Mon +1d>

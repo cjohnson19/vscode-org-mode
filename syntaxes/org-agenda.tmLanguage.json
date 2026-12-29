@@ -1,0 +1,38 @@
+{
+  "name": "Org Agenda",
+  "scopeName": "text.org-agenda",
+  "patterns": [
+    {
+      "name": "markup.heading.date.org-agenda",
+      "match": "^(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) +\\d{1,2} \\S+ \\d{4}(?: W\\d{2})?$"
+    },
+    {
+      "name": "markup.heading.org-agenda",
+      "match": "^\\S.*$"
+    },
+    {
+      "name": "comment.line.grid.org-agenda",
+      "match": "^ {14}[ \\d]\\d:\\d{2}\\.{6} -{16}$"
+    },
+    {
+      "name": "markup.bold.now.org-agenda",
+      "match": "^ {14}[ \\d]\\d:\\d{2}\\.{6} now(?: -)+$"
+    },
+    {
+      "match": "^  (\\S[^:]*:)? *?((?:[ \\d]\\d:\\d{2}(?:\\.{6}|-\\d{1,2}:\\d{2}) )?)((?:Scheduled: |Deadline:  |Sched\\. ?\\d+x: |In +\\d+ d\\.: | ?\\d+ d\\. ago: |\\(\\d+/\\d+\\): )?)",
+      "captures": {
+        "1": { "name": "entity.name.namespace.category.org-agenda" },
+        "2": { "name": "constant.numeric.time.org-agenda" },
+        "3": { "name": "keyword.other.leader.org-agenda" }
+      }
+    },
+    {
+      "name": "constant.other.priority.org-agenda",
+      "match": "\\[#[A-Z0-9]+\\]"
+    },
+    {
+      "name": "entity.name.tag.org-agenda",
+      "match": "(?<=\\s):[^\\s]+:$"
+    }
+  ]
+}
