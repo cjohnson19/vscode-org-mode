@@ -75,6 +75,7 @@ const settingsOf = ({ flags, input }: Case, variant: Variant): ExportSettings =>
   config: configOf({ exportAuthor: "Test Author", exportEmail: "test@example.org" }),
   options: { ...variables(flags), ...variant.options },
   now: { year: 2026, month: 12, day: 28, hour: 10, minute: 0 },
+  readSetupFile: () => null,
 });
 
 interface Outcome {

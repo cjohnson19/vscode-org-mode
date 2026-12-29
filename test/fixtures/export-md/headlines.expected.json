@@ -1,21 +1,21 @@
 {
   "setext style": {
-    "md": "\nTable of Contents\n=================\n\n1.  [One](#orgd5b53b1)\n    1.  [Two](#org2b81a5f)\n        1.  [Three becomes an item](#org0646dd4)\n2.  [Another](#orgc3de770)\n\n\n<a id=\"orgd5b53b1\"></a>\n\nOne\n===\n\nText.\n\n\n<a id=\"org2b81a5f\"></a>\n\nTwo\n---\n\nMore.\n\n1.  Three becomes an item\n\n    Deep.\n\n\n<a id=\"orgc3de770\"></a>\n\nAnother\n=======\n\n"
+    "md": "\nTable of Contents\n=================\n\n1.  [One](#org1bb4bdf)\n    1.  [Two](#orgd844236)\n        1.  [Three becomes an item](#org8a92bd2)\n2.  [Another](#org029655b)\n\n\n<a id=\"org1bb4bdf\"></a>\n\nOne\n===\n\nText.\n\n\n<a id=\"orgd844236\"></a>\n\nTwo\n---\n\nMore.\n\n1.  Three becomes an item\n\n    Deep.\n\n\n<a id=\"org029655b\"></a>\n\nAnother\n=======\n\n"
   },
   "mixed style": {
-    "md": "\nTable of Contents\n=================\n\n1.  [One](#org8a23826)\n    1.  [Two](#org55bdbec)\n        1.  [Three](#orgf95796a)\n\n\n<a id=\"org8a23826\"></a>\n\nOne\n===\n\n\n<a id=\"org55bdbec\"></a>\n\nTwo\n---\n\n\n<a id=\"orgf95796a\"></a>\n\n### Three\n\n1.  Four\n\n"
+    "md": "\nTable of Contents\n=================\n\n1.  [One](#org9363dca)\n    1.  [Two](#orgacaaabf)\n        1.  [Three](#org58d594f)\n\n\n<a id=\"org9363dca\"></a>\n\nOne\n===\n\n\n<a id=\"orgacaaabf\"></a>\n\nTwo\n---\n\n\n<a id=\"org58d594f\"></a>\n\n### Three\n\n1.  Four\n\n"
   },
   "setext underline follows the title": {
-    "md": "\nTable of Contents\n=================\n\n1.  [A longer title with **bold**](#orgfe0c27c):tag:\n    1.  [Wide 日本語 title](#org95124eb)\n\n\n<a id=\"orgfe0c27c\"></a>\n\nTODO A longer title with **bold**     :tag:\n=================================\n\n\n<a id=\"org95124eb\"></a>\n\nWide 日本語 title\n--------------\n\n"
+    "md": "\nTable of Contents\n=================\n\n1.  [A longer title with **bold**](#org3b37d10):tag:\n    1.  [Wide 日本語 title](#orgbddc74c)\n\n\n<a id=\"org3b37d10\"></a>\n\nTODO A longer title with **bold**     :tag:\n=================================\n\n\n<a id=\"orgbddc74c\"></a>\n\nWide 日本語 title\n--------------\n\n"
   },
   "top level of two": {
-    "md": "\n## Table of Contents\n\n1.  [One](#org5fc15aa)\n    1.  [Two](#org403c786)\n\nBefore.\n\n\n<a id=\"org5fc15aa\"></a>\n\n## One\n\n\n<a id=\"org403c786\"></a>\n\n### Two\n\nText<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup>.\n\n\n## Footnotes\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> Note.\n"
+    "md": "\n## Table of Contents\n\n1.  [One](#orgaf359c0)\n    1.  [Two](#org392c3f8)\n\nBefore.\n\n\n<a id=\"orgaf359c0\"></a>\n\n## One\n\n\n<a id=\"org392c3f8\"></a>\n\n### Two\n\nText<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup>.\n\n\n## Footnotes\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> Note.\n"
   },
   "top level of three in setext style": {
-    "md": "\n### Table of Contents\n\n1.  [One](#org84af20e)\n    1.  [Two](#orgbda74aa)\n\n1.  One\n\n    1.  Two\n\n"
+    "md": "\n### Table of Contents\n\n1.  [One](#org37cfc5e)\n    1.  [Two](#org41d91bf)\n\n1.  One\n\n    1.  Two\n\n"
   },
   "unknown style": {
-    "md": "\n# Table of Contents\n\n1.  [One](#org2152607)\n    1.  [Two](#org223d1bc)\n\n1.  One\n\n    Body.\n    \n    1.  Two\n\n"
+    "md": "\n# Table of Contents\n\n1.  [One](#orga981194)\n    1.  [Two](#org44b6850)\n\n1.  One\n\n    Body.\n    \n    1.  Two\n\n"
   },
   "more than six levels": {
     "md": "\n\n# One\n\n\n## Two\n\n\n### Three\n\n\n#### Four\n\n\n##### Five\n\n\n###### Six\n\n1.  Seven\n\n    Text seven.\n    \n    1.  Eight\n\n"
@@ -33,66 +33,72 @@
     "md": "\n\n# One\n\n\n## Two\n\n"
   },
   "anchor for a custom id link": {
-    "md": "\n\n<a id=\"first\"></a>\n\n# One\n\n\n<a id=\"org4988e97\"></a>\n\n# Two\n\n\n# Three\n\nSee [1](#first) and [2](#org4988e97) and [described](#first) and [3](#org03392f8).\n\n"
+    "md": "\n\n<a id=\"first\"></a>\n\n# One\n\n\n<a id=\"org91ba178\"></a>\n\n# Two\n\n\n# Three\n\nSee [1](#first) and [2](#org91ba178) and [described](#first) and [3](#org3a3f207).\n\n"
   },
   "fuzzy link to a headline has no anchor": {
-    "md": "\n\n# Target heading\n\n\n# Other\n\nSee [Target heading](#org7ca8917) and [named](#org7ca8917).\n\n"
+    "md": "\n\n# Target heading\n\n\n# Other\n\nSee [Target heading](#orgc540a95) and [named](#orgc540a95).\n\n"
   },
   "table of contents depth": {
-    "md": "\n# Table of Contents\n\n1.  [One](#org8cb1731)\n2.  [Three](#orgb2c8398)\n\n\n\n<a id=\"org8cb1731\"></a>\n\n# One\n\n\n## Two\n\n\n<a id=\"orgb2c8398\"></a>\n\n# Three\n\n"
+    "md": "\n# Table of Contents\n\n1.  [One](#org7b5bd70)\n2.  [Three](#orgc261b54)\n\n\n\n<a id=\"org7b5bd70\"></a>\n\n# One\n\n\n## Two\n\n\n<a id=\"orgc261b54\"></a>\n\n# Three\n\n"
   },
   "toc keyword": {
-    "md": "\n\n# One\n\n\n# Table of Contents\n\n1.  [One](#org9abbe32)\n    1.  [Two](#org184c0fb)\n2.  [Four](#orgfcc6a2d)\n\n\n<a id=\"org184c0fb\"></a>\n\n## Two\n\n\n### Three\n\n\n# Four\n\n"
+    "md": "\n\n# One\n\n\n# Table of Contents\n\n1.  [One](#orgcb71e56)\n    1.  [Two](#org3dfda88)\n2.  [Four](#org492c1b1)\n\n\n<a id=\"org3dfda88\"></a>\n\n## Two\n\n\n### Three\n\n\n# Four\n\n"
   },
   "local toc keyword": {
-    "md": "\n\n# One\n\n1.  [Two](#orgf1665c8)\n    1.  [Three](#org3323bec)\n2.  [Two again](#orge6fb0fa)\n\n\n<a id=\"orgf1665c8\"></a>\n\n## Two\n\n\n<a id=\"org3323bec\"></a>\n\n### Three\n\n\n<a id=\"orge6fb0fa\"></a>\n\n## Two again\n\n\n# Four\n\n\n## Not listed\n\n"
+    "md": "\n\n# One\n\n1.  [Two](#org0b8afa1)\n    1.  [Three](#orgee5bd86)\n2.  [Two again](#org5828fbd)\n\n\n<a id=\"org0b8afa1\"></a>\n\n## Two\n\n\n<a id=\"orgee5bd86\"></a>\n\n### Three\n\n\n<a id=\"org5828fbd\"></a>\n\n## Two again\n\n\n# Four\n\n\n## Not listed\n\n"
   },
   "local toc with a depth": {
-    "md": "\n\n# One\n\n\n## Two\n\n1.  [Three](#org17a9415)\n2.  [Three again](#org001a0cd)\n\n\n<a id=\"org17a9415\"></a>\n\n### Three\n\n1.  Four\n\n\n<a id=\"org001a0cd\"></a>\n\n### Three again\n\n"
+    "md": "\n\n# One\n\n\n## Two\n\n1.  [Three](#orgc8a7fc4)\n2.  [Three again](#org02d8b2c)\n\n\n<a id=\"orgc8a7fc4\"></a>\n\n### Three\n\n1.  Four\n\n\n<a id=\"org02d8b2c\"></a>\n\n### Three again\n\n"
   },
   "toc keyword outside the headlines above": {
-    "md": "\n\n# One\n\n\n## Two\n\n\n# Three\n\n\n# Table of Contents\n\n1.  [One](#orgfd66d54)\n    1.  [Two](#org51abae8)\n2.  [Three](#org280bd6c)\n\n"
+    "md": "\n\n# One\n\n\n## Two\n\n\n# Three\n\n\n# Table of Contents\n\n1.  [One](#orgc1f1d09)\n    1.  [Two](#org54445ec)\n2.  [Three](#orga197908)\n\n"
   },
   "toc of tables and listings": {
     "md": "<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n<caption class=\"t-above\"><span class=\"table-number\">Table 1:</span> A table</caption>\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">a</td>\n</tr>\n</tbody>\n</table>\n\n"
   },
   "tags in the table of contents": {
-    "md": "\n# Table of Contents\n\n1.  [One](#orgfe4f0e5)\n    1.  [Two](#org4e62731)\n\n\n\n<a id=\"orgfe4f0e5\"></a>\n\n# One     :a:b:\n\n\n<a id=\"org4e62731\"></a>\n\n## Two     :c:\n\n"
+    "md": "\n# Table of Contents\n\n1.  [One](#org6f345ac)\n    1.  [Two](#orgfcc368e)\n\n\n\n<a id=\"org6f345ac\"></a>\n\n# One     :a:b:\n\n\n<a id=\"orgfcc368e\"></a>\n\n## Two     :c:\n\n"
   },
   "no tags": {
-    "md": "\n# Table of Contents\n\n1.  [One](#orgaa9e243)\n\n\n\n<a id=\"orgaa9e243\"></a>\n\n# One\n\n"
+    "md": "\n# Table of Contents\n\n1.  [One](#org59314b5)\n\n\n\n<a id=\"org59314b5\"></a>\n\n# One\n\n"
   },
   "unnumbered headlines": {
-    "md": "\n# Table of Contents\n\n-   [One](#orgb792f03)\n    -   [Child](#orgd042231)\n1.  [Two](#org8c19b7c)\n\n\n<a id=\"orgb792f03\"></a>\n\n# One\n\n\n<a id=\"orgd042231\"></a>\n\n## Child\n\n\n<a id=\"org8c19b7c\"></a>\n\n# Two\n\n\n# Not in contents\n\n"
+    "md": "\n# Table of Contents\n\n-   [One](#org3a8588d)\n    -   [Child](#orgba739e3)\n1.  [Two](#orgdfe16bb)\n\n\n<a id=\"org3a8588d\"></a>\n\n# One\n\n\n<a id=\"orgba739e3\"></a>\n\n## Child\n\n\n<a id=\"orgdfe16bb\"></a>\n\n# Two\n\n\n# Not in contents\n\n"
   },
   "headlines without numbers": {
-    "md": "\n# Table of Contents\n\n-   [One](#orgbe6dcc9)\n    -   [Two](#org78fe957)\n-   [Three](#org6350085)\n\n\n\n<a id=\"orgbe6dcc9\"></a>\n\n# One\n\n\n<a id=\"org78fe957\"></a>\n\n## Two\n\n\n<a id=\"org6350085\"></a>\n\n# Three\n\n"
+    "md": "\n# Table of Contents\n\n-   [One](#orgc8989a5)\n    -   [Two](#org945ce9e)\n-   [Three](#org0062c3d)\n\n\n\n<a id=\"orgc8989a5\"></a>\n\n# One\n\n\n<a id=\"org945ce9e\"></a>\n\n## Two\n\n\n<a id=\"org0062c3d\"></a>\n\n# Three\n\n"
   },
   "numbering down to a level": {
-    "md": "\n# Table of Contents\n\n1.  [One](#org27f2195)\n    -   [Two](#org9cb724e)\n\n\n\n<a id=\"org27f2195\"></a>\n\n# One\n\n\n<a id=\"org9cb724e\"></a>\n\n## Two\n\n"
+    "md": "\n# Table of Contents\n\n1.  [One](#org2fa8c22)\n    -   [Two](#org6a47a66)\n\n\n\n<a id=\"org2fa8c22\"></a>\n\n# One\n\n\n<a id=\"org6a47a66\"></a>\n\n## Two\n\n"
   },
   "alt title": {
-    "md": "\n# Table of Contents\n\n1.  [Short **one**](#org9c677a6)\n\n\n<a id=\"org9c677a6\"></a>\n\n# A long title\n\n"
+    "md": "\n# Table of Contents\n\n1.  [Short **one**](#org78b7f09)\n\n\n<a id=\"org78b7f09\"></a>\n\n# A long title\n\n"
   },
   "title markup in the table of contents": {
-    "md": "\n# Table of Contents\n\n1.  [Has a link and a footnote ](#orgf172a78)\n2.  [Has<sub>underscore</sub> and \\* star](#org6be3481)\n\n\n<a id=\"orgf172a78\"></a>\n\n# Has a [link](https://orgmode.org) and a footnote<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup> <a id=\"org9aac78b\"></a>\n\n\n<a id=\"org6be3481\"></a>\n\n# Has<sub>underscore</sub> and \\* star\n\n\n# Footnotes\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> Note.\n"
+    "md": "\n# Table of Contents\n\n1.  [Has a link and a footnote ](#org058412e)\n2.  [Has<sub>underscore</sub> and \\* star](#org8178131)\n\n\n<a id=\"org058412e\"></a>\n\n# Has a [link](https://orgmode.org) and a footnote<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup> <a id=\"org515563b\"></a>\n\n\n<a id=\"org8178131\"></a>\n\n# Has<sub>underscore</sub> and \\* star\n\n\n# Footnotes\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> Note.\n"
   },
   "todo keywords and priorities": {
-    "md": "\n# Table of Contents\n\n1.  [One](#org055210e)\n2.  [Two](#org633d34c)\n3.  [Three](#orgb4bf332):x:\n\n\n\n<a id=\"org055210e\"></a>\n\n# TODO [#A] One\n\n\n<a id=\"org633d34c\"></a>\n\n# IN\\_PROGRESS Two\n\n\n<a id=\"orgb4bf332\"></a>\n\n# DONE [#C] Three     :x:\n\n"
+    "md": "\n# Table of Contents\n\n1.  [One](#org13d76b8)\n2.  [Two](#org6a3f7cf)\n3.  [Three](#orga5c8996):x:\n\n\n\n<a id=\"org13d76b8\"></a>\n\n# TODO [#A] One\n\n\n<a id=\"org6a3f7cf\"></a>\n\n# IN\\_PROGRESS Two\n\n\n<a id=\"orga5c8996\"></a>\n\n# DONE [#C] Three     :x:\n\n"
   },
   "without todo keywords": {
-    "md": "\n# Table of Contents\n\n1.  [One](#org4568b08)\n\n\n\n<a id=\"org4568b08\"></a>\n\n# One\n\n"
+    "md": "\n# Table of Contents\n\n1.  [One](#org275a9bb)\n\n\n\n<a id=\"org275a9bb\"></a>\n\n# One\n\n"
   },
   "footnote section headline is left out": {
-    "md": "\n# Table of Contents\n\n1.  [One](#org0364afe)\n\n\n<a id=\"org0364afe\"></a>\n\n# One\n\nText<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup>.\n\n\n# Footnotes\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> The note.\n"
+    "md": "\n# Table of Contents\n\n1.  [One](#org1c87cec)\n\n\n<a id=\"org1c87cec\"></a>\n\n# One\n\nText<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup>.\n\n\n# Footnotes\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> The note.\n"
   },
   "archived and commented trees": {
-    "md": "\n# Table of Contents\n\n1.  [One](#org5b5d8b7)\n2.  [Archived](#org19a57e2):ARCHIVE:\n\n\n<a id=\"org5b5d8b7\"></a>\n\n# One\n\n\n<a id=\"org19a57e2\"></a>\n\n# Archived     :ARCHIVE:\n\n"
+    "md": "\n# Table of Contents\n\n1.  [One](#orgf3fe3d8)\n2.  [Archived](#org0205ec0):ARCHIVE:\n\n\n<a id=\"orgf3fe3d8\"></a>\n\n# One\n\n\n<a id=\"org0205ec0\"></a>\n\n# Archived     :ARCHIVE:\n\n"
   },
   "title and author do not show": {
-    "md": "\n# Table of Contents\n\n1.  [One](#orgd8e2d51)\n\n\n\n<a id=\"orgd8e2d51\"></a>\n\n# One\n\n"
+    "md": "\n# Table of Contents\n\n1.  [One](#org8e3f868)\n\n\n\n<a id=\"org8e3f868\"></a>\n\n# One\n\n"
   },
   "german table of contents and footnotes": {
-    "md": "\n# Inhaltsverzeichnis\n\n1.  [Eins](#org021d528)\n\n\n\n<a id=\"org021d528\"></a>\n\n# Eins\n\nText<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup>.\n\n\n# Fu&szlig;noten\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> Notiz.\n"
+    "md": "\n# Inhaltsverzeichnis\n\n1.  [Eins](#org8cc4ab8)\n\n\n\n<a id=\"org8cc4ab8\"></a>\n\n# Eins\n\nText<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup>.\n\n\n# Fu&szlig;noten\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> Notiz.\n"
+  },
+  "setup file line before the first heading": {
+    "md": "\n# Table of Contents\n\n1.  [One](#orga1db858)\n\n\n\n<a id=\"orga1db858\"></a>\n\n# One\n\nText.\n\n"
+  },
+  "setup file line alone": {
+    "md": "\n# Table of Contents\n\n\n\n\n\n"
   }
 }

@@ -197,3 +197,9 @@ Body.
 Text[fn:1].
 
 [fn:1] Notiz.
+=== setup file line before the first heading
+#+SETUPFILE: no-such-file.org
+* One
+Text.
+=== setup file line alone
+#+SETUPFILE: no-such-file.org

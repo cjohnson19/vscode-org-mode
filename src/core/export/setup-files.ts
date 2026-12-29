@@ -46,8 +46,9 @@ const setupLines = (
 };
 
 /**
- * Puts the settings of every `#+SETUPFILE:` in place of its line, which is
- * where Org reads them: lines after it override them, lines before it do not.
+ * Puts the settings of every `#+SETUPFILE:` before its line, which is where
+ * Org reads them: lines after it override them, lines before it do not. The
+ * line itself stays, as the keyword it is in Org's parse tree.
  */
 export const setupFileChanges = (
   text: string,
@@ -58,12 +59,13 @@ export const setupFileChanges = (
   return keywordsOf(parse(text))
     .filter((keyword) => keyword.key.toUpperCase() === "SETUPFILE")
     .map((keyword) => {
-      const line = lineAt(src, keyword.begin);
-      const start = src.starts[line];
+      const start = src.starts[lineAt(src, keyword.begin)];
       return {
         start,
-        end: start + src.lines[line].length,
-        text: setupLines(keyword, parse, read, null, []).join("\n"),
+        end: start,
+        text: setupLines(keyword, parse, read, null, [])
+          .map((line) => `${line}\n`)
+          .join(""),
       };
     });
 };
