@@ -4714,5 +4714,1177 @@
   "config": {
    "logNoteClockOut": true
   }
+ },
+ {
+  "name": "schedule: time",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"why\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "why",
+   "SCHEDULED",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-reschedule": "'time"
+  },
+  "config": {
+   "logReschedule": "time"
+  }
+ },
+ {
+  "name": "schedule: time, abandoned",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "SCHEDULED",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-reschedule": "'time"
+  },
+  "config": {
+   "logReschedule": "time"
+  }
+ },
+ {
+  "name": "schedule: time, times and cookies",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 10:00 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"why\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-03-10 Wed 14:30-16:00 +1w -2d>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "why",
+   "SCHEDULED",
+   "2027-04-01 10:00"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-reschedule": "'time"
+  },
+  "config": {
+   "logReschedule": "time"
+  }
+ },
+ {
+  "name": "no schedule: time",
+  "command": "removePlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (org-schedule '(4)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"why\\nnot\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "why\nnot",
+   "SCHEDULED"
+  ],
+  "vars": {
+   "org-log-reschedule": "'time"
+  },
+  "config": {
+   "logReschedule": "time"
+  }
+ },
+ {
+  "name": "no schedule: time, abandoned",
+  "command": "removePlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (org-schedule '(4)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "SCHEDULED"
+  ],
+  "vars": {
+   "org-log-reschedule": "'time"
+  },
+  "config": {
+   "logReschedule": "time"
+  }
+ },
+ {
+  "name": "no schedule: time, times and cookies",
+  "command": "removePlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (org-schedule '(4)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"why\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-03-10 Wed 14:30-16:00 +1w -2d>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "why",
+   "SCHEDULED"
+  ],
+  "vars": {
+   "org-log-reschedule": "'time"
+  },
+  "config": {
+   "logReschedule": "time"
+  }
+ },
+ {
+  "name": "schedule: note",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"why\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "why",
+   "SCHEDULED",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-reschedule": "'note"
+  },
+  "config": {
+   "logReschedule": "note"
+  }
+ },
+ {
+  "name": "schedule: note, abandoned",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "SCHEDULED",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-reschedule": "'note"
+  },
+  "config": {
+   "logReschedule": "note"
+  }
+ },
+ {
+  "name": "schedule: note, times and cookies",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 10:00 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"why\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-03-10 Wed 14:30-16:00 +1w -2d>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "why",
+   "SCHEDULED",
+   "2027-04-01 10:00"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-reschedule": "'note"
+  },
+  "config": {
+   "logReschedule": "note"
+  }
+ },
+ {
+  "name": "no schedule: note",
+  "command": "removePlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (org-schedule '(4)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"why\\nnot\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "why\nnot",
+   "SCHEDULED"
+  ],
+  "vars": {
+   "org-log-reschedule": "'note"
+  },
+  "config": {
+   "logReschedule": "note"
+  }
+ },
+ {
+  "name": "no schedule: note, abandoned",
+  "command": "removePlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (org-schedule '(4)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "SCHEDULED"
+  ],
+  "vars": {
+   "org-log-reschedule": "'note"
+  },
+  "config": {
+   "logReschedule": "note"
+  }
+ },
+ {
+  "name": "no schedule: note, times and cookies",
+  "command": "removePlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (org-schedule '(4)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"why\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-03-10 Wed 14:30-16:00 +1w -2d>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "why",
+   "SCHEDULED"
+  ],
+  "vars": {
+   "org-log-reschedule": "'note"
+  },
+  "config": {
+   "logReschedule": "note"
+  }
+ },
+ {
+  "name": "schedule: off",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "SCHEDULED",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil"
+  }
+ },
+ {
+  "name": "schedule: the first date",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* Task‸\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "SCHEDULED",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-reschedule": "'time"
+  },
+  "config": {
+   "logReschedule": "time"
+  }
+ },
+ {
+  "name": "schedule: the same date",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-03-10 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "SCHEDULED",
+   "2027-03-10"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-reschedule": "'time"
+  },
+  "config": {
+   "logReschedule": "time"
+  }
+ },
+ {
+  "name": "schedule: the same date with a repeater",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-03-10 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-03-10 Wed +1w>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "SCHEDULED",
+   "2027-03-10"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-reschedule": "'time"
+  },
+  "config": {
+   "logReschedule": "time"
+  }
+ },
+ {
+  "name": "schedule: in a drawer",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "SCHEDULED",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-into-drawer": "t",
+   "org-log-reschedule": "'time"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logReschedule": "time"
+  }
+ },
+ {
+  "name": "schedule: a named drawer",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-03-10 Wed>\n:PROPERTIES:\n:LOG_INTO_DRAWER: NOTES\n:END:\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "SCHEDULED",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-reschedule": "'time"
+  },
+  "config": {
+   "logReschedule": "time"
+  }
+ },
+ {
+  "name": "schedule: below an older line",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-03-10 Wed>\n- old\n\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "SCHEDULED",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-states-order-reversed": "nil",
+   "org-log-reschedule": "'time"
+  },
+  "config": {
+   "logStatesOrderReversed": false,
+   "logReschedule": "time"
+  }
+ },
+ {
+  "name": "schedule: a LOGGING property has no say",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-03-10 Wed>\n:PROPERTIES:\n:LOGGING: nil\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "SCHEDULED",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-reschedule": "'time"
+  },
+  "config": {
+   "logReschedule": "time"
+  }
+ },
+ {
+  "name": "schedule: #+STARTUP turns it on",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "#+STARTUP: logreschedule\n* TODO Task‸\nSCHEDULED: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "SCHEDULED",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil"
+  }
+ },
+ {
+  "name": "schedule: #+STARTUP asks",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"why\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "#+STARTUP: lognotereschedule\n* TODO Task‸\nSCHEDULED: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "why",
+   "SCHEDULED",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil"
+  }
+ },
+ {
+  "name": "schedule: #+STARTUP turns it off",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "#+STARTUP: nologreschedule\n* TODO Task‸\nSCHEDULED: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "SCHEDULED",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-reschedule": "'time"
+  },
+  "config": {
+   "logReschedule": "time"
+  }
+ },
+ {
+  "name": "schedule: a closed task",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* DONE Task‸\nCLOSED: [2027-01-04 Mon 10:00] SCHEDULED: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "SCHEDULED",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-reschedule": "'time"
+  },
+  "config": {
+   "logReschedule": "time"
+  }
+ },
+ {
+  "name": "schedule: both dates",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-03-12 Fri> SCHEDULED: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "SCHEDULED",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-reschedule": "'time"
+  },
+  "config": {
+   "logReschedule": "time"
+  }
+ },
+ {
+  "name": "schedule: the other kind",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "SCHEDULED",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-redeadline": "'time"
+  },
+  "config": {
+   "logRedeadline": "time"
+  }
+ },
+ {
+  "name": "schedule: nested",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* A\n** TODO Task‸\nSCHEDULED: <2027-03-10 Wed>\nbody\n** B\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "SCHEDULED",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-reschedule": "'time"
+  },
+  "config": {
+   "logReschedule": "time"
+  }
+ },
+ {
+  "name": "schedule: indented",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\n  SCHEDULED: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "SCHEDULED",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-into-drawer": "t",
+   "org-log-reschedule": "'time"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logReschedule": "time"
+  }
+ },
+ {
+  "name": "schedule: the last line",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-03-10 Wed>",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "SCHEDULED",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-reschedule": "'time"
+  },
+  "config": {
+   "logReschedule": "time"
+  }
+ },
+ {
+  "name": "no schedule: nothing to remove",
+  "command": "removePlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (org-schedule '(4)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* Task‸\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "SCHEDULED"
+  ],
+  "vars": {
+   "org-log-reschedule": "'time"
+  },
+  "config": {
+   "logReschedule": "time"
+  }
+ },
+ {
+  "name": "schedule: region",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-schedule nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "⁁* A\nSCHEDULED: <2027-03-10 Wed>\n* B\nSCHEDULED: <2027-03-11 Thu>\n* C\n‸* D\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "SCHEDULED",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-reschedule": "'time"
+  },
+  "config": {
+   "logReschedule": "time"
+  }
+ },
+ {
+  "name": "no schedule: region",
+  "command": "removePlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (org-schedule '(4)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "⁁* A\nSCHEDULED: <2027-03-10 Wed>\n* B\nSCHEDULED: <2027-03-11 Thu>\n* C\n‸* D\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "SCHEDULED"
+  ],
+  "vars": {
+   "org-log-reschedule": "'time"
+  },
+  "config": {
+   "logReschedule": "time"
+  }
+ },
+ {
+  "name": "deadline: time",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"why\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "why",
+   "DEADLINE",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-redeadline": "'time"
+  },
+  "config": {
+   "logRedeadline": "time"
+  }
+ },
+ {
+  "name": "deadline: time, abandoned",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "DEADLINE",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-redeadline": "'time"
+  },
+  "config": {
+   "logRedeadline": "time"
+  }
+ },
+ {
+  "name": "deadline: time, times and cookies",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 10:00 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"why\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-03-10 Wed 14:30-16:00 +1w -2d>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "why",
+   "DEADLINE",
+   "2027-04-01 10:00"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-redeadline": "'time"
+  },
+  "config": {
+   "logRedeadline": "time"
+  }
+ },
+ {
+  "name": "no deadline: time",
+  "command": "removePlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (org-deadline '(4)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"why\\nnot\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "why\nnot",
+   "DEADLINE"
+  ],
+  "vars": {
+   "org-log-redeadline": "'time"
+  },
+  "config": {
+   "logRedeadline": "time"
+  }
+ },
+ {
+  "name": "no deadline: time, abandoned",
+  "command": "removePlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (org-deadline '(4)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "DEADLINE"
+  ],
+  "vars": {
+   "org-log-redeadline": "'time"
+  },
+  "config": {
+   "logRedeadline": "time"
+  }
+ },
+ {
+  "name": "no deadline: time, times and cookies",
+  "command": "removePlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (org-deadline '(4)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"why\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-03-10 Wed 14:30-16:00 +1w -2d>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "why",
+   "DEADLINE"
+  ],
+  "vars": {
+   "org-log-redeadline": "'time"
+  },
+  "config": {
+   "logRedeadline": "time"
+  }
+ },
+ {
+  "name": "deadline: note",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"why\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "why",
+   "DEADLINE",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-redeadline": "'note"
+  },
+  "config": {
+   "logRedeadline": "note"
+  }
+ },
+ {
+  "name": "deadline: note, abandoned",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "DEADLINE",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-redeadline": "'note"
+  },
+  "config": {
+   "logRedeadline": "note"
+  }
+ },
+ {
+  "name": "deadline: note, times and cookies",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 10:00 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"why\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-03-10 Wed 14:30-16:00 +1w -2d>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "why",
+   "DEADLINE",
+   "2027-04-01 10:00"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-redeadline": "'note"
+  },
+  "config": {
+   "logRedeadline": "note"
+  }
+ },
+ {
+  "name": "no deadline: note",
+  "command": "removePlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (org-deadline '(4)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"why\\nnot\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "why\nnot",
+   "DEADLINE"
+  ],
+  "vars": {
+   "org-log-redeadline": "'note"
+  },
+  "config": {
+   "logRedeadline": "note"
+  }
+ },
+ {
+  "name": "no deadline: note, abandoned",
+  "command": "removePlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (org-deadline '(4)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "DEADLINE"
+  ],
+  "vars": {
+   "org-log-redeadline": "'note"
+  },
+  "config": {
+   "logRedeadline": "note"
+  }
+ },
+ {
+  "name": "no deadline: note, times and cookies",
+  "command": "removePlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (org-deadline '(4)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"why\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-03-10 Wed 14:30-16:00 +1w -2d>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "why",
+   "DEADLINE"
+  ],
+  "vars": {
+   "org-log-redeadline": "'note"
+  },
+  "config": {
+   "logRedeadline": "note"
+  }
+ },
+ {
+  "name": "deadline: off",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "DEADLINE",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil"
+  }
+ },
+ {
+  "name": "deadline: the first date",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* Task‸\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "DEADLINE",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-redeadline": "'time"
+  },
+  "config": {
+   "logRedeadline": "time"
+  }
+ },
+ {
+  "name": "deadline: the same date",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-03-10 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "DEADLINE",
+   "2027-03-10"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-redeadline": "'time"
+  },
+  "config": {
+   "logRedeadline": "time"
+  }
+ },
+ {
+  "name": "deadline: the same date with a repeater",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-03-10 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-03-10 Wed +1w>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "DEADLINE",
+   "2027-03-10"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-redeadline": "'time"
+  },
+  "config": {
+   "logRedeadline": "time"
+  }
+ },
+ {
+  "name": "deadline: in a drawer",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "DEADLINE",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-into-drawer": "t",
+   "org-log-redeadline": "'time"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logRedeadline": "time"
+  }
+ },
+ {
+  "name": "deadline: a named drawer",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-03-10 Wed>\n:PROPERTIES:\n:LOG_INTO_DRAWER: NOTES\n:END:\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "DEADLINE",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-redeadline": "'time"
+  },
+  "config": {
+   "logRedeadline": "time"
+  }
+ },
+ {
+  "name": "deadline: below an older line",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-03-10 Wed>\n- old\n\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "DEADLINE",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-states-order-reversed": "nil",
+   "org-log-redeadline": "'time"
+  },
+  "config": {
+   "logStatesOrderReversed": false,
+   "logRedeadline": "time"
+  }
+ },
+ {
+  "name": "deadline: a LOGGING property has no say",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-03-10 Wed>\n:PROPERTIES:\n:LOGGING: nil\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "DEADLINE",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-redeadline": "'time"
+  },
+  "config": {
+   "logRedeadline": "time"
+  }
+ },
+ {
+  "name": "deadline: #+STARTUP turns it on",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "#+STARTUP: logredeadline\n* TODO Task‸\nDEADLINE: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "DEADLINE",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil"
+  }
+ },
+ {
+  "name": "deadline: #+STARTUP asks",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"why\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "#+STARTUP: lognoteredeadline\n* TODO Task‸\nDEADLINE: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "why",
+   "DEADLINE",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil"
+  }
+ },
+ {
+  "name": "deadline: #+STARTUP turns it off",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "#+STARTUP: nologredeadline\n* TODO Task‸\nDEADLINE: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "DEADLINE",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-redeadline": "'time"
+  },
+  "config": {
+   "logRedeadline": "time"
+  }
+ },
+ {
+  "name": "deadline: a closed task",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* DONE Task‸\nCLOSED: [2027-01-04 Mon 10:00] DEADLINE: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "DEADLINE",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-redeadline": "'time"
+  },
+  "config": {
+   "logRedeadline": "time"
+  }
+ },
+ {
+  "name": "deadline: both dates",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-03-12 Fri> DEADLINE: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "DEADLINE",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-redeadline": "'time"
+  },
+  "config": {
+   "logRedeadline": "time"
+  }
+ },
+ {
+  "name": "deadline: the other kind",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "DEADLINE",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-reschedule": "'time"
+  },
+  "config": {
+   "logReschedule": "time"
+  }
+ },
+ {
+  "name": "deadline: nested",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* A\n** TODO Task‸\nDEADLINE: <2027-03-10 Wed>\nbody\n** B\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "DEADLINE",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-redeadline": "'time"
+  },
+  "config": {
+   "logRedeadline": "time"
+  }
+ },
+ {
+  "name": "deadline: indented",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\n  DEADLINE: <2027-03-10 Wed>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "DEADLINE",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-into-drawer": "t",
+   "org-log-redeadline": "'time"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logRedeadline": "time"
+  }
+ },
+ {
+  "name": "deadline: the last line",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-03-10 Wed>",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "DEADLINE",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-redeadline": "'time"
+  },
+  "config": {
+   "logRedeadline": "time"
+  }
+ },
+ {
+  "name": "no deadline: nothing to remove",
+  "command": "removePlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (org-deadline '(4)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* Task‸\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "DEADLINE"
+  ],
+  "vars": {
+   "org-log-redeadline": "'time"
+  },
+  "config": {
+   "logRedeadline": "time"
+  }
+ },
+ {
+  "name": "deadline: region",
+  "command": "setPlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'read-string) (lambda (_p &rest _) \"2027-04-01 \"))) (org-deadline nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "⁁* A\nDEADLINE: <2027-03-10 Wed>\n* B\nDEADLINE: <2027-03-11 Thu>\n* C\n‸* D\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "DEADLINE",
+   "2027-04-01"
+  ],
+  "vars": {
+   "org-read-date-popup-calendar": "nil",
+   "org-log-redeadline": "'time"
+  },
+  "config": {
+   "logRedeadline": "time"
+  }
+ },
+ {
+  "name": "no deadline: region",
+  "command": "removePlanningDate",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (org-deadline '(4)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "⁁* A\nDEADLINE: <2027-03-10 Wed>\n* B\nDEADLINE: <2027-03-11 Thu>\n* C\n‸* D\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "DEADLINE"
+  ],
+  "vars": {
+   "org-log-redeadline": "'time"
+  },
+  "config": {
+   "logRedeadline": "time"
+  }
  }
 ]

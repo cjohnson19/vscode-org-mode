@@ -27,6 +27,7 @@ import { headlineAt } from "./core/entry";
 import { entryAtCursor } from "./core/selection";
 import { localDateTime } from "./core/timestamp";
 import { clockTimestampsDown, clockTimestampsUp } from "./core/timestamp-commands";
+import { askForNote } from "./log-notes";
 import { editFile } from "./org-workspace";
 
 const MESSAGE_TIME = 5000;
@@ -52,7 +53,8 @@ type ClockEnd = (ctx: CommandContext) => EditResult;
 /**
  * Runs `command`, which stops or cancels the clock, on the file the clock
  * runs in, whichever editor is active. The result says what was done;
- * undefined means the clock's line is no longer there.
+ * undefined means the clock's line is no longer there. A note it waits for
+ * is left to the caller, who may have more to do first.
  */
 async function endClock(command: ClockEnd): Promise<EditResult | undefined> {
   const running = trackedClock();
@@ -62,7 +64,7 @@ async function endClock(command: ClockEnd): Promise<EditResult | undefined> {
     const ctx = commandContext(editor);
     if (ctx.clock === undefined) return undefined;
     const result = command(ctx);
-    await applyResult(editor, { ...result, message: undefined });
+    await applyResult(editor, { ...result, message: undefined, note: undefined });
     return result;
   }
   const document = await openClockDocument(running.uri);
@@ -79,7 +81,9 @@ async function endClock(command: ClockEnd): Promise<EditResult | undefined> {
  * returns what Org would say.
  */
 export async function clockOutRunning(): Promise<string> {
+  const uri = trackedClock()?.uri;
   const result = await endClock(clockOut);
+  if (uri && result?.note) await askForNote(vscode.Uri.parse(uri), result.note);
   return result?.message ?? "Clock start time is gone";
 }
 
@@ -90,11 +94,19 @@ export async function cancelRunningClock(): Promise<string> {
   return result?.message ?? "Clock canceled";
 }
 
-/** Org stops a clock that runs in another file before it starts one here, and says nothing of it. */
-async function stopClockOutside(uri: vscode.Uri): Promise<void> {
+/**
+ * Org stops a clock that runs in another file before it starts one here, and
+ * says nothing of it. Returns what asks for the note on that clock, to be
+ * run once the new one runs.
+ */
+async function stopClockOutside(uri: vscode.Uri): Promise<() => Promise<void>> {
+  const nothing = () => Promise.resolve();
   const running = trackedClock();
-  if (running === undefined || running.uri === uri.toString()) return;
-  if ((await endClock(clockOut)) === undefined) dropClock();
+  if (running === undefined || running.uri === uri.toString()) return nothing;
+  const result = await endClock(clockOut);
+  if (result === undefined) dropClock();
+  const note = result?.note;
+  return note ? () => askForNote(vscode.Uri.parse(running.uri), note) : nothing;
 }
 
 /**
@@ -108,11 +120,13 @@ export async function clockInEntry(
 ): Promise<string | undefined> {
   const document = await vscode.workspace.openTextDocument(uri);
   if (entryAtCursor(documentContext(document, offset)) === null) return undefined;
-  await stopClockOutside(uri);
+  const askForOther = await stopClockOutside(uri);
   const result = clockIn(documentContext(document, offset));
   if (result === undefined) return undefined;
   const applied = await editFile(uri, result.changes);
   if (applied && result.clock !== undefined) reportClock(document, result.clock);
+  if (applied && result.note) await askForNote(uri, result.note);
+  else await askForOther();
   return result.message;
 }
 
@@ -122,9 +136,11 @@ async function clockInAtCursor(editor: vscode.TextEditor): Promise<boolean> {
     say(NO_ENTRY);
     return false;
   }
-  await stopClockOutside(editor.document.uri);
+  const askForOther = await stopClockOutside(editor.document.uri);
   const result = clockIn(commandContext(editor));
-  return result === undefined ? false : applyResult(editor, result);
+  const applied = result !== undefined && (await applyResult(editor, result));
+  if (!result?.note) await askForOther();
+  return applied;
 }
 
 async function showHeading(document: vscode.TextDocument, offset: number): Promise<void> {

@@ -28,7 +28,7 @@ suite("Agenda and capture use the full commands", () => {
   test("a TODO change from the agenda logs CLOSED and keeps the parent's count", () =>
     withSetting("logDone", "time", () => {
       const text = "* Project [0/1]\n** TODO Task\n";
-      const changes = agendaHooks.actions!.todo!(entry(text, 1), NOW);
+      const { changes } = agendaHooks.actions!.todo!(entry(text, 1), NOW);
       assert.strictEqual(
         applyChanges(text, changes),
         "* Project [1/1]\n** DONE Task\nCLOSED: [2026-12-28 Mon 09:30]\n",

@@ -13,6 +13,7 @@ import {
 import {
   DateParser,
   EntryActions,
+  EntryEdit,
   EntryTarget,
   PlanKind,
   defaultEntryActions,
@@ -45,6 +46,7 @@ import {
   localDateTime,
   timestampOf,
 } from "./core/timestamp";
+import { askForNote } from "./log-notes";
 import { editorConfig } from "./org-document";
 import { agendaFileUris, editFile, expandHome, orgFile } from "./org-workspace";
 
@@ -56,7 +58,7 @@ export interface AgendaHooks {
   readDate?: DateParser;
 }
 
-type Edit = TextChange[] | null | undefined;
+type Edit = EntryEdit | TextChange[] | null | undefined;
 
 const MESSAGE_TIME = 5000;
 
@@ -307,11 +309,16 @@ const agendaCommands = (
       say("The agenda was out of date and has been rebuilt");
       return false;
     }
-    const changes = await edit({ src, tree, settings, headline, file: item.file }, item);
-    if (changes === null) say(notApplicable);
-    if (!changes) return false;
-    await editFile(uri, changes);
+    const edited = await edit({ src, tree, settings, headline, file: item.file }, item);
+    if (edited === null) say(notApplicable);
+    if (!edited) return false;
+    const { changes, note, message }: EntryEdit = Array.isArray(edited)
+      ? { changes: edited }
+      : edited;
+    const applied = await editFile(uri, changes);
     await buffer.refresh();
+    if (message) say(message);
+    if (applied && note) await askForNote(uri, note);
     return true;
   };
 

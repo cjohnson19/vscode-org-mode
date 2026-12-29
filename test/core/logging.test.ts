@@ -2,6 +2,7 @@ import * as assert from "assert";
 import { clockIn, clockOut } from "../../src/core/clock-commands";
 import { EditResult, createContext, sequence } from "../../src/core/edit";
 import { addNote, notePrompt, storeNote } from "../../src/core/log-note";
+import { removePlanningDate, setPlanningDate } from "../../src/core/timestamp-commands";
 import { TodoAction, TodoOptions, todo } from "../../src/core/todo";
 import { TestCommand, checkAgainstEmacs, oracleCases, run } from "./support/oracle";
 import { runningClock } from "./support/clock";
@@ -27,6 +28,8 @@ const commands: Record<string, TestCommand> = {
     todo(runningClock(ctx), action, options),
   ),
   addNote: noting(addNote),
+  setPlanningDate: noting(setPlanningDate),
+  removePlanningDate: noting(removePlanningDate),
   clockIn: noting(clockIn),
   clockInRunning: noting((ctx) => clockIn(runningClock(ctx))),
   clockOut: noting((ctx) => clockOut(runningClock(ctx))),

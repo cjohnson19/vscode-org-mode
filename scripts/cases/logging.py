@@ -209,4 +209,50 @@ clock_out("note on the last line", "* Task‸\nCLOCK: [2027-01-05 Tue 08:00]", "
 clock_out("no note on a removed line", "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 09:00] =>  1:00\n:END:\n", "work", clock_out=True, zero=True)
 clock_in("note on the clock it stops", RUNNING.replace("‸", "") + "* Other‸\n", "work", running=True, clock_out=True)
 
+# The prompt is answered with a date alone, as if its text were cleared first.
+PLANS = {"SCHEDULED": ("schedule", "reschedule"), "DEADLINE": ("deadline", "redeadline")}
+
+def dated(name, input, kind, typed, note=None, **options):
+    function = PLANS[kind][0]
+    stub = f"(lambda (_p &rest _) {json.dumps(typed + ' ')})"
+    case(f"{function}: {name}", input, "setPlanningDate",
+         f"(cl-letf (((symbol-function 'read-string) {stub})) (org-{function} nil))", [kind, typed], note,
+         vars={"org-read-date-popup-calendar": "nil"}, **options)
+
+def undated(name, input, kind, note=None, **options):
+    function = PLANS[kind][0]
+    case(f"no {function}: {name}", input, "removePlanningDate", f"(org-{function} '(4))", [kind], note, **options)
+
+for kind, (_, option) in PLANS.items():
+    text = f"* TODO Task‸\n{kind}: <2027-03-10 Wed>\nbody\n"
+    timed = text.replace("Wed>", "Wed 14:30-16:00 +1w -2d>")
+    for how in ["time", "note"]:
+        dated(f"{how}", text, kind, "2027-04-01", "why", **{option: how})
+        dated(f"{how}, abandoned", text, kind, "2027-04-01", **{option: how})
+        dated(f"{how}, times and cookies", timed, kind, "2027-04-01 10:00", "why", **{option: how})
+        undated(f"{how}", text, kind, "why\nnot", **{option: how})
+        undated(f"{how}, abandoned", text, kind, **{option: how})
+        undated(f"{how}, times and cookies", timed, kind, "why", **{option: how})
+    dated("off", text, kind, "2027-04-01")
+    dated("the first date", "* Task‸\nbody\n", kind, "2027-04-01", **{option: "time"})
+    dated("the same date", text, kind, "2027-03-10", **{option: "time"})
+    dated("the same date with a repeater", text.replace("Wed", "Wed +1w"), kind, "2027-03-10", **{option: "time"})
+    dated("in a drawer", text, kind, "2027-04-01", drawer=True, **{option: "time"})
+    dated("a named drawer", text.replace("body", ":PROPERTIES:\n:LOG_INTO_DRAWER: NOTES\n:END:\nbody"), kind, "2027-04-01", **{option: "time"})
+    dated("below an older line", text.replace("body", "- old\n"), kind, "2027-04-01", reversed=False, **{option: "time"})
+    dated("a LOGGING property has no say", text.replace("body", ":PROPERTIES:\n:LOGGING: nil\n:END:"), kind, "2027-04-01", **{option: "time"})
+    dated("#+STARTUP turns it on", f"#+STARTUP: log{option}\n" + text, kind, "2027-04-01")
+    dated("#+STARTUP asks", f"#+STARTUP: lognote{option}\n" + text, kind, "2027-04-01", "why")
+    dated("#+STARTUP turns it off", f"#+STARTUP: nolog{option}\n" + text, kind, "2027-04-01", **{option: "time"})
+    dated("a closed task", text.replace("TODO Task‸\n", "DONE Task‸\nCLOSED: [2027-01-04 Mon 10:00] "), kind, "2027-04-01", **{option: "time"})
+    dated("both dates", text.replace(f"{kind}:", "DEADLINE: <2027-03-12 Fri> SCHEDULED:" if kind == "SCHEDULED" else "SCHEDULED: <2027-03-12 Fri> DEADLINE:"), kind, "2027-04-01", **{option: "time"})
+    dated("the other kind", text, kind, "2027-04-01", **{"redeadline" if option == "reschedule" else "reschedule": "time"})
+    dated("nested", "* A\n" + text.replace("* TODO", "** TODO") + "** B\n", kind, "2027-04-01", **{option: "time"})
+    dated("indented", text.replace(kind, f"  {kind}"), kind, "2027-04-01", drawer=True, **{option: "time"})
+    dated("the last line", text.replace("\nbody\n", ""), kind, "2027-04-01", **{option: "time"})
+    undated("nothing to remove", "* Task‸\nbody\n", kind, **{option: "time"})
+    region = f"⁁* A\n{kind}: <2027-03-10 Wed>\n* B\n{kind}: <2027-03-11 Thu>\n* C\n‸* D\n"
+    dated("region", region, kind, "2027-04-01", **{option: "time"})
+    undated("region", region, kind, **{option: "time"})
+
 json.dump(cases, sys.stdout, ensure_ascii=False, indent=1)

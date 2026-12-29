@@ -33,7 +33,7 @@ suite("agenda remote actions", () => {
     ];
     steps.slice(0, -1).forEach((text, index) =>
       assert.strictEqual(
-        apply(text, actions.todo(target(text, "Task"), NOW)),
+        apply(text, actions.todo(target(text, "Task"), NOW).changes),
         steps[index + 1],
       ),
     );
@@ -81,7 +81,7 @@ suite("agenda remote actions", () => {
     assert.ok(date);
     const scheduled = apply(
       text,
-      actions.plan(target(text, "Task"), "SCHEDULED", date),
+      actions.plan(target(text, "Task"), "SCHEDULED", date).changes,
     );
     assert.strictEqual(
       scheduled,
@@ -93,14 +93,14 @@ suite("agenda remote actions", () => {
         target(scheduled!, "Task"),
         "DEADLINE",
         parseIsoDate("2027-01-10 17:30", NOW),
-      ),
+      ).changes,
     );
     assert.strictEqual(
       both,
       "* TODO Task\nDEADLINE: <2027-01-10 Sun 17:30> SCHEDULED: <2027-01-08 Fri>\nBody\n",
     );
     assert.strictEqual(
-      apply(both!, actions.plan(target(both!, "Task"), "SCHEDULED", null)),
+      apply(both!, actions.plan(target(both!, "Task"), "SCHEDULED", null).changes),
       "* TODO Task\nDEADLINE: <2027-01-10 Sun 17:30>\nBody\n",
     );
   });
@@ -117,7 +117,7 @@ suite("agenda remote actions", () => {
           target(text, "Task"),
           "DEADLINE",
           replanned(plannedStamp(headline, "DEADLINE"), date),
-        ),
+        ).changes,
       ),
       "* TODO Task\nDEADLINE: <2027-02-01 Mon +1w -2d>\n",
     );

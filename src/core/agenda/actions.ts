@@ -1,4 +1,4 @@
-import { TextChange } from "../edit";
+import { EditResult, TextChange } from "../edit";
 import { Headline, OrgData } from "../element-types";
 import { planningOf, rewriteHeading, setPlanning } from "../entry";
 import { FileSettings } from "../file-settings";
@@ -27,13 +27,16 @@ export interface EntryTarget {
 export type PlanKind = "SCHEDULED" | "DEADLINE";
 export type Direction = "up" | "down";
 
+/** The changes to make in the entry's file, with the note to ask for once they are made and what to say. */
+export type EntryEdit = Pick<EditResult, "changes" | "note" | "message">;
+
 /**
  * What the agenda can do to the entry behind a line. Each action returns the
  * changes to make in the entry's file; null means the action does not apply.
  */
 export interface EntryActions {
   /** `org-todo`: moves the entry to its next TODO state. */
-  todo: (target: EntryTarget, now: LocalDateTime) => TextChange[];
+  todo: (target: EntryTarget, now: LocalDateTime) => EntryEdit;
   /** `org-priority-up` and `org-priority-down`. */
   priority: (target: EntryTarget, direction: Direction) => TextChange[];
   /** `org-set-tags`: replaces the entry's own tags. */
@@ -43,7 +46,7 @@ export interface EntryActions {
     target: EntryTarget,
     kind: PlanKind,
     stamp: Timestamp | null,
-  ) => TextChange[];
+  ) => EntryEdit;
   /** `org-agenda-date-later`: moves the timestamp at `pos` by `days`. */
   shiftDate: (
     target: EntryTarget,
@@ -78,10 +81,11 @@ export const parseIsoDate: DateParser = (input) => {
 const nextKeyword = (all: string[], current: string | null): string | null =>
   (current === null ? all[0] : all[all.indexOf(current) + 1]) ?? null;
 
-const cycleTodo = ({ src, headline, settings }: EntryTarget): TextChange[] =>
-  rewriteHeading(src, headline, settings.todo, {
+const cycleTodo = ({ src, headline, settings }: EntryTarget): EntryEdit => ({
+  changes: rewriteHeading(src, headline, settings.todo, {
     todoKeyword: nextKeyword(settings.todo.all, headline.todoKeyword),
-  });
+  }),
+});
 
 const rank = (priority: string): number =>
   /^\d+$/.test(priority) ? Number(priority) : priority.charCodeAt(0);
@@ -118,8 +122,14 @@ const plan = (
   { src, headline }: EntryTarget,
   kind: PlanKind,
   stamp: Timestamp | null,
-): TextChange[] =>
-  setPlanning(src, headline, kind, stamp === null ? null : formatTimestamp(stamp));
+): EntryEdit => ({
+  changes: setPlanning(
+    src,
+    headline,
+    kind,
+    stamp === null ? null : formatTimestamp(stamp),
+  ),
+});
 
 /** The entry's SCHEDULED or DEADLINE stamp. */
 export const plannedStamp = (

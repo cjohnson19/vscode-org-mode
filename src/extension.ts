@@ -8,6 +8,7 @@ import { registerExport } from './export-commands';
 import { agendaHooks, captureDate } from './feature-hooks';
 import { registerHighlight } from './highlight';
 import * as LinkFunctions from './link-functions';
+import { finishNote, registerLogNotes } from './log-notes';
 import { registerMarkup } from './markup-functions';
 import { registerModifyContext } from './modify-context';
 import { registerContextKeys } from './org-context';
@@ -38,6 +39,8 @@ export function activate(context: vscode.ExtensionContext) {
     registerHighlight(context);
     registerStructure(context);
     registerTables(context);
+    registerLogNotes(context);
+    addCtrlCCtrlCHandler(finishNote);
     registerBabel(context);
     addCtrlCCtrlCHandler(executeSrcBlockAtCursor);
     registerTasks(context);

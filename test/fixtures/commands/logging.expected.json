@@ -1327,5 +1327,275 @@
     "output": "* TODO [#A] Task :a:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:05] =>  1:05\n- work\n:END:\nbody\n* Other‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n",
     "message": "Note stored",
     "value": "# Insert note for stopped clock.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n# Task: TODO [#A] Task\n\n"
+  },
+  "schedule: time": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-04-01 Thu>\n- Rescheduled from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Note stored"
+  },
+  "schedule: time, abandoned": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-04-01 Thu>\n- Rescheduled from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Note stored"
+  },
+  "schedule: time, times and cookies": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-04-01 Thu 10:00 +1w -2d>\n- Rescheduled from \"[2027-03-10 Wed 14:30-16:00 +1w -2d]\" on [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Note stored"
+  },
+  "no schedule: time": {
+    "output": "* TODO Task‸\n- Not scheduled, was \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Note stored"
+  },
+  "no schedule: time, abandoned": {
+    "output": "* TODO Task‸\n- Not scheduled, was \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Note stored"
+  },
+  "no schedule: time, times and cookies": {
+    "output": "* TODO Task‸\n- Not scheduled, was \"[2027-03-10 Wed 14:30-16:00 +1w -2d]\" on [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Note stored"
+  },
+  "schedule: note": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-04-01 Thu>\n- Rescheduled from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05] \\\\\n  why\nbody\n",
+    "message": "Note stored",
+    "value": "# Insert note for rescheduling.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "schedule: note, abandoned": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-04-01 Thu>\nbody\n",
+    "message": "Scheduled to <2027-04-01 Thu>",
+    "value": "# Insert note for rescheduling.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "schedule: note, times and cookies": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-04-01 Thu 10:00 +1w -2d>\n- Rescheduled from \"[2027-03-10 Wed 14:30-16:00 +1w -2d]\" on [2027-01-05 Tue 09:05] \\\\\n  why\nbody\n",
+    "message": "Note stored",
+    "value": "# Insert note for rescheduling.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "no schedule: note": {
+    "output": "* TODO Task‸\n- Not scheduled, was \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05] \\\\\n  why\n  not\nbody\n",
+    "message": "Note stored",
+    "value": "# Insert note for no longer scheduled.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "no schedule: note, abandoned": {
+    "output": "* TODO Task‸\nbody\n",
+    "message": "Entry is no longer scheduled.",
+    "value": "# Insert note for no longer scheduled.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "no schedule: note, times and cookies": {
+    "output": "* TODO Task‸\n- Not scheduled, was \"[2027-03-10 Wed 14:30-16:00 +1w -2d]\" on [2027-01-05 Tue 09:05] \\\\\n  why\nbody\n",
+    "message": "Note stored",
+    "value": "# Insert note for no longer scheduled.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "schedule: off": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-04-01 Thu>\nbody\n",
+    "message": "Scheduled to <2027-04-01 Thu>"
+  },
+  "schedule: the first date": {
+    "output": "* Task‸\nSCHEDULED: <2027-04-01 Thu>\nbody\n",
+    "message": "Scheduled to <2027-04-01 Thu>"
+  },
+  "schedule: the same date": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-03-10 Wed>\nbody\n",
+    "message": "Scheduled to <2027-03-10 Wed>"
+  },
+  "schedule: the same date with a repeater": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-03-10 Wed +1w>\n- Rescheduled from \"[2027-03-10 Wed +1w]\" on [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Note stored"
+  },
+  "schedule: in a drawer": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-04-01 Thu>\n:LOGBOOK:\n- Rescheduled from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Note stored"
+  },
+  "schedule: a named drawer": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-04-01 Thu>\n:PROPERTIES:\n:LOG_INTO_DRAWER: NOTES\n:END:\n:NOTES:\n- Rescheduled from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Note stored"
+  },
+  "schedule: below an older line": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-04-01 Thu>\n- Rescheduled from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\n- old\n\n",
+    "message": "Note stored"
+  },
+  "schedule: a LOGGING property has no say": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-04-01 Thu>\n:PROPERTIES:\n:LOGGING: nil\n:END:\n- Rescheduled from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]",
+    "message": "Note stored"
+  },
+  "schedule: #+STARTUP turns it on": {
+    "output": "#+STARTUP: logreschedule\n* TODO Task‸\nSCHEDULED: <2027-04-01 Thu>\n- Rescheduled from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Note stored"
+  },
+  "schedule: #+STARTUP asks": {
+    "output": "#+STARTUP: lognotereschedule\n* TODO Task‸\nSCHEDULED: <2027-04-01 Thu>\n- Rescheduled from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05] \\\\\n  why\nbody\n",
+    "message": "Note stored",
+    "value": "# Insert note for rescheduling.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "schedule: #+STARTUP turns it off": {
+    "output": "#+STARTUP: nologreschedule\n* TODO Task‸\nSCHEDULED: <2027-04-01 Thu>\nbody\n",
+    "message": "Scheduled to <2027-04-01 Thu>"
+  },
+  "schedule: a closed task": {
+    "output": "* DONE Task‸\nSCHEDULED: <2027-04-01 Thu>\n- Rescheduled from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Note stored"
+  },
+  "schedule: both dates": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-04-01 Thu> DEADLINE: <2027-03-12 Fri>\n- Rescheduled from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Note stored"
+  },
+  "schedule: the other kind": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-04-01 Thu>\nbody\n",
+    "message": "Scheduled to <2027-04-01 Thu>"
+  },
+  "schedule: nested": {
+    "output": "* A\n** TODO Task‸\nSCHEDULED: <2027-04-01 Thu>\n- Rescheduled from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\nbody\n** B\n",
+    "message": "Note stored"
+  },
+  "schedule: indented": {
+    "output": "* TODO Task‸\n  SCHEDULED: <2027-04-01 Thu>\n  :LOGBOOK:\n  - Rescheduled from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\n  :END:\nbody\n",
+    "message": "Note stored"
+  },
+  "schedule: the last line": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-04-01 Thu>\n- Rescheduled from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]",
+    "message": "Note stored"
+  },
+  "no schedule: nothing to remove": {
+    "output": "* Task‸\nbody\n",
+    "message": "Entry was not scheduled"
+  },
+  "schedule: region": {
+    "output": "* A\nSCHEDULED: <2027-04-01 Thu>\n* B\nSCHEDULED: <2027-04-01 Thu>\n- Rescheduled from \"[2027-03-11 Thu]\" on [2027-01-05 Tue 09:05]\n* C\nSCHEDULED: <2027-04-01 Thu>\n‸* D\n",
+    "message": "Note stored"
+  },
+  "no schedule: region": {
+    "output": "* A\n* B\n- Not scheduled, was \"[2027-03-11 Thu]\" on [2027-01-05 Tue 09:05]\n* C\n‸* D\n",
+    "message": "Note stored"
+  },
+  "deadline: time": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-04-01 Thu>\n- New deadline from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Note stored"
+  },
+  "deadline: time, abandoned": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-04-01 Thu>\n- New deadline from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Note stored"
+  },
+  "deadline: time, times and cookies": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-04-01 Thu 10:00 +1w -2d>\n- New deadline from \"[2027-03-10 Wed 14:30-16:00 +1w -2d]\" on [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Note stored"
+  },
+  "no deadline: time": {
+    "output": "* TODO Task‸\n- Removed deadline, was \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Note stored"
+  },
+  "no deadline: time, abandoned": {
+    "output": "* TODO Task‸\n- Removed deadline, was \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Note stored"
+  },
+  "no deadline: time, times and cookies": {
+    "output": "* TODO Task‸\n- Removed deadline, was \"[2027-03-10 Wed 14:30-16:00 +1w -2d]\" on [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Note stored"
+  },
+  "deadline: note": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-04-01 Thu>\n- New deadline from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05] \\\\\n  why\nbody\n",
+    "message": "Note stored",
+    "value": "# Insert note for changing deadline.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "deadline: note, abandoned": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-04-01 Thu>\nbody\n",
+    "message": "Deadline on <2027-04-01 Thu>",
+    "value": "# Insert note for changing deadline.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "deadline: note, times and cookies": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-04-01 Thu 10:00 +1w -2d>\n- New deadline from \"[2027-03-10 Wed 14:30-16:00 +1w -2d]\" on [2027-01-05 Tue 09:05] \\\\\n  why\nbody\n",
+    "message": "Note stored",
+    "value": "# Insert note for changing deadline.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "no deadline: note": {
+    "output": "* TODO Task‸\n- Removed deadline, was \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05] \\\\\n  why\n  not\nbody\n",
+    "message": "Note stored",
+    "value": "# Insert note for removing deadline.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "no deadline: note, abandoned": {
+    "output": "* TODO Task‸\nbody\n",
+    "message": "Entry no longer has a deadline.",
+    "value": "# Insert note for removing deadline.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "no deadline: note, times and cookies": {
+    "output": "* TODO Task‸\n- Removed deadline, was \"[2027-03-10 Wed 14:30-16:00 +1w -2d]\" on [2027-01-05 Tue 09:05] \\\\\n  why\nbody\n",
+    "message": "Note stored",
+    "value": "# Insert note for removing deadline.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "deadline: off": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-04-01 Thu>\nbody\n",
+    "message": "Deadline on <2027-04-01 Thu>"
+  },
+  "deadline: the first date": {
+    "output": "* Task‸\nDEADLINE: <2027-04-01 Thu>\nbody\n",
+    "message": "Deadline on <2027-04-01 Thu>"
+  },
+  "deadline: the same date": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-03-10 Wed>\nbody\n",
+    "message": "Deadline on <2027-03-10 Wed>"
+  },
+  "deadline: the same date with a repeater": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-03-10 Wed +1w>\n- New deadline from \"[2027-03-10 Wed +1w]\" on [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Note stored"
+  },
+  "deadline: in a drawer": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-04-01 Thu>\n:LOGBOOK:\n- New deadline from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Note stored"
+  },
+  "deadline: a named drawer": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-04-01 Thu>\n:PROPERTIES:\n:LOG_INTO_DRAWER: NOTES\n:END:\n:NOTES:\n- New deadline from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Note stored"
+  },
+  "deadline: below an older line": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-04-01 Thu>\n- New deadline from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\n- old\n\n",
+    "message": "Note stored"
+  },
+  "deadline: a LOGGING property has no say": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-04-01 Thu>\n:PROPERTIES:\n:LOGGING: nil\n:END:\n- New deadline from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]",
+    "message": "Note stored"
+  },
+  "deadline: #+STARTUP turns it on": {
+    "output": "#+STARTUP: logredeadline\n* TODO Task‸\nDEADLINE: <2027-04-01 Thu>\n- New deadline from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Note stored"
+  },
+  "deadline: #+STARTUP asks": {
+    "output": "#+STARTUP: lognoteredeadline\n* TODO Task‸\nDEADLINE: <2027-04-01 Thu>\n- New deadline from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05] \\\\\n  why\nbody\n",
+    "message": "Note stored",
+    "value": "# Insert note for changing deadline.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "deadline: #+STARTUP turns it off": {
+    "output": "#+STARTUP: nologredeadline\n* TODO Task‸\nDEADLINE: <2027-04-01 Thu>\nbody\n",
+    "message": "Deadline on <2027-04-01 Thu>"
+  },
+  "deadline: a closed task": {
+    "output": "* DONE Task‸\nDEADLINE: <2027-04-01 Thu>\n- New deadline from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Note stored"
+  },
+  "deadline: both dates": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-04-01 Thu> SCHEDULED: <2027-03-12 Fri>\n- New deadline from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Note stored"
+  },
+  "deadline: the other kind": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-04-01 Thu>\nbody\n",
+    "message": "Deadline on <2027-04-01 Thu>"
+  },
+  "deadline: nested": {
+    "output": "* A\n** TODO Task‸\nDEADLINE: <2027-04-01 Thu>\n- New deadline from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\nbody\n** B\n",
+    "message": "Note stored"
+  },
+  "deadline: indented": {
+    "output": "* TODO Task‸\n  DEADLINE: <2027-04-01 Thu>\n  :LOGBOOK:\n  - New deadline from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\n  :END:\nbody\n",
+    "message": "Note stored"
+  },
+  "deadline: the last line": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-04-01 Thu>\n- New deadline from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]",
+    "message": "Note stored"
+  },
+  "no deadline: nothing to remove": {
+    "output": "* Task‸\nbody\n",
+    "message": "Entry had no deadline to remove"
+  },
+  "deadline: region": {
+    "output": "* A\nDEADLINE: <2027-04-01 Thu>\n* B\nDEADLINE: <2027-04-01 Thu>\n- New deadline from \"[2027-03-11 Thu]\" on [2027-01-05 Tue 09:05]\n* C\nDEADLINE: <2027-04-01 Thu>\n‸* D\n",
+    "message": "Note stored"
+  },
+  "no deadline: region": {
+    "output": "* A\n* B\n- Removed deadline, was \"[2027-03-11 Thu]\" on [2027-01-05 Tue 09:05]\n* C\n‸* D\n",
+    "message": "Note stored"
   }
 }
