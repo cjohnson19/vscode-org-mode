@@ -13,6 +13,8 @@ const COMMANDS = {
   outdentItemTree: lists.outdentItemTree,
   nextItem: lists.nextItem,
   previousItem: lists.previousItem,
+  cycleBulletForward: lists.cycleBulletForward,
+  cycleBulletBackward: lists.cycleBulletBackward,
   repairList: lists.repairList,
 };
 
