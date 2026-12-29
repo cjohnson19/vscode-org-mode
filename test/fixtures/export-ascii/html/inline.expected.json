@@ -1,0 +1,241 @@
+{
+  "emphasis": {
+    "ascii": "Some *bold*, /italic/, _underline_, +strike+, `verbatim' and `code'\ntext.\n",
+    "latin1": "Some *bold*, /italic/, _underline_, +strike+, `verbatim' and `code'\ntext.\n",
+    "utf-8": "Some *bold*, /italic/, _underline_, +strike+, `verbatim' and `code'\ntext.\n"
+  },
+  "nested emphasis": {
+    "ascii": "A */bold italic/* and _*underlined bold*_ with *bold `code' inside*.\n",
+    "latin1": "A */bold italic/* and _*underlined bold*_ with *bold `code' inside*.\n",
+    "utf-8": "A */bold italic/* and _*underlined bold*_ with *bold `code' inside*.\n"
+  },
+  "emphasis across lines": {
+    "ascii": "A *bold that spans* two lines and /italic too/.\n",
+    "latin1": "A *bold that spans* two lines and /italic too/.\n",
+    "utf-8": "A *bold that spans* two lines and /italic too/.\n"
+  },
+  "emphasis that is not": {
+    "ascii": "A * b * and a/b/c and 2*3*4 and snake_case_name and `a' b=.\n",
+    "latin1": "A * b * and a/b/c and 2*3*4 and snake_case_name and `a' b=.\n",
+    "utf-8": "A * b * and a/b/c and 2*3*4 and snake_case_name and `a' b=.\n"
+  },
+  "escaping": {
+    "ascii": "Tom & Jerry <tag> \"quoted\" 'single' a > b < c.\n",
+    "latin1": "Tom & Jerry <tag> \"quoted\" 'single' a > b < c.\n",
+    "utf-8": "Tom & Jerry <tag> \"quoted\" 'single' a > b < c.\n"
+  },
+  "verbatim keeps markup": {
+    "ascii": "`<b> & *not bold*' and `a < b'.\n",
+    "latin1": "`<b> & *not bold*' and `a < b'.\n",
+    "utf-8": "`<b> & *not bold*' and `a < b'.\n"
+  },
+  "special strings": {
+    "ascii": "An en--dash, an em---dash, ellipsis... and a softhyphen. Also -- alone\nand ---- four.\n",
+    "latin1": "An en--dash, an em---dash, ellipsis... and a softhyphen. Also -- alone\nand ---- four.\n",
+    "utf-8": "An en–dash, an em—dash, ellipsis… and a softhyphen. Also – alone and —-\nfour.\n"
+  },
+  "entities": {
+    "ascii": "alpha betax -> (c) 2026 A <= \" \\unknownthing pir and alpha_1.\n",
+    "latin1": "alpha betax ->   © 2026 À <= \" \\unknownthing pir and alpha_1.\n",
+    "utf-8": "α βx →   © 2026 À ≤ \" \\unknownthing πr and α_1.\n"
+  },
+  "subscript and superscript": {
+    "ascii": "H_2O and x^2 and a_{i,j} and e^{-x} and x_y_z and A^* and a_b^c.\n",
+    "latin1": "H_2O and x^2 and a_{i,j} and e^{-x} and x_y_z and A^* and a_b^c.\n",
+    "utf-8": "H_2O and x^2 and a_{i,j} and e^{-x} and x_y_z and A^* and a_b^c.\n"
+  },
+  "subscript needs a word before": {
+    "ascii": "_nothing and ^nothing and a _b and (x)_1.\n",
+    "latin1": "_nothing and ^nothing and a _b and (x)_1.\n",
+    "utf-8": "_nothing and ^nothing and a _b and (x)_1.\n"
+  },
+  "line breaks": {
+    "ascii": "First line\nsecond line\nthird line.\n",
+    "latin1": "First line\nsecond line\nthird line.\n",
+    "utf-8": "First line\nsecond line\nthird line.\n"
+  },
+  "line break not at end": {
+    "ascii": "A \\\\ in the middle.\n",
+    "latin1": "A \\\\ in the middle.\n",
+    "utf-8": "A \\\\ in the middle.\n"
+  },
+  "timestamps": {
+    "ascii": "Active <2026-03-04 Wed> inactive [2026-03-04 Wed 12:30] range\n<2026-03-04 Wed>--<2026-03-06 Fri> time range <2026-03-04 Wed\n10:00-12:00> repeater <2026-03-04 Wed +1w>.\n",
+    "latin1": "Active <2026-03-04 Wed> inactive [2026-03-04 Wed 12:30] range\n<2026-03-04 Wed>--<2026-03-06 Fri> time range <2026-03-04 Wed\n10:00-12:00> repeater <2026-03-04 Wed +1w>.\n",
+    "utf-8": "Active <2026-03-04 Wed> inactive [2026-03-04 Wed 12:30] range\n<2026-03-04 Wed>–<2026-03-06 Fri> time range <2026-03-04 Wed\n10:00-12:00> repeater <2026-03-04 Wed +1w>.\n"
+  },
+  "timestamp alone": {
+    "ascii": "<2026-03-04 Wed>\n",
+    "latin1": "<2026-03-04 Wed>\n",
+    "utf-8": "<2026-03-04 Wed>\n"
+  },
+  "timestamps alone on lines": {
+    "ascii": "<2026-03-04 Wed> [2026-03-05 Thu]\n",
+    "latin1": "<2026-03-04 Wed> [2026-03-05 Thu]\n",
+    "utf-8": "<2026-03-04 Wed> [2026-03-05 Thu]\n"
+  },
+  "plain links": {
+    "ascii": "See <https://orgmode.org> and <http://example.com/a?b=c&d=e> or\n<mailto:someone@example.org> now.\n",
+    "latin1": "See <https://orgmode.org> and <http://example.com/a?b=c&d=e> or\n<mailto:someone@example.org> now.\n",
+    "utf-8": "See <https://orgmode.org> and <http://example.com/a?b=c&d=e> or\n<mailto:someone@example.org> now.\n"
+  },
+  "angle links": {
+    "ascii": "See <https://orgmode.org/manual/> and <mailto:a@b.c>.\n",
+    "latin1": "See <https://orgmode.org/manual/> and <mailto:a@b.c>.\n",
+    "utf-8": "See <https://orgmode.org/manual/> and <mailto:a@b.c>.\n"
+  },
+  "bracket links": {
+    "ascii": "A [link *with* markup] and <https://orgmode.org> bare.\n\n\n[link *with* markup] <https://orgmode.org>\n",
+    "latin1": "A [link *with* markup] and <https://orgmode.org> bare.\n\n\n[link *with* markup] <https://orgmode.org>\n",
+    "utf-8": "A [link *with* markup] and <https://orgmode.org> bare.\n\n\n[link *with* markup] <https://orgmode.org>\n"
+  },
+  "link with special characters": {
+    "ascii": "[desc] and [u].\n\n\n[desc] <https://example.com/a b?q=x&y=\"z\">\n\n[u] <https://example.com/ü>\n",
+    "latin1": "[desc] and [u].\n\n\n[desc] <https://example.com/a b?q=x&y=\"z\">\n\n[u] <https://example.com/ü>\n",
+    "utf-8": "[desc] and [u].\n\n\n[desc] <https://example.com/a b?q=x&y=\"z\">\n\n[u] <https://example.com/ü>\n"
+  },
+  "file links": {
+    "ascii": "[notes] <file:notes.org> [pdf] <./rel/doc.txt> [other] <file:a b.txt>.\n\n\n[notes] <file:notes.org>\n\n[pdf] <file:/abs/path/doc.pdf>\n\n[other] <file:other.org::#custom>\n",
+    "latin1": "[notes] <file:notes.org> [pdf] <./rel/doc.txt> [other] <file:a b.txt>.\n\n\n[notes] <file:notes.org>\n\n[pdf] <file:/abs/path/doc.pdf>\n\n[other] <file:other.org::#custom>\n",
+    "utf-8": "[notes] <file:notes.org> [pdf] <./rel/doc.txt> [other] <file:a b.txt>.\n\n\n[notes] <file:notes.org>\n\n[pdf] <file:/abs/path/doc.pdf>\n\n[other] <file:other.org::#custom>\n"
+  },
+  "image links": {
+    "ascii": "<file:img/cat.png> and <https://example.com/dog.jpg> and <file:pic.svg>.\n",
+    "latin1": "<file:img/cat.png> and <https://example.com/dog.jpg> and <file:pic.svg>.\n",
+    "utf-8": "<file:img/cat.png> and <https://example.com/dog.jpg> and <file:pic.svg>.\n"
+  },
+  "image link with description": {
+    "ascii": "[a cat] and [file:img/cat.png] and [https://example.com/dog.jpg].\n\n\n[a cat] <file:img/cat.png>\n\n[file:img/cat.png] <https://example.com>\n\n[https://example.com/dog.jpg] <https://example.com>\n",
+    "latin1": "[a cat] and [file:img/cat.png] and [https://example.com/dog.jpg].\n\n\n[a cat] <file:img/cat.png>\n\n[file:img/cat.png] <https://example.com>\n\n[https://example.com/dog.jpg] <https://example.com>\n",
+    "utf-8": "[a cat] and [file:img/cat.png] and [https://example.com/dog.jpg].\n\n\n[a cat] <file:img/cat.png>\n\n[file:img/cat.png] <https://example.com>\n\n[https://example.com/dog.jpg] <https://example.com>\n"
+  },
+  "image alone in paragraph": {
+    "ascii": "<file:img/cat.png>\n",
+    "latin1": "<file:img/cat.png>\n",
+    "utf-8": "<file:img/cat.png>\n"
+  },
+  "captioned image": {
+    "ascii": "<file:img/cat.png>\n\nSee 1.\n",
+    "latin1": "<file:img/cat.png>\n\nSee 1.\n",
+    "utf-8": "<file:img/cat.png>\n\nSee 1.\n"
+  },
+  "image attributes": {
+    "ascii": "<file:img/cat.png>\n",
+    "latin1": "<file:img/cat.png>\n",
+    "utf-8": "<file:img/cat.png>\n"
+  },
+  "link attributes": {
+    "ascii": "A [first] and [second] link.\n\n\n[first] <https://orgmode.org>\n\n[second] <https://example.com>\n",
+    "latin1": "A [first] and [second] link.\n\n\n[first] <https://orgmode.org>\n\n[second] <https://example.com>\n",
+    "utf-8": "A [first] and [second] link.\n\n\n[first] <https://orgmode.org>\n\n[second] <https://example.com>\n"
+  },
+  "targets and fuzzy links": {
+    "ascii": "A here. Jump to ??? or [there].\n\n\n[there] Unknown reference\n",
+    "latin1": "A here. Jump to ??? or [there].\n\n\n[there] Unknown reference\n",
+    "utf-8": "A here. Jump to ??? or [there].\n\n\n[there] Unknown reference\n"
+  },
+  "radio targets": {
+    "ascii": "A radio word defined. Later radio word appears and Radio Word too.\n",
+    "latin1": "A radio word defined. Later radio word appears and Radio Word too.\n",
+    "utf-8": "A radio word defined. Later radio word appears and Radio Word too.\n"
+  },
+  "mailto and other types": {
+    "ascii": "[Mail me] <news:comp.emacs> <ftp://ftp.example.org/file>\n<https://doi.org/10.1000/182> [a paper].\n\n\n[Mail me] <mailto:me@example.org>\n",
+    "latin1": "[Mail me] <news:comp.emacs> <ftp://ftp.example.org/file>\n<https://doi.org/10.1000/182> [a paper].\n\n\n[Mail me] <mailto:me@example.org>\n",
+    "utf-8": "[Mail me] <news:comp.emacs> <ftp://ftp.example.org/file>\n<https://doi.org/10.1000/182> [a paper].\n\n\n[Mail me] <mailto:me@example.org>\n"
+  },
+  "footnotes": {
+    "ascii": "Text with a note[1] and another[2].\n\n\n\nFootnotes\n_________\n\n[1] The first note.\n\n[2] The named note with *bold*.\n",
+    "latin1": "Text with a note[1] and another[2].\n\n\n\nFootnotes\n_________\n\n[1] The first note.\n\n[2] The named note with *bold*.\n",
+    "utf-8": "Text with a note[1] and another[2].\n\n\n\nFootnotes\n─────────\n\n[1] The first note.\n\n[2] The named note with *bold*.\n"
+  },
+  "footnote referenced twice": {
+    "ascii": "One[1] two[1] three[1].\n\n\n\nFootnotes\n_________\n\n[1] Shared.\n",
+    "latin1": "One[1] two[1] three[1].\n\n\n\nFootnotes\n_________\n\n[1] Shared.\n",
+    "utf-8": "One[1] two[1] three[1].\n\n\n\nFootnotes\n─────────\n\n[1] Shared.\n"
+  },
+  "adjacent footnotes": {
+    "ascii": "Both[1][2] here.\n\n\n\nFootnotes\n_________\n\n[1] One.\n\n[2] Two.\n",
+    "latin1": "Both[1][2] here.\n\n\n\nFootnotes\n_________\n\n[1] One.\n\n[2] Two.\n",
+    "utf-8": "Both[1][2] here.\n\n\n\nFootnotes\n─────────\n\n[1] One.\n\n[2] Two.\n"
+  },
+  "inline footnotes": {
+    "ascii": "An inline[1] and a labeled[2] reused[2].\n\n\n\nFootnotes\n_________\n\n[1] anonymous /note/\n\n[2] labeled note\n",
+    "latin1": "An inline[1] and a labeled[2] reused[2].\n\n\n\nFootnotes\n_________\n\n[1] anonymous /note/\n\n[2] labeled note\n",
+    "utf-8": "An inline[1] and a labeled[2] reused[2].\n\n\n\nFootnotes\n─────────\n\n[1] anonymous /note/\n\n[2] labeled note\n"
+  },
+  "nested footnotes": {
+    "ascii": "Outer[1] and later[3].\n\n\n\nFootnotes\n_________\n\n[1] Has inner[2] reference.\n\n[2] Inner.\n\n[3] Last.\n",
+    "latin1": "Outer[1] and later[3].\n\n\n\nFootnotes\n_________\n\n[1] Has inner[2] reference.\n\n[2] Inner.\n\n[3] Last.\n",
+    "utf-8": "Outer[1] and later[3].\n\n\n\nFootnotes\n─────────\n\n[1] Has inner[2] reference.\n\n[2] Inner.\n\n[3] Last.\n"
+  },
+  "footnote with several paragraphs": {
+    "ascii": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] First paragraph.\n\nSecond paragraph with a list:\n- a\n- b\n",
+    "latin1": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] First paragraph.\n\nSecond paragraph with a list:\n- a\n- b\n",
+    "utf-8": "Text[1].\n\n\n\nFootnotes\n─────────\n\n[1] First paragraph.\n\nSecond paragraph with a list:\n• a\n• b\n"
+  },
+  "undefined footnote": {
+    "error": "Definition not found for footnote missing"
+  },
+  "export snippets": {
+    "ascii": "Text and gone and .\n",
+    "latin1": "Text and gone and .\n",
+    "utf-8": "Text and gone and .\n"
+  },
+  "inline source": {
+    "ascii": "Call and .\n",
+    "latin1": "Call and .\n",
+    "utf-8": "Call and .\n"
+  },
+  "latex fragments": {
+    "ascii": "Inline $a < b$ and \\(c > d\\) and display $$e = mc^2$$ and \\[x\\] and\n\\begin{equation}y\\end{equation}.\n",
+    "latin1": "Inline $a < b$ and \\(c > d\\) and display $$e = mc^2$$ and \\[x\\] and\n\\begin{equation}y\\end{equation}.\n",
+    "utf-8": "Inline $a < b$ and \\(c > d\\) and display $$e = mc^2$$ and \\[x\\] and\n\\begin{equation}y\\end{equation}.\n"
+  },
+  "statistics cookies": {
+    "ascii": "Progress [1/3] and [33%] done.\n",
+    "latin1": "Progress [1/3] and [33%] done.\n",
+    "utf-8": "Progress [1/3] and [33%] done.\n"
+  },
+  "non-breaking and unicode": {
+    "ascii": "Café — naïve ☃ 日本語 text.\n",
+    "latin1": "Café — naïve ☃ 日本語 text.\n",
+    "utf-8": "Café — naïve ☃ 日本語 text.\n"
+  },
+  "code with trailing space": {
+    "ascii": "A `code' , `verb'.\n",
+    "latin1": "A `code' , `verb'.\n",
+    "utf-8": "A `code' , `verb'.\n"
+  },
+  "link then punctuation": {
+    "ascii": "Visit [Org]. And (<https://orgmode.org>) too.\n\n\n[Org] <https://orgmode.org>\n",
+    "latin1": "Visit [Org]. And (<https://orgmode.org>) too.\n\n\n[Org] <https://orgmode.org>\n",
+    "utf-8": "Visit [Org]. And (<https://orgmode.org>) too.\n\n\n[Org] <https://orgmode.org>\n"
+  },
+  "broken fuzzy link": {
+    "error": "Org export aborted.  Unable to resolve link: \"nowhere\"\nSee ‘org-export-with-broken-links’"
+  },
+  "custom id link without heading": {
+    "error": "Org export aborted.  Unable to resolve link: \"missing\"\nSee ‘org-export-with-broken-links’"
+  },
+  "file link to a heading of another file": {
+    "ascii": "[other]\n\n\n[other] <file:other.org::*Heading>\n",
+    "latin1": "[other]\n\n\n[other] <file:other.org::*Heading>\n",
+    "utf-8": "[other]\n\n\n[other] <file:other.org::*Heading>\n"
+  },
+  "zero width space escapes": {
+    "ascii": "A `nil'​s and *bold*​text and in​/word/​markup and *​not bold*.\n",
+    "latin1": "A `nil'​s and *bold*​text and in​/word/​markup and *​not bold*.\n",
+    "utf-8": "A `nil'​s and *bold*​text and in​/word/​markup and *​not bold*.\n"
+  },
+  "continuation lines after objects": {
+    "ascii": "- Edit `local.mk' to change the value of `LANGUAGES' to remove \"sh\" and\n  *include* \"shell\".\n- plain deeper continuation and back\n",
+    "latin1": "- Edit `local.mk' to change the value of `LANGUAGES' to remove \"sh\" and\n  *include* \"shell\".\n- plain deeper continuation and back\n",
+    "utf-8": "• Edit `local.mk' to change the value of `LANGUAGES' to remove \"sh\" and\n  *include* \"shell\".\n• plain deeper continuation and back\n"
+  },
+  "info links": {
+    "ascii": "[\"Repeating commands\"] and <info:elisp#Coding Conventions> and\n<info:libc> and <info:mymanual#1st node: a/b> and <info:emacs#Top> and\n<info:>.\n\n\n[\"Repeating commands\"] <info:org#Repeating commands>\n",
+    "latin1": "[\"Repeating commands\"] and <info:elisp#Coding Conventions> and\n<info:libc> and <info:mymanual#1st node: a/b> and <info:emacs#Top> and\n<info:>.\n\n\n[\"Repeating commands\"] <info:org#Repeating commands>\n",
+    "utf-8": "[\"Repeating commands\"] and <info:elisp#Coding Conventions> and\n<info:libc> and <info:mymanual#1st node: a/b> and <info:emacs#Top> and\n<info:>.\n\n\n[\"Repeating commands\"] <info:org#Repeating commands>\n"
+  }
+}

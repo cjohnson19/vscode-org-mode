@@ -10,10 +10,12 @@ export const removeBlankLines = (text: string): string =>
 
 /**
  * `(replace-regexp-in-string "^" PREFIX TEXT)`: `prefix` before every line,
- * empty ones included, but not after a newline that ends the text.
+ * empty ones included. Emacs steps a character past each line start, so the
+ * end of the text counts as a line only after a line that is not empty.
  */
 export const prefixLines = (text: string, prefix: string): string =>
-  text.replace(/(^|\n)(?=[^])/g, (_match, start: string) => start + prefix);
+  text.replace(/(^|\n)(?=[^])/g, (_match, start: string) => start + prefix) +
+  (/[^\n]\n$/.test(text) ? prefix : "");
 
 /** `org-make-tag-string`. */
 export const tagString = (tags: string[]): string =>

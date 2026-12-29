@@ -57,4 +57,4 @@ export const plainText = (text: string, info: Info, node?: ExportNode): string =
 
 /** `org-html--translate`: `text` in the language of the document. */
 export const translated = (text: string, info: Info): string =>
-  translate(text, textOf(info.options.language));
+  translate(text, textOf(info.options.language), "html");

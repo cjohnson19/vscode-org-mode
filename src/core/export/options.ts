@@ -23,8 +23,8 @@ export interface OptionSpec {
   behavior?: Behavior;
 }
 
-export const CREATOR =
-  '<a href="https://www.gnu.org/software/emacs/">Emacs</a> 30.2 (<a href="https://orgmode.org">Org</a> mode 9.7.11)';
+/** `org-export-creator-string`. */
+export const CREATOR = "Emacs 30.2 (Org mode 9.7.11)";
 
 export const item = (property: string, name: string, fallback: Lisp): OptionSpec => ({
   property,

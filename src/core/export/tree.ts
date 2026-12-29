@@ -33,7 +33,10 @@ export interface ExportNode {
   /** A headline's title or the tag of a list item. */
   secondary: ExportNode[];
   postBlank: number;
-  /** Plain text itself, or the literal text of a block, keyword, code or similar node. */
+  /**
+   * Plain text itself, or the literal text of a block, keyword, code, table.el
+   * table or similar node.
+   */
   value: string;
   /**
    * Keyword or property key, drawer name, special block type, entity name,
@@ -61,6 +64,8 @@ export interface ExportNode {
   /** Node properties of a headline by upper-case key; the stamps of a planning line. */
   properties: Record<string, string>;
   listType: "ordered" | "unordered" | "descriptive";
+  /** The bullet of an item with the blanks after it, as written. */
+  bullet: string;
   checkbox: "on" | "off" | "trans" | null;
   counter: number | null;
   /** Lines between the first line of an item or footnote definition and its contents. */
@@ -104,6 +109,7 @@ export const createNode = (
   footnoteSection: false,
   properties: {},
   listType: "unordered",
+  bullet: "",
   checkbox: null,
   counter: null,
   preBlank: 0,
@@ -320,6 +326,7 @@ const elementFields = (build: Build, element: OrgElement): Partial<ExportNode> =
       return { listType: element.listType };
     case "item":
       return {
+        bullet: element.bullet,
         checkbox: element.checkbox,
         counter: element.counter,
         preBlank: preBlank(src, element),
@@ -348,7 +355,10 @@ const elementFields = (build: Build, element: OrgElement): Partial<ExportNode> =
         properties: element.duration === null ? {} : { DURATION: element.duration },
       };
     case "table":
-      return { key: element.tableType };
+      return {
+        key: element.tableType,
+        value: element.tableType === "table.el" ? ownText(src, element) : "",
+      };
     case "table-row":
       return { rowType: element.rowType };
     case "fixed-width":

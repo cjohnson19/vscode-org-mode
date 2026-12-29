@@ -78,7 +78,12 @@ import {
   parentElement,
 } from "./tree";
 
+// `org-html-creator-string`.
+const HTML_CREATOR =
+  '<a href="https://www.gnu.org/software/emacs/">Emacs</a> 30.2 (<a href="https://orgmode.org">Org</a> mode 9.7.11)';
+
 const HTML_OPTIONS: OptionSpec[] = [
+  keyword("creator", "CREATOR", HTML_CREATOR),
   keyword("htmlDoctype", "HTML_DOCTYPE", "xhtml-strict"),
   keyword("htmlContainer", "HTML_CONTAINER", "div"),
   keyword("htmlContentClass", "HTML_CONTENT_CLASS", "content"),

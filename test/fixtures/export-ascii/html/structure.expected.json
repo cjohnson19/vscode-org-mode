@@ -1,0 +1,212 @@
+{
+  "headings": {
+    "ascii": "Preamble text.\n\n\n1 First\n=======\n\n  Body one.\n\n\n1.1 Child\n~~~~~~~~~\n\n  Child body.\n\n\n1.1.1 Grandchild\n----------------\n\n  Deep.\n\n\n2 Second\n========\n",
+    "latin1": "Preamble text.\n\n\n1 First\n=======\n\n  Body one.\n\n\n1.1 Child\n~~~~~~~~~\n\n  Child body.\n\n\n1.1.1 Grandchild\n----------------\n\n  Deep.\n\n\n2 Second\n========\n",
+    "utf-8": "Preamble text.\n\n\n1 First\n═══════\n\n  Body one.\n\n\n1.1 Child\n─────────\n\n  Child body.\n\n\n1.1.1 Grandchild\n╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌\n\n  Deep.\n\n\n2 Second\n════════\n"
+  },
+  "headings beyond the limit": {
+    "ascii": "1 One\n=====\n\n1.1 Two\n~~~~~~~\n\n1.1.1 Three\n-----------\n\n* 1.1.1.1 Four\n\n  Text four.\n\n\n* 1.1.1.2 Four again\n\n  + 1.1.1.2.1 Five\n\n    Text five.\n\n\n1.1.2 Three again\n-----------------\n",
+    "latin1": "1 One\n=====\n\n1.1 Two\n~~~~~~~\n\n1.1.1 Three\n-----------\n\n§ 1.1.1.1 Four\n\n  Text four.\n\n\n§ 1.1.1.2 Four again\n\n  ¶ 1.1.1.2.1 Five\n\n    Text five.\n\n\n1.1.2 Three again\n-----------------\n",
+    "utf-8": "1 One\n═════\n\n1.1 Two\n───────\n\n1.1.1 Three\n╌╌╌╌╌╌╌╌╌╌╌\n\n◊ 1.1.1.1 Four\n\n  Text four.\n\n\n◊ 1.1.1.2 Four again\n\n  ◊ 1.1.1.2.1 Five\n\n    Text five.\n\n\n1.1.2 Three again\n╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌\n"
+  },
+  "heading levels start at two": {
+    "ascii": "0.1 Starts at two\n~~~~~~~~~~~~~~~~~\n\n  Text.\n\n\n0.1.1 Three\n-----------\n\n\n1 Then one\n==========\n",
+    "latin1": "0.1 Starts at two\n~~~~~~~~~~~~~~~~~\n\n  Text.\n\n\n0.1.1 Three\n-----------\n\n\n1 Then one\n==========\n",
+    "utf-8": "0.1 Starts at two\n─────────────────\n\n  Text.\n\n\n0.1.1 Three\n╌╌╌╌╌╌╌╌╌╌╌\n\n\n1 Then one\n══════════\n"
+  },
+  "skipped levels": {
+    "ascii": "1 One\n=====\n\n1.0.1 Three\n-----------\n\n\n1.1 Two\n~~~~~~~\n",
+    "latin1": "1 One\n=====\n\n1.0.1 Three\n-----------\n\n\n1.1 Two\n~~~~~~~\n",
+    "utf-8": "1 One\n═════\n\n1.0.1 Three\n╌╌╌╌╌╌╌╌╌╌╌\n\n\n1.1 Two\n───────\n"
+  },
+  "todo priority and tags": {
+    "ascii": "1 TODO Task one                                            :work:urgent:\n===============\n\n\n2 DONE Finished                                                   :home:\n===============\n\n\n3 Only priority\n===============\n\n\n4 Plain *bold* heading with `code'\n==================================\n",
+    "latin1": "1 TODO Task one                                            :work:urgent:\n===============\n\n\n2 DONE Finished                                                   :home:\n===============\n\n\n3 Only priority\n===============\n\n\n4 Plain *bold* heading with `code'\n==================================\n",
+    "utf-8": "1 TODO Task one                                            :work:urgent:\n═══════════════\n\n\n2 DONE Finished                                                   :home:\n═══════════════\n\n\n3 Only priority\n═══════════════\n\n\n4 Plain *bold* heading with `code'\n══════════════════════════════════\n"
+  },
+  "todo priority and tags off": {
+    "ascii": "1 (#A) Task one\n===============\n\n\n2 Finished\n==========\n",
+    "latin1": "1 (#A) Task one\n===============\n\n\n2 Finished\n==========\n",
+    "utf-8": "1 (#A) Task one\n═══════════════\n\n\n2 Finished\n══════════\n"
+  },
+  "tags not in toc": {
+    "ascii": "1 TODO (#B) Tagged                                             :a_b:c@d:\n==================\n",
+    "latin1": "1 TODO (#B) Tagged                                             :a_b:c@d:\n==================\n",
+    "utf-8": "1 TODO (#B) Tagged                                             :a_b:c@d:\n══════════════════\n"
+  },
+  "custom todo keywords": {
+    "ascii": "1 NEXT Go\n=========\n\n\n2 WAIT Hold on\n==============\n\n\n3 CANCELLED Stop\n================\n\n\n4 TODO Not a keyword\n====================\n",
+    "latin1": "1 NEXT Go\n=========\n\n\n2 WAIT Hold on\n==============\n\n\n3 CANCELLED Stop\n================\n\n\n4 TODO Not a keyword\n====================\n",
+    "utf-8": "1 NEXT Go\n═════════\n\n\n2 WAIT Hold on\n══════════════\n\n\n3 CANCELLED Stop\n════════════════\n\n\n4 TODO Not a keyword\n════════════════════\n"
+  },
+  "custom ids and links": {
+    "ascii": "1 Alpha\n=======\n\n  See 2 and [Beta section] and 3 and 3.\n\n\n[Beta section] See section 2\n\n\n2 Beta\n======\n\n  Back to 1.\n\n\n3 Gamma delta\n=============\n\n  By id 3 and [named].\n\n\n[named] See section 3\n",
+    "latin1": "1 Alpha\n=======\n\n  See 2 and [Beta section] and 3 and 3.\n\n\n[Beta section] See section 2\n\n\n2 Beta\n======\n\n  Back to 1.\n\n\n3 Gamma delta\n=============\n\n  By id 3 and [named].\n\n\n[named] See section 3\n",
+    "utf-8": "1 Alpha\n═══════\n\n  See 2 and [Beta section] and 3 and 3.\n\n\n[Beta section] See section 2\n\n\n2 Beta\n══════\n\n  Back to 1.\n\n\n3 Gamma delta\n═════════════\n\n  By id 3 and [named].\n\n\n[named] See section 3\n"
+  },
+  "links to headings without numbers": {
+    "ascii": "Alpha\n=====\n\n  See Beta and [text].\n\n\n[text] See section Beta\n\n\nBeta\n====\n",
+    "latin1": "Alpha\n=====\n\n  See Beta and [text].\n\n\n[text] See section Beta\n\n\nBeta\n====\n",
+    "utf-8": "Alpha\n═════\n\n  See Beta and [text].\n\n\n[text] See section Beta\n\n\nBeta\n════\n"
+  },
+  "heading link with cookie and case": {
+    "ascii": "1 Tasks [1/2] done\n==================\n\n  Link 1 and [[*Tasks [1/2] done]].\n",
+    "latin1": "1 Tasks [1/2] done\n==================\n\n  Link 1 and [[*Tasks [1/2] done]].\n",
+    "utf-8": "1 Tasks [1/2] done\n══════════════════\n\n  Link 1 and [[*Tasks [1/2] done]].\n"
+  },
+  "duplicate headings": {
+    "ascii": "1 Same\n======\n\n  First.\n\n\n2 Same\n======\n\n  Second. 2\n",
+    "latin1": "1 Same\n======\n\n  First.\n\n\n2 Same\n======\n\n  Second. 2\n",
+    "utf-8": "1 Same\n══════\n\n  First.\n\n\n2 Same\n══════\n\n  Second. 2\n"
+  },
+  "target in heading and item": {
+    "ascii": "1 Section\n=========\n\n  - item one\n  - item two\n    1. nested thing\n\n  Text here.\n\n  Refs: 2, 2.1, 1.\n",
+    "latin1": "1 Section\n=========\n\n  - item one\n  - item two\n    1. nested thing\n\n  Text here.\n\n  Refs: 2, 2.1, 1.\n",
+    "utf-8": "1 Section\n═════════\n\n  • item one\n  • item two\n    1. nested thing\n\n  Text here.\n\n  Refs: 2, 2.1, 1.\n"
+  },
+  "unnumbered": {
+    "ascii": "1 Numbered\n==========\n\n\nNot numbered\n============\n\nChild of unnumbered\n~~~~~~~~~~~~~~~~~~~\n\n\nNot in toc\n==========\n\n\n2 Numbered again\n================\n",
+    "latin1": "1 Numbered\n==========\n\n\nNot numbered\n============\n\nChild of unnumbered\n~~~~~~~~~~~~~~~~~~~\n\n\nNot in toc\n==========\n\n\n2 Numbered again\n================\n",
+    "utf-8": "1 Numbered\n══════════\n\n\nNot numbered\n════════════\n\nChild of unnumbered\n───────────────────\n\n\nNot in toc\n══════════\n\n\n2 Numbered again\n════════════════\n"
+  },
+  "num limit": {
+    "ascii": "1 One\n=====\n\nTwo\n~~~\n\nThree\n-----\n",
+    "latin1": "1 One\n=====\n\nTwo\n~~~\n\nThree\n-----\n",
+    "utf-8": "1 One\n═════\n\nTwo\n───\n\nThree\n╌╌╌╌╌\n"
+  },
+  "toc depth": {
+    "ascii": "1 One\n=====\n\n1.1 Two\n~~~~~~~\n\n\n2 Another\n=========\n",
+    "latin1": "1 One\n=====\n\n1.1 Two\n~~~~~~~\n\n\n2 Another\n=========\n",
+    "utf-8": "1 One\n═════\n\n1.1 Two\n───────\n\n\n2 Another\n═════════\n"
+  },
+  "no toc": {
+    "ascii": "1 One\n=====\n\n1.1 Two\n~~~~~~~\n",
+    "latin1": "1 One\n=====\n\n1.1 Two\n~~~~~~~\n",
+    "utf-8": "1 One\n═════\n\n1.1 Two\n───────\n"
+  },
+  "toc keyword": {
+    "ascii": "1 One\n=====\n\n  Table of Contents\n  _________________\n\n  1. One\n  2. Another\n\n\n1.1 Two\n~~~~~~~\n\n  ..... 1. Three\n\n\n1.1.1 Three\n-----------\n\n\n1.2 Two bis\n~~~~~~~~~~~\n\n\n2 Another\n=========\n",
+    "latin1": "1 One\n=====\n\n  Table of Contents\n  _________________\n\n  1. One\n  2. Another\n\n\n1.1 Two\n~~~~~~~\n\n  ..... 1. Three\n\n\n1.1.1 Three\n-----------\n\n\n1.2 Two bis\n~~~~~~~~~~~\n\n\n2 Another\n=========\n",
+    "utf-8": "1 One\n═════\n\n  Table of Contents\n  ─────────────────\n\n  1. One\n  2. Another\n\n\n1.1 Two\n───────\n\n  ..... 1. Three\n\n\n1.1.1 Three\n╌╌╌╌╌╌╌╌╌╌╌\n\n\n1.2 Two bis\n───────────\n\n\n2 Another\n═════════\n"
+  },
+  "toc with markup and footnote": {
+    "ascii": "1 A /title/ with [a link] and note[1] and\n=========================================\n\n[a link] <https://orgmode.org>\n\n\n2 Other <https://example.com>\n=============================\n\n\n\nFootnotes\n_________\n\n[1] Note.\n",
+    "latin1": "1 A /title/ with [a link] and note[1] and\n=========================================\n\n[a link] <https://orgmode.org>\n\n\n2 Other <https://example.com>\n=============================\n\n\n\nFootnotes\n_________\n\n[1] Note.\n",
+    "utf-8": "1 A /title/ with [a link] and note[1] and\n═════════════════════════════════════════\n\n[a link] <https://orgmode.org>\n\n\n2 Other <https://example.com>\n═════════════════════════════\n\n\n\nFootnotes\n─────────\n\n[1] Note.\n"
+  },
+  "alt title": {
+    "ascii": "1 A very long title\n===================\n",
+    "latin1": "1 A very long title\n===================\n",
+    "utf-8": "1 A very long title\n═══════════════════\n"
+  },
+  "noexport": {
+    "ascii": "1 Kept\n======\n\n\n2 Kept too\n==========\n",
+    "latin1": "1 Kept\n======\n\n\n2 Kept too\n==========\n",
+    "utf-8": "1 Kept\n══════\n\n\n2 Kept too\n══════════\n"
+  },
+  "select tags": {
+    "ascii": "1 Not selected\n==============\n\n1.1 Selected child                                              :export:\n~~~~~~~~~~~~~~~~~~\n\n  Kept.\n\n\n1.1.1 Its child\n---------------\n",
+    "latin1": "1 Not selected\n==============\n\n1.1 Selected child                                              :export:\n~~~~~~~~~~~~~~~~~~\n\n  Kept.\n\n\n1.1.1 Its child\n---------------\n",
+    "utf-8": "1 Not selected\n══════════════\n\n1.1 Selected child                                              :export:\n──────────────────\n\n  Kept.\n\n\n1.1.1 Its child\n╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌\n"
+  },
+  "exclude tags keyword": {
+    "ascii": "1 Public\n========\n\n\n2 Noexport is fine now                                        :noexport:\n======================\n",
+    "latin1": "1 Public\n========\n\n\n2 Noexport is fine now                                        :noexport:\n======================\n",
+    "utf-8": "1 Public\n════════\n\n\n2 Noexport is fine now                                        :noexport:\n══════════════════════\n"
+  },
+  "comment trees": {
+    "ascii": "1 Shown\n=======\n\n\n2 Shown too\n===========\n",
+    "latin1": "1 Shown\n=======\n\n\n2 Shown too\n===========\n",
+    "utf-8": "1 Shown\n═══════\n\n\n2 Shown too\n═══════════\n"
+  },
+  "archived": {
+    "ascii": "1 Normal\n========\n\n\n2 Archived                                                     :ARCHIVE:\n==========\n",
+    "latin1": "1 Normal\n========\n\n\n2 Archived                                                     :ARCHIVE:\n==========\n",
+    "utf-8": "1 Normal\n════════\n\n\n2 Archived                                                     :ARCHIVE:\n══════════\n"
+  },
+  "archived fully": {
+    "ascii": "1 Archived                                                     :ARCHIVE:\n==========\n\n  Shown body.\n",
+    "latin1": "1 Archived                                                     :ARCHIVE:\n==========\n\n  Shown body.\n",
+    "utf-8": "1 Archived                                                     :ARCHIVE:\n══════════\n\n  Shown body.\n"
+  },
+  "archived off": {
+    "ascii": "1 Normal\n========\n",
+    "latin1": "1 Normal\n========\n",
+    "utf-8": "1 Normal\n════════\n"
+  },
+  "tasks options": {
+    "ascii": "1 Plain\n=======\n",
+    "latin1": "1 Plain\n=======\n",
+    "utf-8": "1 Plain\n═══════\n"
+  },
+  "tasks done only": {
+    "ascii": "1 DONE Done\n===========\n\n\n2 Plain\n=======\n",
+    "latin1": "1 DONE Done\n===========\n\n\n2 Plain\n=======\n",
+    "utf-8": "1 DONE Done\n═══════════\n\n\n2 Plain\n═══════\n"
+  },
+  "tasks by keyword": {
+    "ascii": "1 TODO Task\n===========\n",
+    "latin1": "1 TODO Task\n===========\n",
+    "utf-8": "1 TODO Task\n═══════════\n"
+  },
+  "footnote section heading": {
+    "ascii": "Text[1].\n\n\n1 Section\n=========\n\n  More[2].\n\n\n\nFootnotes\n_________\n\n[1] One.\n\n[2] Two.\n",
+    "latin1": "Text[1].\n\n\n1 Section\n=========\n\n  More[2].\n\n\n\nFootnotes\n_________\n\n[1] One.\n\n[2] Two.\n",
+    "utf-8": "Text[1].\n\n\n1 Section\n═════════\n\n  More[2].\n\n\n\nFootnotes\n─────────\n\n[1] One.\n\n[2] Two.\n"
+  },
+  "footnote under noexport": {
+    "ascii": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] Defined in a hidden place.\n",
+    "latin1": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] Defined in a hidden place.\n",
+    "utf-8": "Text[1].\n\n\n\nFootnotes\n─────────\n\n[1] Defined in a hidden place.\n"
+  },
+  "container properties": {
+    "ascii": "1 Styled\n========\n\n  Text.\n",
+    "latin1": "1 Styled\n========\n\n  Text.\n",
+    "utf-8": "1 Styled\n════════\n\n  Text.\n"
+  },
+  "html container keyword": {
+    "ascii": "1 One\n=====\n\n1.1 Two\n~~~~~~~\n",
+    "latin1": "1 One\n=====\n\n1.1 Two\n~~~~~~~\n",
+    "utf-8": "1 One\n═════\n\n1.1 Two\n───────\n"
+  },
+  "heading without section but children": {
+    "ascii": "1 Parent\n========\n\n1.1 Child\n~~~~~~~~~\n\n  Text.\n",
+    "latin1": "1 Parent\n========\n\n1.1 Child\n~~~~~~~~~\n\n  Text.\n",
+    "utf-8": "1 Parent\n════════\n\n1.1 Child\n─────────\n\n  Text.\n"
+  },
+  "empty headings": {
+    "ascii": "1 One\n=====\n\n\n2 Two\n=====\n\n\n3 Three\n=======\n",
+    "latin1": "1 One\n=====\n\n\n2 Two\n=====\n\n\n3 Three\n=======\n",
+    "utf-8": "1 One\n═════\n\n\n2 Two\n═════\n\n\n3 Three\n═══════\n"
+  },
+  "inherited noexport tag": {
+    "ascii": "",
+    "latin1": "",
+    "utf-8": ""
+  },
+  "heading with planning and properties": {
+    "ascii": "1 TODO Task\n===========\n\n  SCHEDULED: <2026-03-04 Wed>\n  Effort: 1:00\n  CUSTOM_ID: task\n  Body.\n",
+    "latin1": "1 TODO Task\n===========\n\n  SCHEDULED: <2026-03-04 Wed>\n  Effort: 1:00\n  CUSTOM_ID: task\n  Body.\n",
+    "utf-8": "1 TODO Task\n═══════════\n\n  SCHEDULED: <2026-03-04 Wed>\n  Effort: 1:00\n  CUSTOM_ID: task\n  Body.\n"
+  },
+  "properties selected": {
+    "ascii": "1 Task\n======\n\n  Effort: 1:00\n",
+    "latin1": "1 Task\n======\n\n  Effort: 1:00\n",
+    "utf-8": "1 Task\n══════\n\n  Effort: 1:00\n"
+  },
+  "statistics cookies in headings": {
+    "ascii": "1 Tasks\n=======\n\n  - [X] a\n  - [ ] b\n",
+    "latin1": "1 Tasks\n=======\n\n  - [X] a\n  - [ ] b\n",
+    "utf-8": "1 Tasks\n═══════\n\n  • ☑ a\n  • ☐ b\n"
+  },
+  "low level headings with content": {
+    "ascii": "One\n===\n\n* Two\n\n  Text.\n\n\n  + Three\n\n\n* Two again\n",
+    "latin1": "One\n===\n\n§ Two\n\n  Text.\n\n\n  ¶ Three\n\n\n§ Two again\n",
+    "utf-8": "One\n═══\n\n◊ Two\n\n  Text.\n\n\n  ◊ Three\n\n\n◊ Two again\n"
+  },
+  "low level numbered with todo": {
+    "ascii": "1 One\n=====\n\n* 1.1 TODO Two                                                     :tag:\n\n  Body.\n\n\n* 1.2 Other\n",
+    "latin1": "1 One\n=====\n\n§ 1.1 TODO Two                                                     :tag:\n\n  Body.\n\n\n§ 1.2 Other\n",
+    "utf-8": "1 One\n═════\n\n◊ 1.1 TODO Two                                                     :tag:\n\n  Body.\n\n\n◊ 1.2 Other\n"
+  }
+}

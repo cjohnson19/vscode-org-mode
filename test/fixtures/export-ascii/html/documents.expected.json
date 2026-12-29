@@ -1,0 +1,102 @@
+{
+  "minimal page": {
+    "ascii": "Test Author\n\n\nTable of Contents\n_________________\n\n\n\n\nHello.\n",
+    "latin1": "Test Author\n\n\nTable of Contents\n_________________\n\n\n\n\nHello.\n",
+    "utf-8": "Test Author\n\n\nTable of Contents\n─────────────────\n\n\n\n\nHello.\n"
+  },
+  "page with metadata": {
+    "ascii": "                           _________________\n\n                             A /FINE/ TITLE\n                            With a subtitle\n\n                                Jane Doe\n                           _________________\n\n\n                            <2026-03-04 Wed>\n\n\nSommaire\n________\n\n1. Section\n\n\n1 Section\n=========\n\n  Text.\n",
+    "latin1": "                           _________________\n\n                             A /FINE/ TITLE\n                            With a subtitle\n\n                                Jane Doe\n                           _________________\n\n\n                            <2026-03-04 Wed>\n\n\nTable des matières\n__________________\n\n1. Section\n\n\n1 Section\n=========\n\n  Text.\n",
+    "utf-8": "                           ━━━━━━━━━━━━━━━━━\n                             A /FINE/ TITLE\n                            With a subtitle\n\n                                Jane Doe\n                           ━━━━━━━━━━━━━━━━━\n\n\n                            <2026-03-04 Wed>\n\n\nTable des matières\n──────────────────\n\n1. Section\n\n\n1 Section\n═════════\n\n  Text.\n"
+  },
+  "page options off": {
+    "ascii": "Body.\n",
+    "latin1": "Body.\n",
+    "utf-8": "Body.\n"
+  },
+  "page with email and creator": {
+    "ascii": "                     ______________________________\n\n                                   T\n\n                                 A & B\n                      a@example.org, b@example.org\n                     ______________________________\n\n\nTable of Contents\n_________________\n\n\n\n\nBody.\n\n\n\n                                            Emacs 30.2 (Org mode 9.7.11)",
+    "latin1": "                     ______________________________\n\n                                   T\n\n                                 A & B\n                      a@example.org, b@example.org\n                     ______________________________\n\n\nTable of Contents\n_________________\n\n\n\n\nBody.\n\n\n\n                                            Emacs 30.2 (Org mode 9.7.11)",
+    "utf-8": "                     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n                                   T\n\n                                 A & B\n                      a@example.org, b@example.org\n                     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n\nTable of Contents\n─────────────────\n\n\n\n\nBody.\n\n\n\n                                            Emacs 30.2 (Org mode 9.7.11)"
+  },
+  "page postamble format": {
+    "ascii": "                             _____________\n\n                                   T\n\n                              Test Author\n                             _____________\n\n\n                                Sometime\n\n\nTable of Contents\n_________________\n\n\n\n\nBody.\n",
+    "latin1": "                             _____________\n\n                                   T\n\n                              Test Author\n                             _____________\n\n\n                                Sometime\n\n\nTable of Contents\n_________________\n\n\n\n\nBody.\n",
+    "utf-8": "                             ━━━━━━━━━━━━━\n                                   T\n\n                              Test Author\n                             ━━━━━━━━━━━━━\n\n\n                                Sometime\n\n\nTable of Contents\n─────────────────\n\n\n\n\nBody.\n"
+  },
+  "page custom postamble and preamble": {
+    "ascii": "                             _____________\n\n                                THE <T>\n\n                              Test Author\n                             _____________\n\n\nTable of Contents\n_________________\n\n\n\n\nBody.\n",
+    "latin1": "                             _____________\n\n                                THE <T>\n\n                              Test Author\n                             _____________\n\n\nTable of Contents\n_________________\n\n\n\n\nBody.\n",
+    "utf-8": "                             ━━━━━━━━━━━━━\n                                THE <T>\n\n                              Test Author\n                             ━━━━━━━━━━━━━\n\n\nTable of Contents\n─────────────────\n\n\n\n\nBody.\n"
+  },
+  "page head extras": {
+    "ascii": "Test Author\n\n\nTable of Contents\n_________________\n\n\n\n\nBody.\n",
+    "latin1": "Test Author\n\n\nTable of Contents\n_________________\n\n\n\n\nBody.\n",
+    "utf-8": "Test Author\n\n\nTable of Contents\n─────────────────\n\n\n\n\nBody.\n"
+  },
+  "page html5": {
+    "ascii": "                             _____________\n\n                                  FIVE\n                                  Sub\n\n                              Test Author\n                             _____________\n\n\nTable of Contents\n_________________\n\n1. Head\n\n\n1 Head\n======\n\n  Text\n  more.\n",
+    "latin1": "                             _____________\n\n                                  FIVE\n                                  Sub\n\n                              Test Author\n                             _____________\n\n\nTable of Contents\n_________________\n\n1. Head\n\n\n1 Head\n======\n\n  Text\n  more.\n",
+    "utf-8": "                             ━━━━━━━━━━━━━\n                                  FIVE\n                                  Sub\n\n                              Test Author\n                             ━━━━━━━━━━━━━\n\n\nTable of Contents\n─────────────────\n\n1. Head\n\n\n1 Head\n══════\n\n  Text\n  more.\n"
+  },
+  "page html4": {
+    "ascii": "Test Author\n\n\nTable of Contents\n_________________\n\n\n\n\nLine\nbreak.\n",
+    "latin1": "Test Author\n\n\nTable of Contents\n_________________\n\n\n\n\nLine\nbreak.\n",
+    "utf-8": "Test Author\n\n\nTable of Contents\n─────────────────\n\n\n\n\nLine\nbreak.\n"
+  },
+  "page with math": {
+    "ascii": "Test Author\n\n\nTable of Contents\n_________________\n\n\n\n\nMath $x$ here.\n",
+    "latin1": "Test Author\n\n\nTable of Contents\n_________________\n\n\n\n\nMath $x$ here.\n",
+    "utf-8": "Test Author\n\n\nTable of Contents\n─────────────────\n\n\n\n\nMath $x$ here.\n"
+  },
+  "page with math options": {
+    "ascii": "Test Author\n\n\nTable of Contents\n_________________\n\n\n\n\n\\begin{equation}\nx\n\\end{equation}\n",
+    "latin1": "Test Author\n\n\nTable of Contents\n_________________\n\n\n\n\n\\begin{equation}\nx\n\\end{equation}\n",
+    "utf-8": "Test Author\n\n\nTable of Contents\n─────────────────\n\n\n\n\n\\begin{equation}\nx\n\\end{equation}\n"
+  },
+  "page home and up": {
+    "ascii": "Test Author\n\n\nTable of Contents\n_________________\n\n\n\n\nBody.\n",
+    "latin1": "Test Author\n\n\nTable of Contents\n_________________\n\n\n\n\nBody.\n",
+    "utf-8": "Test Author\n\n\nTable of Contents\n─────────────────\n\n\n\n\nBody.\n"
+  },
+  "page content class": {
+    "ascii": "Test Author\n\n\nTable of Contents\n_________________\n\n\n\n\nBody.\n",
+    "latin1": "Test Author\n\n\nTable of Contents\n_________________\n\n\n\n\nBody.\n",
+    "utf-8": "Test Author\n\n\nTable of Contents\n─────────────────\n\n\n\n\nBody.\n"
+  },
+  "page title only from several lines": {
+    "ascii": "                        ________________________\n\n                         FIRST PART SECOND PART\n\n                                One Two\n                        ________________________\n\n\nTable of Contents\n_________________\n\n\n\n\nBody.\n",
+    "latin1": "                        ________________________\n\n                         FIRST PART SECOND PART\n\n                                One Two\n                        ________________________\n\n\nTable of Contents\n_________________\n\n\n\n\nBody.\n",
+    "utf-8": "                        ━━━━━━━━━━━━━━━━━━━━━━━━\n                         FIRST PART SECOND PART\n\n                                One Two\n                        ━━━━━━━━━━━━━━━━━━━━━━━━\n\n\nTable of Contents\n─────────────────\n\n\n\n\nBody.\n"
+  },
+  "page default style": {
+    "ascii": "                             _____________\n\n                                 STYLED\n\n                              Test Author\n                             _____________\n\n\nTable of Contents\n_________________\n\n\n\n\nBody with $math$.\n",
+    "latin1": "                             _____________\n\n                                 STYLED\n\n                              Test Author\n                             _____________\n\n\nTable of Contents\n_________________\n\n\n\n\nBody with $math$.\n",
+    "utf-8": "                             ━━━━━━━━━━━━━\n                                 STYLED\n\n                              Test Author\n                             ━━━━━━━━━━━━━\n\n\nTable of Contents\n─────────────────\n\n\n\n\nBody with $math$.\n"
+  },
+  "whole document": {
+    "ascii": "                            _______________\n\n                             PROJECT NOTES\n\n                                Jane Doe\n                            _______________\n\n\n                               2026-03-04\n\n\nTable of Contents\n_________________\n\n1. TODO (#A) Plan the release                                     :work:\n.. 1. Tasks [1/3]\n.. 2. Notes\nAppendix\n\n\nIntroduction to version 2.0 with a note[1].\n\n\n1 TODO (#A) Plan the release                                      :work:\n============================\n\n1.1 Tasks [1/3]\n~~~~~~~~~~~~~~~\n\n  - [X] Write code\n  - [ ] Write tests\n    1. unit\n    2. integration\n  - [ ] later\n\n   Item   Cost \n  -------------\n   Code     10 \n   Tests     5 \n  -------------\n   Total    15 \n\n\n1.2 Notes\n~~~~~~~~~\n\n  See 1 and 1.1 and [Org].\n\n  ,----\n  | 1  def release():      (rel)\n  | 2      pass\n  `----\n\n  Line rel defines it.\n\n        Ship it. --- Someone\n\n\n[Org] <https://orgmode.org>\n\n\nAppendix\n========\n\n  ,----\n  | fixed text\n  `----\n\n\n\nFootnotes\n_________\n\n[1] A footnote with a [link] (<https://example.com>).\n",
+    "latin1": "                            _______________\n\n                             PROJECT NOTES\n\n                                Jane Doe\n                            _______________\n\n\n                               2026-03-04\n\n\nTable of Contents\n_________________\n\n1. TODO (#A) Plan the release                                     :work:\n.. 1. Tasks [1/3]\n.. 2. Notes\nAppendix\n\n\nIntroduction to version 2.0 with a note[1].\n\n\n1 TODO (#A) Plan the release                                      :work:\n============================\n\n1.1 Tasks [1/3]\n~~~~~~~~~~~~~~~\n\n  - [X] Write code\n  - [ ] Write tests\n    1. unit\n    2. integration\n  - [ ] later\n\n   Item   Cost \n  -------------\n   Code     10 \n   Tests     5 \n  -------------\n   Total    15 \n\n\n1.2 Notes\n~~~~~~~~~\n\n  See 1 and 1.1 and [Org].\n\n  ,----\n  | 1  def release():      (rel)\n  | 2      pass\n  `----\n\n  Line rel defines it.\n\n        Ship it. --- Someone\n\n\n[Org] <https://orgmode.org>\n\n\nAppendix\n========\n\n  ,----\n  | fixed text\n  `----\n\n\n\nFootnotes\n_________\n\n[1] A footnote with a [link] (<https://example.com>).\n",
+    "utf-8": "                            ━━━━━━━━━━━━━━━\n                             PROJECT NOTES\n\n                                Jane Doe\n                            ━━━━━━━━━━━━━━━\n\n\n                               2026-03-04\n\n\nTable of Contents\n─────────────────\n\n1. TODO (#A) Plan the release                                     :work:\n.. 1. Tasks [1/3]\n.. 2. Notes\nAppendix\n\n\nIntroduction to version 2.0 with a note[1].\n\n\n1 TODO (#A) Plan the release                                      :work:\n════════════════════════════\n\n1.1 Tasks [1/3]\n───────────────\n\n  • ☑ Write code\n  • ☐ Write tests\n    1. unit\n    2. integration\n  • ☐ later\n\n  ━━━━━━━━━━━━━\n   Item   Cost \n  ─────────────\n   Code     10 \n   Tests     5 \n  ─────────────\n   Total    15 \n  ━━━━━━━━━━━━━\n\n\n1.2 Notes\n─────────\n\n  See 1 and 1.1 and [Org].\n\n  ┌────\n  │ 1  def release():      (rel)\n  │ 2      pass\n  └────\n\n  Line rel defines it.\n\n        Ship it. — Someone\n\n\n[Org] <https://orgmode.org>\n\n\nAppendix\n════════\n\n  ┌────\n  │ fixed text\n  └────\n\n\n\nFootnotes\n─────────\n\n[1] A footnote with a [link] (<https://example.com>).\n"
+  },
+  "subtree export": {
+    "ascii": "Intro of second[1].\n\n\n1 Child\n=======\n\n  Text.\n\n\n1.1 Grandchild\n~~~~~~~~~~~~~~\n\n\n\nFootnotes\n_________\n\n[1] Defined outside.\n",
+    "latin1": "Intro of second[1].\n\n\n1 Child\n=======\n\n  Text.\n\n\n1.1 Grandchild\n~~~~~~~~~~~~~~\n\n\n\nFootnotes\n_________\n\n[1] Defined outside.\n",
+    "utf-8": "Intro of second[1].\n\n\n1 Child\n═══════\n\n  Text.\n\n\n1.1 Grandchild\n──────────────\n\n\n\nFootnotes\n─────────\n\n[1] Defined outside.\n"
+  },
+  "subtree page with export properties": {
+    "ascii": "                           _________________\n\n                            SUBTREE /TITLE/\n\n                               Sub Author\n                           _________________\n\n\n                               2026-01-01\n\n\nBody here.\n\n\nChild\n=====\n",
+    "latin1": "                           _________________\n\n                            SUBTREE /TITLE/\n\n                               Sub Author\n                           _________________\n\n\n                               2026-01-01\n\n\nBody here.\n\n\nChild\n=====\n",
+    "utf-8": "                           ━━━━━━━━━━━━━━━━━\n                            SUBTREE /TITLE/\n\n                               Sub Author\n                           ━━━━━━━━━━━━━━━━━\n\n\n                               2026-01-01\n\n\nBody here.\n\n\nChild\n═════\n"
+  },
+  "subtree page with heading title": {
+    "ascii": "                          ___________________\n\n                           THE HEADING TITLE\n\n                              Test Author\n                          ___________________\n\n\nTable of Contents\n_________________\n\n\n\n\nBody here.\n",
+    "latin1": "                          ___________________\n\n                           THE HEADING TITLE\n\n                              Test Author\n                          ___________________\n\n\nTable of Contents\n_________________\n\n\n\n\nBody here.\n",
+    "utf-8": "                          ━━━━━━━━━━━━━━━━━━━\n                           THE HEADING TITLE\n\n                              Test Author\n                          ━━━━━━━━━━━━━━━━━━━\n\n\nTable of Contents\n─────────────────\n\n\n\n\nBody here.\n"
+  },
+  "subtree from nested heading": {
+    "ascii": "Text middle.\n\n\n1 Deep\n======\n\n  Deep text.\n",
+    "latin1": "Text middle.\n\n\n1 Deep\n======\n\n  Deep text.\n",
+    "utf-8": "Text middle.\n\n\n1 Deep\n══════\n\n  Deep text.\n"
+  }
+}
