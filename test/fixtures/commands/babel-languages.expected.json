@@ -1,0 +1,865 @@
+{
+  "script escape 0: [1, 2, 3]": {
+    "output": "‸",
+    "value": "(1 2 3)"
+  },
+  "script escape 1: [[1, 2], [3, 4]]": {
+    "output": "‸",
+    "value": "((1 2) (3 4))"
+  },
+  "script escape 2: ['a', 'b c']": {
+    "output": "‸",
+    "value": "(\"a\" \"b c\")"
+  },
+  "script escape 3: (1, 'x', 2.5)": {
+    "output": "‸",
+    "value": "(1 \"x\" 2.5)"
+  },
+  "script escape 4: [1, None, 'None']": {
+    "output": "‸",
+    "value": "(1 None \"None\")"
+  },
+  "script escape 5: {'a': 1}": {
+    "output": "‸",
+    "value": "(\"a\" : 1)"
+  },
+  "script escape 6: hello": {
+    "output": "‸",
+    "value": "\"hello\""
+  },
+  "script escape 7: hello world\\n": {
+    "output": "‸",
+    "value": "\"hello world\n\""
+  },
+  "script escape 8: 'quoted'": {
+    "output": "‸",
+    "value": "\"quoted\""
+  },
+  "script escape 9: \"dq\"": {
+    "output": "‸",
+    "value": "\"dq\""
+  },
+  "script escape 10: 5": {
+    "output": "‸",
+    "value": "5"
+  },
+  "script escape 11: 2.50": {
+    "output": "‸",
+    "value": "2.5"
+  },
+  "script escape 12: [1, [2, 3], 'it\\'s']": {
+    "output": "‸",
+    "value": "(1 (2 3) \"it's\")"
+  },
+  "script escape 13: ['say \"hi\"', \"x'y\"]": {
+    "output": "‸",
+    "value": "(\"say \\\"hi\\\"\" \"x'y\")"
+  },
+  "script escape 14: []": {
+    "output": "‸",
+    "value": "nil"
+  },
+  "script escape 15: [True, False]": {
+    "output": "‸",
+    "value": "(True False)"
+  },
+  "script escape 16: ['a,b', '[c]']": {
+    "output": "‸",
+    "value": "(\"a,b\" \"[c]\")"
+  },
+  "script escape 17: [1, 2] and more": {
+    "output": "‸",
+    "value": "[1 (\\, 2)]"
+  },
+  "script escape 18: [nil, 1, nil]": {
+    "output": "‸",
+    "value": "(nil 1 nil)"
+  },
+  "script escape 19: [\"a\\\\b\", 'c\\\\d']": {
+    "output": "‸",
+    "value": "(\"a\\\\b\" \"c\\\\d\")"
+  },
+  "script escape 20: [1,\\n 2]": {
+    "output": "‸",
+    "value": "(1 2)"
+  },
+  "script escape 21: 1e3": {
+    "output": "‸",
+    "value": "1000.0"
+  },
+  "script escape 22: abc[1]": {
+    "output": "‸",
+    "value": "\"abc[1]\""
+  },
+  "script escape 23: -": {
+    "output": "‸",
+    "value": "\"-\""
+  },
+  "script escape 24: [[1, 'a'], None, [2, 'b']]": {
+    "output": "‸",
+    "value": "((1 \"a\") None (2 \"b\"))"
+  },
+  "python read 0: [1, 2, 3]": {
+    "output": "‸",
+    "value": "(1 2 3)"
+  },
+  "js read 0: [1, 2, 3]": {
+    "output": "‸",
+    "value": "(1 2 3)"
+  },
+  "ruby read 0: [1, 2, 3]": {
+    "output": "‸",
+    "value": "(1 2 3)"
+  },
+  "python read 1: [[1, 2], [3, 4]]": {
+    "output": "‸",
+    "value": "((1 2) (3 4))"
+  },
+  "js read 1: [[1, 2], [3, 4]]": {
+    "output": "‸",
+    "value": "((1 2) (3 4))"
+  },
+  "ruby read 1: [[1, 2], [3, 4]]": {
+    "output": "‸",
+    "value": "((1 2) (3 4))"
+  },
+  "python read 2: ['a', 'b']": {
+    "output": "‸",
+    "value": "(\"a\" \"b\")"
+  },
+  "js read 2: ['a', 'b']": {
+    "output": "‸",
+    "value": "(\"a\" \"b\")"
+  },
+  "ruby read 2: ['a', 'b']": {
+    "output": "‸",
+    "value": "(\"a\" \"b\")"
+  },
+  "python read 3: [ 'a b', \"c\" ]": {
+    "output": "‸",
+    "value": "(\"a b\" \"c\")"
+  },
+  "js read 3: [ 'a b', \"c\" ]": {
+    "output": "‸",
+    "value": "(\"a b\" \"c\")"
+  },
+  "ruby read 3: [ 'a b', \"c\" ]": {
+    "output": "‸",
+    "value": "(\"a b\" \"c\")"
+  },
+  "python read 4: { a: 1 }": {
+    "output": "‸",
+    "value": "\"{ a: 1 }\""
+  },
+  "js read 4: { a: 1 }": {
+    "output": "‸",
+    "value": "\"{ a: 1 }\""
+  },
+  "ruby read 4: { a: 1 }": {
+    "output": "‸",
+    "value": "(a: 1)"
+  },
+  "python read 5: hello": {
+    "output": "‸",
+    "value": "\"hello\""
+  },
+  "js read 5: hello": {
+    "output": "‸",
+    "value": "\"hello\""
+  },
+  "ruby read 5: hello": {
+    "output": "‸",
+    "value": "\"hello\""
+  },
+  "python read 6: 'hello'": {
+    "output": "‸",
+    "value": "\"hello\""
+  },
+  "js read 6: 'hello'": {
+    "output": "‸",
+    "value": "hello"
+  },
+  "ruby read 6: 'hello'": {
+    "output": "‸",
+    "value": "\"hello\""
+  },
+  "python read 7: 'hello world'": {
+    "output": "‸",
+    "value": "\"hello world\""
+  },
+  "js read 7: 'hello world'": {
+    "output": "‸",
+    "value": "hello"
+  },
+  "ruby read 7: 'hello world'": {
+    "output": "‸",
+    "value": "\"hello world\""
+  },
+  "python read 8: 5": {
+    "output": "‸",
+    "value": "5"
+  },
+  "js read 8: 5": {
+    "output": "‸",
+    "value": "5"
+  },
+  "ruby read 8: 5": {
+    "output": "‸",
+    "value": "5"
+  },
+  "python read 9: undefined": {
+    "output": "‸",
+    "value": "\"undefined\""
+  },
+  "js read 9: undefined": {
+    "output": "‸",
+    "value": "\"undefined\""
+  },
+  "ruby read 9: undefined": {
+    "output": "‸",
+    "value": "\"undefined\""
+  },
+  "python read 10: [\\n  1,\\n  2\\n]": {
+    "output": "‸",
+    "value": "(1 2)"
+  },
+  "js read 10: [\\n  1,\\n  2\\n]": {
+    "output": "‸",
+    "value": "(1 2)"
+  },
+  "ruby read 10: [\\n  1,\\n  2\\n]": {
+    "output": "‸",
+    "value": "(1 2)"
+  },
+  "python read 11: [ true, null ]": {
+    "output": "‸",
+    "value": "(true null)"
+  },
+  "js read 11: [ true, null ]": {
+    "output": "‸",
+    "value": "(true null)"
+  },
+  "ruby read 11: [ true, null ]": {
+    "output": "‸",
+    "value": "(true null)"
+  },
+  "python read 12: [ { a: 1 } ]": {
+    "output": "‸",
+    "value": "((a: 1))"
+  },
+  "js read 12: [ { a: 1 } ]": {
+    "output": "‸",
+    "value": "({ a: 1 })"
+  },
+  "ruby read 12: [ { a: 1 } ]": {
+    "output": "‸",
+    "value": "((a: 1))"
+  },
+  "python read 13: \"dq str\"": {
+    "output": "‸",
+    "value": "\"dq str\""
+  },
+  "js read 13: \"dq str\"": {
+    "output": "‸",
+    "value": "\"dq str\""
+  },
+  "ruby read 13: \"dq str\"": {
+    "output": "‸",
+    "value": "\"dq str\""
+  },
+  "python read 14: 3.5": {
+    "output": "‸",
+    "value": "3.5"
+  },
+  "js read 14: 3.5": {
+    "output": "‸",
+    "value": "3.5"
+  },
+  "ruby read 14: 3.5": {
+    "output": "‸",
+    "value": "3.5"
+  },
+  "python read 15: []": {
+    "output": "‸",
+    "value": "nil"
+  },
+  "js read 15: []": {
+    "output": "‸",
+    "value": "nil"
+  },
+  "ruby read 15: []": {
+    "output": "‸",
+    "value": "nil"
+  },
+  "python var 0": {
+    "output": "‸",
+    "value": "1"
+  },
+  "js var 0": {
+    "output": "‸",
+    "value": "1"
+  },
+  "ruby var 0": {
+    "output": "‸",
+    "value": "1"
+  },
+  "perl var 0": {
+    "output": "‸",
+    "value": "my $x=q(1);\n"
+  },
+  "sh var 0": {
+    "output": "‸",
+    "value": "x='1'"
+  },
+  "bash var 0": {
+    "output": "‸",
+    "value": "x='1'"
+  },
+  "fish var 0": {
+    "output": "‸",
+    "value": "set x '1'"
+  },
+  "python var 1": {
+    "output": "‸",
+    "value": "2.5"
+  },
+  "js var 1": {
+    "output": "‸",
+    "value": "2.5"
+  },
+  "ruby var 1": {
+    "output": "‸",
+    "value": "2.5"
+  },
+  "perl var 1": {
+    "output": "‸",
+    "value": "my $x=q(2.5);\n"
+  },
+  "sh var 1": {
+    "output": "‸",
+    "value": "x='2.5'"
+  },
+  "bash var 1": {
+    "output": "‸",
+    "value": "x='2.5'"
+  },
+  "fish var 1": {
+    "output": "‸",
+    "value": "set x '2.5'"
+  },
+  "python var 2": {
+    "output": "‸",
+    "value": "\"str\""
+  },
+  "js var 2": {
+    "output": "‸",
+    "value": "\"str\""
+  },
+  "ruby var 2": {
+    "output": "‸",
+    "value": "\"str\""
+  },
+  "perl var 2": {
+    "output": "‸",
+    "value": "my $x=q(str);\n"
+  },
+  "sh var 2": {
+    "output": "‸",
+    "value": "x='str'"
+  },
+  "bash var 2": {
+    "output": "‸",
+    "value": "x='str'"
+  },
+  "fish var 2": {
+    "output": "‸",
+    "value": "set x 'str'"
+  },
+  "python var 3": {
+    "output": "‸",
+    "value": "\"it's\""
+  },
+  "js var 3": {
+    "output": "‸",
+    "value": "\"it's\""
+  },
+  "ruby var 3": {
+    "output": "‸",
+    "value": "\"it's\""
+  },
+  "perl var 3": {
+    "output": "‸",
+    "value": "my $x=q(it's);\n"
+  },
+  "sh var 3": {
+    "output": "‸",
+    "value": "x='it'\"'\"'s'"
+  },
+  "bash var 3": {
+    "output": "‸",
+    "value": "x='it'\"'\"'s'"
+  },
+  "fish var 3": {
+    "output": "‸",
+    "value": "set x 'it'\"'\"'s'"
+  },
+  "python var 4": {
+    "output": "‸",
+    "value": "\"\"\"two\nlines\"\"\""
+  },
+  "js var 4": {
+    "output": "‸",
+    "value": "\"two\\nlines\""
+  },
+  "ruby var 4": {
+    "output": "‸",
+    "value": "\"two\nlines\""
+  },
+  "perl var 4": {
+    "output": "‸",
+    "value": "my $x=q(two\nlines);\n"
+  },
+  "sh var 4": {
+    "output": "‸",
+    "value": "x='two\nlines'"
+  },
+  "bash var 4": {
+    "output": "‸",
+    "value": "x='two\nlines'"
+  },
+  "fish var 4": {
+    "output": "‸",
+    "value": "set x 'two\nlines'"
+  },
+  "python var 5": {
+    "output": "‸",
+    "value": "\"q\\\"uote\""
+  },
+  "js var 5": {
+    "output": "‸",
+    "value": "\"q\\\"uote\""
+  },
+  "ruby var 5": {
+    "output": "‸",
+    "value": "\"q\\\"uote\""
+  },
+  "perl var 5": {
+    "output": "‸",
+    "value": "my $x=q(q\"uote);\n"
+  },
+  "sh var 5": {
+    "output": "‸",
+    "value": "x='q\"uote'"
+  },
+  "bash var 5": {
+    "output": "‸",
+    "value": "x='q\"uote'"
+  },
+  "fish var 5": {
+    "output": "‸",
+    "value": "set x 'q\"uote'"
+  },
+  "python var 6": {
+    "output": "‸",
+    "value": "\"\""
+  },
+  "js var 6": {
+    "output": "‸",
+    "value": "\"\""
+  },
+  "ruby var 6": {
+    "output": "‸",
+    "value": "\"\""
+  },
+  "perl var 6": {
+    "output": "‸",
+    "value": "my $x=q();\n"
+  },
+  "sh var 6": {
+    "output": "‸",
+    "value": "x=''"
+  },
+  "bash var 6": {
+    "output": "‸",
+    "value": "x=''"
+  },
+  "fish var 6": {
+    "output": "‸",
+    "value": "set x ''"
+  },
+  "python var 7": {
+    "output": "‸",
+    "value": "[]"
+  },
+  "js var 7": {
+    "output": "‸",
+    "value": "[]"
+  },
+  "ruby var 7": {
+    "output": "‸",
+    "value": "[]"
+  },
+  "perl var 7": {
+    "output": "‸",
+    "value": "my $x=\n[\n];\n"
+  },
+  "sh var 7": {
+    "output": "‸",
+    "value": "x=''"
+  },
+  "bash var 7": {
+    "output": "‸",
+    "value": "x=''"
+  },
+  "fish var 7": {
+    "output": "‸",
+    "value": "set x ''"
+  },
+  "python var 8": {
+    "output": "‸",
+    "value": "[1, 2, 3]"
+  },
+  "js var 8": {
+    "output": "‸",
+    "value": "[1, 2, 3]"
+  },
+  "ruby var 8": {
+    "output": "‸",
+    "value": "[1, \n2, \n3]"
+  },
+  "perl var 8": {
+    "output": "‸",
+    "value": "my $x=\n[\n  q(1),\n  q(2),\n  q(3),\n];\n"
+  },
+  "sh var 8": {
+    "output": "‸",
+    "value": "x='1\n2\n3'"
+  },
+  "bash var 8": {
+    "output": "‸",
+    "value": "unset x\ndeclare -a x=( '1' '2' '3' )"
+  },
+  "fish var 8": {
+    "output": "‸",
+    "value": "set x '1\n2\n3'"
+  },
+  "python var 9": {
+    "output": "‸",
+    "value": "[\"a\", \"b c\"]"
+  },
+  "js var 9": {
+    "output": "‸",
+    "value": "[\"a\", \"b c\"]"
+  },
+  "ruby var 9": {
+    "output": "‸",
+    "value": "[\"a\", \n\"b c\"]"
+  },
+  "perl var 9": {
+    "output": "‸",
+    "value": "my $x=\n[\n  q(a),\n  q(b c),\n];\n"
+  },
+  "sh var 9": {
+    "output": "‸",
+    "value": "x='a\nb c'"
+  },
+  "bash var 9": {
+    "output": "‸",
+    "value": "unset x\ndeclare -a x=( 'a' 'b c' )"
+  },
+  "fish var 9": {
+    "output": "‸",
+    "value": "set x 'a\nb c'"
+  },
+  "python var 10": {
+    "output": "‸",
+    "value": "[[1, 2], [3, 4]]"
+  },
+  "js var 10": {
+    "output": "‸",
+    "value": "[[1, 2], [3, 4]]"
+  },
+  "ruby var 10": {
+    "output": "‸",
+    "value": "[[1, \n2], \n[3, \n4]]"
+  },
+  "perl var 10": {
+    "output": "‸",
+    "value": "my $x=\n[\n  [\n    q(1),\n    q(2),\n  ],\n  [\n    q(3),\n    q(4),\n  ],\n];\n"
+  },
+  "sh var 10": {
+    "output": "‸",
+    "value": "x='1\t2\n3\t4'"
+  },
+  "bash var 10": {
+    "output": "‸",
+    "value": "unset x\ndeclare -A x\nx['1']='2'\nx['3']='4'"
+  },
+  "fish var 10": {
+    "output": "‸",
+    "value": "set x '1\t2\n3\t4'"
+  },
+  "python var 11": {
+    "output": "‸",
+    "value": "[[\"k\", \"v\"], [\"k2\", \"v2 w\"]]"
+  },
+  "js var 11": {
+    "output": "‸",
+    "value": "[[\"k\", \"v\"], [\"k2\", \"v2 w\"]]"
+  },
+  "ruby var 11": {
+    "output": "‸",
+    "value": "[[\"k\", \n\"v\"], \n[\"k2\", \n\"v2 w\"]]"
+  },
+  "perl var 11": {
+    "output": "‸",
+    "value": "my $x=\n[\n  [\n    q(k),\n    q(v),\n  ],\n  [\n    q(k2),\n    q(v2 w),\n  ],\n];\n"
+  },
+  "sh var 11": {
+    "output": "‸",
+    "value": "x='k\tv\nk2\tv2 w'"
+  },
+  "bash var 11": {
+    "output": "‸",
+    "value": "unset x\ndeclare -A x\nx['k']='v'\nx['k2']='v2 w'"
+  },
+  "fish var 11": {
+    "output": "‸",
+    "value": "set x 'k\tv\nk2\tv2 w'"
+  },
+  "python var 12": {
+    "output": "‸",
+    "value": "[[\"a\", 1, \"x\"], None, [\"b\", 2, \"y\"]]"
+  },
+  "js var 12": {
+    "output": "‸",
+    "value": "[[\"a\", 1, \"x\"], hline, [\"b\", 2, \"y\"]]"
+  },
+  "ruby var 12": {
+    "output": "‸",
+    "value": "[[\"a\", \n1, \n\"x\"], \nnil, \n[\"b\", \n2, \n\"y\"]]"
+  },
+  "perl var 12": {
+    "output": "‸",
+    "value": "my $x=\n[\n  [\n    q(a),\n    q(1),\n    q(x),\n  ],\n  q(hline),\n  [\n    q(b),\n    q(2),\n    q(y),\n  ],\n];\n"
+  },
+  "sh var 12": {
+    "output": "‸",
+    "value": "x='a\t1\tx\nb\t2\ty'"
+  },
+  "fish var 12": {
+    "output": "‸",
+    "value": "set x 'a\t1\tx\nb\t2\ty'"
+  },
+  "python var 13": {
+    "output": "‸",
+    "value": "[[\"only\"]]"
+  },
+  "js var 13": {
+    "output": "‸",
+    "value": "[[\"only\"]]"
+  },
+  "ruby var 13": {
+    "output": "‸",
+    "value": "[[\"only\"]]"
+  },
+  "perl var 13": {
+    "output": "‸",
+    "value": "my $x=\n[\n  [\n    q(only),\n  ],\n];\n"
+  },
+  "sh var 13": {
+    "output": "‸",
+    "value": "x='only'"
+  },
+  "bash var 13": {
+    "output": "‸",
+    "value": "unset x\ndeclare -a x=( 'only' )"
+  },
+  "fish var 13": {
+    "output": "‸",
+    "value": "set x 'only'"
+  },
+  "python var 14": {
+    "output": "‸",
+    "value": "\"back\\\\slash\""
+  },
+  "js var 14": {
+    "output": "‸",
+    "value": "\"back\\\\slash\""
+  },
+  "ruby var 14": {
+    "output": "‸",
+    "value": "\"back\\\\slash\""
+  },
+  "perl var 14": {
+    "output": "‸",
+    "value": "my $x=q(back\\slash);\n"
+  },
+  "sh var 14": {
+    "output": "‸",
+    "value": "x='back\\slash'"
+  },
+  "bash var 14": {
+    "output": "‸",
+    "value": "x='back\\slash'"
+  },
+  "fish var 14": {
+    "output": "‸",
+    "value": "set x 'back\\slash'"
+  },
+  "shell var with separator and hlines": {
+    "output": "‸",
+    "value": "x='a,1\nhline\nb,2'"
+  },
+  "python shift right 0": {
+    "output": "‸",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "    x = 1\n    return x"
+  },
+  "python shift right 1": {
+    "output": "‸",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "    def f():\n        return 1\n\n    return f()"
+  },
+  "python shift right 2": {
+    "output": "‸",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "    s = \"\"\"a\n  b\nc\"\"\"\n    return s"
+  },
+  "python shift right 3": {
+    "output": "‸",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "            x = 1\n\n    if x:\n                    return 2"
+  },
+  "python shift right 4": {
+    "output": "‸",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "    s = '''a\nb''' + 'c'\n    # it's a comment\n    return s"
+  },
+  "python shift right 5": {
+    "output": "‸",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "    x = 'a # not comment'\n    y = \"\\\"\"\n    return x"
+  },
+  "python shift right 6": {
+    "output": "‸",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "    a = 1 \\\n      + 2\n    return a"
+  },
+  "expand body 0": {
+    "output": "‸",
+    "value": "v1\nv2\nb"
+  },
+  "expand body 1": {
+    "output": "‸",
+    "value": "pro\nv1\nv2\nb\nepi"
+  },
+  "import 0: hello\\n": {
+    "output": "‸",
+    "value": "\"hello\""
+  },
+  "import 1: hello world\\n": {
+    "output": "‸",
+    "value": "\"hello world\""
+  },
+  "import 2: a b\\nc d\\n": {
+    "output": "‸",
+    "value": "((\"a\" \"b\") (\"c\" \"d\"))"
+  },
+  "import 3: 1 2 3\\n": {
+    "output": "‸",
+    "value": "\"1 2 3\""
+  },
+  "import 4: a\\tb\\n1\\t2\\n": {
+    "output": "‸",
+    "value": "((\"a\" \"b\") (1 2))"
+  },
+  "import 5: a,b\\n1,2\\n": {
+    "output": "‸",
+    "value": "((\"a\" \"b\") (1 2))"
+  },
+  "import 6: a,b c\\n": {
+    "output": "‸",
+    "value": "((\"a\" \"b c\"))"
+  },
+  "import 7: x\\ny\\n": {
+    "output": "‸",
+    "value": "((\"x\") (\"y\"))"
+  },
+  "import 8: 5\\n": {
+    "output": "‸",
+    "value": "5"
+  },
+  "import 9:   padded  \\n": {
+    "output": "‸",
+    "value": "\"padded\""
+  },
+  "import 10: \"quoted text\"\\n": {
+    "output": "‸",
+    "value": "\"quoted text\""
+  },
+  "import 11: a, \"b, c\", d\\n1,2,3\\n": {
+    "output": "‸",
+    "value": "((\"a\" \"b, c\" \"d\") (1 2 3))"
+  },
+  "import 12: | a | b |\\n": {
+    "output": "‸",
+    "value": "((\"\" \"a\" \"b\"))"
+  },
+  "import 13: one\\n\\ntwo\\n": {
+    "output": "‸",
+    "value": "((\"one\") (\"\") (\"two\"))"
+  },
+  "import 14: a  b   c\\n d e f\\n": {
+    "output": "‸",
+    "value": "((\"a\" \"b\" \"c\") (\"d\" \"e\" \"f\"))"
+  },
+  "import 15: ": {
+    "output": "‸",
+    "value": "nil"
+  },
+  "import 16: \\n": {
+    "output": "‸",
+    "value": "\"\""
+  },
+  "import 17: 3.0\\n": {
+    "output": "‸",
+    "value": "3.0"
+  },
+  "import 18: a\\tb c\\n": {
+    "output": "‸",
+    "value": "((\"a\" \"b c\"))"
+  },
+  "import 19: x,y\\nplain\\n": {
+    "output": "‸",
+    "value": "((\"x,y\") (\"plain\"))"
+  },
+  "import 20: tab\\there\\nno tab\\n": {
+    "output": "‸",
+    "value": "((\"tab\" \"here\") (\"no\" \"tab\"))"
+  },
+  "import 21: 1 2\\n3\\n": {
+    "output": "‸",
+    "value": "((1 2) (3 \"\"))"
+  },
+  "import 22: - item\\n": {
+    "output": "‸",
+    "value": "\"- item\""
+  },
+  "import tab-separated 0": {
+    "output": "‸",
+    "value": "((\"a\" \"b\") (1 2))"
+  },
+  "import tab-separated 1": {
+    "output": "‸",
+    "value": "\"one two\""
+  },
+  "import tab-separated 2": {
+    "output": "‸",
+    "value": "\"x\""
+  },
+  "import tab-separated 3": {
+    "output": "‸",
+    "value": "((\"a b\" \"c d\") (\"e\" \"f\"))"
+  }
+}

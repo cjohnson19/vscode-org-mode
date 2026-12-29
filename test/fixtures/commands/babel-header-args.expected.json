@@ -1,0 +1,198 @@
+{
+  "defaults": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n",
+    "value": "\"sh\" \"\" nil\necho hi\n--\n:results \"replace\"\n:exports \"code\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:cache \"no\"\n:session \"none\""
+  },
+  "no language": {
+    "output": "#+begin_src\n‸echo hi\n#+end_src\n",
+    "value": "nil \"\" nil\necho hi\n--\n:results \"replace\"\n:exports \"code\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:cache \"no\"\n:session \"none\""
+  },
+  "block line arguments": {
+    "output": "#+begin_src python :results output :var x=1 :tangle out.py\n‸print(x)\n#+end_src\n",
+    "value": "\"python\" \"\" nil\nprint(x)\n--\n:results \"output replace\"\n:exports \"code\"\n:var \"x=1\"\n:tangle \"out.py\"\n:hlines \"no\"\n:noweb \"no\"\n:cache \"no\"\n:session \"none\""
+  },
+  "switches": {
+    "output": "#+begin_src python -n -r :results output\n‸print(1)\n#+end_src\n",
+    "value": "\"python\" \"-n -r\" nil\nprint(1)\n--\n:results \"output replace\"\n:exports \"code\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:cache \"no\"\n:session \"none\""
+  },
+  "label switch": {
+    "output": "#+begin_src python -l \"(ref:%s)\" -n 10 :cache yes\n‸print(1)\n#+end_src\n",
+    "value": "\"python\" \"-l \\\"(ref:%s)\\\" -n 10\" nil\nprint(1)\n--\n:results \"replace\"\n:exports \"code\"\n:cache \"yes\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:session \"none\""
+  },
+  "header lines override the block line": {
+    "output": "#+HEADER: :cache yes\n#+HEADERS: :results output\n#+begin_src sh :cache no :results value table\n‸echo hi\n#+end_src\n",
+    "value": "\"sh\" \"\" nil\necho hi\n--\n:results \"output replace table\"\n:exports \"code\"\n:cache \"yes\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:session \"none\""
+  },
+  "name": {
+    "output": "#+NAME: hello\n#+begin_src sh\n‸echo hi\n#+end_src\n",
+    "value": "\"sh\" \"\" \"hello\"\necho hi\n--\n:results \"replace\"\n:exports \"code\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:cache \"no\"\n:session \"none\""
+  },
+  "name and file-ext give a file": {
+    "output": "#+NAME: plot\n#+begin_src sh :file-ext png :results file\n‸echo hi\n#+end_src\n",
+    "value": "\"sh\" \"\" \"plot\"\necho hi\n--\n:file \"plot.png\"\n:results \"file replace\"\n:exports \"code\"\n:file-ext \"png\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:cache \"no\"\n:session \"none\""
+  },
+  "file-ext without a name": {
+    "output": "#+begin_src sh :file-ext png\n‸echo hi\n#+end_src\n",
+    "value": "\"sh\" \"\" nil\necho hi\n--\n:results \"replace\"\n:exports \"code\"\n:file-ext \"png\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:cache \"no\"\n:session \"none\""
+  },
+  "file property": {
+    "output": "#+PROPERTY: header-args :results silent :tangle yes\n\n#+begin_src sh\n‸echo hi\n#+end_src\n",
+    "value": "\"sh\" \"\" nil\necho hi\n--\n:results \"silent\"\n:exports \"code\"\n:tangle \"yes\"\n:hlines \"no\"\n:noweb \"no\"\n:cache \"no\"\n:session \"none\""
+  },
+  "language property": {
+    "output": "#+PROPERTY: header-args:sh :dir /tmp\n#+PROPERTY: header-args:python :dir /var\n\n#+begin_src sh\n‸echo hi\n#+end_src\n",
+    "value": "\"sh\" \"\" nil\necho hi\n--\n:results \"replace\"\n:exports \"code\"\n:dir \"/tmp\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:cache \"no\"\n:session \"none\""
+  },
+  "later property line wins": {
+    "output": "#+PROPERTY: header-args :cache yes\n#+PROPERTY: header-args :noweb yes\n\n#+begin_src sh\n‸echo hi\n#+end_src\n",
+    "value": "\"sh\" \"\" nil\necho hi\n--\n:results \"replace\"\n:exports \"code\"\n:noweb \"yes\"\n:tangle \"no\"\n:hlines \"no\"\n:cache \"no\"\n:session \"none\""
+  },
+  "property line appended": {
+    "output": "#+PROPERTY: header-args :cache yes\n#+PROPERTY: header-args+ :noweb yes\n\n#+begin_src sh\n‸echo hi\n#+end_src\n",
+    "value": "\"sh\" \"\" nil\necho hi\n--\n:results \"replace\"\n:exports \"code\"\n:noweb \"yes\"\n:cache \"yes\"\n:tangle \"no\"\n:hlines \"no\"\n:session \"none\""
+  },
+  "entry property": {
+    "output": "* H\n:PROPERTIES:\n:header-args: :cache yes\n:END:\n#+begin_src sh\n‸echo hi\n#+end_src\n",
+    "value": "\"sh\" \"\" nil\necho hi\n--\n:results \"replace\"\n:exports \"code\"\n:cache \"yes\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:session \"none\""
+  },
+  "entry property hides the file's": {
+    "output": "#+PROPERTY: header-args :noweb yes :cache no\n* H\n:PROPERTIES:\n:header-args: :cache yes\n:END:\n#+begin_src sh\n‸echo hi\n#+end_src\n",
+    "value": "\"sh\" \"\" nil\necho hi\n--\n:results \"replace\"\n:exports \"code\"\n:cache \"yes\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:session \"none\""
+  },
+  "inherited from the parent": {
+    "output": "* H\n:PROPERTIES:\n:header-args: :cache yes\n:header-args:sh: :dir /tmp\n:END:\n** Sub\ntext\n#+begin_src sh\n‸echo hi\n#+end_src\n",
+    "value": "\"sh\" \"\" nil\necho hi\n--\n:results \"replace\"\n:exports \"code\"\n:dir \"/tmp\"\n:cache \"yes\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:session \"none\""
+  },
+  "plus properties accumulate up the outline": {
+    "output": "#+PROPERTY: header-args :results silent\n* H\n:PROPERTIES:\n:header-args+: :var a=1\n:END:\n** Sub\n:PROPERTIES:\n:header-args+: :noweb yes\n:END:\n#+begin_src sh\n‸echo hi\n#+end_src\n",
+    "value": "\"sh\" \"\" nil\necho hi\n--\n:results \"silent\"\n:exports \"code\"\n:var \"a=1\"\n:noweb \"yes\"\n:tangle \"no\"\n:hlines \"no\"\n:cache \"no\"\n:session \"none\""
+  },
+  "nearest base stops the climb": {
+    "output": "* H\n:PROPERTIES:\n:header-args: :cache yes\n:END:\n** Sub\n:PROPERTIES:\n:header-args: :noweb yes\n:header-args+: :dir /x\n:END:\n#+begin_src sh\n‸echo hi\n#+end_src\n",
+    "value": "\"sh\" \"\" nil\necho hi\n--\n:results \"replace\"\n:exports \"code\"\n:dir \"/x\"\n:noweb \"yes\"\n:tangle \"no\"\n:hlines \"no\"\n:cache \"no\"\n:session \"none\""
+  },
+  "upper-case property name": {
+    "output": "* H\n:PROPERTIES:\n:HEADER-ARGS: :cache yes\n:END:\n#+begin_src sh\n‸echo hi\n#+end_src\n",
+    "value": "\"sh\" \"\" nil\necho hi\n--\n:results \"replace\"\n:exports \"code\"\n:cache \"yes\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:session \"none\""
+  },
+  "file drawer": {
+    "output": ":PROPERTIES:\n:header-args: :cache yes\n:END:\n\n#+begin_src sh\n‸echo hi\n#+end_src\n",
+    "value": "\"sh\" \"\" nil\necho hi\n--\n:results \"replace\"\n:exports \"code\"\n:cache \"yes\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:session \"none\""
+  },
+  "all sources at once": {
+    "output": "#+PROPERTY: header-args :results silent :tangle yes\n#+PROPERTY: header-args:sh :dir /tmp\n* H\n:PROPERTIES:\n:header-args+: :var a=1\n:END:\n** Sub\n:PROPERTIES:\n:header-args+: :noweb yes\n:END:\n#+NAME: blk\n#+HEADER: :var x=1 :results output\n#+HEADER: :var y=\"two\" :cache yes\n#+begin_src sh -n :var z=3 :results table :cache no\n‸echo hi\n#+end_src\n",
+    "value": "\"sh\" \"-n\" \"blk\"\necho hi\n--\n:results \"output silent table\"\n:exports \"code\"\n:var \"a=1\"\n:var \"z=3\"\n:var \"x=1\"\n:var \"y=\\\"two\\\"\"\n:cache \"yes\"\n:dir \"/tmp\"\n:noweb \"yes\"\n:tangle \"yes\"\n:hlines \"no\"\n:session \"none\""
+  },
+  "variables replace by name": {
+    "output": "#+PROPERTY: header-args :var a=1 b=2\n\n#+begin_src sh :var a=10 c=3\n‸echo hi\n#+end_src\n",
+    "value": "\"sh\" \"\" nil\necho hi\n--\n:results \"replace\"\n:exports \"code\"\n:var \"b=2\"\n:var \"a=10\"\n:var \"c=3\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:cache \"no\"\n:session \"none\""
+  },
+  "results words pile up": {
+    "output": "#+PROPERTY: header-args :results output\n\n#+begin_src sh :results table append\n‸echo hi\n#+end_src\n",
+    "value": "\"sh\" \"\" nil\necho hi\n--\n:results \"append table output\"\n:exports \"code\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:cache \"no\"\n:session \"none\""
+  },
+  "results word replaces its rivals": {
+    "output": "#+PROPERTY: header-args :results output drawer\n\n#+begin_src sh :results value raw silent\n‸echo hi\n#+end_src\n",
+    "value": "\"sh\" \"\" nil\necho hi\n--\n:results \"silent raw value\"\n:exports \"code\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:cache \"no\"\n:session \"none\""
+  },
+  "exports": {
+    "output": "#+begin_src sh :exports both\n‸echo hi\n#+end_src\n",
+    "value": "\"sh\" \"\" nil\necho hi\n--\n:results \"replace\"\n:exports \"both\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:cache \"no\"\n:session \"none\""
+  },
+  "escaped body": {
+    "output": "#+begin_src org\n‸,* heading\n,#+keyword: x\n,,* double\n text\n#+end_src\n",
+    "value": "\"org\" \"\" nil\n* heading\n#+keyword: x\n,* double\n text\n--\n:results \"replace\"\n:exports \"code\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:cache \"no\"\n:session \"none\""
+  },
+  "indented body": {
+    "output": "  #+begin_src python\n  ‸def f():\n      return 1\n\n  print(f())\n  #+end_src\n",
+    "value": "\"python\" \"\" nil\ndef f():\n    return 1\n\nprint(f())\n--\n:results \"replace\"\n:exports \"code\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:cache \"no\"\n:session \"none\""
+  },
+  "uneven indentation": {
+    "output": "#+begin_src python\n‸    a\n  b\n      c\n#+end_src\n",
+    "value": "\"python\" \"\" nil\n  a\nb\n    c\n--\n:results \"replace\"\n:exports \"code\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:cache \"no\"\n:session \"none\""
+  },
+  "preserved indentation": {
+    "output": "#+begin_src python -i\n‸    a\n  b\n#+end_src\n",
+    "value": "\"python\" \"-i\" nil\n    a\n  b\n--\n:results \"replace\"\n:exports \"code\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:cache \"no\"\n:session \"none\""
+  },
+  "empty body": {
+    "output": "#+begin_src sh\n‸#+end_src\n",
+    "value": "\"sh\" \"\" nil\n\n--\n:results \"replace\"\n:exports \"code\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:cache \"no\"\n:session \"none\""
+  },
+  "cursor on the name line": {
+    "output": "#+NAME: x‸\n#+begin_src sh\necho hi\n#+end_src\n",
+    "value": "\"sh\" \"\" \"x\"\necho hi\n--\n:results \"replace\"\n:exports \"code\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:cache \"no\"\n:session \"none\""
+  },
+  "block in a list": {
+    "output": "- item\n  #+begin_src sh :cache yes\n  ‸echo hi\n  #+end_src\n",
+    "value": "\"sh\" \"\" nil\necho hi\n--\n:results \"replace\"\n:exports \"code\"\n:cache \"yes\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:session \"none\""
+  },
+  "upper-case block": {
+    "output": "#+BEGIN_SRC sh :cache yes\n‸echo hi\n#+END_SRC\n",
+    "value": "\"sh\" \"\" nil\necho hi\n--\n:results \"replace\"\n:exports \"code\"\n:cache \"yes\"\n:tangle \"no\"\n:hlines \"no\"\n:noweb \"no\"\n:session \"none\""
+  },
+  "parse: simple": {
+    "output": "‸",
+    "value": ":results \"output\"\n:exports \"both\""
+  },
+  "parse: no leading colon": {
+    "output": "‸",
+    "value": "foo nil\n:results \"output\""
+  },
+  "parse: valueless keys": {
+    "output": "‸",
+    "value": ":eval nil\n:noweb \"yes\"\n:b nil"
+  },
+  "parse: variables": {
+    "output": "‸",
+    "value": ":var \"a=1\"\n:var \"b=\\\"x y\\\"\"\n:var \"c='(1 2)\"\n:var \"d=tbl[1,0]\""
+  },
+  "parse: variable with spaces around equals": {
+    "output": "‸",
+    "value": ":var \"a=1\"\n:var \"b=2\""
+  },
+  "parse: quoted value": {
+    "output": "‸",
+    "value": ":file \"a b.png\"\n:dir \"/tmp/x y\""
+  },
+  "parse: lisp value kept": {
+    "output": "‸",
+    "value": ":dir \"(concat \\\"a\\\" \\\"b\\\")\"\n:var \"x=(+ 1 2)\""
+  },
+  "parse: numbers": {
+    "output": "‸",
+    "value": ":width 300\n:height 2.5\n:name 7\n:mix \"1a\""
+  },
+  "parse: colon inside a value": {
+    "output": "‸",
+    "value": ":cmdline \"-a\"\n:b \"--c=d:e\""
+  },
+  "parse: bracketed colons": {
+    "output": "‸",
+    "value": ":var \"x=tbl[0:1, :2]\"\n:results \"output\""
+  },
+  "parse: tabs and extra spaces": {
+    "output": "‸",
+    "value": ":results \"output\"\n:cache \"yes\""
+  },
+  "parse: trailing words": {
+    "output": "‸",
+    "value": ":results \"output replace drawer\""
+  },
+  "parse: escaped quote": {
+    "output": "‸",
+    "value": ":var \"s=\\\"a \\\\\\\"b\\\\\\\" c\\\"\"\n:x \"y\""
+  },
+  "parse: empty": {
+    "output": "‸",
+    "value": ""
+  },
+  "parse: unbalanced bracket": {
+    "output": "‸",
+    "value": ":var \"x=(1\"\n:var \"2\"\n:cache \"yes\""
+  },
+  "parse: shebang": {
+    "output": "‸",
+    "value": ":shebang \"#!/bin/sh\"\n:tangle \"a.sh\""
+  }
+}

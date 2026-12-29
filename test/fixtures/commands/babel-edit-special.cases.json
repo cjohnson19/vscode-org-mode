@@ -1,0 +1,216 @@
+[
+ {
+  "name": "contents: plain block",
+  "command": "contents",
+  "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (buffer-string) (org-edit-src-abort)))"
+ },
+ {
+  "name": "contents: indented body",
+  "command": "contents",
+  "input": "#+begin_src python\n  ‸x = 1\n  if x:\n      print(x)\n#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (buffer-string) (org-edit-src-abort)))"
+ },
+ {
+  "name": "contents: indented block in a list",
+  "command": "contents",
+  "input": "- item\n  #+begin_src python\n    ‸x = 1\n\n    y = 2\n  #+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (buffer-string) (org-edit-src-abort)))"
+ },
+ {
+  "name": "contents: escaped lines",
+  "command": "contents",
+  "input": "#+begin_src org\n‸,* heading\n,#+key: value\n,,* twice\n#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (buffer-string) (org-edit-src-abort)))"
+ },
+ {
+  "name": "contents: empty block",
+  "command": "contents",
+  "input": "#+begin_src python\n‸#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (buffer-string) (org-edit-src-abort)))"
+ },
+ {
+  "name": "contents: one blank line",
+  "command": "contents",
+  "input": "#+begin_src python\n‸\n#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (buffer-string) (org-edit-src-abort)))"
+ },
+ {
+  "name": "contents: preserved with -i",
+  "command": "contents",
+  "input": "#+begin_src python -i\n‸    x = 1\n  y = 2\n#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (buffer-string) (org-edit-src-abort)))"
+ },
+ {
+  "name": "contents: example block",
+  "command": "contents",
+  "input": "#+begin_example\n‸  some\n    text\n#+end_example\n",
+  "form": "(progn (org-edit-special) (prog1 (buffer-string) (org-edit-src-abort)))"
+ },
+ {
+  "name": "contents: export block",
+  "command": "contents",
+  "input": "#+begin_export html\n‸  <b>bold</b>\n#+end_export\n",
+  "form": "(progn (org-edit-special) (prog1 (buffer-string) (org-edit-src-abort)))"
+ },
+ {
+  "name": "contents: cursor on the begin line",
+  "command": "contents",
+  "input": "#+begin_src sh‸\necho hi\n#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (buffer-string) (org-edit-src-abort)))"
+ },
+ {
+  "name": "contents: uneven indentation",
+  "command": "contents",
+  "input": "#+begin_src python\n‸    a\n  b\n      c\n#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (buffer-string) (org-edit-src-abort)))"
+ },
+ {
+  "name": "contents: tabs",
+  "command": "contents",
+  "input": "#+begin_src python\n‸\tx = 1\n\t\ty = 2\n#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (buffer-string) (org-edit-src-abort)))"
+ },
+ {
+  "name": "write back: plain block",
+  "command": "writeBack",
+  "args": [
+   "y = 2\nif y:\n    print(y)\n"
+  ],
+  "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+  "cursor": false,
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"y = 2\nif y:\n    print(y)\n\") (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: without a final newline",
+  "command": "writeBack",
+  "args": [
+   "y = 2"
+  ],
+  "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+  "cursor": false,
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"y = 2\") (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: empty",
+  "command": "writeBack",
+  "args": [
+   ""
+  ],
+  "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+  "cursor": false,
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"\") (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: blank lines stay empty",
+  "command": "writeBack",
+  "args": [
+   "a\n\n    \nb\n"
+  ],
+  "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+  "cursor": false,
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"a\n\n    \nb\n\") (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: needs escaping",
+  "command": "writeBack",
+  "args": [
+   "* heading\n#+key: v\n,* comma\n  * indented star\n"
+  ],
+  "input": "#+begin_src org\n‸text\n#+end_src\n",
+  "cursor": false,
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"* heading\n#+key: v\n,* comma\n  * indented star\n\") (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: indented block",
+  "command": "writeBack",
+  "args": [
+   "def f():\n    return 1\n"
+  ],
+  "input": "- item\n  #+begin_src python\n    ‸x = 1\n  #+end_src\n- next\n",
+  "cursor": false,
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"def f():\n    return 1\n\") (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: preserved with -i",
+  "command": "writeBack",
+  "args": [
+   "def f():\n    return 1\n"
+  ],
+  "input": "#+begin_src python -i\n‸x = 1\n#+end_src\n",
+  "cursor": false,
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"def f():\n    return 1\n\") (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: example block",
+  "command": "writeBack",
+  "args": [
+   "new\n  text\n"
+  ],
+  "input": "#+begin_example\n‸old\n#+end_example\n",
+  "cursor": false,
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"new\n  text\n\") (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: export block",
+  "command": "writeBack",
+  "args": [
+   "<i>new</i>\n  <p>x</p>\n"
+  ],
+  "input": "  #+begin_export html\n  ‸<b>old</b>\n  #+end_export\n",
+  "cursor": false,
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"<i>new</i>\n  <p>x</p>\n\") (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: block followed by text",
+  "command": "writeBack",
+  "args": [
+   "z = 3\n"
+  ],
+  "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n\nafter\n",
+  "cursor": false,
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"z = 3\n\") (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: tabs in the code",
+  "command": "writeBack",
+  "args": [
+   "if x:\n\treturn 1\n"
+  ],
+  "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+  "cursor": false,
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"if x:\n\treturn 1\n\") (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: content indentation zero",
+  "command": "writeBack",
+  "args": [
+   "y = 2\n"
+  ],
+  "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+  "cursor": false,
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"y = 2\n\") (org-edit-src-exit))",
+  "vars": {
+   "org-edit-src-content-indentation": "0"
+  },
+  "config": {
+   "src.contentIndentation": 0
+  }
+ },
+ {
+  "name": "write back: preserve indentation setting",
+  "command": "writeBack",
+  "args": [
+   "y = 2\n  z = 3\n"
+  ],
+  "input": "  #+begin_src python\n  ‸x = 1\n  #+end_src\n",
+  "cursor": false,
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"y = 2\n  z = 3\n\") (org-edit-src-exit))",
+  "vars": {
+   "org-src-preserve-indentation": "t"
+  },
+  "config": {
+   "src.preserveIndentation": true
+  }
+ }
+]

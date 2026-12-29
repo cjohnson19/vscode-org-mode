@@ -1,0 +1,437 @@
+[
+ {
+  "name": "template: src in an empty buffer",
+  "command": "insertStructureTemplate",
+  "args": [
+   "src"
+  ],
+  "form": "(org-insert-structure-template \"src\")",
+  "input": "‸"
+ },
+ {
+  "name": "template: src on an empty line",
+  "command": "insertStructureTemplate",
+  "args": [
+   "src"
+  ],
+  "form": "(org-insert-structure-template \"src\")",
+  "input": "text\n‸\nmore\n"
+ },
+ {
+  "name": "template: example",
+  "command": "insertStructureTemplate",
+  "args": [
+   "example"
+  ],
+  "form": "(org-insert-structure-template \"example\")",
+  "input": "text\n‸\nmore\n"
+ },
+ {
+  "name": "template: quote at the end without a newline",
+  "command": "insertStructureTemplate",
+  "args": [
+   "quote"
+  ],
+  "form": "(org-insert-structure-template \"quote\")",
+  "input": "text\n‸"
+ },
+ {
+  "name": "template: in the middle of a line",
+  "command": "insertStructureTemplate",
+  "args": [
+   "src"
+  ],
+  "form": "(org-insert-structure-template \"src\")",
+  "input": "some ‸text here\n"
+ },
+ {
+  "name": "template: at the start of a line with text",
+  "command": "insertStructureTemplate",
+  "args": [
+   "quote"
+  ],
+  "form": "(org-insert-structure-template \"quote\")",
+  "input": "‸text here\nnext\n"
+ },
+ {
+  "name": "template: at the end of a line",
+  "command": "insertStructureTemplate",
+  "args": [
+   "center"
+  ],
+  "form": "(org-insert-structure-template \"center\")",
+  "input": "text here‸\nnext\n"
+ },
+ {
+  "name": "template: in indentation",
+  "command": "insertStructureTemplate",
+  "args": [
+   "src"
+  ],
+  "form": "(org-insert-structure-template \"src\")",
+  "input": "  ‸  indented text\n"
+ },
+ {
+  "name": "template: on an indented line",
+  "command": "insertStructureTemplate",
+  "args": [
+   "example"
+  ],
+  "form": "(org-insert-structure-template \"example\")",
+  "input": "    indented‸ text\n"
+ },
+ {
+  "name": "template: deeply indented blank line",
+  "command": "insertStructureTemplate",
+  "args": [
+   "src"
+  ],
+  "form": "(org-insert-structure-template \"src\")",
+  "input": "- item\n          ‸\n"
+ },
+ {
+  "name": "template: upper case",
+  "command": "insertStructureTemplate",
+  "args": [
+   "SRC"
+  ],
+  "form": "(org-insert-structure-template \"SRC\")",
+  "input": "‸\n"
+ },
+ {
+  "name": "template: upper case export",
+  "command": "insertStructureTemplate",
+  "args": [
+   "EXPORT html"
+  ],
+  "form": "(org-insert-structure-template \"EXPORT html\")",
+  "input": "‸\n"
+ },
+ {
+  "name": "template: export html",
+  "command": "insertStructureTemplate",
+  "args": [
+   "export html"
+  ],
+  "form": "(org-insert-structure-template \"export html\")",
+  "input": "‸\n"
+ },
+ {
+  "name": "template: export",
+  "command": "insertStructureTemplate",
+  "args": [
+   "export"
+  ],
+  "form": "(org-insert-structure-template \"export\")",
+  "input": "‸\n"
+ },
+ {
+  "name": "template: comment",
+  "command": "insertStructureTemplate",
+  "args": [
+   "comment"
+  ],
+  "form": "(org-insert-structure-template \"comment\")",
+  "input": "‸\n"
+ },
+ {
+  "name": "template: verse",
+  "command": "insertStructureTemplate",
+  "args": [
+   "verse"
+  ],
+  "form": "(org-insert-structure-template \"verse\")",
+  "input": "‸\n"
+ },
+ {
+  "name": "template: custom type",
+  "command": "insertStructureTemplate",
+  "args": [
+   "theorem"
+  ],
+  "form": "(org-insert-structure-template \"theorem\")",
+  "input": "‸\n"
+ },
+ {
+  "name": "template: wraps the selection",
+  "command": "insertStructureTemplate",
+  "args": [
+   "src"
+  ],
+  "form": "(org-insert-structure-template \"src\")",
+  "input": "⁁line one\nline two\n‸after\n"
+ },
+ {
+  "name": "template: wraps a selection made backwards",
+  "command": "insertStructureTemplate",
+  "args": [
+   "quote"
+  ],
+  "form": "(org-insert-structure-template \"quote\")",
+  "input": "‸line one\nline two\n⁁after\n"
+ },
+ {
+  "name": "template: selection ending mid-line",
+  "command": "insertStructureTemplate",
+  "args": [
+   "quote"
+  ],
+  "form": "(org-insert-structure-template \"quote\")",
+  "input": "⁁line one\nline‸ two\nafter\n"
+ },
+ {
+  "name": "template: selection starting mid-line",
+  "command": "insertStructureTemplate",
+  "args": [
+   "quote"
+  ],
+  "form": "(org-insert-structure-template \"quote\")",
+  "input": "line ⁁one\nline two‸\nafter\n"
+ },
+ {
+  "name": "template: selection escapes org syntax in src",
+  "command": "insertStructureTemplate",
+  "args": [
+   "src"
+  ],
+  "form": "(org-insert-structure-template \"src\")",
+  "input": "⁁* heading\n#+key: v\ntext\n‸"
+ },
+ {
+  "name": "template: selection is not escaped in quote",
+  "command": "insertStructureTemplate",
+  "args": [
+   "quote"
+  ],
+  "form": "(org-insert-structure-template \"quote\")",
+  "input": "⁁* heading\ntext\n‸"
+ },
+ {
+  "name": "template: selection escaped in example",
+  "command": "insertStructureTemplate",
+  "args": [
+   "example"
+  ],
+  "form": "(org-insert-structure-template \"example\")",
+  "input": "⁁,* already\n* heading\n‸"
+ },
+ {
+  "name": "template: selection with trailing blank lines",
+  "command": "insertStructureTemplate",
+  "args": [
+   "example"
+  ],
+  "form": "(org-insert-structure-template \"example\")",
+  "input": "⁁one\n\n\n‸after\n"
+ },
+ {
+  "name": "template: indented selection",
+  "command": "insertStructureTemplate",
+  "args": [
+   "src"
+  ],
+  "form": "(org-insert-structure-template \"src\")",
+  "input": "  ⁁  one\n    two\n‸after\n"
+ },
+ {
+  "name": "template: selection to the end without newline",
+  "command": "insertStructureTemplate",
+  "args": [
+   "example"
+  ],
+  "form": "(org-insert-structure-template \"example\")",
+  "input": "⁁one\ntwo‸"
+ },
+ {
+  "name": "template: whitespace on the rest of the line",
+  "command": "insertStructureTemplate",
+  "args": [
+   "quote"
+  ],
+  "form": "(org-insert-structure-template \"quote\")",
+  "input": "‸   \nnext\n"
+ },
+ {
+  "name": "demarcate: wraps a selection",
+  "command": "demarcateBlock",
+  "args": [
+   "python"
+  ],
+  "form": "(cl-letf (((symbol-function 'completing-read) (lambda (&rest _) \"python\"))) (org-babel-demarcate-block))",
+  "input": "⁁x = 1\ny = 2\n‸after\n"
+ },
+ {
+  "name": "demarcate: empty block at point",
+  "command": "demarcateBlock",
+  "args": [
+   "python"
+  ],
+  "form": "(cl-letf (((symbol-function 'completing-read) (lambda (&rest _) \"python\"))) (org-babel-demarcate-block))",
+  "input": "text\n‸\nafter\n"
+ },
+ {
+  "name": "demarcate: mid-line",
+  "command": "demarcateBlock",
+  "args": [
+   "sh"
+  ],
+  "form": "(cl-letf (((symbol-function 'completing-read) (lambda (&rest _) \"sh\"))) (org-babel-demarcate-block))",
+  "input": "some ‸text\n"
+ },
+ {
+  "name": "demarcate: selection without final newline",
+  "command": "demarcateBlock",
+  "args": [
+   "python"
+  ],
+  "form": "(cl-letf (((symbol-function 'completing-read) (lambda (&rest _) \"python\"))) (org-babel-demarcate-block))",
+  "input": "pre\n⁁x = 1‸\nafter\n"
+ },
+ {
+  "name": "demarcate: blank line after a block reuses its language",
+  "command": "demarcateBlock",
+  "args": [
+   null
+  ],
+  "form": "(org-babel-demarcate-block)",
+  "input": "#+begin_src ruby\nputs 1\n#+end_src\n\n‸\ntext\n"
+ },
+ {
+  "name": "demarcate: splits at the cursor",
+  "command": "demarcateBlock",
+  "args": [
+   null
+  ],
+  "form": "(org-babel-demarcate-block)",
+  "input": "#+begin_src python\na = 1\n‸b = 2\n#+end_src\n"
+ },
+ {
+  "name": "demarcate: splits mid-line",
+  "command": "demarcateBlock",
+  "args": [
+   null
+  ],
+  "form": "(org-babel-demarcate-block)",
+  "input": "#+begin_src python\na = 1\nb =‸ 2\n#+end_src\n"
+ },
+ {
+  "name": "demarcate: splits a block with header and name",
+  "command": "demarcateBlock",
+  "args": [
+   null
+  ],
+  "form": "(org-babel-demarcate-block)",
+  "input": "#+NAME: blk\n#+HEADER: :var x=1\n#+begin_src python -n :results output\n  a = 1\n‸  b = 2\n  c = 3\n#+end_src\n\ntext\n"
+ },
+ {
+  "name": "demarcate: splits around a selection",
+  "command": "demarcateBlock",
+  "args": [
+   null
+  ],
+  "form": "(org-babel-demarcate-block)",
+  "input": "#+begin_src sh\none\n⁁two\n‸three\n#+end_src\n"
+ },
+ {
+  "name": "demarcate: upper-case block",
+  "command": "demarcateBlock",
+  "args": [
+   null
+  ],
+  "form": "(org-babel-demarcate-block)",
+  "input": "#+BEGIN_SRC python\na = 1\n‸b = 2\n#+END_SRC\n"
+ },
+ {
+  "name": "demarcate: indented block in a list",
+  "command": "demarcateBlock",
+  "args": [
+   null
+  ],
+  "form": "(org-babel-demarcate-block)",
+  "input": "- item\n  #+begin_src python\n  a = 1\n  ‸b = 2\n  #+end_src\n- next\n"
+ },
+ {
+  "name": "demarcate: cursor on the begin line",
+  "command": "demarcateBlock",
+  "args": [
+   null
+  ],
+  "form": "(org-babel-demarcate-block)",
+  "input": "#+begin_src python‸\na = 1\n#+end_src\n"
+ },
+ {
+  "name": "demarcate: cursor at the start of the body",
+  "command": "demarcateBlock",
+  "args": [
+   null
+  ],
+  "form": "(org-babel-demarcate-block)",
+  "input": "#+begin_src python\n‸a = 1\n#+end_src\n"
+ },
+ {
+  "name": "demarcate: escaped lines",
+  "command": "demarcateBlock",
+  "args": [
+   null
+  ],
+  "form": "(org-babel-demarcate-block)",
+  "input": "#+begin_src org\n,* one\n‸,* two\n#+end_src\n"
+ },
+ {
+  "name": "demarcate: two blank lines after",
+  "command": "demarcateBlock",
+  "args": [
+   null
+  ],
+  "form": "(org-babel-demarcate-block)",
+  "input": "#+begin_src python\na\n‸b\n#+end_src\n\n\ntext\n"
+ },
+ {
+  "name": "remove result: fixed-width",
+  "command": "removeResult",
+  "form": "(org-babel-remove-result)",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: hi\n\nafter\n"
+ },
+ {
+  "name": "remove result: nothing to remove",
+  "command": "removeResult",
+  "form": "(org-babel-remove-result)",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\nafter\n"
+ },
+ {
+  "name": "remove result: several blank lines before",
+  "command": "removeResult",
+  "form": "(org-babel-remove-result)",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n\n\n#+RESULTS:\n: hi\nafter\n"
+ },
+ {
+  "name": "remove result: table at the end",
+  "command": "removeResult",
+  "form": "(org-babel-remove-result)",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n| 1 | 2 |\n"
+ },
+ {
+  "name": "remove result: named",
+  "command": "removeResult",
+  "form": "(org-babel-remove-result)",
+  "input": "#+NAME: n\n#+begin_src sh\n‸echo hi\n#+end_src\n\ntext\n\n#+RESULTS: n\n: hi\n\nafter\n"
+ },
+ {
+  "name": "remove result: drawer",
+  "command": "removeResult",
+  "form": "(org-babel-remove-result)",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n:results:\nx\n:end:\n\nafter\n"
+ },
+ {
+  "name": "remove result: empty keyword",
+  "command": "removeResult",
+  "form": "(org-babel-remove-result)",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n\nafter\n"
+ },
+ {
+  "name": "remove result: cursor outside a block",
+  "command": "removeResult",
+  "form": "(org-babel-remove-result)",
+  "input": "‸text\n"
+ }
+]

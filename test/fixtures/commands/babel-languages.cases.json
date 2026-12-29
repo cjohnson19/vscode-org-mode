@@ -1,0 +1,2288 @@
+[
+ {
+  "name": "script escape 0: [1, 2, 3]",
+  "command": "scriptEscape",
+  "args": [
+   "[1, 2, 3]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"[1, 2, 3]\")))"
+ },
+ {
+  "name": "script escape 1: [[1, 2], [3, 4]]",
+  "command": "scriptEscape",
+  "args": [
+   "[[1, 2], [3, 4]]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"[[1, 2], [3, 4]]\")))"
+ },
+ {
+  "name": "script escape 2: ['a', 'b c']",
+  "command": "scriptEscape",
+  "args": [
+   "['a', 'b c']"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"['a', 'b c']\")))"
+ },
+ {
+  "name": "script escape 3: (1, 'x', 2.5)",
+  "command": "scriptEscape",
+  "args": [
+   "(1, 'x', 2.5)"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"(1, 'x', 2.5)\")))"
+ },
+ {
+  "name": "script escape 4: [1, None, 'None']",
+  "command": "scriptEscape",
+  "args": [
+   "[1, None, 'None']"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"[1, None, 'None']\")))"
+ },
+ {
+  "name": "script escape 5: {'a': 1}",
+  "command": "scriptEscape",
+  "args": [
+   "{'a': 1}"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"{'a': 1}\")))"
+ },
+ {
+  "name": "script escape 6: hello",
+  "command": "scriptEscape",
+  "args": [
+   "hello"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"hello\")))"
+ },
+ {
+  "name": "script escape 7: hello world\\n",
+  "command": "scriptEscape",
+  "args": [
+   "hello world\n"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"hello world\n\")))"
+ },
+ {
+  "name": "script escape 8: 'quoted'",
+  "command": "scriptEscape",
+  "args": [
+   "'quoted'"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"'quoted'\")))"
+ },
+ {
+  "name": "script escape 9: \"dq\"",
+  "command": "scriptEscape",
+  "args": [
+   "\"dq\""
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"\\\"dq\\\"\")))"
+ },
+ {
+  "name": "script escape 10: 5",
+  "command": "scriptEscape",
+  "args": [
+   "5"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"5\")))"
+ },
+ {
+  "name": "script escape 11: 2.50",
+  "command": "scriptEscape",
+  "args": [
+   "2.50"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"2.50\")))"
+ },
+ {
+  "name": "script escape 12: [1, [2, 3], 'it\\'s']",
+  "command": "scriptEscape",
+  "args": [
+   "[1, [2, 3], 'it\\'s']"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"[1, [2, 3], 'it\\\\'s']\")))"
+ },
+ {
+  "name": "script escape 13: ['say \"hi\"', \"x'y\"]",
+  "command": "scriptEscape",
+  "args": [
+   "['say \"hi\"', \"x'y\"]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"['say \\\"hi\\\"', \\\"x'y\\\"]\")))"
+ },
+ {
+  "name": "script escape 14: []",
+  "command": "scriptEscape",
+  "args": [
+   "[]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"[]\")))"
+ },
+ {
+  "name": "script escape 15: [True, False]",
+  "command": "scriptEscape",
+  "args": [
+   "[True, False]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"[True, False]\")))"
+ },
+ {
+  "name": "script escape 16: ['a,b', '[c]']",
+  "command": "scriptEscape",
+  "args": [
+   "['a,b', '[c]']"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"['a,b', '[c]']\")))"
+ },
+ {
+  "name": "script escape 17: [1, 2] and more",
+  "command": "scriptEscape",
+  "args": [
+   "[1, 2] and more"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"[1, 2] and more\")))",
+  "differs": true
+ },
+ {
+  "name": "script escape 18: [nil, 1, nil]",
+  "command": "scriptEscape",
+  "args": [
+   "[nil, 1, nil]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"[nil, 1, nil]\")))"
+ },
+ {
+  "name": "script escape 19: [\"a\\\\b\", 'c\\\\d']",
+  "command": "scriptEscape",
+  "args": [
+   "[\"a\\\\b\", 'c\\\\d']"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"[\\\"a\\\\\\\\b\\\", 'c\\\\\\\\d']\")))"
+ },
+ {
+  "name": "script escape 20: [1,\\n 2]",
+  "command": "scriptEscape",
+  "args": [
+   "[1,\n 2]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"[1,\n 2]\")))"
+ },
+ {
+  "name": "script escape 21: 1e3",
+  "command": "scriptEscape",
+  "args": [
+   "1e3"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"1e3\")))"
+ },
+ {
+  "name": "script escape 22: abc[1]",
+  "command": "scriptEscape",
+  "args": [
+   "abc[1]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"abc[1]\")))"
+ },
+ {
+  "name": "script escape 23: -",
+  "command": "scriptEscape",
+  "args": [
+   "-"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"-\")))"
+ },
+ {
+  "name": "script escape 24: [[1, 'a'], None, [2, 'b']]",
+  "command": "scriptEscape",
+  "args": [
+   "[[1, 'a'], None, [2, 'b']]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-script-escape \"[[1, 'a'], None, [2, 'b']]\")))"
+ },
+ {
+  "name": "python read 0: [1, 2, 3]",
+  "command": "pythonRead",
+  "args": [
+   "[1, 2, 3]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-python-table-or-string \"[1, 2, 3]\")))"
+ },
+ {
+  "name": "js read 0: [1, 2, 3]",
+  "command": "jsRead",
+  "args": [
+   "[1, 2, 3]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-js-read \"[1, 2, 3]\")))"
+ },
+ {
+  "name": "ruby read 0: [1, 2, 3]",
+  "command": "rubyRead",
+  "args": [
+   "[1, 2, 3]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-ruby-table-or-string \"[1, 2, 3]\")))"
+ },
+ {
+  "name": "python read 1: [[1, 2], [3, 4]]",
+  "command": "pythonRead",
+  "args": [
+   "[[1, 2], [3, 4]]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-python-table-or-string \"[[1, 2], [3, 4]]\")))"
+ },
+ {
+  "name": "js read 1: [[1, 2], [3, 4]]",
+  "command": "jsRead",
+  "args": [
+   "[[1, 2], [3, 4]]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-js-read \"[[1, 2], [3, 4]]\")))"
+ },
+ {
+  "name": "ruby read 1: [[1, 2], [3, 4]]",
+  "command": "rubyRead",
+  "args": [
+   "[[1, 2], [3, 4]]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-ruby-table-or-string \"[[1, 2], [3, 4]]\")))"
+ },
+ {
+  "name": "python read 2: ['a', 'b']",
+  "command": "pythonRead",
+  "args": [
+   "['a', 'b']"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-python-table-or-string \"['a', 'b']\")))"
+ },
+ {
+  "name": "js read 2: ['a', 'b']",
+  "command": "jsRead",
+  "args": [
+   "['a', 'b']"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-js-read \"['a', 'b']\")))"
+ },
+ {
+  "name": "ruby read 2: ['a', 'b']",
+  "command": "rubyRead",
+  "args": [
+   "['a', 'b']"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-ruby-table-or-string \"['a', 'b']\")))"
+ },
+ {
+  "name": "python read 3: [ 'a b', \"c\" ]",
+  "command": "pythonRead",
+  "args": [
+   "[ 'a b', \"c\" ]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-python-table-or-string \"[ 'a b', \\\"c\\\" ]\")))"
+ },
+ {
+  "name": "js read 3: [ 'a b', \"c\" ]",
+  "command": "jsRead",
+  "args": [
+   "[ 'a b', \"c\" ]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-js-read \"[ 'a b', \\\"c\\\" ]\")))"
+ },
+ {
+  "name": "ruby read 3: [ 'a b', \"c\" ]",
+  "command": "rubyRead",
+  "args": [
+   "[ 'a b', \"c\" ]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-ruby-table-or-string \"[ 'a b', \\\"c\\\" ]\")))"
+ },
+ {
+  "name": "python read 4: { a: 1 }",
+  "command": "pythonRead",
+  "args": [
+   "{ a: 1 }"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-python-table-or-string \"{ a: 1 }\")))"
+ },
+ {
+  "name": "js read 4: { a: 1 }",
+  "command": "jsRead",
+  "args": [
+   "{ a: 1 }"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-js-read \"{ a: 1 }\")))"
+ },
+ {
+  "name": "ruby read 4: { a: 1 }",
+  "command": "rubyRead",
+  "args": [
+   "{ a: 1 }"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-ruby-table-or-string \"{ a: 1 }\")))"
+ },
+ {
+  "name": "python read 5: hello",
+  "command": "pythonRead",
+  "args": [
+   "hello"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-python-table-or-string \"hello\")))"
+ },
+ {
+  "name": "js read 5: hello",
+  "command": "jsRead",
+  "args": [
+   "hello"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-js-read \"hello\")))"
+ },
+ {
+  "name": "ruby read 5: hello",
+  "command": "rubyRead",
+  "args": [
+   "hello"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-ruby-table-or-string \"hello\")))"
+ },
+ {
+  "name": "python read 6: 'hello'",
+  "command": "pythonRead",
+  "args": [
+   "'hello'"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-python-table-or-string \"'hello'\")))"
+ },
+ {
+  "name": "js read 6: 'hello'",
+  "command": "jsRead",
+  "args": [
+   "'hello'"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-js-read \"'hello'\")))"
+ },
+ {
+  "name": "ruby read 6: 'hello'",
+  "command": "rubyRead",
+  "args": [
+   "'hello'"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-ruby-table-or-string \"'hello'\")))"
+ },
+ {
+  "name": "python read 7: 'hello world'",
+  "command": "pythonRead",
+  "args": [
+   "'hello world'"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-python-table-or-string \"'hello world'\")))"
+ },
+ {
+  "name": "js read 7: 'hello world'",
+  "command": "jsRead",
+  "args": [
+   "'hello world'"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-js-read \"'hello world'\")))"
+ },
+ {
+  "name": "ruby read 7: 'hello world'",
+  "command": "rubyRead",
+  "args": [
+   "'hello world'"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-ruby-table-or-string \"'hello world'\")))"
+ },
+ {
+  "name": "python read 8: 5",
+  "command": "pythonRead",
+  "args": [
+   "5"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-python-table-or-string \"5\")))"
+ },
+ {
+  "name": "js read 8: 5",
+  "command": "jsRead",
+  "args": [
+   "5"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-js-read \"5\")))"
+ },
+ {
+  "name": "ruby read 8: 5",
+  "command": "rubyRead",
+  "args": [
+   "5"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-ruby-table-or-string \"5\")))"
+ },
+ {
+  "name": "python read 9: undefined",
+  "command": "pythonRead",
+  "args": [
+   "undefined"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-python-table-or-string \"undefined\")))"
+ },
+ {
+  "name": "js read 9: undefined",
+  "command": "jsRead",
+  "args": [
+   "undefined"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-js-read \"undefined\")))"
+ },
+ {
+  "name": "ruby read 9: undefined",
+  "command": "rubyRead",
+  "args": [
+   "undefined"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-ruby-table-or-string \"undefined\")))"
+ },
+ {
+  "name": "python read 10: [\\n  1,\\n  2\\n]",
+  "command": "pythonRead",
+  "args": [
+   "[\n  1,\n  2\n]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-python-table-or-string \"[\n  1,\n  2\n]\")))"
+ },
+ {
+  "name": "js read 10: [\\n  1,\\n  2\\n]",
+  "command": "jsRead",
+  "args": [
+   "[\n  1,\n  2\n]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-js-read \"[\n  1,\n  2\n]\")))"
+ },
+ {
+  "name": "ruby read 10: [\\n  1,\\n  2\\n]",
+  "command": "rubyRead",
+  "args": [
+   "[\n  1,\n  2\n]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-ruby-table-or-string \"[\n  1,\n  2\n]\")))"
+ },
+ {
+  "name": "python read 11: [ true, null ]",
+  "command": "pythonRead",
+  "args": [
+   "[ true, null ]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-python-table-or-string \"[ true, null ]\")))"
+ },
+ {
+  "name": "js read 11: [ true, null ]",
+  "command": "jsRead",
+  "args": [
+   "[ true, null ]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-js-read \"[ true, null ]\")))"
+ },
+ {
+  "name": "ruby read 11: [ true, null ]",
+  "command": "rubyRead",
+  "args": [
+   "[ true, null ]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-ruby-table-or-string \"[ true, null ]\")))"
+ },
+ {
+  "name": "python read 12: [ { a: 1 } ]",
+  "command": "pythonRead",
+  "args": [
+   "[ { a: 1 } ]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-python-table-or-string \"[ { a: 1 } ]\")))"
+ },
+ {
+  "name": "js read 12: [ { a: 1 } ]",
+  "command": "jsRead",
+  "args": [
+   "[ { a: 1 } ]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-js-read \"[ { a: 1 } ]\")))"
+ },
+ {
+  "name": "ruby read 12: [ { a: 1 } ]",
+  "command": "rubyRead",
+  "args": [
+   "[ { a: 1 } ]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-ruby-table-or-string \"[ { a: 1 } ]\")))"
+ },
+ {
+  "name": "python read 13: \"dq str\"",
+  "command": "pythonRead",
+  "args": [
+   "\"dq str\""
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-python-table-or-string \"\\\"dq str\\\"\")))"
+ },
+ {
+  "name": "js read 13: \"dq str\"",
+  "command": "jsRead",
+  "args": [
+   "\"dq str\""
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-js-read \"\\\"dq str\\\"\")))"
+ },
+ {
+  "name": "ruby read 13: \"dq str\"",
+  "command": "rubyRead",
+  "args": [
+   "\"dq str\""
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-ruby-table-or-string \"\\\"dq str\\\"\")))"
+ },
+ {
+  "name": "python read 14: 3.5",
+  "command": "pythonRead",
+  "args": [
+   "3.5"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-python-table-or-string \"3.5\")))"
+ },
+ {
+  "name": "js read 14: 3.5",
+  "command": "jsRead",
+  "args": [
+   "3.5"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-js-read \"3.5\")))"
+ },
+ {
+  "name": "ruby read 14: 3.5",
+  "command": "rubyRead",
+  "args": [
+   "3.5"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-ruby-table-or-string \"3.5\")))"
+ },
+ {
+  "name": "python read 15: []",
+  "command": "pythonRead",
+  "args": [
+   "[]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-python-table-or-string \"[]\")))"
+ },
+ {
+  "name": "js read 15: []",
+  "command": "jsRead",
+  "args": [
+   "[]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-js-read \"[]\")))"
+ },
+ {
+  "name": "ruby read 15: []",
+  "command": "rubyRead",
+  "args": [
+   "[]"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (format \"%S\" (org-babel-ruby-table-or-string \"[]\")))"
+ },
+ {
+  "name": "python var 0",
+  "command": "pythonValue",
+  "args": [
+   1
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-python-var-to-python 1))"
+ },
+ {
+  "name": "js var 0",
+  "command": "jsValue",
+  "args": [
+   1
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-js-var-to-js 1))"
+ },
+ {
+  "name": "ruby var 0",
+  "command": "rubyValue",
+  "args": [
+   1
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-ruby-var-to-ruby 1))"
+ },
+ {
+  "name": "perl var 0",
+  "command": "perlAssignment",
+  "args": [
+   1
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-perl--var-to-perl 1 'x))"
+ },
+ {
+  "name": "sh var 0",
+  "command": "shellAssignment",
+  "args": [
+   1,
+   "sh"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"sh\")) (car (org-babel-variable-assignments:shell '((:var . (x . 1)))))))"
+ },
+ {
+  "name": "bash var 0",
+  "command": "shellAssignment",
+  "args": [
+   1,
+   "bash"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"bash\")) (car (org-babel-variable-assignments:shell '((:var . (x . 1)))))))"
+ },
+ {
+  "name": "fish var 0",
+  "command": "shellAssignment",
+  "args": [
+   1,
+   "fish"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"fish\")) (car (org-babel-variable-assignments:shell '((:var . (x . 1)))))))"
+ },
+ {
+  "name": "python var 1",
+  "command": "pythonValue",
+  "args": [
+   2.5
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-python-var-to-python 2.5))"
+ },
+ {
+  "name": "js var 1",
+  "command": "jsValue",
+  "args": [
+   2.5
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-js-var-to-js 2.5))"
+ },
+ {
+  "name": "ruby var 1",
+  "command": "rubyValue",
+  "args": [
+   2.5
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-ruby-var-to-ruby 2.5))"
+ },
+ {
+  "name": "perl var 1",
+  "command": "perlAssignment",
+  "args": [
+   2.5
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-perl--var-to-perl 2.5 'x))"
+ },
+ {
+  "name": "sh var 1",
+  "command": "shellAssignment",
+  "args": [
+   2.5,
+   "sh"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"sh\")) (car (org-babel-variable-assignments:shell '((:var . (x . 2.5)))))))"
+ },
+ {
+  "name": "bash var 1",
+  "command": "shellAssignment",
+  "args": [
+   2.5,
+   "bash"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"bash\")) (car (org-babel-variable-assignments:shell '((:var . (x . 2.5)))))))"
+ },
+ {
+  "name": "fish var 1",
+  "command": "shellAssignment",
+  "args": [
+   2.5,
+   "fish"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"fish\")) (car (org-babel-variable-assignments:shell '((:var . (x . 2.5)))))))"
+ },
+ {
+  "name": "python var 2",
+  "command": "pythonValue",
+  "args": [
+   "str"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-python-var-to-python \"str\"))"
+ },
+ {
+  "name": "js var 2",
+  "command": "jsValue",
+  "args": [
+   "str"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-js-var-to-js \"str\"))"
+ },
+ {
+  "name": "ruby var 2",
+  "command": "rubyValue",
+  "args": [
+   "str"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-ruby-var-to-ruby \"str\"))"
+ },
+ {
+  "name": "perl var 2",
+  "command": "perlAssignment",
+  "args": [
+   "str"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-perl--var-to-perl \"str\" 'x))"
+ },
+ {
+  "name": "sh var 2",
+  "command": "shellAssignment",
+  "args": [
+   "str",
+   "sh"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"sh\")) (car (org-babel-variable-assignments:shell '((:var . (x . \"str\")))))))"
+ },
+ {
+  "name": "bash var 2",
+  "command": "shellAssignment",
+  "args": [
+   "str",
+   "bash"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"bash\")) (car (org-babel-variable-assignments:shell '((:var . (x . \"str\")))))))"
+ },
+ {
+  "name": "fish var 2",
+  "command": "shellAssignment",
+  "args": [
+   "str",
+   "fish"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"fish\")) (car (org-babel-variable-assignments:shell '((:var . (x . \"str\")))))))"
+ },
+ {
+  "name": "python var 3",
+  "command": "pythonValue",
+  "args": [
+   "it's"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-python-var-to-python \"it's\"))"
+ },
+ {
+  "name": "js var 3",
+  "command": "jsValue",
+  "args": [
+   "it's"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-js-var-to-js \"it's\"))"
+ },
+ {
+  "name": "ruby var 3",
+  "command": "rubyValue",
+  "args": [
+   "it's"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-ruby-var-to-ruby \"it's\"))"
+ },
+ {
+  "name": "perl var 3",
+  "command": "perlAssignment",
+  "args": [
+   "it's"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-perl--var-to-perl \"it's\" 'x))"
+ },
+ {
+  "name": "sh var 3",
+  "command": "shellAssignment",
+  "args": [
+   "it's",
+   "sh"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"sh\")) (car (org-babel-variable-assignments:shell '((:var . (x . \"it's\")))))))"
+ },
+ {
+  "name": "bash var 3",
+  "command": "shellAssignment",
+  "args": [
+   "it's",
+   "bash"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"bash\")) (car (org-babel-variable-assignments:shell '((:var . (x . \"it's\")))))))"
+ },
+ {
+  "name": "fish var 3",
+  "command": "shellAssignment",
+  "args": [
+   "it's",
+   "fish"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"fish\")) (car (org-babel-variable-assignments:shell '((:var . (x . \"it's\")))))))"
+ },
+ {
+  "name": "python var 4",
+  "command": "pythonValue",
+  "args": [
+   "two\nlines"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-python-var-to-python \"two\nlines\"))"
+ },
+ {
+  "name": "js var 4",
+  "command": "jsValue",
+  "args": [
+   "two\nlines"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-js-var-to-js \"two\nlines\"))"
+ },
+ {
+  "name": "ruby var 4",
+  "command": "rubyValue",
+  "args": [
+   "two\nlines"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-ruby-var-to-ruby \"two\nlines\"))"
+ },
+ {
+  "name": "perl var 4",
+  "command": "perlAssignment",
+  "args": [
+   "two\nlines"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-perl--var-to-perl \"two\nlines\" 'x))"
+ },
+ {
+  "name": "sh var 4",
+  "command": "shellAssignment",
+  "args": [
+   "two\nlines",
+   "sh"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"sh\")) (car (org-babel-variable-assignments:shell '((:var . (x . \"two\nlines\")))))))"
+ },
+ {
+  "name": "bash var 4",
+  "command": "shellAssignment",
+  "args": [
+   "two\nlines",
+   "bash"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"bash\")) (car (org-babel-variable-assignments:shell '((:var . (x . \"two\nlines\")))))))"
+ },
+ {
+  "name": "fish var 4",
+  "command": "shellAssignment",
+  "args": [
+   "two\nlines",
+   "fish"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"fish\")) (car (org-babel-variable-assignments:shell '((:var . (x . \"two\nlines\")))))))"
+ },
+ {
+  "name": "python var 5",
+  "command": "pythonValue",
+  "args": [
+   "q\"uote"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-python-var-to-python \"q\\\"uote\"))"
+ },
+ {
+  "name": "js var 5",
+  "command": "jsValue",
+  "args": [
+   "q\"uote"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-js-var-to-js \"q\\\"uote\"))"
+ },
+ {
+  "name": "ruby var 5",
+  "command": "rubyValue",
+  "args": [
+   "q\"uote"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-ruby-var-to-ruby \"q\\\"uote\"))"
+ },
+ {
+  "name": "perl var 5",
+  "command": "perlAssignment",
+  "args": [
+   "q\"uote"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-perl--var-to-perl \"q\\\"uote\" 'x))"
+ },
+ {
+  "name": "sh var 5",
+  "command": "shellAssignment",
+  "args": [
+   "q\"uote",
+   "sh"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"sh\")) (car (org-babel-variable-assignments:shell '((:var . (x . \"q\\\"uote\")))))))"
+ },
+ {
+  "name": "bash var 5",
+  "command": "shellAssignment",
+  "args": [
+   "q\"uote",
+   "bash"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"bash\")) (car (org-babel-variable-assignments:shell '((:var . (x . \"q\\\"uote\")))))))"
+ },
+ {
+  "name": "fish var 5",
+  "command": "shellAssignment",
+  "args": [
+   "q\"uote",
+   "fish"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"fish\")) (car (org-babel-variable-assignments:shell '((:var . (x . \"q\\\"uote\")))))))"
+ },
+ {
+  "name": "python var 6",
+  "command": "pythonValue",
+  "args": [
+   ""
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-python-var-to-python \"\"))"
+ },
+ {
+  "name": "js var 6",
+  "command": "jsValue",
+  "args": [
+   ""
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-js-var-to-js \"\"))"
+ },
+ {
+  "name": "ruby var 6",
+  "command": "rubyValue",
+  "args": [
+   ""
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-ruby-var-to-ruby \"\"))"
+ },
+ {
+  "name": "perl var 6",
+  "command": "perlAssignment",
+  "args": [
+   ""
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-perl--var-to-perl \"\" 'x))"
+ },
+ {
+  "name": "sh var 6",
+  "command": "shellAssignment",
+  "args": [
+   "",
+   "sh"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"sh\")) (car (org-babel-variable-assignments:shell '((:var . (x . \"\")))))))"
+ },
+ {
+  "name": "bash var 6",
+  "command": "shellAssignment",
+  "args": [
+   "",
+   "bash"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"bash\")) (car (org-babel-variable-assignments:shell '((:var . (x . \"\")))))))"
+ },
+ {
+  "name": "fish var 6",
+  "command": "shellAssignment",
+  "args": [
+   "",
+   "fish"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"fish\")) (car (org-babel-variable-assignments:shell '((:var . (x . \"\")))))))"
+ },
+ {
+  "name": "python var 7",
+  "command": "pythonValue",
+  "args": [
+   null
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-python-var-to-python 'nil))"
+ },
+ {
+  "name": "js var 7",
+  "command": "jsValue",
+  "args": [
+   null
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-js-var-to-js 'nil))"
+ },
+ {
+  "name": "ruby var 7",
+  "command": "rubyValue",
+  "args": [
+   null
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-ruby-var-to-ruby 'nil))"
+ },
+ {
+  "name": "perl var 7",
+  "command": "perlAssignment",
+  "args": [
+   null
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-perl--var-to-perl 'nil 'x))"
+ },
+ {
+  "name": "sh var 7",
+  "command": "shellAssignment",
+  "args": [
+   null,
+   "sh"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"sh\")) (car (org-babel-variable-assignments:shell '((:var . (x . nil)))))))"
+ },
+ {
+  "name": "bash var 7",
+  "command": "shellAssignment",
+  "args": [
+   null,
+   "bash"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"bash\")) (car (org-babel-variable-assignments:shell '((:var . (x . nil)))))))"
+ },
+ {
+  "name": "fish var 7",
+  "command": "shellAssignment",
+  "args": [
+   null,
+   "fish"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"fish\")) (car (org-babel-variable-assignments:shell '((:var . (x . nil)))))))"
+ },
+ {
+  "name": "python var 8",
+  "command": "pythonValue",
+  "args": [
+   [
+    1,
+    2,
+    3
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-python-var-to-python '(1 2 3)))"
+ },
+ {
+  "name": "js var 8",
+  "command": "jsValue",
+  "args": [
+   [
+    1,
+    2,
+    3
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-js-var-to-js '(1 2 3)))"
+ },
+ {
+  "name": "ruby var 8",
+  "command": "rubyValue",
+  "args": [
+   [
+    1,
+    2,
+    3
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-ruby-var-to-ruby '(1 2 3)))"
+ },
+ {
+  "name": "perl var 8",
+  "command": "perlAssignment",
+  "args": [
+   [
+    1,
+    2,
+    3
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-perl--var-to-perl '(1 2 3) 'x))"
+ },
+ {
+  "name": "sh var 8",
+  "command": "shellAssignment",
+  "args": [
+   [
+    1,
+    2,
+    3
+   ],
+   "sh"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"sh\")) (car (org-babel-variable-assignments:shell '((:var . (x . (1 2 3))))))))"
+ },
+ {
+  "name": "bash var 8",
+  "command": "shellAssignment",
+  "args": [
+   [
+    1,
+    2,
+    3
+   ],
+   "bash"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"bash\")) (car (org-babel-variable-assignments:shell '((:var . (x . (1 2 3))))))))"
+ },
+ {
+  "name": "fish var 8",
+  "command": "shellAssignment",
+  "args": [
+   [
+    1,
+    2,
+    3
+   ],
+   "fish"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"fish\")) (car (org-babel-variable-assignments:shell '((:var . (x . (1 2 3))))))))"
+ },
+ {
+  "name": "python var 9",
+  "command": "pythonValue",
+  "args": [
+   [
+    "a",
+    "b c"
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-python-var-to-python '(\"a\" \"b c\")))"
+ },
+ {
+  "name": "js var 9",
+  "command": "jsValue",
+  "args": [
+   [
+    "a",
+    "b c"
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-js-var-to-js '(\"a\" \"b c\")))"
+ },
+ {
+  "name": "ruby var 9",
+  "command": "rubyValue",
+  "args": [
+   [
+    "a",
+    "b c"
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-ruby-var-to-ruby '(\"a\" \"b c\")))"
+ },
+ {
+  "name": "perl var 9",
+  "command": "perlAssignment",
+  "args": [
+   [
+    "a",
+    "b c"
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-perl--var-to-perl '(\"a\" \"b c\") 'x))"
+ },
+ {
+  "name": "sh var 9",
+  "command": "shellAssignment",
+  "args": [
+   [
+    "a",
+    "b c"
+   ],
+   "sh"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"sh\")) (car (org-babel-variable-assignments:shell '((:var . (x . (\"a\" \"b c\"))))))))"
+ },
+ {
+  "name": "bash var 9",
+  "command": "shellAssignment",
+  "args": [
+   [
+    "a",
+    "b c"
+   ],
+   "bash"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"bash\")) (car (org-babel-variable-assignments:shell '((:var . (x . (\"a\" \"b c\"))))))))"
+ },
+ {
+  "name": "fish var 9",
+  "command": "shellAssignment",
+  "args": [
+   [
+    "a",
+    "b c"
+   ],
+   "fish"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"fish\")) (car (org-babel-variable-assignments:shell '((:var . (x . (\"a\" \"b c\"))))))))"
+ },
+ {
+  "name": "python var 10",
+  "command": "pythonValue",
+  "args": [
+   [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-python-var-to-python '((1 2) (3 4))))"
+ },
+ {
+  "name": "js var 10",
+  "command": "jsValue",
+  "args": [
+   [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-js-var-to-js '((1 2) (3 4))))"
+ },
+ {
+  "name": "ruby var 10",
+  "command": "rubyValue",
+  "args": [
+   [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-ruby-var-to-ruby '((1 2) (3 4))))"
+ },
+ {
+  "name": "perl var 10",
+  "command": "perlAssignment",
+  "args": [
+   [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-perl--var-to-perl '((1 2) (3 4)) 'x))"
+ },
+ {
+  "name": "sh var 10",
+  "command": "shellAssignment",
+  "args": [
+   [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "sh"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"sh\")) (car (org-babel-variable-assignments:shell '((:var . (x . ((1 2) (3 4)))))))))"
+ },
+ {
+  "name": "bash var 10",
+  "command": "shellAssignment",
+  "args": [
+   [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "bash"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"bash\")) (car (org-babel-variable-assignments:shell '((:var . (x . ((1 2) (3 4)))))))))"
+ },
+ {
+  "name": "fish var 10",
+  "command": "shellAssignment",
+  "args": [
+   [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "fish"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"fish\")) (car (org-babel-variable-assignments:shell '((:var . (x . ((1 2) (3 4)))))))))"
+ },
+ {
+  "name": "python var 11",
+  "command": "pythonValue",
+  "args": [
+   [
+    [
+     "k",
+     "v"
+    ],
+    [
+     "k2",
+     "v2 w"
+    ]
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-python-var-to-python '((\"k\" \"v\") (\"k2\" \"v2 w\"))))"
+ },
+ {
+  "name": "js var 11",
+  "command": "jsValue",
+  "args": [
+   [
+    [
+     "k",
+     "v"
+    ],
+    [
+     "k2",
+     "v2 w"
+    ]
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-js-var-to-js '((\"k\" \"v\") (\"k2\" \"v2 w\"))))"
+ },
+ {
+  "name": "ruby var 11",
+  "command": "rubyValue",
+  "args": [
+   [
+    [
+     "k",
+     "v"
+    ],
+    [
+     "k2",
+     "v2 w"
+    ]
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-ruby-var-to-ruby '((\"k\" \"v\") (\"k2\" \"v2 w\"))))"
+ },
+ {
+  "name": "perl var 11",
+  "command": "perlAssignment",
+  "args": [
+   [
+    [
+     "k",
+     "v"
+    ],
+    [
+     "k2",
+     "v2 w"
+    ]
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-perl--var-to-perl '((\"k\" \"v\") (\"k2\" \"v2 w\")) 'x))"
+ },
+ {
+  "name": "sh var 11",
+  "command": "shellAssignment",
+  "args": [
+   [
+    [
+     "k",
+     "v"
+    ],
+    [
+     "k2",
+     "v2 w"
+    ]
+   ],
+   "sh"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"sh\")) (car (org-babel-variable-assignments:shell '((:var . (x . ((\"k\" \"v\") (\"k2\" \"v2 w\")))))))))"
+ },
+ {
+  "name": "bash var 11",
+  "command": "shellAssignment",
+  "args": [
+   [
+    [
+     "k",
+     "v"
+    ],
+    [
+     "k2",
+     "v2 w"
+    ]
+   ],
+   "bash"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"bash\")) (car (org-babel-variable-assignments:shell '((:var . (x . ((\"k\" \"v\") (\"k2\" \"v2 w\")))))))))"
+ },
+ {
+  "name": "fish var 11",
+  "command": "shellAssignment",
+  "args": [
+   [
+    [
+     "k",
+     "v"
+    ],
+    [
+     "k2",
+     "v2 w"
+    ]
+   ],
+   "fish"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"fish\")) (car (org-babel-variable-assignments:shell '((:var . (x . ((\"k\" \"v\") (\"k2\" \"v2 w\")))))))))"
+ },
+ {
+  "name": "python var 12",
+  "command": "pythonValue",
+  "args": [
+   [
+    [
+     "a",
+     1,
+     "x"
+    ],
+    {
+     "hline": true
+    },
+    [
+     "b",
+     2,
+     "y"
+    ]
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-python-var-to-python '((\"a\" 1 \"x\") hline (\"b\" 2 \"y\"))))"
+ },
+ {
+  "name": "js var 12",
+  "command": "jsValue",
+  "args": [
+   [
+    [
+     "a",
+     1,
+     "x"
+    ],
+    {
+     "hline": true
+    },
+    [
+     "b",
+     2,
+     "y"
+    ]
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-js-var-to-js '((\"a\" 1 \"x\") hline (\"b\" 2 \"y\"))))"
+ },
+ {
+  "name": "ruby var 12",
+  "command": "rubyValue",
+  "args": [
+   [
+    [
+     "a",
+     1,
+     "x"
+    ],
+    {
+     "hline": true
+    },
+    [
+     "b",
+     2,
+     "y"
+    ]
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-ruby-var-to-ruby '((\"a\" 1 \"x\") hline (\"b\" 2 \"y\"))))"
+ },
+ {
+  "name": "perl var 12",
+  "command": "perlAssignment",
+  "args": [
+   [
+    [
+     "a",
+     1,
+     "x"
+    ],
+    {
+     "hline": true
+    },
+    [
+     "b",
+     2,
+     "y"
+    ]
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-perl--var-to-perl '((\"a\" 1 \"x\") hline (\"b\" 2 \"y\")) 'x))"
+ },
+ {
+  "name": "sh var 12",
+  "command": "shellAssignment",
+  "args": [
+   [
+    [
+     "a",
+     1,
+     "x"
+    ],
+    {
+     "hline": true
+    },
+    [
+     "b",
+     2,
+     "y"
+    ]
+   ],
+   "sh"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"sh\")) (car (org-babel-variable-assignments:shell '((:var . (x . ((\"a\" 1 \"x\") hline (\"b\" 2 \"y\")))))))))"
+ },
+ {
+  "name": "fish var 12",
+  "command": "shellAssignment",
+  "args": [
+   [
+    [
+     "a",
+     1,
+     "x"
+    ],
+    {
+     "hline": true
+    },
+    [
+     "b",
+     2,
+     "y"
+    ]
+   ],
+   "fish"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"fish\")) (car (org-babel-variable-assignments:shell '((:var . (x . ((\"a\" 1 \"x\") hline (\"b\" 2 \"y\")))))))))"
+ },
+ {
+  "name": "python var 13",
+  "command": "pythonValue",
+  "args": [
+   [
+    [
+     "only"
+    ]
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-python-var-to-python '((\"only\"))))"
+ },
+ {
+  "name": "js var 13",
+  "command": "jsValue",
+  "args": [
+   [
+    [
+     "only"
+    ]
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-js-var-to-js '((\"only\"))))"
+ },
+ {
+  "name": "ruby var 13",
+  "command": "rubyValue",
+  "args": [
+   [
+    [
+     "only"
+    ]
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-ruby-var-to-ruby '((\"only\"))))"
+ },
+ {
+  "name": "perl var 13",
+  "command": "perlAssignment",
+  "args": [
+   [
+    [
+     "only"
+    ]
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-perl--var-to-perl '((\"only\")) 'x))"
+ },
+ {
+  "name": "sh var 13",
+  "command": "shellAssignment",
+  "args": [
+   [
+    [
+     "only"
+    ]
+   ],
+   "sh"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"sh\")) (car (org-babel-variable-assignments:shell '((:var . (x . ((\"only\")))))))))"
+ },
+ {
+  "name": "bash var 13",
+  "command": "shellAssignment",
+  "args": [
+   [
+    [
+     "only"
+    ]
+   ],
+   "bash"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"bash\")) (car (org-babel-variable-assignments:shell '((:var . (x . ((\"only\")))))))))"
+ },
+ {
+  "name": "fish var 13",
+  "command": "shellAssignment",
+  "args": [
+   [
+    [
+     "only"
+    ]
+   ],
+   "fish"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"fish\")) (car (org-babel-variable-assignments:shell '((:var . (x . ((\"only\")))))))))"
+ },
+ {
+  "name": "python var 14",
+  "command": "pythonValue",
+  "args": [
+   "back\\slash"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-python-var-to-python \"back\\\\slash\"))"
+ },
+ {
+  "name": "js var 14",
+  "command": "jsValue",
+  "args": [
+   "back\\slash"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-js-var-to-js \"back\\\\slash\"))"
+ },
+ {
+  "name": "ruby var 14",
+  "command": "rubyValue",
+  "args": [
+   "back\\slash"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-ruby-var-to-ruby \"back\\\\slash\"))"
+ },
+ {
+  "name": "perl var 14",
+  "command": "perlAssignment",
+  "args": [
+   "back\\slash"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-perl--var-to-perl \"back\\\\slash\" 'x))"
+ },
+ {
+  "name": "sh var 14",
+  "command": "shellAssignment",
+  "args": [
+   "back\\slash",
+   "sh"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"sh\")) (car (org-babel-variable-assignments:shell '((:var . (x . \"back\\\\slash\")))))))"
+ },
+ {
+  "name": "bash var 14",
+  "command": "shellAssignment",
+  "args": [
+   "back\\slash",
+   "bash"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"bash\")) (car (org-babel-variable-assignments:shell '((:var . (x . \"back\\\\slash\")))))))"
+ },
+ {
+  "name": "fish var 14",
+  "command": "shellAssignment",
+  "args": [
+   "back\\slash",
+   "fish"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"fish\")) (car (org-babel-variable-assignments:shell '((:var . (x . \"back\\\\slash\")))))))"
+ },
+ {
+  "name": "shell var with separator and hlines",
+  "command": "shellAssignmentWith",
+  "args": [
+   [
+    [
+     "a",
+     1
+    ],
+    {
+     "hline": true
+    },
+    [
+     "b",
+     2
+    ]
+   ],
+   "sh",
+   ":separator , :hlines yes"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (let ((shell-file-name \"sh\")) (car (org-babel-variable-assignments:shell '((:separator . \",\") (:hlines . \"yes\") (:var . (x . ((\"a\" 1) hline (\"b\" 2)))))))))"
+ },
+ {
+  "name": "python shift right 0",
+  "command": "pythonShiftRight",
+  "args": [
+   "x = 1\nreturn x"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-python--shift-right \"x = 1\nreturn x\"))"
+ },
+ {
+  "name": "python shift right 1",
+  "command": "pythonShiftRight",
+  "args": [
+   "def f():\n    return 1\n\nreturn f()"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-python--shift-right \"def f():\n    return 1\n\nreturn f()\"))"
+ },
+ {
+  "name": "python shift right 2",
+  "command": "pythonShiftRight",
+  "args": [
+   "s = \"\"\"a\n  b\nc\"\"\"\nreturn s"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-python--shift-right \"s = \\\"\\\"\\\"a\n  b\nc\\\"\\\"\\\"\nreturn s\"))"
+ },
+ {
+  "name": "python shift right 3",
+  "command": "pythonShiftRight",
+  "args": [
+   "\tx = 1\n  \nif x:\n\t\treturn 2"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-python--shift-right \"\tx = 1\n  \nif x:\n\t\treturn 2\"))"
+ },
+ {
+  "name": "python shift right 4",
+  "command": "pythonShiftRight",
+  "args": [
+   "s = '''a\nb''' + 'c'\n# it's a comment\nreturn s"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-python--shift-right \"s = '''a\nb''' + 'c'\n# it's a comment\nreturn s\"))"
+ },
+ {
+  "name": "python shift right 5",
+  "command": "pythonShiftRight",
+  "args": [
+   "x = 'a # not comment'\ny = \"\\\"\"\nreturn x"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-python--shift-right \"x = 'a # not comment'\ny = \\\"\\\\\\\"\\\"\nreturn x\"))"
+ },
+ {
+  "name": "python shift right 6",
+  "command": "pythonShiftRight",
+  "args": [
+   "a = 1 \\\n  + 2\nreturn a"
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-python--shift-right \"a = 1 \\\\\n  + 2\nreturn a\"))"
+ },
+ {
+  "name": "expand body 0",
+  "command": "expandBody",
+  "args": [
+   "b",
+   "",
+   [
+    "v1",
+    "v2"
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-expand-body:generic \"b\" nil '(\"v1\" \"v2\")))"
+ },
+ {
+  "name": "expand body 1",
+  "command": "expandBody",
+  "args": [
+   "b",
+   ":prologue pro :epilogue epi",
+   [
+    "v1",
+    "v2"
+   ]
+  ],
+  "input": "‸",
+  "form": "(progn (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl) (org-babel-expand-body:generic \"b\" '((:prologue . \"pro\") (:epilogue . \"epi\")) '(\"v1\" \"v2\")))"
+ },
+ {
+  "name": "import 0: hello\\n",
+  "command": "importResults",
+  "args": [
+   "hello\n"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"hello\n\")) (format \"%S\" (org-babel-import-elisp-from-file f nil)))"
+ },
+ {
+  "name": "import 1: hello world\\n",
+  "command": "importResults",
+  "args": [
+   "hello world\n"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"hello world\n\")) (format \"%S\" (org-babel-import-elisp-from-file f nil)))"
+ },
+ {
+  "name": "import 2: a b\\nc d\\n",
+  "command": "importResults",
+  "args": [
+   "a b\nc d\n"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"a b\nc d\n\")) (format \"%S\" (org-babel-import-elisp-from-file f nil)))"
+ },
+ {
+  "name": "import 3: 1 2 3\\n",
+  "command": "importResults",
+  "args": [
+   "1 2 3\n"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"1 2 3\n\")) (format \"%S\" (org-babel-import-elisp-from-file f nil)))"
+ },
+ {
+  "name": "import 4: a\\tb\\n1\\t2\\n",
+  "command": "importResults",
+  "args": [
+   "a\tb\n1\t2\n"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"a\tb\n1\t2\n\")) (format \"%S\" (org-babel-import-elisp-from-file f nil)))"
+ },
+ {
+  "name": "import 5: a,b\\n1,2\\n",
+  "command": "importResults",
+  "args": [
+   "a,b\n1,2\n"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"a,b\n1,2\n\")) (format \"%S\" (org-babel-import-elisp-from-file f nil)))"
+ },
+ {
+  "name": "import 6: a,b c\\n",
+  "command": "importResults",
+  "args": [
+   "a,b c\n"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"a,b c\n\")) (format \"%S\" (org-babel-import-elisp-from-file f nil)))"
+ },
+ {
+  "name": "import 7: x\\ny\\n",
+  "command": "importResults",
+  "args": [
+   "x\ny\n"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"x\ny\n\")) (format \"%S\" (org-babel-import-elisp-from-file f nil)))"
+ },
+ {
+  "name": "import 8: 5\\n",
+  "command": "importResults",
+  "args": [
+   "5\n"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"5\n\")) (format \"%S\" (org-babel-import-elisp-from-file f nil)))"
+ },
+ {
+  "name": "import 9:   padded  \\n",
+  "command": "importResults",
+  "args": [
+   "  padded  \n"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"  padded  \n\")) (format \"%S\" (org-babel-import-elisp-from-file f nil)))"
+ },
+ {
+  "name": "import 10: \"quoted text\"\\n",
+  "command": "importResults",
+  "args": [
+   "\"quoted text\"\n"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"\\\"quoted text\\\"\n\")) (format \"%S\" (org-babel-import-elisp-from-file f nil)))"
+ },
+ {
+  "name": "import 11: a, \"b, c\", d\\n1,2,3\\n",
+  "command": "importResults",
+  "args": [
+   "a, \"b, c\", d\n1,2,3\n"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"a, \\\"b, c\\\", d\n1,2,3\n\")) (format \"%S\" (org-babel-import-elisp-from-file f nil)))"
+ },
+ {
+  "name": "import 12: | a | b |\\n",
+  "command": "importResults",
+  "args": [
+   "| a | b |\n"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"| a | b |\n\")) (format \"%S\" (org-babel-import-elisp-from-file f nil)))"
+ },
+ {
+  "name": "import 13: one\\n\\ntwo\\n",
+  "command": "importResults",
+  "args": [
+   "one\n\ntwo\n"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"one\n\ntwo\n\")) (format \"%S\" (org-babel-import-elisp-from-file f nil)))"
+ },
+ {
+  "name": "import 14: a  b   c\\n d e f\\n",
+  "command": "importResults",
+  "args": [
+   "a  b   c\n d e f\n"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"a  b   c\n d e f\n\")) (format \"%S\" (org-babel-import-elisp-from-file f nil)))"
+ },
+ {
+  "name": "import 15: ",
+  "command": "importResults",
+  "args": [
+   ""
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"\")) (format \"%S\" (org-babel-import-elisp-from-file f nil)))"
+ },
+ {
+  "name": "import 16: \\n",
+  "command": "importResults",
+  "args": [
+   "\n"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"\n\")) (format \"%S\" (org-babel-import-elisp-from-file f nil)))"
+ },
+ {
+  "name": "import 17: 3.0\\n",
+  "command": "importResults",
+  "args": [
+   "3.0\n"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"3.0\n\")) (format \"%S\" (org-babel-import-elisp-from-file f nil)))"
+ },
+ {
+  "name": "import 18: a\\tb c\\n",
+  "command": "importResults",
+  "args": [
+   "a\tb c\n"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"a\tb c\n\")) (format \"%S\" (org-babel-import-elisp-from-file f nil)))"
+ },
+ {
+  "name": "import 19: x,y\\nplain\\n",
+  "command": "importResults",
+  "args": [
+   "x,y\nplain\n"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"x,y\nplain\n\")) (format \"%S\" (org-babel-import-elisp-from-file f nil)))"
+ },
+ {
+  "name": "import 20: tab\\there\\nno tab\\n",
+  "command": "importResults",
+  "args": [
+   "tab\there\nno tab\n"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"tab\there\nno tab\n\")) (format \"%S\" (org-babel-import-elisp-from-file f nil)))"
+ },
+ {
+  "name": "import 21: 1 2\\n3\\n",
+  "command": "importResults",
+  "args": [
+   "1 2\n3\n"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"1 2\n3\n\")) (format \"%S\" (org-babel-import-elisp-from-file f nil)))"
+ },
+ {
+  "name": "import 22: - item\\n",
+  "command": "importResults",
+  "args": [
+   "- item\n"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"- item\n\")) (format \"%S\" (org-babel-import-elisp-from-file f nil)))"
+ },
+ {
+  "name": "import tab-separated 0",
+  "command": "importResults",
+  "args": [
+   "a\tb\n1\t2\n",
+   "tab"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"a\tb\n1\t2\n\")) (format \"%S\" (org-babel-import-elisp-from-file f '(16))))"
+ },
+ {
+  "name": "import tab-separated 1",
+  "command": "importResults",
+  "args": [
+   "one two\n",
+   "tab"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"one two\n\")) (format \"%S\" (org-babel-import-elisp-from-file f '(16))))"
+ },
+ {
+  "name": "import tab-separated 2",
+  "command": "importResults",
+  "args": [
+   "x\n",
+   "tab"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"x\n\")) (format \"%S\" (org-babel-import-elisp-from-file f '(16))))"
+ },
+ {
+  "name": "import tab-separated 3",
+  "command": "importResults",
+  "args": [
+   "a b\tc d\ne\tf\n",
+   "tab"
+  ],
+  "input": "‸",
+  "form": "(let ((f (make-temp-file \"ob-\"))) (with-temp-file f (insert \"a b\tc d\ne\tf\n\")) (format \"%S\" (org-babel-import-elisp-from-file f '(16))))"
+ }
+]

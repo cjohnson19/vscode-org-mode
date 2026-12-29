@@ -1,0 +1,344 @@
+[
+ {
+  "name": "defaults",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "no language",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+begin_src\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "block line arguments",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+begin_src python :results output :var x=1 :tangle out.py\n‸print(x)\n#+end_src\n"
+ },
+ {
+  "name": "switches",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+begin_src python -n -r :results output\n‸print(1)\n#+end_src\n"
+ },
+ {
+  "name": "label switch",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+begin_src python -l \"(ref:%s)\" -n 10 :cache yes\n‸print(1)\n#+end_src\n"
+ },
+ {
+  "name": "header lines override the block line",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+HEADER: :cache yes\n#+HEADERS: :results output\n#+begin_src sh :cache no :results value table\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "name",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+NAME: hello\n#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "name and file-ext give a file",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+NAME: plot\n#+begin_src sh :file-ext png :results file\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "file-ext without a name",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+begin_src sh :file-ext png\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "file property",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+PROPERTY: header-args :results silent :tangle yes\n\n#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "language property",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+PROPERTY: header-args:sh :dir /tmp\n#+PROPERTY: header-args:python :dir /var\n\n#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "later property line wins",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+PROPERTY: header-args :cache yes\n#+PROPERTY: header-args :noweb yes\n\n#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "property line appended",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+PROPERTY: header-args :cache yes\n#+PROPERTY: header-args+ :noweb yes\n\n#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "entry property",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "* H\n:PROPERTIES:\n:header-args: :cache yes\n:END:\n#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "entry property hides the file's",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+PROPERTY: header-args :noweb yes :cache no\n* H\n:PROPERTIES:\n:header-args: :cache yes\n:END:\n#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "inherited from the parent",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "* H\n:PROPERTIES:\n:header-args: :cache yes\n:header-args:sh: :dir /tmp\n:END:\n** Sub\ntext\n#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "plus properties accumulate up the outline",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+PROPERTY: header-args :results silent\n* H\n:PROPERTIES:\n:header-args+: :var a=1\n:END:\n** Sub\n:PROPERTIES:\n:header-args+: :noweb yes\n:END:\n#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "nearest base stops the climb",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "* H\n:PROPERTIES:\n:header-args: :cache yes\n:END:\n** Sub\n:PROPERTIES:\n:header-args: :noweb yes\n:header-args+: :dir /x\n:END:\n#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "upper-case property name",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "* H\n:PROPERTIES:\n:HEADER-ARGS: :cache yes\n:END:\n#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "file drawer",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": ":PROPERTIES:\n:header-args: :cache yes\n:END:\n\n#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "all sources at once",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+PROPERTY: header-args :results silent :tangle yes\n#+PROPERTY: header-args:sh :dir /tmp\n* H\n:PROPERTIES:\n:header-args+: :var a=1\n:END:\n** Sub\n:PROPERTIES:\n:header-args+: :noweb yes\n:END:\n#+NAME: blk\n#+HEADER: :var x=1 :results output\n#+HEADER: :var y=\"two\" :cache yes\n#+begin_src sh -n :var z=3 :results table :cache no\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "variables replace by name",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+PROPERTY: header-args :var a=1 b=2\n\n#+begin_src sh :var a=10 c=3\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "results words pile up",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+PROPERTY: header-args :results output\n\n#+begin_src sh :results table append\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "results word replaces its rivals",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+PROPERTY: header-args :results output drawer\n\n#+begin_src sh :results value raw silent\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "exports",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+begin_src sh :exports both\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "escaped body",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+begin_src org\n‸,* heading\n,#+keyword: x\n,,* double\n text\n#+end_src\n"
+ },
+ {
+  "name": "indented body",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "  #+begin_src python\n  ‸def f():\n      return 1\n\n  print(f())\n  #+end_src\n"
+ },
+ {
+  "name": "uneven indentation",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+begin_src python\n‸    a\n  b\n      c\n#+end_src\n"
+ },
+ {
+  "name": "preserved indentation",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+begin_src python -i\n‸    a\n  b\n#+end_src\n"
+ },
+ {
+  "name": "empty body",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+begin_src sh\n‸#+end_src\n"
+ },
+ {
+  "name": "cursor on the name line",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+NAME: x‸\n#+begin_src sh\necho hi\n#+end_src\n"
+ },
+ {
+  "name": "block in a list",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "- item\n  #+begin_src sh :cache yes\n  ‸echo hi\n  #+end_src\n"
+ },
+ {
+  "name": "upper-case block",
+  "command": "info",
+  "form": "(let ((i (org-babel-get-src-block-info 'no-eval))) (concat (format \"%S %S %S\\n%s\\n--\\n\" (nth 0 i) (nth 3 i) (nth 4 i) (nth 1 i)) (mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (nth 2 i) \"\\n\")))",
+  "input": "#+BEGIN_SRC sh :cache yes\n‸echo hi\n#+END_SRC\n"
+ },
+ {
+  "name": "parse: simple",
+  "command": "parse",
+  "args": [
+   ":results output :exports both"
+  ],
+  "form": "(mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (org-babel-parse-header-arguments \":results output :exports both\" t) \"\\n\")",
+  "input": "‸"
+ },
+ {
+  "name": "parse: no leading colon",
+  "command": "parse",
+  "args": [
+   "foo :results output"
+  ],
+  "form": "(mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (org-babel-parse-header-arguments \"foo :results output\" t) \"\\n\")",
+  "input": "‸"
+ },
+ {
+  "name": "parse: valueless keys",
+  "command": "parse",
+  "args": [
+   ":eval :noweb yes :b"
+  ],
+  "form": "(mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (org-babel-parse-header-arguments \":eval :noweb yes :b\" t) \"\\n\")",
+  "input": "‸"
+ },
+ {
+  "name": "parse: variables",
+  "command": "parse",
+  "args": [
+   ":var a=1 b=\"x y\" c='(1 2) d=tbl[1,0]"
+  ],
+  "form": "(mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (org-babel-parse-header-arguments \":var a=1 b=\\\"x y\\\" c='(1 2) d=tbl[1,0]\" t) \"\\n\")",
+  "input": "‸"
+ },
+ {
+  "name": "parse: variable with spaces around equals",
+  "command": "parse",
+  "args": [
+   ":var a = 1 :var b= 2"
+  ],
+  "form": "(mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (org-babel-parse-header-arguments \":var a = 1 :var b= 2\" t) \"\\n\")",
+  "input": "‸"
+ },
+ {
+  "name": "parse: quoted value",
+  "command": "parse",
+  "args": [
+   ":file \"a b.png\" :dir \"/tmp/x y\""
+  ],
+  "form": "(mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (org-babel-parse-header-arguments \":file \\\"a b.png\\\" :dir \\\"/tmp/x y\\\"\" t) \"\\n\")",
+  "input": "‸"
+ },
+ {
+  "name": "parse: lisp value kept",
+  "command": "parse",
+  "args": [
+   ":dir (concat \"a\" \"b\") :var x=(+ 1 2)"
+  ],
+  "form": "(mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (org-babel-parse-header-arguments \":dir (concat \\\"a\\\" \\\"b\\\") :var x=(+ 1 2)\" t) \"\\n\")",
+  "input": "‸"
+ },
+ {
+  "name": "parse: numbers",
+  "command": "parse",
+  "args": [
+   ":width 300 :height 2.5 :name 007 :mix 1a"
+  ],
+  "form": "(mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (org-babel-parse-header-arguments \":width 300 :height 2.5 :name 007 :mix 1a\" t) \"\\n\")",
+  "input": "‸"
+ },
+ {
+  "name": "parse: colon inside a value",
+  "command": "parse",
+  "args": [
+   ":cmdline -a :b --c=d:e"
+  ],
+  "form": "(mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (org-babel-parse-header-arguments \":cmdline -a :b --c=d:e\" t) \"\\n\")",
+  "input": "‸"
+ },
+ {
+  "name": "parse: bracketed colons",
+  "command": "parse",
+  "args": [
+   ":var x=tbl[0:1, :2] :results output"
+  ],
+  "form": "(mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (org-babel-parse-header-arguments \":var x=tbl[0:1, :2] :results output\" t) \"\\n\")",
+  "input": "‸"
+ },
+ {
+  "name": "parse: tabs and extra spaces",
+  "command": "parse",
+  "args": [
+   ":results   output \t:cache yes "
+  ],
+  "form": "(mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (org-babel-parse-header-arguments \":results   output \t:cache yes \" t) \"\\n\")",
+  "input": "‸"
+ },
+ {
+  "name": "parse: trailing words",
+  "command": "parse",
+  "args": [
+   ":results output replace drawer"
+  ],
+  "form": "(mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (org-babel-parse-header-arguments \":results output replace drawer\" t) \"\\n\")",
+  "input": "‸"
+ },
+ {
+  "name": "parse: escaped quote",
+  "command": "parse",
+  "args": [
+   ":var s=\"a \\\"b\\\" c\" :x y"
+  ],
+  "form": "(mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (org-babel-parse-header-arguments \":var s=\\\"a \\\\\\\"b\\\\\\\" c\\\" :x y\" t) \"\\n\")",
+  "input": "‸"
+ },
+ {
+  "name": "parse: empty",
+  "command": "parse",
+  "args": [
+   "   "
+  ],
+  "form": "(mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (org-babel-parse-header-arguments \"   \" t) \"\\n\")",
+  "input": "‸"
+ },
+ {
+  "name": "parse: unbalanced bracket",
+  "command": "parse",
+  "args": [
+   ":var x=(1 2 :cache yes"
+  ],
+  "form": "(mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (org-babel-parse-header-arguments \":var x=(1 2 :cache yes\" t) \"\\n\")",
+  "input": "‸"
+ },
+ {
+  "name": "parse: shebang",
+  "command": "parse",
+  "args": [
+   ":shebang #!/bin/sh :tangle a.sh"
+  ],
+  "form": "(mapconcat (lambda (p) (format \"%s %S\" (car p) (cdr p))) (org-babel-parse-header-arguments \":shebang #!/bin/sh :tangle a.sh\" t) \"\\n\")",
+  "input": "‸"
+ }
+]
