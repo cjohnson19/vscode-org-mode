@@ -63,6 +63,29 @@ suite("Subtree commands", function () {
     assert.strictEqual(editor.document.getText(), "* P\n** a\n- 1. x\n- 2. y\n** b\n");
   });
 
+  test("sorting takes the rows in a table", async () => {
+    const editor = await open("| n |\n|---|\n| 10 |\n| 9 |\n", 2, 2);
+    await run("org.sort", { key: "n" });
+    assert.strictEqual(editor.document.getText(), "| n |\n|---|\n| 9 |\n| 10 |\n");
+  });
+
+  test("lines turn into headings and items and back", async () => {
+    const editor = await open("a\n");
+    const text = () => editor.document.getText();
+    await run("org.ctrlCStar");
+    assert.strictEqual(text(), "* a\n");
+    await run("org.ctrlCMinus");
+    assert.strictEqual(text(), "- a\n");
+    await run("org.toggleItem");
+    assert.strictEqual(text(), "a\n");
+    await run("org.toggleItem");
+    assert.strictEqual(text(), "- a\n");
+    await run("org.toggleHeading");
+    await run("org.toggleHeading");
+    await run("org.toggleHeading", 3);
+    assert.strictEqual(text(), "*** a\n");
+  });
+
   test("a drawer goes around the selection", async () => {
     const editor = await open("a\nb\nc\n");
     select(editor, 0, 2);
@@ -72,7 +95,7 @@ suite("Subtree commands", function () {
 
   test("bullets cycle on C-c - and on the shifted arrows", async () => {
     const editor = await open("- a\n- b\n");
-    await run("org.ctrlCMinus");
+    assert.strictEqual(await run("org.ctrlCMinus"), true);
     assert.strictEqual(editor.document.getText(), "+ a\n+ b\n");
     await run("org.shiftRight");
     assert.strictEqual(editor.document.getText(), "1. a\n2. b\n");

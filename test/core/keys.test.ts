@@ -6,6 +6,7 @@ import {
   previousTableField,
   returnInTable,
 } from "../../src/core/table-commands";
+import { ctrlCMinus } from "../../src/core/toggle";
 import { TestCommand, checkAgainstEmacs, oracleCases, run } from "./support/oracle";
 
 const COMMANDS: Record<string, TestCommand> = {
@@ -23,7 +24,7 @@ const COMMANDS: Record<string, TestCommand> = {
   shiftDown: keys.shiftDown,
   shiftLeft: keys.shiftLeft,
   shiftRight: keys.shiftRight,
-  ctrlCMinus: keys.ctrlCMinus,
+  ctrlCMinus,
   ctrlCCtrlC: firstOf(keys.ctrlCCtrlCInText, keys.ctrlCCtrlCAtItem),
   tabInTable: nextTableField,
   shiftTabInTable: previousTableField,

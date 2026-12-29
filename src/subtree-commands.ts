@@ -6,6 +6,9 @@ import { onItemLine } from "./core/list-commands";
 import { usedPropertyKeys } from "./core/properties";
 import { EntrySortKey, ListSortKey, SortOptions, sortEntries, sortList } from "./core/sort";
 import { PastePlace, markSubtree, pasteSubtree, takeSubtrees } from "./core/subtree-clipboard";
+import { TableSortKey, sortTable } from "./core/table-sort";
+import { tableAt } from "./core/table-state";
+import { toggleHeading, toggleItem } from "./core/toggle";
 import { pickByKey } from "./pick-by-key";
 
 const numberOf = (given: unknown): number | undefined =>
@@ -54,6 +57,12 @@ const LIST_KEYS: Record<ListSortKey, string> = {
   x: "By checkbox",
 };
 
+const TABLE_KEYS: Record<TableSortKey, string> = {
+  a: "Alphabetically",
+  n: "Numerically",
+  t: "By time",
+};
+
 /** Asks for a sort key as Org does: its letter, or the capital letter for the reverse order. */
 const pickSort = <Key extends string>(
   title: string,
@@ -93,10 +102,16 @@ const givenSort = <Key extends string>(
   return options?.key !== undefined && options.key in keys ? options : undefined;
 };
 
-/** `org-sort`: the list when the cursor's line starts an item, entries anywhere else. */
+/** `org-sort`: the rows in a table, the list when the cursor's line starts an item, entries anywhere else. */
 const sort = async (editor: vscode.TextEditor, given: unknown): Promise<boolean> => {
   const ctx = commandContext(editor);
   const sortHere = async (): Promise<EditResult | undefined> => {
+    const { start } = ctx.selection;
+    if (tableAt({ ...ctx, cursor: start }) !== undefined) {
+      const options =
+        givenSort(given, TABLE_KEYS) ?? (await pickSort("Sort table", TABLE_KEYS));
+      return options && sortTable(commandContext(editor), options);
+    }
     if (onItemLine(ctx)) {
       const options = givenSort(given, LIST_KEYS) ?? (await pickSort("Sort list", LIST_KEYS));
       return options && sortList(commandContext(editor), options);
@@ -119,12 +134,18 @@ const drawer = async (editor: vscode.TextEditor, given: unknown): Promise<boolea
   return result !== undefined && applyResult(editor, result);
 };
 
+const toHeading = async (editor: vscode.TextEditor, stars: unknown): Promise<boolean> => {
+  const result = toggleHeading(commandContext(editor), numberOf(stars));
+  return result !== undefined && applyResult(editor, result);
+};
+
 type EditorCommand = (editor: vscode.TextEditor, given: unknown) => Promise<boolean>;
 
 /**
  * What Org takes as a prefix argument or asks for can be given as an argument
  * instead: how many subtrees to take or how far up to mark, the level to
- * paste at, the sort key, the drawer's name.
+ * paste at, the sort key, the drawer's name, the stars of a new heading,
+ * whether lines become a single item.
  */
 const COMMANDS: Record<string, EditorCommand> = {
   "org.markSubtree": (editor, up) =>
@@ -133,10 +154,13 @@ const COMMANDS: Record<string, EditorCommand> = {
   "org.cutSubtree": (editor, count) => take(editor, numberOf(count), true),
   "org.pasteSubtree": paste,
   "org.sort": sort,
+  "org.toggleHeading": toHeading,
+  "org.toggleItem": (editor, single) =>
+    applyResult(editor, toggleItem(commandContext(editor), single === true)),
   "org.insertDrawer": drawer,
 };
 
-/** Registers the commands on whole subtrees, sorting and drawers. */
+/** Registers the commands on whole subtrees, sorting, drawers and what turns lines into headings and items. */
 export function registerSubtrees(context: vscode.ExtensionContext): void {
   context.subscriptions.push(
     ...Object.entries(COMMANDS).map(([id, command]) =>

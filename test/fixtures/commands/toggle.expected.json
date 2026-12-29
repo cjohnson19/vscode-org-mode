@@ -1,0 +1,454 @@
+{
+  "heading: * A‸⏎text⏎": {
+    "output": "A‸\ntext\n"
+  },
+  "heading: ** TODO [#A] b‸b :x:⏎": {
+    "output": "TODO [#A] b‸b :x:\n"
+  },
+  "heading: ‸*** A⏎": {
+    "output": "‸A\n"
+  },
+  "heading: **‸* A⏎": {
+    "output": "‸A\n"
+  },
+  "heading: * A⏎:PROPERTIES:⏎:ID: x⏎:END:⏎** B‸⏎": {
+    "output": "* A\n:PROPERTIES:\n:ID: x\n:END:\nB‸\n"
+  },
+  "heading: ⁁* A⏎text⏎** B⏎- i‸⏎* C⏎": {
+    "output": "A\ntext\nB\n- i‸\n* C\n"
+  },
+  "heading: ⁁* A⏎‸* B⏎": {
+    "output": "A\n‸* B\n"
+  },
+  "heading: ‸* A⏎* B⁁⏎": {
+    "output": "‸A\nB\n"
+  },
+  "heading: * ⏎‸": {
+    "output": "* \n‸",
+    "message": "Cannot toggle heading from here"
+  },
+  "heading: pl‸ain⏎": {
+    "output": "* pl‸ain\n"
+  },
+  "heading:   indented ‸text⏎": {
+    "output": "* indented ‸text\n"
+  },
+  "heading: ‸": {
+    "output": "‸",
+    "message": "Cannot toggle heading from here"
+  },
+  "heading: a⏎‸⏎b⏎": {
+    "output": "a\n‸\nb\n",
+    "message": "Cannot toggle heading from here"
+  },
+  "heading: * A⏎te‸xt⏎": {
+    "output": "* A\n** te‸xt\n"
+  },
+  "heading: ** A⏎   te‸xt⏎more⏎": {
+    "output": "** A\n*** te‸xt\nmore\n"
+  },
+  "heading: * A⏎⁁one⏎⏎  two⏎** B⏎three⏎- i⏎‸four⏎": {
+    "output": "* A\n** one\n\n** two\n** B\n** three\n- i\n‸four\n"
+  },
+  "heading: * A⏎⁁one⏎⏎  two⏎** B⏎three⏎- i⏎# c⏎four‸⏎": {
+    "output": "* A\n** one\n\n** two\n** B\n** three\n- i\n# c\n** four‸\n"
+  },
+  "heading: ⁁a⏎b‸⏎": {
+    "output": "* a\n* b‸\n"
+  },
+  "heading: ‸a⏎b⁁⏎": {
+    "output": "‸* a\n* b\n"
+  },
+  "heading: # com‸ment⏎text⏎": {
+    "output": "# com‸ment\ntext\n",
+    "message": "Cannot toggle heading from here"
+  },
+  "heading: ⁁# comment⏎text⏎more‸⏎": {
+    "output": "# comment\n* text\n* more‸\n"
+  },
+  "heading: ⁁⏎⏎text⏎# c⏎more‸⏎": {
+    "output": "\n\n* text\n# c\n* more‸\n"
+  },
+  "heading: | not a ‸table⏎": {
+    "output": "| not a ‸table\n"
+  },
+  "heading: #+TITLE: ‸x⏎": {
+    "output": "* #+TITLE: ‸x\n"
+  },
+  "heading: no newl‸ine": {
+    "output": "* no newl‸ine"
+  },
+  "heading: * A⏎x‸": {
+    "output": "* A\n** x‸"
+  },
+  "heading: ‸a⏎": {
+    "output": "‸* a\n"
+  },
+  "heading: a‸⏎": {
+    "output": "* a‸\n"
+  },
+  "heading: #+begin_example⏎a‸⏎#+end_example⏎": {
+    "output": "#+begin_example\n* a‸\n#+end_example\n"
+  },
+  "heading: * A⏎\ta‸⏎": {
+    "output": "* A\n** a‸\n"
+  },
+  "heading: - a‸⏎": {
+    "output": "‸* a\n"
+  },
+  "heading: - a‸⏎- b⏎": {
+    "output": "‸* a\n- b\n"
+  },
+  "heading: - a⏎- b‸⏎- c⏎": {
+    "output": "- a\n‸* b\n- c\n"
+  },
+  "heading: - a⏎- b‸⏎": {
+    "output": "- a\n‸* b\n"
+  },
+  "heading: * H⏎- a‸⏎": {
+    "output": "* H\n‸** a\n"
+  },
+  "heading: ** H⏎⏎- a‸⏎⏎text⏎": {
+    "output": "** H\n\n‸*** a\n\ntext\n"
+  },
+  "heading: - [ ] a‸⏎": {
+    "output": "‸* TODO a\n"
+  },
+  "heading: - [X] a‸⏎": {
+    "output": "‸* DONE a\n"
+  },
+  "heading: - [-] a‸⏎": {
+    "output": "‸* TODO a\n"
+  },
+  "heading: #+TODO: NEXT WAIT | FIXED⏎- [ ] a‸⏎": {
+    "output": "#+TODO: NEXT WAIT | FIXED\n‸* NEXT a\n"
+  },
+  "heading: #+TODO: NEXT WAIT | FIXED⏎- [X] a‸⏎": {
+    "output": "#+TODO: NEXT WAIT | FIXED\n‸* FIXED a\n"
+  },
+  "heading: 1. [@3] a‸⏎2. b⏎": {
+    "output": "‸* a\n2. b\n"
+  },
+  "heading: - term :: def‸⏎": {
+    "output": "‸*  term def\n"
+  },
+  "heading: - ‸term ::⏎": {
+    "output": "‸*  term \n"
+  },
+  "heading: * H⏎⁁- a⏎  - b⏎⏎text⏎- c⏎⏎‸": {
+    "output": "* H\n** a\n*** b\n\ntext\n**** c\n\n‸"
+  },
+  "heading: ⁁- a⏎⏎  - sub⏎⏎  after⏎- b‸⏎": {
+    "output": "‸* a\n\n** sub\n\nafter\n* b\n"
+  },
+  "heading: ⁁-⏎  text⏎- b‸⏎": {
+    "output": "‸* text\n* b\n"
+  },
+  "heading: ⁁-⏎  | x |⏎- b‸⏎": {
+    "output": "‸* | x |\n* b\n"
+  },
+  "heading: ⁁- - a⏎- b‸⏎": {
+    "output": "‸* - a\n* b\n"
+  },
+  "heading: ⁁- [ ] term :: def⏎- b‸⏎": {
+    "output": "‸* TODO  term def\n* b\n"
+  },
+  "heading: ⁁- a⏎  text⏎⏎      deep⏎    less⏎- b‸⏎": {
+    "output": "‸* a\ntext\n\n  deep\nless\n* b\n"
+  },
+  "heading:   ⁁text⏎  mo‸re⏎": {
+    "output": "* text\n* mo‸re\n"
+  },
+  "heading: te⁁xt⏎  ‸more⏎": {
+    "output": "* text\n‸* more\n"
+  },
+  "heading: - a‸⏎  more⏎  - sub⏎    text⏎- b⏎": {
+    "output": "‸* a\n  more\n  - sub\n    text\n- b\n"
+  },
+  "heading: - a⏎  - s‸ub⏎    text⏎  - other⏎- b⏎": {
+    "output": "- a\n‸* sub\n    text\n  - other\n- b\n"
+  },
+  "heading: ⁁- a⏎- b⏎- c‸⏎": {
+    "output": "‸* a\n* b\n* c\n"
+  },
+  "heading: ⁁- a⏎  more⏎  - sub⏎    text⏎    - deep⏎  after⏎- [X] b⏎  1. x⏎  2. y‸⏎": {
+    "output": "‸* a\nmore\n** sub\ntext\n*** deep\nafter\n* DONE b\n** x\n** y\n"
+  },
+  "heading: * H⏎⁁- a⏎⏎- b⏎⏎- c‸⏎": {
+    "output": "* H\n‸** a\n** b\n** c\n"
+  },
+  "heading: * H⏎⏎** I⏎⁁- a⏎  - b⏎- c‸⏎": {
+    "output": "* H\n\n** I\n‸*** a\n**** b\n*** c\n"
+  },
+  "heading: ⁁- a⏎- b⏎⏎⏎text⏎- c⏎  - d‸⏎": {
+    "output": "* a\n* b\n\n\ntext\n‸** c\n*** d\n"
+  },
+  "heading: ⁁- a⏎⏎  second paragraph⏎⏎  third⏎- b‸⏎": {
+    "output": "‸* a\n\nsecond paragraph\n\nthird\n* b\n"
+  },
+  "heading: ⁁- a⏎  #+begin_src sh⏎    ls⏎  #+end_src⏎- b‸⏎": {
+    "output": "‸* a\n#+begin_src sh\n  ls\n#+end_src\n* b\n"
+  },
+  "heading: ⁁- a⏎  | x | y |⏎  |---+---|⏎- b‸⏎": {
+    "output": "‸* a\n| x | y |\n|---+---|\n* b\n"
+  },
+  "heading: ⁁- a⏎  : fixed⏎- b‸⏎": {
+    "output": "‸* a\n: fixed\n* b\n"
+  },
+  "heading: ⁁- *bold* [[x][y]] =v= two <2024-01-02 Tue>⏎- b_1^2 \\alpha⏎- a -- b... 'q'‸⏎": {
+    "output": "‸* *bold* [[x][y]] =v= two <2024-01-02 Tue>\n* b_1^2 \\alpha\n* a -- b... 'q'\n"
+  },
+  "heading: ⁁- [ ] a [1/2]⏎  - [X] b⏎  - [ ] c‸⏎": {
+    "output": "‸* TODO a [1/2]\n** DONE b\n** TODO c\n"
+  },
+  "heading: ⁁1. a⏎   - x⏎     y⏎2. b‸⏎": {
+    "output": "‸* a\n** x\ny\n* b\n"
+  },
+  "heading: ⁁- ⏎- b‸⏎": {
+    "output": "‸* \n* b\n"
+  },
+  "heading: -‸⏎": {
+    "output": "‸* \n"
+  },
+  "heading: ⁁- a⏎  :NOTE:⏎  x⏎  :END:⏎- b‸⏎": {
+    "output": "‸* a\n:NOTE:\nx\n:END:\n* b\n"
+  },
+  "heading: ⁁- a⏎      deep⏎    less⏎- b‸⏎": {
+    "output": "‸* a\n  deep\nless\n* b\n"
+  },
+  "heading: ⁁- a⏎- b‸": {
+    "output": "‸* a\n* b\n"
+  },
+  "heading: - a‸": {
+    "output": "‸* a\n"
+  },
+  "heading: ‸- a⏎- b⏎": {
+    "output": "‸* a\n- b\n"
+  },
+  "heading: - a‸⏎text⏎": {
+    "output": "‸* a\ntext\n"
+  },
+  "heading:   - a‸⏎    more⏎  - b⏎": {
+    "output": "‸* a\n    more\n  - b\n"
+  },
+  "heading: ⁁- a⏎text⏎* H⏎- b‸⏎": {
+    "output": "* a\ntext\n* H\n‸** b\n"
+  },
+  "heading: ⁁- term :: def⏎  more⏎- other :: *b*‸⏎": {
+    "output": "‸*  term def\nmore\n*  other *b*\n"
+  },
+  "heading: ⁁- a⏎  #+begin_quote⏎  q⏎    r⏎  #+end_quote⏎- b‸⏎": {
+    "output": "‸* a\n#+begin_quote\nq\n  r\n#+end_quote\n* b\n"
+  },
+  "heading: ⁁- a\\\\⏎  b⏎- c‸⏎": {
+    "output": "‸* a\\\\\nb\n* c\n"
+  },
+  "heading: ⁁- a [fn:1]⏎- b‸⏎⏎[fn:1] note⏎": {
+    "output": "‸* a [fn:1]\n* b\n\n[fn:1] note\n"
+  },
+  "heading: ⁁- a⏎  SCHEDULED: <2024-01-02 Tue>⏎- b‸⏎": {
+    "output": "‸* a\nSCHEDULED: <2024-01-02 Tue>\n* b\n"
+  },
+  "heading: ⁁- a⏎- b⏎‸- c⏎": {
+    "output": "‸* a\n* b\n* \n c\n"
+  },
+  "heading: ⁁- a⏎  # comment⏎- b‸⏎": {
+    "output": "‸* a\n* b\n"
+  },
+  "heading: ⁁- a⏎  #+CAPTION: c⏎  | x |⏎- b‸⏎": {
+    "output": "‸* a\n#+caption: c\n| x |\n* b\n"
+  },
+  "heading: - <2024-01-02 Tue>  two‸⏎": {
+    "output": "‸* <2024-01-02 Tue>    two\n"
+  },
+  "heading: ⁁- a⏎* H⏎- b‸⏎": {
+    "output": "** a\n* H\n‸** b\n"
+  },
+  "heading: ⁁- a⏎  : fixed⏎⏎  text⏎- b‸⏎": {
+    "output": "‸* a\n: fixed\n\n\ntext\n* b\n"
+  },
+  "heading three stars: a‸⏎": {
+    "output": "*** a‸\n"
+  },
+  "heading three stars: ** H⏎a‸⏎": {
+    "output": "** H\n*** a‸\n"
+  },
+  "heading three stars: ⁁a⏎b‸⏎": {
+    "output": "*** a\n*** b‸\n"
+  },
+  "item: pl‸ain⏎": {
+    "output": "- pl‸ain\n"
+  },
+  "item:   indented ‸text⏎": {
+    "output": "  - indented ‸text\n"
+  },
+  "item: ‸⏎": {
+    "output": "‸\n"
+  },
+  "item: ⁁a⏎⏎  b⏎- c⏎d‸⏎": {
+    "output": "- a\n\n  - b\n- c\n- d‸\n"
+  },
+  "item: ⁁a⏎b⏎‸c⏎": {
+    "output": "- a\n- b\n‸c\n"
+  },
+  "item: ‸a⏎b⁁⏎": {
+    "output": "‸- a\n- b\n"
+  },
+  "item: ‸a⏎": {
+    "output": "‸- a\n"
+  },
+  "item: last‸": {
+    "output": "- last‸"
+  },
+  "item: * H⏎te‸xt⏎": {
+    "output": "* H\n- te‸xt\n"
+  },
+  "item: ⁁- a⏎  more⏎  - b⏎1. c‸⏎": {
+    "output": "a\n  more\n  b\nc‸\n"
+  },
+  "item: ⁁- a⏎  - [ ] b⏎+ t :: c⏎5. [@5] d‸⏎": {
+    "output": "a\n  [ ] b\nt :: c\n[@5] d‸\n"
+  },
+  "item: * A‸⏎": {
+    "output": "- A‸\n"
+  },
+  "item: * A‸⏎text⏎  more⏎⏎last⏎": {
+    "output": "- A‸\ntext\n  more\n\nlast\n"
+  },
+  "item: * TODO A :x:‸⏎SCHEDULED: <2024-01-02 Tue>⏎:PROPERTIES:⏎:ID: x⏎:END:⏎text⏎": {
+    "output": "- [ ] A‸\ntext\n"
+  },
+  "item: * DONE [#A] A‸⏎": {
+    "output": "- [X] [#A] A‸\n"
+  },
+  "item: * TODO‸⏎": {
+    "output": "‸- [ ] \n"
+  },
+  "item: * ‸⏎": {
+    "output": "‸- \n"
+  },
+  "item: * P⏎** A‸⏎text⏎": {
+    "output": "* P\n- A‸\ntext\n"
+  },
+  "item: ⁁* A⏎text⏎** B⏎more⏎*** C⏎* D⏎end‸⏎": {
+    "output": "- A\n  text\n  - B\n    more\n    - C\n- D\n  end‸\n"
+  },
+  "item: ⁁* A⏎text⏎** TODO B⏎more⏎   deep⏎*** DONE C⏎* D⏎end⏎‸": {
+    "output": "- A\n  text\n  - [X] B\n    more\n       deep\n    - [X] C\n- D\n  end\n‸"
+  },
+  "item: ⁁** A⏎text⏎* B⏎** C‸⏎": {
+    "output": "- A\n  text\n- B\n  - C‸\n"
+  },
+  "item: ⁁* A⏎*** B⏎** C‸⏎": {
+    "output": "- A\n    - B\n  - C‸\n"
+  },
+  "item: ⁁⏎* A⏎text‸⏎": {
+    "output": "\n- A\n  text‸\n"
+  },
+  "item: ⁁intro⏎* A⏎text‸⏎": {
+    "output": "- intro\n* A\n- text‸\n"
+  },
+  "item: ⁁* A⏎  - x⏎    y⏎** B :t:⏎  text⏎⏎   more‸⏎": {
+    "output": "- A\n  - x\n    y\n  - B\n    text\n\n     more‸\n"
+  },
+  "item: ⁁* A⏎\ttext⏎* B‸⏎": {
+    "output": "- A\n  text\n- B‸\n"
+  },
+  "item: * A⏎SCHEDULED: <2024-01-02 Tue>⏎⏎text‸⏎": {
+    "output": "* A\nSCHEDULED: <2024-01-02 Tue>\n\n- text‸\n"
+  },
+  "item: * A‸⏎:LOGBOOK:⏎- x⏎:END:⏎⏎text⏎": {
+    "output": "- A‸\n:LOGBOOK:\n- x\n:END:\n\ntext\n"
+  },
+  "item: ⁁* A⏎text[fn:1]⏎⏎[fn:1] note⏎* B‸⏎": {
+    "output": "- A\n  text[fn:1]\n\n- B‸\n[fn:1] note\n\n\n"
+  },
+  "item: * A [1/2]‸⏎** TODO b⏎** DONE c⏎": {
+    "output": "- A [1/2]‸\n** TODO b\n** DONE c\n"
+  },
+  "item: - a⏎⏎* TODO A‸⏎- b⏎": {
+    "output": "- a\n\n- [ ] A‸\n- b\n"
+  },
+  "item: ⁁* TODO A⏎** DONE B⏎** TODO C⏎* DONE D‸⏎": {
+    "output": "- [-] A\n  - [X] B\n  - [ ] C\n- [X] D‸\n"
+  },
+  "item: ⁁a⏎  b⏎* H⏎c‸⏎": {
+    "output": "- a\n  - b\n* H\n- c‸\n"
+  },
+  "item: ⁁* A⏎⏎text⏎⏎* B⏎⏎* C‸⏎": {
+    "output": "- A\n  text\n\n- B\n- C‸\n"
+  },
+  "item: ⁁* A⏎[fn:1] one⏎⏎[fn:2] two⏎⏎⏎text⏎* B⏎‸⏎": {
+    "output": "- A\n  text\n- B\n‸[fn:2] two\n\n\n[fn:1] one\n\n\n"
+  },
+  "item: ⁁* A⏎[fn:1] one‸": {
+    "output": "- A\n‸[fn:1] one\n\n"
+  },
+  "item: ⁁* A :x:⏎CLOSED: [2024-01-02 Tue]⏎⏎text⏎  mo‸re⏎": {
+    "output": "- A\n  text\n    mo‸re\n"
+  },
+  "item: * TODO  A  b‸⏎": {
+    "output": "- [ ] A  b‸\n"
+  },
+  "item: * COMMENT A‸⏎": {
+    "output": "- COMMENT A‸\n"
+  },
+  "item:   ‸text⏎": {
+    "output": "‸  - text\n"
+  },
+  "item: a⁁b⏎  ‸text⏎": {
+    "output": "- ab\n‸  - text\n"
+  },
+  "item: ⁁# comment⏎#+TITLE: x‸⏎": {
+    "output": "- # comment\n- #+TITLE: x‸\n"
+  },
+  "item one item: pl‸ain⏎": {
+    "output": "- pl‸ain\n"
+  },
+  "item one item: ⁁a⏎b⏎⏎  c⏎* H⏎d⏎  e‸⏎": {
+    "output": "- a\n  b\n\n    c\n* H\n  d\n    e‸\n"
+  },
+  "item one item: ⁁  a⏎  b⏎c‸⏎": {
+    "output": "  - a\n      b\n    c‸\n"
+  },
+  "item one item: ⁁- a⏎b‸⏎": {
+    "output": "a\nb‸\n"
+  },
+  "item one item: ⁁* A⏎text‸⏎": {
+    "output": "- A\n  text‸\n"
+  },
+  "item one item: ⁁a⏎- b⏎    c⏎‸d⏎": {
+    "output": "- a\n  - b\n      c\n‸d\n"
+  },
+  "item one item: ⁁a⏎* H⏎* I⏎b⏎  c‸⏎": {
+    "output": "- a\n* H\n* I\n  b\n    c‸\n"
+  },
+  "item one item: ⁁a⏎[fn:1] one⏎⏎⏎b‸⏎- c⏎": {
+    "output": "- a\n  b‸\n- c\n[fn:1] one\n\n\n"
+  },
+  "minus: te‸xt⏎": {
+    "output": "- te‸xt\n"
+  },
+  "minus: * A‸⏎text⏎": {
+    "output": "- A‸\ntext\n"
+  },
+  "minus: ⁁- a⏎- b‸⏎": {
+    "output": "a\nb‸\n"
+  },
+  "minus: - a‸⏎- b⏎": {
+    "output": "+ a‸\n+ b\n"
+  },
+  "minus: - a⏎⏎  bo‸dy⏎": {
+    "output": "- a\n\n  bo‸dy\n",
+    "error": "Not at an item"
+  },
+  "minus: ⁁a⏎b‸⏎": {
+    "output": "- a\n- b‸\n"
+  },
+  "minus: - a⏎⏎‸text⏎": {
+    "output": "- a\n\n‸- text\n"
+  },
+  "minus: ‸⏎": {
+    "output": "‸\n"
+  }
+}

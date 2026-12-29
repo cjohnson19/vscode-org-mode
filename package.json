@@ -512,6 +512,14 @@
                 "title": "Org: Insert Drawer"
             },
             {
+                "command": "org.toggleHeading",
+                "title": "Org: Toggle Heading"
+            },
+            {
+                "command": "org.toggleItem",
+                "title": "Org: Toggle Item"
+            },
+            {
                 "command": "org.nextVisibleHeading",
                 "title": "Org: Next Visible Heading"
             },
@@ -718,6 +726,10 @@
             {
                 "command": "org.ctrlCMinus",
                 "title": "Org: C-c - in Context"
+            },
+            {
+                "command": "org.ctrlCStar",
+                "title": "Org: C-c * in Context"
             },
             {
                 "command": "org.ctrlCCtrlC",
@@ -2023,6 +2035,16 @@
             {
                 "command": "org.ctrlCMinus",
                 "mac": "ctrl+c -",
+                "when": "editorTextFocus && editorLangId == 'org' && !org.atTable"
+            },
+            {
+                "command": "org.ctrlCStar",
+                "key": "ctrl+alt+o shift+8",
+                "when": "editorTextFocus && editorLangId == 'org' && !org.atTable"
+            },
+            {
+                "command": "org.ctrlCStar",
+                "mac": "ctrl+c shift+8",
                 "when": "editorTextFocus && editorLangId == 'org' && !org.atTable"
             },
             {

@@ -38,7 +38,6 @@ import {
   deleteTableColumn,
   insertTableColumn,
   insertTableRow,
-  insertTableRule,
   killTableRow,
   moveTableColumnLeft,
   moveTableColumnRight,
@@ -196,9 +195,6 @@ export const shiftRight: CoreCommand = firstOf(
   unlessShiftSelect("always", todoRight),
   atBullet(cycleBulletForward),
 );
-
-/** C-c -. */
-export const ctrlCMinus: CoreCommand = firstOf(insertTableRule, cycleBulletForward);
 
 /** C-c C-c on a timestamp, a statistics cookie or a table. */
 export const ctrlCCtrlCInText: CoreCommand = firstOf(
