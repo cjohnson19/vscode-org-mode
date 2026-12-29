@@ -10,6 +10,7 @@ import { TableSortKey, sortTable } from "./core/table-sort";
 import { tableAt } from "./core/table-state";
 import { toggleHeading, toggleItem } from "./core/toggle";
 import { pickByKey } from "./pick-by-key";
+import { closedFolds } from "./visibility";
 
 const numberOf = (given: unknown): number | undefined =>
   typeof given === "number" ? given : undefined;
@@ -29,10 +30,12 @@ const isPlace = (given: unknown): given is PastePlace =>
 
 const paste = async (editor: vscode.TextEditor, place: unknown): Promise<boolean> => {
   const text = await vscode.env.clipboard.readText();
+  const folds = await closedFolds(editor, editor.selection.active.line);
   const result = pasteSubtree(
     commandContext(editor),
     text,
     isPlace(place) ? place : undefined,
+    folds,
   );
   return result !== undefined && applyResult(editor, result);
 };

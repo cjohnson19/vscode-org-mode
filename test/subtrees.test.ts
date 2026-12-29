@@ -40,6 +40,27 @@ suite("Subtree commands", function () {
     assert.strictEqual(editor.document.getText(), "* A\n* B\ntext\n** B\ntext\n* C\n");
   });
 
+  test("below a folded heading a subtree is pasted behind what the fold hides", async () => {
+    const editor = await open("* A\n** A1\n* B\n", 0, 3);
+    await vscode.env.clipboard.writeText("* X\n");
+    await run("org.pasteSubtree");
+    assert.strictEqual(editor.document.getText(), "* A\n** X\n** A1\n* B\n");
+    await vscode.commands.executeCommand("undo");
+    editor.selection = new vscode.Selection(0, 3, 0, 3);
+    const folded = new Promise<void>((resolve) => {
+      const listener = vscode.window.onDidChangeTextEditorVisibleRanges((event) => {
+        if (event.textEditor === editor && event.visibleRanges.length > 1) {
+          listener.dispose();
+          resolve();
+        }
+      });
+    });
+    await vscode.commands.executeCommand("editor.fold", { selectionLines: [0] });
+    await folded;
+    await run("org.pasteSubtree");
+    assert.strictEqual(editor.document.getText(), "* A\n** A1\n* X\n* B\n");
+  });
+
   test("copying takes as many subtrees as asked for and leaves the text", async () => {
     const editor = await open("* A\n* B\n* C\n");
     await run("org.copySubtree", 2);

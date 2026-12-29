@@ -91,6 +91,10 @@
     "output": "‸* A\n** B\n*** C\n* D\n",
     "value": "15"
   },
+  "mark below zero up: * A⏎** B⏎*** C‸⏎* D⏎": {
+    "output": "* A\n** B\n‸*** C\n* D\n",
+    "value": "15"
+  },
   "copy: ‸* A⏎body⏎* B⏎": {
     "output": "‸* A\nbody\n* B\n",
     "message": "Copied: Subtree(s) with 9 characters",
@@ -689,6 +693,78 @@
   },
   "paste with 1: * A⏎** B⏎‸": {
     "output": "* A\n** B\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n"
+  },
+  "paste below a fold: * A‸⏎** A1⏎* B⏎": {
+    "output": "* A\n** A1\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n* B\n"
+  },
+  "paste below a fold: * A‸⏎** A1⏎": {
+    "output": "* A\n** A1\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n"
+  },
+  "paste below a fold: * A‸⏎** A1": {
+    "output": "* A\n‸** X                                                                    :tag:\ntext\n*** Y                                                                    :t2:\n** Z\n** A1"
+  },
+  "paste below a fold: * A⏎** B‸⏎*** C⏎c⏎** D⏎* E⏎": {
+    "output": "* A\n** B\n*** C\nc\n‸** X                                                                    :tag:\ntext\n*** Y                                                                    :t2:\n** Z\n** D\n* E\n"
+  },
+  "paste below a fold: * A⏎** B‸⏎*** C⏎* E⏎": {
+    "output": "* A\n** B\n*** C\n‸** X                                                                    :tag:\ntext\n*** Y                                                                    :t2:\n** Z\n* E\n"
+  },
+  "paste below a fold: ‸* A⏎** A1⏎* B⏎": {
+    "output": "‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n* A\n** A1\n* B\n"
+  },
+  "paste below a fold: * A‸⏎body⏎** A1⏎⏎* B⏎": {
+    "output": "* A\nbody\n** A1\n\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n* B\n"
+  },
+  "paste below a fold: *** A‸⏎**** A1⏎* B⏎": {
+    "output": "*** A\n**** A1\n‸*** X :tag:\ntext\n**** Y                                                               :t2:\n*** Z\n* B\n"
+  },
+  "paste below a fold with C-u: * A‸⏎** A1⏎* B⏎": {
+    "output": "* A\n** A1\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n* B\n"
+  },
+  "paste below a fold with C-u: * A‸⏎** A1⏎": {
+    "output": "* A\n** A1\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n"
+  },
+  "paste below a fold with C-u: * A‸⏎** A1": {
+    "output": "* A\n** A1\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n"
+  },
+  "paste below a fold with C-u: * A⏎** B‸⏎*** C⏎c⏎** D⏎* E⏎": {
+    "output": "* A\n** B\n*** C\nc\n‸** X                                                                    :tag:\ntext\n*** Y                                                                    :t2:\n** Z\n** D\n* E\n"
+  },
+  "paste below a fold with C-u: * A⏎** B‸⏎*** C⏎* E⏎": {
+    "output": "* A\n** B\n*** C\n‸** X                                                                    :tag:\ntext\n*** Y                                                                    :t2:\n** Z\n* E\n"
+  },
+  "paste below a fold with C-u: ‸* A⏎** A1⏎* B⏎": {
+    "output": "* A\n** A1\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n* B\n"
+  },
+  "paste below a fold with C-u: * A‸⏎body⏎** A1⏎⏎* B⏎": {
+    "output": "* A\nbody\n** A1\n\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n* B\n"
+  },
+  "paste below a fold with C-u: *** A‸⏎**** A1⏎* B⏎": {
+    "output": "*** A\n**** A1\n‸*** X :tag:\ntext\n**** Y                                                               :t2:\n*** Z\n* B\n"
+  },
+  "paste below a fold with C-u C-u: * A‸⏎** A1⏎* B⏎": {
+    "output": "* A\n** A1\n‸** X                                                                    :tag:\ntext\n*** Y                                                                    :t2:\n** Z\n* B\n"
+  },
+  "paste below a fold with C-u C-u: * A‸⏎** A1⏎": {
+    "output": "* A\n** A1\n‸** X                                                                    :tag:\ntext\n*** Y                                                                    :t2:\n** Z\n"
+  },
+  "paste below a fold with C-u C-u: * A‸⏎** A1": {
+    "output": "* A\n‸** X                                                                    :tag:\ntext\n*** Y                                                                    :t2:\n** Z\n** A1"
+  },
+  "paste below a fold with C-u C-u: * A⏎** B‸⏎*** C⏎c⏎** D⏎* E⏎": {
+    "output": "* A\n** B\n*** C\nc\n‸*** X :tag:\ntext\n**** Y                                                               :t2:\n*** Z\n** D\n* E\n"
+  },
+  "paste below a fold with C-u C-u: * A⏎** B‸⏎*** C⏎* E⏎": {
+    "output": "* A\n** B\n*** C\n‸*** X :tag:\ntext\n**** Y                                                               :t2:\n*** Z\n* E\n"
+  },
+  "paste below a fold with C-u C-u: ‸* A⏎** A1⏎* B⏎": {
+    "output": "* A\n** A1\n‸** X                                                                    :tag:\ntext\n*** Y                                                                    :t2:\n** Z\n* B\n"
+  },
+  "paste below a fold with C-u C-u: * A‸⏎body⏎** A1⏎⏎* B⏎": {
+    "output": "* A\nbody\n** A1\n\n‸** X                                                                    :tag:\ntext\n*** Y                                                                    :t2:\n** Z\n* B\n"
+  },
+  "paste below a fold with C-u C-u: *** A‸⏎**** A1⏎* B⏎": {
+    "output": "*** A\n**** A1\n‸**** X                                                                  :tag:\ntext\n***** Y                                                                  :t2:\n**** Z\n* B\n"
   },
   "paste refuses text: * A‸⏎": {
     "output": "* A‸\n",

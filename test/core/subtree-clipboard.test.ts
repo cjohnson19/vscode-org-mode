@@ -1,5 +1,6 @@
 import * as assert from "assert";
 import { CommandContext } from "../../src/core/edit";
+import { FoldRange } from "../../src/core/folding";
 import {
   PastePlace,
   markSubtree,
@@ -14,8 +15,8 @@ const COMMANDS = {
   mark: (ctx: CommandContext, up?: number) => markSubtree(ctx, up),
   copy: (ctx: CommandContext, count?: number) => takeSubtrees(ctx, count).result,
   cut: (ctx: CommandContext, count?: number) => takeSubtrees(ctx, count, true).result,
-  paste: (ctx: CommandContext, text: string, place?: PastePlace) =>
-    pasteSubtree(ctx, text, place),
+  paste: (ctx: CommandContext, text: string, place?: PastePlace | null, folds?: FoldRange[]) =>
+    pasteSubtree(ctx, text, place ?? undefined, folds),
 };
 
 suite("marking, taking and pasting subtrees agrees with Emacs", () => {

@@ -10,7 +10,7 @@ import {
   subtreeCycle,
   visibilityProperties,
 } from "./core/visibility";
-import { foldingRanges } from "./core/folding";
+import { FoldRange, foldingRanges } from "./core/folding";
 import { editorConfig, parsedDocument } from "./org-document";
 import { releaseSparseRuns } from "./sparse-view";
 
@@ -80,6 +80,21 @@ async function isFolded(editor: vscode.TextEditor, line: number): Promise<boolea
     await rangesChanged(editor);
   }
   return isVisible(editor, line) && !isVisible(editor, line + 1);
+}
+
+/**
+ * The folds that are closed, as far as the editor tells: those between the
+ * lines on screen, and the one at `line` when nothing shows below it.
+ */
+export async function closedFolds(editor: vscode.TextEditor, line: number): Promise<FoldRange[]> {
+  const folded = await isFolded(editor, line);
+  const shown = editor.visibleRanges;
+  const between = shown.slice(1).map((range, index) => ({
+    start: shown[index].end.line,
+    end: range.start.line - 1,
+  }));
+  const toEnd = folded && between.every(({ start }) => start !== line);
+  return toEnd ? [...between, { start: line, end: editor.document.lineCount - 1 }] : between;
 }
 
 /** TAB on a heading: FOLDED, then CHILDREN, then SUBTREE, as `org-cycle` goes. */

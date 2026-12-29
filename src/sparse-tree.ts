@@ -139,30 +139,37 @@ const askDate = async (
   return { ...date, ...(time ?? { hour: 0, minute: 0 }) };
 };
 
-/** Asks for what a kind of sparse tree needs and builds it; undefined when a prompt is dismissed. */
-type TreeKind = (ctx: CommandContext, ...given: unknown[]) => Promise<SparseResult | undefined>;
+/**
+ * Asks for what a kind of sparse tree needs and builds it; undefined when a
+ * prompt is dismissed. `read` gives the document as it is when called, so a
+ * tree is built from what the file holds once the prompts are answered.
+ */
+type TreeKind = (
+  read: () => CommandContext,
+  ...given: unknown[]
+) => Promise<SparseResult | undefined>;
 
-const regexpTree: TreeKind = async (ctx, given) => {
+const regexpTree: TreeKind = async (read, given) => {
   const regexp = await askText("Regexp", given);
-  return regexp === undefined ? undefined : occur(ctx, regexp);
+  return regexp === undefined ? undefined : occur(read(), regexp);
 };
 
-const keywordTree: TreeKind = async (ctx, given) => {
+const keywordTree: TreeKind = async (read, given) => {
   const keyword =
     typeof given === "string"
       ? given
       : (
           await vscode.window.showQuickPick(
-            ctx.settings.todo.all.map((label) => ({ label })),
+            read().settings.todo.all.map((label) => ({ label })),
             { title: "Keywords", canPickMany: true },
           )
         )
           ?.map(({ label }) => label)
           .join("|");
-  return keyword ? todoKeywordTree(ctx, keyword) : undefined;
+  return keyword ? todoKeywordTree(read(), keyword) : undefined;
 };
 
-const tagsTree: TreeKind = async (ctx, given) => {
+const tagsTree: TreeKind = async (read, given) => {
   const match =
     typeof given === "string"
       ? given
@@ -170,43 +177,43 @@ const tagsTree: TreeKind = async (ctx, given) => {
           title: "Match",
           placeHolder: '+work-boss+PRIORITY="A"/!NEXT',
         });
-  return match === undefined ? undefined : matchTree(ctx, match);
+  return match === undefined ? undefined : matchTree(read(), match);
 };
 
-const valueTree: TreeKind = async (ctx, givenKey, givenValue) => {
+const valueTree: TreeKind = async (read, givenKey, givenValue) => {
   const key =
     typeof givenKey === "string"
       ? givenKey
-      : await vscode.window.showQuickPick(usedPropertyKeys(ctx), { title: "Property" });
+      : await vscode.window.showQuickPick(usedPropertyKeys(read()), { title: "Property" });
   if (key === undefined) return undefined;
   const value =
     typeof givenValue === "string"
       ? givenValue
-      : await vscode.window.showQuickPick(propertyValues(ctx, key), {
+      : await vscode.window.showQuickPick(propertyValues(read(), key), {
           title: `Value of ${key}`,
         });
-  return value === undefined ? undefined : propertyTree(ctx, key, value);
+  return value === undefined ? undefined : propertyTree(read(), key, value);
 };
 
-const beforeTree: TreeKind = async (ctx, given) => {
-  const date = await askDate(ctx, "Before date", given);
-  return date && beforeDateTree(ctx, date);
+const beforeTree: TreeKind = async (read, given) => {
+  const date = await askDate(read(), "Before date", given);
+  return date && beforeDateTree(read(), date);
 };
 
-const afterTree: TreeKind = async (ctx, given) => {
-  const date = await askDate(ctx, "After date", given);
-  return date && afterDateTree(ctx, date);
+const afterTree: TreeKind = async (read, given) => {
+  const date = await askDate(read(), "After date", given);
+  return date && afterDateTree(read(), date);
 };
 
-const rangeTree: TreeKind = async (ctx, givenFrom, givenTo) => {
-  const from = await askDate(ctx, "Range starts", givenFrom);
-  const to = from && (await askDate(ctx, "Range end", givenTo));
-  return from && to && dateRangeTree(ctx, from, to);
+const rangeTree: TreeKind = async (read, givenFrom, givenTo) => {
+  const from = await askDate(read(), "Range starts", givenFrom);
+  const to = from && (await askDate(read(), "Range end", givenTo));
+  return from && to && dateRangeTree(read(), from, to);
 };
 
-const openTree: TreeKind = async (ctx) => todoTree(ctx);
-const dueTree: TreeKind = async (ctx, days) =>
-  typeof days === "number" ? deadlineTree(ctx, days) : deadlineTree(ctx);
+const openTree: TreeKind = async (read) => todoTree(read());
+const dueTree: TreeKind = async (read, days) =>
+  typeof days === "number" ? deadlineTree(read(), days) : deadlineTree(read());
 
 const KINDS: { key: string; alias?: string; label: string; tree: TreeKind }[] = [
   { key: "r", alias: "/", label: "Regexp", tree: regexpTree },
@@ -225,7 +232,7 @@ const build = async (
   tree: TreeKind | undefined,
   given: unknown[],
 ): Promise<boolean> => {
-  const result = await tree?.(commandContext(editor), ...given);
+  const result = await tree?.(() => commandContext(editor), ...given);
   return result === undefined ? false : show(editor, result);
 };
 

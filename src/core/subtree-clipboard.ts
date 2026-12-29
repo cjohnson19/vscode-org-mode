@@ -1,10 +1,12 @@
 import { CommandContext, CoreCommand, EditResult } from "./edit";
 import { Headline, OrgData } from "./element-types";
+import { FoldRange } from "./folding";
 import { findIndexFrom, findLastIndexBefore } from "./iterate";
 import { withLineFeeds } from "./line-feeds";
 import { HEADLINE } from "./patterns";
 import { TextRange, isSubtreeText, subtreeAtLevel } from "./refile";
 import { ancestorsOf, childHeadlines, entryAtCursor, parentOf } from "./selection";
+import { createSource, lineAt } from "./source";
 import { cursorLine, notice, onHeadingLine } from "./structure";
 import { tagsColumn } from "./tags";
 import {
@@ -12,7 +14,6 @@ import {
   atLineStart,
   deleteRegion,
   insert,
-  lineEnd,
   lineStart,
   lineTextAt,
   moveTo,
@@ -24,7 +25,7 @@ export const markSubtree = (ctx: CommandContext, up = 0): EditResult => {
   const entry = entryAtCursor(ctx);
   if (entry === null) return notice("Not in a subtree");
   const lineage = [...ancestorsOf(ctx, entry), entry];
-  const marked = lineage[Math.max(lineage.length - 1 - up, 0)];
+  const marked = lineage[Math.max(lineage.length - 1 - Math.max(Math.ceil(up), 0), 0)];
   return { changes: [], cursor: marked.begin, anchor: marked.end };
 };
 
@@ -83,27 +84,39 @@ interface Around {
   next: number;
 }
 
-const levelsAround = (ctx: CommandContext): Around => {
+/** Says whether a line shows. Org pastes by the headings it shows, not by those in a closed fold. */
+type Shown = (line: number) => boolean;
+
+const shownOutside =
+  (folds: FoldRange[]): Shown =>
+  (line) =>
+    !folds.some(({ start, end }) => start < line && line <= end);
+
+const levelsAround = (ctx: CommandContext, shown: Shown): Around => {
   const { lines } = ctx.src;
-  const line = cursorLine(ctx);
-  const above = findLastIndexBefore(lines, Math.min(line + 1, lines.length), 0, isHeadingLine);
-  const below = findIndexFrom(lines, line + 1, lines.length, isHeadingLine);
-  const own = above === -1 ? 0 : levelOf(lines[above]);
+  const upTo = Math.min(cursorLine(ctx) + 1, lines.length);
+  const showsHeading = (text: string, line: number): boolean => isHeadingLine(text) && shown(line);
+  const own = findLastIndexBefore(lines, upTo, 0, isHeadingLine);
+  const above = findLastIndexBefore(lines, upTo, 0, showsHeading);
+  const below = findIndexFrom(lines, upTo, lines.length, showsHeading);
   return {
-    own,
-    previous: Math.max(own, 1),
+    own: own === -1 ? 0 : levelOf(lines[own]),
+    previous: above === -1 ? 1 : levelOf(lines[above]),
     next: below === -1 ? 1 : levelOf(lines[below]),
   };
 };
 
-/** The start of the next heading below the line of `offset`, on a line of its own at the end of the text. */
-const beforeNextHeading = (buffer: TextBuffer): TextBuffer => {
+/** The start of the next heading that shows below the line of `offset`, on a line of its own at the end of the text. */
+const beforeNextHeading = (buffer: TextBuffer, shown: Shown): TextBuffer => {
   const { text, point } = buffer;
-  const heading = /^\*+ /m.exec(text.slice(lineEnd(text, point)));
-  const target = moveTo(
-    buffer,
-    heading === null ? text.length : lineEnd(text, point) + heading.index,
+  const src = createSource(text);
+  const heading = findIndexFrom(
+    src.lines,
+    lineAt(src, point) + 1,
+    src.lines.length,
+    (line, index) => isHeadingLine(line) && shown(index),
   );
+  const target = moveTo(buffer, heading === -1 ? text.length : src.starts[heading]);
   return atLineStart(target) ? target : insert(target, "\n");
 };
 
@@ -128,12 +141,15 @@ const endOfSubtree = (buffer: TextBuffer): TextBuffer => {
  * `org-paste-subtree`, C-c C-x C-y: puts subtree `text` before the next
  * heading, at the lower of the levels around the cursor so that it stands on
  * its own. On the start of a heading it goes right there at that level, and
- * stars typed on an otherwise empty line give the level to use.
+ * stars typed on an otherwise empty line give the level to use. Headings in
+ * the closed `folds` do not count, so below a folded heading the subtree goes
+ * behind what the fold hides.
  */
 export const pasteSubtree = (
   ctx: CommandContext,
   text: string,
   place?: PastePlace,
+  folds: FoldRange[] = [],
 ): EditResult | undefined => {
   const tree = text.replace(/\r\n/g, "\n");
   if (!isSubtreeText(tree)) {
@@ -142,7 +158,8 @@ export const pasteSubtree = (
   const paste: CoreCommand = (at) => {
     const start: TextBuffer = { text: at.src.text, point: at.cursor };
     const line = lineTextAt(start.text, start.point);
-    const { own, previous, next } = levelsAround(at);
+    const shown = shownOutside(folds);
+    const { own, previous, next } = levelsAround(at, shown);
     const typedStars =
       typeof place !== "number" &&
       /^\*+[ \t]*$/.test(line) &&
@@ -166,9 +183,13 @@ export const pasteSubtree = (
       atLineStart(cleared) &&
       isHeadingLine(lineTextAt(cleared.text, cleared.point)) &&
       (place === undefined || typeof place === "number");
+    const starsLine = cursorLine(at);
+    const shownNow: Shown = typedStars
+      ? (index) => shown(index < starsLine ? index : index + 1)
+      : shown;
     const target = stays
       ? cleared
-      : beforeNextHeading(place === "sibling" ? endOfSubtree(cleared) : cleared);
+      : beforeNextHeading(place === "sibling" ? endOfSubtree(cleared) : cleared, shownNow);
     const first = levelOf(tree.split("\n").find(isHeadingLine) ?? "");
     const body = tree.endsWith("\n") ? tree : `${tree}\n`;
     const pasted = first === level ? body : subtreeAtLevel(body, level, tagsColumn(at));

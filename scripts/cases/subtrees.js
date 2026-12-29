@@ -71,10 +71,42 @@ const REFUSED = {
 };
 const pasting = (level, text) => `(org-paste-subtree ${level} ${lisp(text)})`;
 
+// Org pastes by the headings that show. These have the subtree at the cursor
+// folded: in Emacs by the form, for the port by the lines it is told are hidden.
+const foldedPlaces = [
+  "* A‸\n** A1\n* B\n",
+  "* A‸\n** A1\n",
+  "* A‸\n** A1",
+  "* A\n** B‸\n*** C\nc\n** D\n* E\n",
+  "* A\n** B‸\n*** C\n* E\n",
+  "‸* A\n** A1\n* B\n",
+  "* A‸\nbody\n** A1\n\n* B\n",
+  "*** A‸\n**** A1\n* B\n",
+];
+const foldAtCursor = (input) => {
+  const lines = input.replace("‸", "").split("\n");
+  const line = input.slice(0, input.indexOf("‸")).split("\n").length - 1;
+  const level = lines[line].indexOf(" ");
+  const next = lines.findIndex(
+    (text, index) => index > line && /^\*+ /.test(text) && text.indexOf(" ") <= level);
+  return { start: line, end: (next === -1 ? lines.length : next) - 1 };
+};
+// Where the fold reaches the end of a file without a final newline, Emacs
+// goes back to the start of the last line, inside the fold, and pastes there.
+const foldToEnd = (input, place) => !input.endsWith("\n") && place !== "sibling";
+const foldedPaste = (label, level, place) =>
+  g(`paste below a fold${label}`, "paste", `(progn (org-fold-subtree t) ${pasting(level, TREES.nested)})`,
+    foldedPlaces.map((input) => ({
+      input,
+      args: [TREES.nested, place, [foldAtCursor(input)]],
+      ...(foldToEnd(input, place) ? { differs: true } : {}),
+    })));
+
 module.exports = [
   g("mark", "mark", marking("nil"), entryInputs),
   g("mark one up", "mark", marking(1), entryInputs, { args: [1] }),
   g("mark five up", "mark", marking(5), ["* A\n** B\n*** C‸\n* D\n"], { args: [5] }),
+  g("mark below zero up", "mark", marking(-1), ["* A\n** B\n*** C‸\n* D\n"], { args: [-1] }),
   g("copy", "copy", taking(1), takeInputs),
   g("cut", "cut", taking(1, true), takeInputs),
   ...[2, 3, 9].flatMap((count) => [
@@ -94,6 +126,9 @@ module.exports = [
       levelPlaces.map((input) =>
         (label === "C-u" && input.startsWith("text") ? { input, differs: true } : input)),
       { args: [TREES.nested, place] })),
+  foldedPaste("", "nil", null),
+  foldedPaste(" with C-u", "'(4)", "sibling"),
+  foldedPaste(" with C-u C-u", "'(16)", "child"),
   ...Object.entries(REFUSED).map(([label, text]) =>
     g(`paste refuses ${label}`, "paste", pasting("nil", text), ["* A‸\n"], { args: [text] })),
 ];
