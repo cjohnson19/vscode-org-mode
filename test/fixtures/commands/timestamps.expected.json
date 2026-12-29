@@ -1,0 +1,4539 @@
+{
+  "up date @-1": {
+    "output": "x‸ <2027-01-05 Tue> y\n",
+    "error": "Not at a timestamp"
+  },
+  "down date @-1": {
+    "output": "x‸ <2027-01-05 Tue> y\n",
+    "error": "Not at a timestamp"
+  },
+  "up date @0": {
+    "output": "x ‸[2027-01-05 Tue] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down date @0": {
+    "output": "x ‸[2027-01-05 Tue] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up date @1": {
+    "output": "x <‸2028-01-05 Wed> y\n"
+  },
+  "down date @1": {
+    "output": "x <‸2026-01-05 Mon> y\n"
+  },
+  "up date @2": {
+    "output": "x <2‸028-01-05 Wed> y\n"
+  },
+  "down date @2": {
+    "output": "x <2‸026-01-05 Mon> y\n"
+  },
+  "up date @3": {
+    "output": "x <20‸28-01-05 Wed> y\n"
+  },
+  "down date @3": {
+    "output": "x <20‸26-01-05 Mon> y\n"
+  },
+  "up date @4": {
+    "output": "x <202‸8-01-05 Wed> y\n"
+  },
+  "down date @4": {
+    "output": "x <202‸6-01-05 Mon> y\n"
+  },
+  "up date @5": {
+    "output": "x <2028‸-01-05 Wed> y\n"
+  },
+  "down date @5": {
+    "output": "x <2026‸-01-05 Mon> y\n"
+  },
+  "up date @6": {
+    "output": "x <2027-‸02-05 Fri> y\n"
+  },
+  "down date @6": {
+    "output": "x <2026-‸12-05 Sat> y\n"
+  },
+  "up date @7": {
+    "output": "x <2027-0‸2-05 Fri> y\n"
+  },
+  "down date @7": {
+    "output": "x <2026-1‸2-05 Sat> y\n"
+  },
+  "up date @8": {
+    "output": "x <2027-02‸-05 Fri> y\n"
+  },
+  "down date @8": {
+    "output": "x <2026-12‸-05 Sat> y\n"
+  },
+  "up date @9": {
+    "output": "x <2027-01-‸06 Wed> y\n"
+  },
+  "down date @9": {
+    "output": "x <2027-01-‸04 Mon> y\n"
+  },
+  "up date @10": {
+    "output": "x <2027-01-0‸6 Wed> y\n"
+  },
+  "down date @10": {
+    "output": "x <2027-01-0‸4 Mon> y\n"
+  },
+  "up date @11": {
+    "output": "x <2027-01-06‸ Wed> y\n"
+  },
+  "down date @11": {
+    "output": "x <2027-01-04‸ Mon> y\n"
+  },
+  "up date @12": {
+    "output": "x <2027-01-06 ‸Wed> y\n"
+  },
+  "down date @12": {
+    "output": "x <2027-01-04 ‸Mon> y\n"
+  },
+  "up date @13": {
+    "output": "x <2027-01-06 W‸ed> y\n"
+  },
+  "down date @13": {
+    "output": "x <2027-01-04 M‸on> y\n"
+  },
+  "up date @14": {
+    "output": "x <2027-01-06 We‸d> y\n"
+  },
+  "down date @14": {
+    "output": "x <2027-01-04 Mo‸n> y\n"
+  },
+  "up date @15": {
+    "output": "x [2027-01-05 Tue‸] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down date @15": {
+    "output": "x [2027-01-05 Tue‸] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up date @16": {
+    "output": "x <2027-01-05 Tue>‸ y\n"
+  },
+  "down date @16": {
+    "output": "x <2027-01-05 Tue>‸ y\n"
+  },
+  "up date @17": {
+    "output": "x <2027-01-05 Tue> ‸y\n",
+    "error": "Not at a timestamp"
+  },
+  "down date @17": {
+    "output": "x <2027-01-05 Tue> ‸y\n",
+    "error": "Not at a timestamp"
+  },
+  "up inactive @-1": {
+    "output": "x‸ [2027-01-05 Tue] y\n",
+    "error": "Not at a timestamp"
+  },
+  "down inactive @-1": {
+    "output": "x‸ [2027-01-05 Tue] y\n",
+    "error": "Not at a timestamp"
+  },
+  "up inactive @0": {
+    "output": "x ‸<2027-01-05 Tue> y\n",
+    "message": "Timestamp is now active"
+  },
+  "down inactive @0": {
+    "output": "x ‸<2027-01-05 Tue> y\n",
+    "message": "Timestamp is now active"
+  },
+  "up inactive @1": {
+    "output": "x [‸2028-01-05 Wed] y\n"
+  },
+  "down inactive @1": {
+    "output": "x [‸2026-01-05 Mon] y\n"
+  },
+  "up inactive @2": {
+    "output": "x [2‸028-01-05 Wed] y\n"
+  },
+  "down inactive @2": {
+    "output": "x [2‸026-01-05 Mon] y\n"
+  },
+  "up inactive @3": {
+    "output": "x [20‸28-01-05 Wed] y\n"
+  },
+  "down inactive @3": {
+    "output": "x [20‸26-01-05 Mon] y\n"
+  },
+  "up inactive @4": {
+    "output": "x [202‸8-01-05 Wed] y\n"
+  },
+  "down inactive @4": {
+    "output": "x [202‸6-01-05 Mon] y\n"
+  },
+  "up inactive @5": {
+    "output": "x [2028‸-01-05 Wed] y\n"
+  },
+  "down inactive @5": {
+    "output": "x [2026‸-01-05 Mon] y\n"
+  },
+  "up inactive @6": {
+    "output": "x [2027-‸02-05 Fri] y\n"
+  },
+  "down inactive @6": {
+    "output": "x [2026-‸12-05 Sat] y\n"
+  },
+  "up inactive @7": {
+    "output": "x [2027-0‸2-05 Fri] y\n"
+  },
+  "down inactive @7": {
+    "output": "x [2026-1‸2-05 Sat] y\n"
+  },
+  "up inactive @8": {
+    "output": "x [2027-02‸-05 Fri] y\n"
+  },
+  "down inactive @8": {
+    "output": "x [2026-12‸-05 Sat] y\n"
+  },
+  "up inactive @9": {
+    "output": "x [2027-01-‸06 Wed] y\n"
+  },
+  "down inactive @9": {
+    "output": "x [2027-01-‸04 Mon] y\n"
+  },
+  "up inactive @10": {
+    "output": "x [2027-01-0‸6 Wed] y\n"
+  },
+  "down inactive @10": {
+    "output": "x [2027-01-0‸4 Mon] y\n"
+  },
+  "up inactive @11": {
+    "output": "x [2027-01-06‸ Wed] y\n"
+  },
+  "down inactive @11": {
+    "output": "x [2027-01-04‸ Mon] y\n"
+  },
+  "up inactive @12": {
+    "output": "x [2027-01-06 ‸Wed] y\n"
+  },
+  "down inactive @12": {
+    "output": "x [2027-01-04 ‸Mon] y\n"
+  },
+  "up inactive @13": {
+    "output": "x [2027-01-06 W‸ed] y\n"
+  },
+  "down inactive @13": {
+    "output": "x [2027-01-04 M‸on] y\n"
+  },
+  "up inactive @14": {
+    "output": "x [2027-01-06 We‸d] y\n"
+  },
+  "down inactive @14": {
+    "output": "x [2027-01-04 Mo‸n] y\n"
+  },
+  "up inactive @15": {
+    "output": "x <2027-01-05 Tue‸> y\n",
+    "message": "Timestamp is now active"
+  },
+  "down inactive @15": {
+    "output": "x <2027-01-05 Tue‸> y\n",
+    "message": "Timestamp is now active"
+  },
+  "up inactive @16": {
+    "output": "x [2027-01-05 Tue]‸ y\n"
+  },
+  "down inactive @16": {
+    "output": "x [2027-01-05 Tue]‸ y\n"
+  },
+  "up inactive @17": {
+    "output": "x [2027-01-05 Tue] ‸y\n",
+    "error": "Not at a timestamp"
+  },
+  "down inactive @17": {
+    "output": "x [2027-01-05 Tue] ‸y\n",
+    "error": "Not at a timestamp"
+  },
+  "up time @-1": {
+    "output": "x‸ <2027-01-05 Tue 10:07> y\n",
+    "error": "Not at a timestamp"
+  },
+  "down time @-1": {
+    "output": "x‸ <2027-01-05 Tue 10:07> y\n",
+    "error": "Not at a timestamp"
+  },
+  "up time @0": {
+    "output": "x ‸[2027-01-05 Tue 10:07] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down time @0": {
+    "output": "x ‸[2027-01-05 Tue 10:07] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up time @1": {
+    "output": "x <‸2028-01-05 Wed 10:07> y\n"
+  },
+  "down time @1": {
+    "output": "x <‸2026-01-05 Mon 10:07> y\n"
+  },
+  "up time @2": {
+    "output": "x <2‸028-01-05 Wed 10:07> y\n"
+  },
+  "down time @2": {
+    "output": "x <2‸026-01-05 Mon 10:07> y\n"
+  },
+  "up time @3": {
+    "output": "x <20‸28-01-05 Wed 10:07> y\n"
+  },
+  "down time @3": {
+    "output": "x <20‸26-01-05 Mon 10:07> y\n"
+  },
+  "up time @4": {
+    "output": "x <202‸8-01-05 Wed 10:07> y\n"
+  },
+  "down time @4": {
+    "output": "x <202‸6-01-05 Mon 10:07> y\n"
+  },
+  "up time @5": {
+    "output": "x <2028‸-01-05 Wed 10:07> y\n"
+  },
+  "down time @5": {
+    "output": "x <2026‸-01-05 Mon 10:07> y\n"
+  },
+  "up time @6": {
+    "output": "x <2027-‸02-05 Fri 10:07> y\n"
+  },
+  "down time @6": {
+    "output": "x <2026-‸12-05 Sat 10:07> y\n"
+  },
+  "up time @7": {
+    "output": "x <2027-0‸2-05 Fri 10:07> y\n"
+  },
+  "down time @7": {
+    "output": "x <2026-1‸2-05 Sat 10:07> y\n"
+  },
+  "up time @8": {
+    "output": "x <2027-02‸-05 Fri 10:07> y\n"
+  },
+  "down time @8": {
+    "output": "x <2026-12‸-05 Sat 10:07> y\n"
+  },
+  "up time @9": {
+    "output": "x <2027-01-‸06 Wed 10:07> y\n"
+  },
+  "down time @9": {
+    "output": "x <2027-01-‸04 Mon 10:07> y\n"
+  },
+  "up time @10": {
+    "output": "x <2027-01-0‸6 Wed 10:07> y\n"
+  },
+  "down time @10": {
+    "output": "x <2027-01-0‸4 Mon 10:07> y\n"
+  },
+  "up time @11": {
+    "output": "x <2027-01-06‸ Wed 10:07> y\n"
+  },
+  "down time @11": {
+    "output": "x <2027-01-04‸ Mon 10:07> y\n"
+  },
+  "up time @12": {
+    "output": "x <2027-01-06 ‸Wed 10:07> y\n"
+  },
+  "down time @12": {
+    "output": "x <2027-01-04 ‸Mon 10:07> y\n"
+  },
+  "up time @13": {
+    "output": "x <2027-01-06 W‸ed 10:07> y\n"
+  },
+  "down time @13": {
+    "output": "x <2027-01-04 M‸on 10:07> y\n"
+  },
+  "up time @14": {
+    "output": "x <2027-01-06 We‸d 10:07> y\n"
+  },
+  "down time @14": {
+    "output": "x <2027-01-04 Mo‸n 10:07> y\n"
+  },
+  "up time @15": {
+    "output": "x <2027-01-06 Wed‸ 10:07> y\n"
+  },
+  "down time @15": {
+    "output": "x <2027-01-04 Mon‸ 10:07> y\n"
+  },
+  "up time @16": {
+    "output": "x <2027-01-05 Tue ‸11:07> y\n"
+  },
+  "down time @16": {
+    "output": "x <2027-01-05 Tue ‸09:07> y\n"
+  },
+  "up time @17": {
+    "output": "x <2027-01-05 Tue 1‸1:07> y\n"
+  },
+  "down time @17": {
+    "output": "x <2027-01-05 Tue 0‸9:07> y\n"
+  },
+  "up time @18": {
+    "output": "x <2027-01-05 Tue 11‸:07> y\n"
+  },
+  "down time @18": {
+    "output": "x <2027-01-05 Tue 09‸:07> y\n"
+  },
+  "up time @19": {
+    "output": "x <2027-01-05 Tue 10:‸10> y\n"
+  },
+  "down time @19": {
+    "output": "x <2027-01-05 Tue 10:‸05> y\n"
+  },
+  "up time @20": {
+    "output": "x <2027-01-05 Tue 10:1‸0> y\n"
+  },
+  "down time @20": {
+    "output": "x <2027-01-05 Tue 10:0‸5> y\n"
+  },
+  "up time @21": {
+    "output": "x [2027-01-05 Tue 10:07‸] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down time @21": {
+    "output": "x [2027-01-05 Tue 10:07‸] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up time @22": {
+    "output": "x <2027-01-05 Tue 10:07>‸ y\n"
+  },
+  "down time @22": {
+    "output": "x <2027-01-05 Tue 10:07>‸ y\n"
+  },
+  "up time @23": {
+    "output": "x <2027-01-05 Tue 10:07> ‸y\n",
+    "error": "Not at a timestamp"
+  },
+  "down time @23": {
+    "output": "x <2027-01-05 Tue 10:07> ‸y\n",
+    "error": "Not at a timestamp"
+  },
+  "up time range @-1": {
+    "output": "x‸ <2027-01-05 Tue 10:00-11:32> y\n",
+    "error": "Not at a timestamp"
+  },
+  "down time range @-1": {
+    "output": "x‸ <2027-01-05 Tue 10:00-11:32> y\n",
+    "error": "Not at a timestamp"
+  },
+  "up time range @0": {
+    "output": "x ‸[2027-01-05 Tue 10:00-11:32] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down time range @0": {
+    "output": "x ‸[2027-01-05 Tue 10:00-11:32] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up time range @1": {
+    "output": "x <‸2028-01-05 Wed 10:00-11:32> y\n"
+  },
+  "down time range @1": {
+    "output": "x <‸2026-01-05 Mon 10:00-11:32> y\n"
+  },
+  "up time range @2": {
+    "output": "x <2‸028-01-05 Wed 10:00-11:32> y\n"
+  },
+  "down time range @2": {
+    "output": "x <2‸026-01-05 Mon 10:00-11:32> y\n"
+  },
+  "up time range @3": {
+    "output": "x <20‸28-01-05 Wed 10:00-11:32> y\n"
+  },
+  "down time range @3": {
+    "output": "x <20‸26-01-05 Mon 10:00-11:32> y\n"
+  },
+  "up time range @4": {
+    "output": "x <202‸8-01-05 Wed 10:00-11:32> y\n"
+  },
+  "down time range @4": {
+    "output": "x <202‸6-01-05 Mon 10:00-11:32> y\n"
+  },
+  "up time range @5": {
+    "output": "x <2028‸-01-05 Wed 10:00-11:32> y\n"
+  },
+  "down time range @5": {
+    "output": "x <2026‸-01-05 Mon 10:00-11:32> y\n"
+  },
+  "up time range @6": {
+    "output": "x <2027-‸02-05 Fri 10:00-11:32> y\n"
+  },
+  "down time range @6": {
+    "output": "x <2026-‸12-05 Sat 10:00-11:32> y\n"
+  },
+  "up time range @7": {
+    "output": "x <2027-0‸2-05 Fri 10:00-11:32> y\n"
+  },
+  "down time range @7": {
+    "output": "x <2026-1‸2-05 Sat 10:00-11:32> y\n"
+  },
+  "up time range @8": {
+    "output": "x <2027-02‸-05 Fri 10:00-11:32> y\n"
+  },
+  "down time range @8": {
+    "output": "x <2026-12‸-05 Sat 10:00-11:32> y\n"
+  },
+  "up time range @9": {
+    "output": "x <2027-01-‸06 Wed 10:00-11:32> y\n"
+  },
+  "down time range @9": {
+    "output": "x <2027-01-‸04 Mon 10:00-11:32> y\n"
+  },
+  "up time range @10": {
+    "output": "x <2027-01-0‸6 Wed 10:00-11:32> y\n"
+  },
+  "down time range @10": {
+    "output": "x <2027-01-0‸4 Mon 10:00-11:32> y\n"
+  },
+  "up time range @11": {
+    "output": "x <2027-01-06‸ Wed 10:00-11:32> y\n"
+  },
+  "down time range @11": {
+    "output": "x <2027-01-04‸ Mon 10:00-11:32> y\n"
+  },
+  "up time range @12": {
+    "output": "x <2027-01-06 ‸Wed 10:00-11:32> y\n"
+  },
+  "down time range @12": {
+    "output": "x <2027-01-04 ‸Mon 10:00-11:32> y\n"
+  },
+  "up time range @13": {
+    "output": "x <2027-01-06 W‸ed 10:00-11:32> y\n"
+  },
+  "down time range @13": {
+    "output": "x <2027-01-04 M‸on 10:00-11:32> y\n"
+  },
+  "up time range @14": {
+    "output": "x <2027-01-06 We‸d 10:00-11:32> y\n"
+  },
+  "down time range @14": {
+    "output": "x <2027-01-04 Mo‸n 10:00-11:32> y\n"
+  },
+  "up time range @15": {
+    "output": "x <2027-01-06 Wed‸ 10:00-11:32> y\n"
+  },
+  "down time range @15": {
+    "output": "x <2027-01-04 Mon‸ 10:00-11:32> y\n"
+  },
+  "up time range @16": {
+    "output": "x <2027-01-05 Tue ‸11:00-12:32> y\n"
+  },
+  "down time range @16": {
+    "output": "x <2027-01-05 Tue ‸09:00-10:32> y\n"
+  },
+  "up time range @17": {
+    "output": "x <2027-01-05 Tue 1‸1:00-12:32> y\n"
+  },
+  "down time range @17": {
+    "output": "x <2027-01-05 Tue 0‸9:00-10:32> y\n"
+  },
+  "up time range @18": {
+    "output": "x <2027-01-05 Tue 11‸:00-12:32> y\n"
+  },
+  "down time range @18": {
+    "output": "x <2027-01-05 Tue 09‸:00-10:32> y\n"
+  },
+  "up time range @19": {
+    "output": "x <2027-01-05 Tue 10:‸05-11:35> y\n"
+  },
+  "down time range @19": {
+    "output": "x <2027-01-05 Tue 09:‸55-11:30> y\n"
+  },
+  "up time range @20": {
+    "output": "x <2027-01-05 Tue 10:0‸5-11:35> y\n"
+  },
+  "down time range @20": {
+    "output": "x <2027-01-05 Tue 09:5‸5-11:30> y\n"
+  },
+  "up time range @21": {
+    "output": "x <2027-01-05 Tue 10:0‸5-11:35> y\n"
+  },
+  "down time range @21": {
+    "output": "x <2027-01-05 Tue 09:5‸5-11:30> y\n"
+  },
+  "up time range @22": {
+    "output": "x <2027-01-05 Tue 10:00-‸12:32> y\n"
+  },
+  "down time range @22": {
+    "output": "x <2027-01-05 Tue 10:00-‸10:32> y\n"
+  },
+  "up time range @23": {
+    "output": "x <2027-01-05 Tue 10:00-1‸2:32> y\n"
+  },
+  "down time range @23": {
+    "output": "x <2027-01-05 Tue 10:00-1‸0:32> y\n"
+  },
+  "up time range @24": {
+    "output": "x <2027-01-05 Tue 10:00-12‸:32> y\n"
+  },
+  "down time range @24": {
+    "output": "x <2027-01-05 Tue 10:00-10‸:32> y\n"
+  },
+  "up time range @25": {
+    "output": "x <2027-01-05 Tue 10:00-11:‸33> y\n"
+  },
+  "down time range @25": {
+    "output": "x <2027-01-05 Tue 10:00-11:‸31> y\n"
+  },
+  "up time range @26": {
+    "output": "x <2027-01-05 Tue 10:00-11:3‸3> y\n"
+  },
+  "down time range @26": {
+    "output": "x <2027-01-05 Tue 10:00-11:3‸1> y\n"
+  },
+  "up time range @27": {
+    "output": "x [2027-01-05 Tue 10:00-11:32‸] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down time range @27": {
+    "output": "x [2027-01-05 Tue 10:00-11:32‸] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up time range @28": {
+    "output": "x <2027-01-05 Tue 10:00-11:32>‸ y\n"
+  },
+  "down time range @28": {
+    "output": "x <2027-01-05 Tue 10:00-11:32>‸ y\n"
+  },
+  "up time range @29": {
+    "output": "x <2027-01-05 Tue 10:00-11:32> ‸y\n",
+    "error": "Not at a timestamp"
+  },
+  "down time range @29": {
+    "output": "x <2027-01-05 Tue 10:00-11:32> ‸y\n",
+    "error": "Not at a timestamp"
+  },
+  "up repeater and warning @-1": {
+    "output": "x‸ <2027-01-05 Tue 10:00 +1w -2d> y\n",
+    "error": "Not at a timestamp"
+  },
+  "down repeater and warning @-1": {
+    "output": "x‸ <2027-01-05 Tue 10:00 +1w -2d> y\n",
+    "error": "Not at a timestamp"
+  },
+  "up repeater and warning @0": {
+    "output": "x ‸[2027-01-05 Tue 10:00 +1w -2d] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down repeater and warning @0": {
+    "output": "x ‸[2027-01-05 Tue 10:00 +1w -2d] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up repeater and warning @1": {
+    "output": "x <‸2028-01-05 Wed 10:00 +1w -2d> y\n"
+  },
+  "down repeater and warning @1": {
+    "output": "x <‸2026-01-05 Mon 10:00 +1w -2d> y\n"
+  },
+  "up repeater and warning @2": {
+    "output": "x <2‸028-01-05 Wed 10:00 +1w -2d> y\n"
+  },
+  "down repeater and warning @2": {
+    "output": "x <2‸026-01-05 Mon 10:00 +1w -2d> y\n"
+  },
+  "up repeater and warning @3": {
+    "output": "x <20‸28-01-05 Wed 10:00 +1w -2d> y\n"
+  },
+  "down repeater and warning @3": {
+    "output": "x <20‸26-01-05 Mon 10:00 +1w -2d> y\n"
+  },
+  "up repeater and warning @4": {
+    "output": "x <202‸8-01-05 Wed 10:00 +1w -2d> y\n"
+  },
+  "down repeater and warning @4": {
+    "output": "x <202‸6-01-05 Mon 10:00 +1w -2d> y\n"
+  },
+  "up repeater and warning @5": {
+    "output": "x <2028‸-01-05 Wed 10:00 +1w -2d> y\n"
+  },
+  "down repeater and warning @5": {
+    "output": "x <2026‸-01-05 Mon 10:00 +1w -2d> y\n"
+  },
+  "up repeater and warning @6": {
+    "output": "x <2027-‸02-05 Fri 10:00 +1w -2d> y\n"
+  },
+  "down repeater and warning @6": {
+    "output": "x <2026-‸12-05 Sat 10:00 +1w -2d> y\n"
+  },
+  "up repeater and warning @7": {
+    "output": "x <2027-0‸2-05 Fri 10:00 +1w -2d> y\n"
+  },
+  "down repeater and warning @7": {
+    "output": "x <2026-1‸2-05 Sat 10:00 +1w -2d> y\n"
+  },
+  "up repeater and warning @8": {
+    "output": "x <2027-02‸-05 Fri 10:00 +1w -2d> y\n"
+  },
+  "down repeater and warning @8": {
+    "output": "x <2026-12‸-05 Sat 10:00 +1w -2d> y\n"
+  },
+  "up repeater and warning @9": {
+    "output": "x <2027-01-‸06 Wed 10:00 +1w -2d> y\n"
+  },
+  "down repeater and warning @9": {
+    "output": "x <2027-01-‸04 Mon 10:00 +1w -2d> y\n"
+  },
+  "up repeater and warning @10": {
+    "output": "x <2027-01-0‸6 Wed 10:00 +1w -2d> y\n"
+  },
+  "down repeater and warning @10": {
+    "output": "x <2027-01-0‸4 Mon 10:00 +1w -2d> y\n"
+  },
+  "up repeater and warning @11": {
+    "output": "x <2027-01-06‸ Wed 10:00 +1w -2d> y\n"
+  },
+  "down repeater and warning @11": {
+    "output": "x <2027-01-04‸ Mon 10:00 +1w -2d> y\n"
+  },
+  "up repeater and warning @12": {
+    "output": "x <2027-01-06 ‸Wed 10:00 +1w -2d> y\n"
+  },
+  "down repeater and warning @12": {
+    "output": "x <2027-01-04 ‸Mon 10:00 +1w -2d> y\n"
+  },
+  "up repeater and warning @13": {
+    "output": "x <2027-01-06 W‸ed 10:00 +1w -2d> y\n"
+  },
+  "down repeater and warning @13": {
+    "output": "x <2027-01-04 M‸on 10:00 +1w -2d> y\n"
+  },
+  "up repeater and warning @14": {
+    "output": "x <2027-01-06 We‸d 10:00 +1w -2d> y\n"
+  },
+  "down repeater and warning @14": {
+    "output": "x <2027-01-04 Mo‸n 10:00 +1w -2d> y\n"
+  },
+  "up repeater and warning @15": {
+    "output": "x <2027-01-06 Wed‸ 10:00 +1w -2d> y\n"
+  },
+  "down repeater and warning @15": {
+    "output": "x <2027-01-04 Mon‸ 10:00 +1w -2d> y\n"
+  },
+  "up repeater and warning @16": {
+    "output": "x <2027-01-05 Tue ‸11:00 +1w -2d> y\n"
+  },
+  "down repeater and warning @16": {
+    "output": "x <2027-01-05 Tue ‸09:00 +1w -2d> y\n"
+  },
+  "up repeater and warning @17": {
+    "output": "x <2027-01-05 Tue 1‸1:00 +1w -2d> y\n"
+  },
+  "down repeater and warning @17": {
+    "output": "x <2027-01-05 Tue 0‸9:00 +1w -2d> y\n"
+  },
+  "up repeater and warning @18": {
+    "output": "x <2027-01-05 Tue 11‸:00 +1w -2d> y\n"
+  },
+  "down repeater and warning @18": {
+    "output": "x <2027-01-05 Tue 09‸:00 +1w -2d> y\n"
+  },
+  "up repeater and warning @19": {
+    "output": "x <2027-01-05 Tue 10:‸05 +1w -2d> y\n"
+  },
+  "down repeater and warning @19": {
+    "output": "x <2027-01-05 Tue 09:‸55 +1w -2d> y\n"
+  },
+  "up repeater and warning @20": {
+    "output": "x <2027-01-05 Tue 10:0‸5 +1w -2d> y\n"
+  },
+  "down repeater and warning @20": {
+    "output": "x <2027-01-05 Tue 09:5‸5 +1w -2d> y\n"
+  },
+  "up repeater and warning @21": {
+    "output": "x <2027-01-05 Tue 10:0‸5 +1w -2d> y\n"
+  },
+  "down repeater and warning @21": {
+    "output": "x <2027-01-05 Tue 09:5‸5 +1w -2d> y\n"
+  },
+  "up repeater and warning @22": {
+    "output": "x <2027-01-05 Tue 10:00 ‸+1w -2d> y\n"
+  },
+  "down repeater and warning @22": {
+    "output": "x <2027-01-05 Tue 10:00 ‸+1w -2d> y\n"
+  },
+  "up repeater and warning @23": {
+    "output": "x <2027-01-05 Tue 10:00 +‸2w -2d> y\n"
+  },
+  "down repeater and warning @23": {
+    "output": "x <2027-01-05 Tue 10:00 +‸1w -2d> y\n"
+  },
+  "up repeater and warning @24": {
+    "output": "x <2027-01-05 Tue 10:00 +1‸m -2d> y\n"
+  },
+  "down repeater and warning @24": {
+    "output": "x <2027-01-05 Tue 10:00 +1‸d -2d> y\n"
+  },
+  "up repeater and warning @25": {
+    "output": "x <2027-01-05 Tue 10:00 +1m‸ -2d> y\n"
+  },
+  "down repeater and warning @25": {
+    "output": "x <2027-01-05 Tue 10:00 +1d‸ -2d> y\n"
+  },
+  "up repeater and warning @26": {
+    "output": "x <2027-01-05 Tue 10:00 +1w ‸-2d> y\n"
+  },
+  "down repeater and warning @26": {
+    "output": "x <2027-01-05 Tue 10:00 +1w ‸-2d> y\n"
+  },
+  "up repeater and warning @27": {
+    "output": "x <2027-01-05 Tue 10:00 +1w -‸3d> y\n"
+  },
+  "down repeater and warning @27": {
+    "output": "x <2027-01-05 Tue 10:00 +1w -‸1d> y\n"
+  },
+  "up repeater and warning @28": {
+    "output": "x <2027-01-05 Tue 10:00 +1w -2‸w> y\n"
+  },
+  "down repeater and warning @28": {
+    "output": "x <2027-01-05 Tue 10:00 +1w -2‸d> y\n"
+  },
+  "up repeater and warning @29": {
+    "output": "x [2027-01-05 Tue 10:00 +1w -2d‸] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down repeater and warning @29": {
+    "output": "x [2027-01-05 Tue 10:00 +1w -2d‸] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up repeater and warning @30": {
+    "output": "x <2027-01-05 Tue 10:00 +1w -2d>‸ y\n"
+  },
+  "down repeater and warning @30": {
+    "output": "x <2027-01-05 Tue 10:00 +1w -2d>‸ y\n"
+  },
+  "up repeater and warning @31": {
+    "output": "x <2027-01-05 Tue 10:00 +1w -2d> ‸y\n",
+    "error": "Not at a timestamp"
+  },
+  "down repeater and warning @31": {
+    "output": "x <2027-01-05 Tue 10:00 +1w -2d> ‸y\n",
+    "error": "Not at a timestamp"
+  },
+  "up no day name @-1": {
+    "output": "x‸ <2027-01-05> y\n",
+    "error": "Not at a timestamp"
+  },
+  "down no day name @-1": {
+    "output": "x‸ <2027-01-05> y\n",
+    "error": "Not at a timestamp"
+  },
+  "up no day name @0": {
+    "output": "x ‸[2027-01-05] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down no day name @0": {
+    "output": "x ‸[2027-01-05] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up no day name @1": {
+    "output": "x <‸2028-01-05 Wed> y\n"
+  },
+  "down no day name @1": {
+    "output": "x <‸2026-01-05 Mon> y\n"
+  },
+  "up no day name @2": {
+    "output": "x <2‸028-01-05 Wed> y\n"
+  },
+  "down no day name @2": {
+    "output": "x <2‸026-01-05 Mon> y\n"
+  },
+  "up no day name @3": {
+    "output": "x <20‸28-01-05 Wed> y\n"
+  },
+  "down no day name @3": {
+    "output": "x <20‸26-01-05 Mon> y\n"
+  },
+  "up no day name @4": {
+    "output": "x <202‸8-01-05 Wed> y\n"
+  },
+  "down no day name @4": {
+    "output": "x <202‸6-01-05 Mon> y\n"
+  },
+  "up no day name @5": {
+    "output": "x <2028‸-01-05 Wed> y\n"
+  },
+  "down no day name @5": {
+    "output": "x <2026‸-01-05 Mon> y\n"
+  },
+  "up no day name @6": {
+    "output": "x <2027-‸02-05 Fri> y\n"
+  },
+  "down no day name @6": {
+    "output": "x <2026-‸12-05 Sat> y\n"
+  },
+  "up no day name @7": {
+    "output": "x <2027-0‸2-05 Fri> y\n"
+  },
+  "down no day name @7": {
+    "output": "x <2026-1‸2-05 Sat> y\n"
+  },
+  "up no day name @8": {
+    "output": "x <2027-02‸-05 Fri> y\n"
+  },
+  "down no day name @8": {
+    "output": "x <2026-12‸-05 Sat> y\n"
+  },
+  "up no day name @9": {
+    "output": "x <2027-01-‸06 Wed> y\n"
+  },
+  "down no day name @9": {
+    "output": "x <2027-01-‸04 Mon> y\n"
+  },
+  "up no day name @10": {
+    "output": "x <2027-01-0‸6 Wed> y\n"
+  },
+  "down no day name @10": {
+    "output": "x <2027-01-0‸4 Mon> y\n"
+  },
+  "up no day name @11": {
+    "output": "x [2027-01-05‸] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down no day name @11": {
+    "output": "x [2027-01-05‸] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up no day name @12": {
+    "output": "x <2027-01-05 Tue>‸ y\n"
+  },
+  "down no day name @12": {
+    "output": "x <2027-01-05 Tue>‸ y\n"
+  },
+  "up no day name @13": {
+    "output": "x <2027-01-05> ‸y\n",
+    "error": "Not at a timestamp"
+  },
+  "down no day name @13": {
+    "output": "x <2027-01-05> ‸y\n",
+    "error": "Not at a timestamp"
+  },
+  "up time, no day name @-1": {
+    "output": "x‸ <2027-01-05 23:58> y\n",
+    "error": "Not at a timestamp"
+  },
+  "down time, no day name @-1": {
+    "output": "x‸ <2027-01-05 23:58> y\n",
+    "error": "Not at a timestamp"
+  },
+  "up time, no day name @0": {
+    "output": "x ‸[2027-01-05 23:58] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down time, no day name @0": {
+    "output": "x ‸[2027-01-05 23:58] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up time, no day name @1": {
+    "output": "x <‸2028-01-05 Wed 23:58> y\n"
+  },
+  "down time, no day name @1": {
+    "output": "x <‸2026-01-05 Mon 23:58> y\n"
+  },
+  "up time, no day name @2": {
+    "output": "x <2‸028-01-05 Wed 23:58> y\n"
+  },
+  "down time, no day name @2": {
+    "output": "x <2‸026-01-05 Mon 23:58> y\n"
+  },
+  "up time, no day name @3": {
+    "output": "x <20‸28-01-05 Wed 23:58> y\n"
+  },
+  "down time, no day name @3": {
+    "output": "x <20‸26-01-05 Mon 23:58> y\n"
+  },
+  "up time, no day name @4": {
+    "output": "x <202‸8-01-05 Wed 23:58> y\n"
+  },
+  "down time, no day name @4": {
+    "output": "x <202‸6-01-05 Mon 23:58> y\n"
+  },
+  "up time, no day name @5": {
+    "output": "x <2028‸-01-05 Wed 23:58> y\n"
+  },
+  "down time, no day name @5": {
+    "output": "x <2026‸-01-05 Mon 23:58> y\n"
+  },
+  "up time, no day name @6": {
+    "output": "x <2027-‸02-05 Fri 23:58> y\n"
+  },
+  "down time, no day name @6": {
+    "output": "x <2026-‸12-05 Sat 23:58> y\n"
+  },
+  "up time, no day name @7": {
+    "output": "x <2027-0‸2-05 Fri 23:58> y\n"
+  },
+  "down time, no day name @7": {
+    "output": "x <2026-1‸2-05 Sat 23:58> y\n"
+  },
+  "up time, no day name @8": {
+    "output": "x <2027-02‸-05 Fri 23:58> y\n"
+  },
+  "down time, no day name @8": {
+    "output": "x <2026-12‸-05 Sat 23:58> y\n"
+  },
+  "up time, no day name @9": {
+    "output": "x <2027-01-‸06 Wed 23:58> y\n"
+  },
+  "down time, no day name @9": {
+    "output": "x <2027-01-‸04 Mon 23:58> y\n"
+  },
+  "up time, no day name @10": {
+    "output": "x <2027-01-0‸6 Wed 23:58> y\n"
+  },
+  "down time, no day name @10": {
+    "output": "x <2027-01-0‸4 Mon 23:58> y\n"
+  },
+  "up time, no day name @11": {
+    "output": "x <2027-01-06‸ Wed 23:58> y\n"
+  },
+  "down time, no day name @11": {
+    "output": "x <2027-01-04‸ Mon 23:58> y\n"
+  },
+  "up time, no day name @12": {
+    "output": "x <2027-01-06 ‸Wed 00:58> y\n"
+  },
+  "down time, no day name @12": {
+    "output": "x <2027-01-05 ‸Tue 22:58> y\n"
+  },
+  "up time, no day name @13": {
+    "output": "x <2027-01-06 W‸ed 00:58> y\n"
+  },
+  "down time, no day name @13": {
+    "output": "x <2027-01-05 T‸ue 22:58> y\n"
+  },
+  "up time, no day name @14": {
+    "output": "x <2027-01-06 We‸d 00:58> y\n"
+  },
+  "down time, no day name @14": {
+    "output": "x <2027-01-05 Tu‸e 22:58> y\n"
+  },
+  "up time, no day name @15": {
+    "output": "x <2027-01-06 Wed‸ 00:00> y\n"
+  },
+  "down time, no day name @15": {
+    "output": "x <2027-01-05 Tue‸ 23:55> y\n"
+  },
+  "up time, no day name @16": {
+    "output": "x <2027-01-06 Wed ‸00:00> y\n"
+  },
+  "down time, no day name @16": {
+    "output": "x <2027-01-05 Tue ‸23:55> y\n"
+  },
+  "up time, no day name @17": {
+    "output": "x [2027-01-05 23:58‸] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down time, no day name @17": {
+    "output": "x [2027-01-05 23:58‸] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up time, no day name @18": {
+    "output": "x <2027-01-05 Tue 23:58>‸ y\n"
+  },
+  "down time, no day name @18": {
+    "output": "x <2027-01-05 Tue 23:58>‸ y\n"
+  },
+  "up time, no day name @19": {
+    "output": "x <2027-01-05 23:58> ‸y\n",
+    "error": "Not at a timestamp"
+  },
+  "down time, no day name @19": {
+    "output": "x <2027-01-05 23:58> ‸y\n",
+    "error": "Not at a timestamp"
+  },
+  "right date @-1": {
+    "output": "x‸ <2027-01-05 Tue> y\n",
+    "error": "Not at a timestamp"
+  },
+  "right date @0": {
+    "output": "x ‸<2027-01-06 Wed> y\n"
+  },
+  "right date @1": {
+    "output": "x <‸2027-01-06 Wed> y\n"
+  },
+  "right date @2": {
+    "output": "x <2‸027-01-06 Wed> y\n"
+  },
+  "right date @3": {
+    "output": "x <20‸27-01-06 Wed> y\n"
+  },
+  "right date @4": {
+    "output": "x <202‸7-01-06 Wed> y\n"
+  },
+  "right date @5": {
+    "output": "x <2027‸-01-06 Wed> y\n"
+  },
+  "right date @6": {
+    "output": "x <2027-‸01-06 Wed> y\n"
+  },
+  "right date @7": {
+    "output": "x <2027-0‸1-06 Wed> y\n"
+  },
+  "right date @8": {
+    "output": "x <2027-01‸-06 Wed> y\n"
+  },
+  "right date @9": {
+    "output": "x <2027-01-‸06 Wed> y\n"
+  },
+  "right date @10": {
+    "output": "x <2027-01-0‸6 Wed> y\n"
+  },
+  "right date @11": {
+    "output": "x <2027-01-06‸ Wed> y\n"
+  },
+  "right date @12": {
+    "output": "x <2027-01-06 ‸Wed> y\n"
+  },
+  "right date @13": {
+    "output": "x <2027-01-06 W‸ed> y\n"
+  },
+  "right date @14": {
+    "output": "x <2027-01-06 We‸d> y\n"
+  },
+  "right date @15": {
+    "output": "x <2027-01-06 Wed‸> y\n"
+  },
+  "right date @16": {
+    "output": "x <2027-01-06 Wed>‸ y\n"
+  },
+  "right date @17": {
+    "output": "x <2027-01-05 Tue> ‸y\n",
+    "error": "Not at a timestamp"
+  },
+  "right time @-1": {
+    "output": "x‸ <2027-01-05 Tue 10:07> y\n",
+    "error": "Not at a timestamp"
+  },
+  "right time @0": {
+    "output": "x ‸<2027-01-06 Wed 10:07> y\n"
+  },
+  "right time @1": {
+    "output": "x <‸2027-01-06 Wed 10:07> y\n"
+  },
+  "right time @2": {
+    "output": "x <2‸027-01-06 Wed 10:07> y\n"
+  },
+  "right time @3": {
+    "output": "x <20‸27-01-06 Wed 10:07> y\n"
+  },
+  "right time @4": {
+    "output": "x <202‸7-01-06 Wed 10:07> y\n"
+  },
+  "right time @5": {
+    "output": "x <2027‸-01-06 Wed 10:07> y\n"
+  },
+  "right time @6": {
+    "output": "x <2027-‸01-06 Wed 10:07> y\n"
+  },
+  "right time @7": {
+    "output": "x <2027-0‸1-06 Wed 10:07> y\n"
+  },
+  "right time @8": {
+    "output": "x <2027-01‸-06 Wed 10:07> y\n"
+  },
+  "right time @9": {
+    "output": "x <2027-01-‸06 Wed 10:07> y\n"
+  },
+  "right time @10": {
+    "output": "x <2027-01-0‸6 Wed 10:07> y\n"
+  },
+  "right time @11": {
+    "output": "x <2027-01-06‸ Wed 10:07> y\n"
+  },
+  "right time @12": {
+    "output": "x <2027-01-06 ‸Wed 10:07> y\n"
+  },
+  "right time @13": {
+    "output": "x <2027-01-06 W‸ed 10:07> y\n"
+  },
+  "right time @14": {
+    "output": "x <2027-01-06 We‸d 10:07> y\n"
+  },
+  "right time @15": {
+    "output": "x <2027-01-06 Wed‸ 10:07> y\n"
+  },
+  "right time @16": {
+    "output": "x <2027-01-06 Wed ‸10:07> y\n"
+  },
+  "right time @17": {
+    "output": "x <2027-01-06 Wed 1‸0:07> y\n"
+  },
+  "right time @18": {
+    "output": "x <2027-01-06 Wed 10‸:07> y\n"
+  },
+  "right time @19": {
+    "output": "x <2027-01-06 Wed 10:‸07> y\n"
+  },
+  "right time @20": {
+    "output": "x <2027-01-06 Wed 10:0‸7> y\n"
+  },
+  "right time @21": {
+    "output": "x <2027-01-06 Wed 10:07‸> y\n"
+  },
+  "right time @22": {
+    "output": "x <2027-01-06 Wed 10:07>‸ y\n"
+  },
+  "right time @23": {
+    "output": "x <2027-01-05 Tue 10:07> ‸y\n",
+    "error": "Not at a timestamp"
+  },
+  "right time range @-1": {
+    "output": "x‸ <2027-01-05 Tue 10:00-11:32> y\n",
+    "error": "Not at a timestamp"
+  },
+  "right time range @0": {
+    "output": "x ‸<2027-01-06 Wed 10:00-11:32> y\n"
+  },
+  "right time range @1": {
+    "output": "x <‸2027-01-06 Wed 10:00-11:32> y\n"
+  },
+  "right time range @2": {
+    "output": "x <2‸027-01-06 Wed 10:00-11:32> y\n"
+  },
+  "right time range @3": {
+    "output": "x <20‸27-01-06 Wed 10:00-11:32> y\n"
+  },
+  "right time range @4": {
+    "output": "x <202‸7-01-06 Wed 10:00-11:32> y\n"
+  },
+  "right time range @5": {
+    "output": "x <2027‸-01-06 Wed 10:00-11:32> y\n"
+  },
+  "right time range @6": {
+    "output": "x <2027-‸01-06 Wed 10:00-11:32> y\n"
+  },
+  "right time range @7": {
+    "output": "x <2027-0‸1-06 Wed 10:00-11:32> y\n"
+  },
+  "right time range @8": {
+    "output": "x <2027-01‸-06 Wed 10:00-11:32> y\n"
+  },
+  "right time range @9": {
+    "output": "x <2027-01-‸06 Wed 10:00-11:32> y\n"
+  },
+  "right time range @10": {
+    "output": "x <2027-01-0‸6 Wed 10:00-11:32> y\n"
+  },
+  "right time range @11": {
+    "output": "x <2027-01-06‸ Wed 10:00-11:32> y\n"
+  },
+  "right time range @12": {
+    "output": "x <2027-01-06 ‸Wed 10:00-11:32> y\n"
+  },
+  "right time range @13": {
+    "output": "x <2027-01-06 W‸ed 10:00-11:32> y\n"
+  },
+  "right time range @14": {
+    "output": "x <2027-01-06 We‸d 10:00-11:32> y\n"
+  },
+  "right time range @15": {
+    "output": "x <2027-01-06 Wed‸ 10:00-11:32> y\n"
+  },
+  "right time range @16": {
+    "output": "x <2027-01-06 Wed ‸10:00-11:32> y\n"
+  },
+  "right time range @17": {
+    "output": "x <2027-01-06 Wed 1‸0:00-11:32> y\n"
+  },
+  "right time range @18": {
+    "output": "x <2027-01-06 Wed 10‸:00-11:32> y\n"
+  },
+  "right time range @19": {
+    "output": "x <2027-01-06 Wed 10:‸00-11:32> y\n"
+  },
+  "right time range @20": {
+    "output": "x <2027-01-06 Wed 10:0‸0-11:32> y\n"
+  },
+  "right time range @21": {
+    "output": "x <2027-01-06 Wed 10:0‸0-11:32> y\n"
+  },
+  "right time range @22": {
+    "output": "x <2027-01-06 Wed 10:00-‸11:32> y\n"
+  },
+  "right time range @23": {
+    "output": "x <2027-01-06 Wed 10:00-1‸1:32> y\n"
+  },
+  "right time range @24": {
+    "output": "x <2027-01-06 Wed 10:00-11‸:32> y\n"
+  },
+  "right time range @25": {
+    "output": "x <2027-01-06 Wed 10:00-11:‸32> y\n"
+  },
+  "right time range @26": {
+    "output": "x <2027-01-06 Wed 10:00-11:3‸2> y\n"
+  },
+  "right time range @27": {
+    "output": "x <2027-01-06 Wed 10:00-11:32‸> y\n"
+  },
+  "right time range @28": {
+    "output": "x <2027-01-06 Wed 10:00-11:32>‸ y\n"
+  },
+  "right time range @29": {
+    "output": "x <2027-01-05 Tue 10:00-11:32> ‸y\n",
+    "error": "Not at a timestamp"
+  },
+  "right repeater and warning @-1": {
+    "output": "x‸ <2027-01-05 Tue 10:00 +1w -2d> y\n",
+    "error": "Not at a timestamp"
+  },
+  "right repeater and warning @0": {
+    "output": "x ‸<2027-01-06 Wed 10:00 +1w -2d> y\n"
+  },
+  "right repeater and warning @1": {
+    "output": "x <‸2027-01-06 Wed 10:00 +1w -2d> y\n"
+  },
+  "right repeater and warning @2": {
+    "output": "x <2‸027-01-06 Wed 10:00 +1w -2d> y\n"
+  },
+  "right repeater and warning @3": {
+    "output": "x <20‸27-01-06 Wed 10:00 +1w -2d> y\n"
+  },
+  "right repeater and warning @4": {
+    "output": "x <202‸7-01-06 Wed 10:00 +1w -2d> y\n"
+  },
+  "right repeater and warning @5": {
+    "output": "x <2027‸-01-06 Wed 10:00 +1w -2d> y\n"
+  },
+  "right repeater and warning @6": {
+    "output": "x <2027-‸01-06 Wed 10:00 +1w -2d> y\n"
+  },
+  "right repeater and warning @7": {
+    "output": "x <2027-0‸1-06 Wed 10:00 +1w -2d> y\n"
+  },
+  "right repeater and warning @8": {
+    "output": "x <2027-01‸-06 Wed 10:00 +1w -2d> y\n"
+  },
+  "right repeater and warning @9": {
+    "output": "x <2027-01-‸06 Wed 10:00 +1w -2d> y\n"
+  },
+  "right repeater and warning @10": {
+    "output": "x <2027-01-0‸6 Wed 10:00 +1w -2d> y\n"
+  },
+  "right repeater and warning @11": {
+    "output": "x <2027-01-06‸ Wed 10:00 +1w -2d> y\n"
+  },
+  "right repeater and warning @12": {
+    "output": "x <2027-01-06 ‸Wed 10:00 +1w -2d> y\n"
+  },
+  "right repeater and warning @13": {
+    "output": "x <2027-01-06 W‸ed 10:00 +1w -2d> y\n"
+  },
+  "right repeater and warning @14": {
+    "output": "x <2027-01-06 We‸d 10:00 +1w -2d> y\n"
+  },
+  "right repeater and warning @15": {
+    "output": "x <2027-01-06 Wed‸ 10:00 +1w -2d> y\n"
+  },
+  "right repeater and warning @16": {
+    "output": "x <2027-01-06 Wed ‸10:00 +1w -2d> y\n"
+  },
+  "right repeater and warning @17": {
+    "output": "x <2027-01-06 Wed 1‸0:00 +1w -2d> y\n"
+  },
+  "right repeater and warning @18": {
+    "output": "x <2027-01-06 Wed 10‸:00 +1w -2d> y\n"
+  },
+  "right repeater and warning @19": {
+    "output": "x <2027-01-06 Wed 10:‸00 +1w -2d> y\n"
+  },
+  "right repeater and warning @20": {
+    "output": "x <2027-01-06 Wed 10:0‸0 +1w -2d> y\n"
+  },
+  "right repeater and warning @21": {
+    "output": "x <2027-01-06 Wed 10:0‸0 +1w -2d> y\n"
+  },
+  "right repeater and warning @22": {
+    "output": "x <2027-01-06 Wed 10:00 ‸+1w -2d> y\n"
+  },
+  "right repeater and warning @23": {
+    "output": "x <2027-01-06 Wed 10:00 +‸1w -2d> y\n"
+  },
+  "right repeater and warning @24": {
+    "output": "x <2027-01-06 Wed 10:00 +1‸w -2d> y\n"
+  },
+  "right repeater and warning @25": {
+    "output": "x <2027-01-06 Wed 10:00 +1w‸ -2d> y\n"
+  },
+  "right repeater and warning @26": {
+    "output": "x <2027-01-06 Wed 10:00 +1w ‸-2d> y\n"
+  },
+  "right repeater and warning @27": {
+    "output": "x <2027-01-06 Wed 10:00 +1w -‸2d> y\n"
+  },
+  "right repeater and warning @28": {
+    "output": "x <2027-01-06 Wed 10:00 +1w -2‸d> y\n"
+  },
+  "right repeater and warning @29": {
+    "output": "x <2027-01-06 Wed 10:00 +1w -2d‸> y\n"
+  },
+  "right repeater and warning @30": {
+    "output": "x <2027-01-06 Wed 10:00 +1w -2d>‸ y\n"
+  },
+  "right repeater and warning @31": {
+    "output": "x <2027-01-05 Tue 10:00 +1w -2d> ‸y\n",
+    "error": "Not at a timestamp"
+  },
+  "up month end on bracket": {
+    "output": "‸[2027-01-31 Sun]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down month end on bracket": {
+    "output": "‸[2027-01-31 Sun]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up month end on year": {
+    "output": "<2‸028-01-31 Mon>\n"
+  },
+  "down month end on year": {
+    "output": "<2‸026-01-31 Sat>\n"
+  },
+  "up month end on month": {
+    "output": "<2027-‸03-03 Wed>\n"
+  },
+  "down month end on month": {
+    "output": "<2026-‸12-31 Thu>\n"
+  },
+  "up month end on day": {
+    "output": "<2027-02-‸01 Mon>\n"
+  },
+  "down month end on day": {
+    "output": "<2027-01-‸30 Sat>\n"
+  },
+  "right month end on day": {
+    "output": "<2027-02-‸01 Mon>\n"
+  },
+  "left month end on day": {
+    "output": "<2027-01-‸30 Sat>\n"
+  },
+  "up month end on name": {
+    "output": "<2027-02-01 M‸on>\n"
+  },
+  "down month end on name": {
+    "output": "<2027-01-30 S‸at>\n"
+  },
+  "up month end on after": {
+    "output": "<2027-01-31 Sun>‸\n"
+  },
+  "down month end on after": {
+    "output": "<2027-01-31 Sun>‸\n"
+  },
+  "right month end on after": {
+    "output": "<2027-02-01 Mon>‸\n"
+  },
+  "left month end on after": {
+    "output": "<2027-01-30 Sat>‸\n"
+  },
+  "up year end on bracket": {
+    "output": "‸[2027-12-31 Fri 23:58]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down year end on bracket": {
+    "output": "‸[2027-12-31 Fri 23:58]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up year end on year": {
+    "output": "<2‸028-12-31 Sun 23:58>\n"
+  },
+  "down year end on year": {
+    "output": "<2‸026-12-31 Thu 23:58>\n"
+  },
+  "up year end on month": {
+    "output": "<2028-‸01-31 Mon 23:58>\n"
+  },
+  "down year end on month": {
+    "output": "<2027-‸12-01 Wed 23:58>\n"
+  },
+  "up year end on day": {
+    "output": "<2028-01-‸01 Sat 23:58>\n"
+  },
+  "down year end on day": {
+    "output": "<2027-12-‸30 Thu 23:58>\n"
+  },
+  "right year end on day": {
+    "output": "<2028-01-‸01 Sat 23:58>\n"
+  },
+  "left year end on day": {
+    "output": "<2027-12-‸30 Thu 23:58>\n"
+  },
+  "up year end on name": {
+    "output": "<2028-01-01 S‸at 23:58>\n"
+  },
+  "down year end on name": {
+    "output": "<2027-12-30 T‸hu 23:58>\n"
+  },
+  "up year end on after": {
+    "output": "<2027-12-31 Fri 23:58>‸\n"
+  },
+  "down year end on after": {
+    "output": "<2027-12-31 Fri 23:58>‸\n"
+  },
+  "right year end on after": {
+    "output": "<2028-01-01 Sat 23:58>‸\n"
+  },
+  "left year end on after": {
+    "output": "<2027-12-30 Thu 23:58>‸\n"
+  },
+  "up year end on hour": {
+    "output": "<2028-01-01 Sat 0‸0:58>\n"
+  },
+  "down year end on hour": {
+    "output": "<2027-12-31 Fri 2‸2:58>\n"
+  },
+  "up year end on minute": {
+    "output": "<2028-01-01 Sat 00:0‸0>\n"
+  },
+  "down year end on minute": {
+    "output": "<2027-12-31 Fri 23:5‸5>\n"
+  },
+  "up year start on bracket": {
+    "output": "‸[2027-01-01 Fri 00:02]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down year start on bracket": {
+    "output": "‸[2027-01-01 Fri 00:02]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up year start on year": {
+    "output": "<2‸028-01-01 Sat 00:02>\n"
+  },
+  "down year start on year": {
+    "output": "<2‸026-01-01 Thu 00:02>\n"
+  },
+  "up year start on month": {
+    "output": "<2027-‸02-01 Mon 00:02>\n"
+  },
+  "down year start on month": {
+    "output": "<2026-‸12-01 Tue 00:02>\n"
+  },
+  "up year start on day": {
+    "output": "<2027-01-‸02 Sat 00:02>\n"
+  },
+  "down year start on day": {
+    "output": "<2026-12-‸31 Thu 00:02>\n"
+  },
+  "right year start on day": {
+    "output": "<2027-01-‸02 Sat 00:02>\n"
+  },
+  "left year start on day": {
+    "output": "<2026-12-‸31 Thu 00:02>\n"
+  },
+  "up year start on name": {
+    "output": "<2027-01-02 S‸at 00:02>\n"
+  },
+  "down year start on name": {
+    "output": "<2026-12-31 T‸hu 00:02>\n"
+  },
+  "up year start on after": {
+    "output": "<2027-01-01 Fri 00:02>‸\n"
+  },
+  "down year start on after": {
+    "output": "<2027-01-01 Fri 00:02>‸\n"
+  },
+  "right year start on after": {
+    "output": "<2027-01-02 Sat 00:02>‸\n"
+  },
+  "left year start on after": {
+    "output": "<2026-12-31 Thu 00:02>‸\n"
+  },
+  "up year start on hour": {
+    "output": "<2027-01-01 Fri 0‸1:02>\n"
+  },
+  "down year start on hour": {
+    "output": "<2026-12-31 Thu 2‸3:02>\n"
+  },
+  "up year start on minute": {
+    "output": "<2027-01-01 Fri 00:0‸5>\n"
+  },
+  "down year start on minute": {
+    "output": "<2027-01-01 Fri 00:0‸0>\n"
+  },
+  "up leap day on bracket": {
+    "output": "‸[2028-02-29 Tue]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down leap day on bracket": {
+    "output": "‸[2028-02-29 Tue]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up leap day on year": {
+    "output": "<2‸029-03-01 Thu>\n"
+  },
+  "down leap day on year": {
+    "output": "<2‸027-03-01 Mon>\n"
+  },
+  "up leap day on month": {
+    "output": "<2028-‸03-29 Wed>\n"
+  },
+  "down leap day on month": {
+    "output": "<2028-‸01-29 Sat>\n"
+  },
+  "up leap day on day": {
+    "output": "<2028-03-‸01 Wed>\n"
+  },
+  "down leap day on day": {
+    "output": "<2028-02-‸28 Mon>\n"
+  },
+  "right leap day on day": {
+    "output": "<2028-03-‸01 Wed>\n"
+  },
+  "left leap day on day": {
+    "output": "<2028-02-‸28 Mon>\n"
+  },
+  "up leap day on name": {
+    "output": "<2028-03-01 W‸ed>\n"
+  },
+  "down leap day on name": {
+    "output": "<2028-02-28 M‸on>\n"
+  },
+  "up leap day on after": {
+    "output": "<2028-02-29 Tue>‸\n"
+  },
+  "down leap day on after": {
+    "output": "<2028-02-29 Tue>‸\n"
+  },
+  "right leap day on after": {
+    "output": "<2028-03-01 Wed>‸\n"
+  },
+  "left leap day on after": {
+    "output": "<2028-02-28 Mon>‸\n"
+  },
+  "up march first on bracket": {
+    "output": "‸[2027-03-01 Mon]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down march first on bracket": {
+    "output": "‸[2027-03-01 Mon]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up march first on year": {
+    "output": "<2‸028-03-01 Wed>\n"
+  },
+  "down march first on year": {
+    "output": "<2‸026-03-01 Sun>\n"
+  },
+  "up march first on month": {
+    "output": "<2027-‸04-01 Thu>\n"
+  },
+  "down march first on month": {
+    "output": "<2027-‸02-01 Mon>\n"
+  },
+  "up march first on day": {
+    "output": "<2027-03-‸02 Tue>\n"
+  },
+  "down march first on day": {
+    "output": "<2027-02-‸28 Sun>\n"
+  },
+  "right march first on day": {
+    "output": "<2027-03-‸02 Tue>\n"
+  },
+  "left march first on day": {
+    "output": "<2027-02-‸28 Sun>\n"
+  },
+  "up march first on name": {
+    "output": "<2027-03-02 T‸ue>\n"
+  },
+  "down march first on name": {
+    "output": "<2027-02-28 S‸un>\n"
+  },
+  "up march first on after": {
+    "output": "<2027-03-01 Mon>‸\n"
+  },
+  "down march first on after": {
+    "output": "<2027-03-01 Mon>‸\n"
+  },
+  "right march first on after": {
+    "output": "<2027-03-02 Tue>‸\n"
+  },
+  "left march first on after": {
+    "output": "<2027-02-28 Sun>‸\n"
+  },
+  "up leap march first on bracket": {
+    "output": "‸[2028-03-01 Wed]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down leap march first on bracket": {
+    "output": "‸[2028-03-01 Wed]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up leap march first on year": {
+    "output": "<2‸029-03-01 Thu>\n"
+  },
+  "down leap march first on year": {
+    "output": "<2‸027-03-01 Mon>\n"
+  },
+  "up leap march first on month": {
+    "output": "<2028-‸04-01 Sat>\n"
+  },
+  "down leap march first on month": {
+    "output": "<2028-‸02-01 Tue>\n"
+  },
+  "up leap march first on day": {
+    "output": "<2028-03-‸02 Thu>\n"
+  },
+  "down leap march first on day": {
+    "output": "<2028-02-‸29 Tue>\n"
+  },
+  "right leap march first on day": {
+    "output": "<2028-03-‸02 Thu>\n"
+  },
+  "left leap march first on day": {
+    "output": "<2028-02-‸29 Tue>\n"
+  },
+  "up leap march first on name": {
+    "output": "<2028-03-02 T‸hu>\n"
+  },
+  "down leap march first on name": {
+    "output": "<2028-02-29 T‸ue>\n"
+  },
+  "up leap march first on after": {
+    "output": "<2028-03-01 Wed>‸\n"
+  },
+  "down leap march first on after": {
+    "output": "<2028-03-01 Wed>‸\n"
+  },
+  "right leap march first on after": {
+    "output": "<2028-03-02 Thu>‸\n"
+  },
+  "left leap march first on after": {
+    "output": "<2028-02-29 Tue>‸\n"
+  },
+  "up wrong day name on bracket": {
+    "output": "‸[2027-01-05 Xyz]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down wrong day name on bracket": {
+    "output": "‸[2027-01-05 Xyz]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up wrong day name on year": {
+    "output": "<2‸028-01-05 Wed>\n"
+  },
+  "down wrong day name on year": {
+    "output": "<2‸026-01-05 Mon>\n"
+  },
+  "up wrong day name on month": {
+    "output": "<2027-‸02-05 Fri>\n"
+  },
+  "down wrong day name on month": {
+    "output": "<2026-‸12-05 Sat>\n"
+  },
+  "up wrong day name on day": {
+    "output": "<2027-01-‸06 Wed>\n"
+  },
+  "down wrong day name on day": {
+    "output": "<2027-01-‸04 Mon>\n"
+  },
+  "right wrong day name on day": {
+    "output": "<2027-01-‸06 Wed>\n"
+  },
+  "left wrong day name on day": {
+    "output": "<2027-01-‸04 Mon>\n"
+  },
+  "up wrong day name on name": {
+    "output": "<2027-01-06 W‸ed>\n"
+  },
+  "down wrong day name on name": {
+    "output": "<2027-01-04 M‸on>\n"
+  },
+  "up wrong day name on after": {
+    "output": "<2027-01-05 Tue>‸\n"
+  },
+  "down wrong day name on after": {
+    "output": "<2027-01-05 Tue>‸\n"
+  },
+  "right wrong day name on after": {
+    "output": "<2027-01-06 Wed>‸\n"
+  },
+  "left wrong day name on after": {
+    "output": "<2027-01-04 Mon>‸\n"
+  },
+  "up long day name on bracket": {
+    "output": "‸[2027-01-05 Tuesday 10:00]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down long day name on bracket": {
+    "output": "‸[2027-01-05 Tuesday 10:00]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up long day name on year": {
+    "output": "<2‸028-01-05 Wed 10:00>\n"
+  },
+  "down long day name on year": {
+    "output": "<2‸026-01-05 Mon 10:00>\n"
+  },
+  "up long day name on month": {
+    "output": "<2027-‸02-05 Fri 10:00>\n"
+  },
+  "down long day name on month": {
+    "output": "<2026-‸12-05 Sat 10:00>\n"
+  },
+  "up long day name on day": {
+    "output": "<2027-01-‸06 Wed 10:00>\n"
+  },
+  "down long day name on day": {
+    "output": "<2027-01-‸04 Mon 10:00>\n"
+  },
+  "right long day name on day": {
+    "output": "<2027-01-‸06 Wed 10:00>\n"
+  },
+  "left long day name on day": {
+    "output": "<2027-01-‸04 Mon 10:00>\n"
+  },
+  "up long day name on name": {
+    "output": "<2027-01-06 W‸ed 10:00>\n"
+  },
+  "down long day name on name": {
+    "output": "<2027-01-04 M‸on 10:00>\n"
+  },
+  "up long day name on after": {
+    "output": "<2027-01-05 Tue 10:00>‸\n"
+  },
+  "down long day name on after": {
+    "output": "<2027-01-05 Tue 10:00>‸\n"
+  },
+  "right long day name on after": {
+    "output": "<2027-01-06 Wed 10:00>‸\n"
+  },
+  "left long day name on after": {
+    "output": "<2027-01-04 Mon 10:00>‸\n"
+  },
+  "up long day name on hour": {
+    "output": "<2027-01-05 Tue 11‸:00>\n"
+  },
+  "down long day name on hour": {
+    "output": "<2027-01-05 Tue 09‸:00>\n"
+  },
+  "up long day name on minute": {
+    "output": "<2027-01-05 Tue 10:0‸5>\n"
+  },
+  "down long day name on minute": {
+    "output": "<2027-01-05 Tue 09:5‸5>\n"
+  },
+  "up double plus repeater on bracket": {
+    "output": "‸[2027-01-05 Tue ++2m]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down double plus repeater on bracket": {
+    "output": "‸[2027-01-05 Tue ++2m]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up double plus repeater on year": {
+    "output": "<2‸028-01-05 Wed ++2m>\n"
+  },
+  "down double plus repeater on year": {
+    "output": "<2‸026-01-05 Mon ++2m>\n"
+  },
+  "up double plus repeater on month": {
+    "output": "<2027-‸02-05 Fri ++2m>\n"
+  },
+  "down double plus repeater on month": {
+    "output": "<2026-‸12-05 Sat ++2m>\n"
+  },
+  "up double plus repeater on day": {
+    "output": "<2027-01-‸06 Wed ++2m>\n"
+  },
+  "down double plus repeater on day": {
+    "output": "<2027-01-‸04 Mon ++2m>\n"
+  },
+  "right double plus repeater on day": {
+    "output": "<2027-01-‸06 Wed ++2m>\n"
+  },
+  "left double plus repeater on day": {
+    "output": "<2027-01-‸04 Mon ++2m>\n"
+  },
+  "up double plus repeater on name": {
+    "output": "<2027-01-06 W‸ed ++2m>\n"
+  },
+  "down double plus repeater on name": {
+    "output": "<2027-01-04 M‸on ++2m>\n"
+  },
+  "up double plus repeater on after": {
+    "output": "<2027-01-05 Tue ++2m>‸\n"
+  },
+  "down double plus repeater on after": {
+    "output": "<2027-01-05 Tue ++2m>‸\n"
+  },
+  "right double plus repeater on after": {
+    "output": "<2027-01-06 Wed ++2m>‸\n"
+  },
+  "left double plus repeater on after": {
+    "output": "<2027-01-04 Mon ++2m>‸\n"
+  },
+  "up dot repeater on bracket": {
+    "output": "‸[2027-01-05 Tue .+1d]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down dot repeater on bracket": {
+    "output": "‸[2027-01-05 Tue .+1d]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up dot repeater on year": {
+    "output": "<2‸028-01-05 Wed .+1d>\n"
+  },
+  "down dot repeater on year": {
+    "output": "<2‸026-01-05 Mon .+1d>\n"
+  },
+  "up dot repeater on month": {
+    "output": "<2027-‸02-05 Fri .+1d>\n"
+  },
+  "down dot repeater on month": {
+    "output": "<2026-‸12-05 Sat .+1d>\n"
+  },
+  "up dot repeater on day": {
+    "output": "<2027-01-‸06 Wed .+1d>\n"
+  },
+  "down dot repeater on day": {
+    "output": "<2027-01-‸04 Mon .+1d>\n"
+  },
+  "right dot repeater on day": {
+    "output": "<2027-01-‸06 Wed .+1d>\n"
+  },
+  "left dot repeater on day": {
+    "output": "<2027-01-‸04 Mon .+1d>\n"
+  },
+  "up dot repeater on name": {
+    "output": "<2027-01-06 W‸ed .+1d>\n"
+  },
+  "down dot repeater on name": {
+    "output": "<2027-01-04 M‸on .+1d>\n"
+  },
+  "up dot repeater on after": {
+    "output": "<2027-01-05 Tue .+1d>‸\n"
+  },
+  "down dot repeater on after": {
+    "output": "<2027-01-05 Tue .+1d>‸\n"
+  },
+  "right dot repeater on after": {
+    "output": "<2027-01-06 Wed .+1d>‸\n"
+  },
+  "left dot repeater on after": {
+    "output": "<2027-01-04 Mon .+1d>‸\n"
+  },
+  "up habit repeater on bracket": {
+    "output": "‸[2027-01-05 Tue .+2d/4d]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down habit repeater on bracket": {
+    "output": "‸[2027-01-05 Tue .+2d/4d]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up habit repeater on year": {
+    "output": "<2‸028-01-05 Wed .+2d/4d>\n"
+  },
+  "down habit repeater on year": {
+    "output": "<2‸026-01-05 Mon .+2d/4d>\n"
+  },
+  "up habit repeater on month": {
+    "output": "<2027-‸02-05 Fri .+2d/4d>\n"
+  },
+  "down habit repeater on month": {
+    "output": "<2026-‸12-05 Sat .+2d/4d>\n"
+  },
+  "up habit repeater on day": {
+    "output": "<2027-01-‸06 Wed .+2d/4d>\n"
+  },
+  "down habit repeater on day": {
+    "output": "<2027-01-‸04 Mon .+2d/4d>\n"
+  },
+  "right habit repeater on day": {
+    "output": "<2027-01-‸06 Wed .+2d/4d>\n"
+  },
+  "left habit repeater on day": {
+    "output": "<2027-01-‸04 Mon .+2d/4d>\n"
+  },
+  "up habit repeater on name": {
+    "output": "<2027-01-06 W‸ed .+2d/4d>\n"
+  },
+  "down habit repeater on name": {
+    "output": "<2027-01-04 M‸on .+2d/4d>\n"
+  },
+  "up habit repeater on after": {
+    "output": "<2027-01-05 Tue .+2d/4d>‸\n"
+  },
+  "down habit repeater on after": {
+    "output": "<2027-01-05 Tue .+2d/4d>‸\n"
+  },
+  "right habit repeater on after": {
+    "output": "<2027-01-06 Wed .+2d/4d>‸\n"
+  },
+  "left habit repeater on after": {
+    "output": "<2027-01-04 Mon .+2d/4d>‸\n"
+  },
+  "up warning only on bracket": {
+    "output": "‸[2027-01-05 Tue -3d]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down warning only on bracket": {
+    "output": "‸[2027-01-05 Tue -3d]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up warning only on year": {
+    "output": "<2‸028-01-05 Wed -3d>\n"
+  },
+  "down warning only on year": {
+    "output": "<2‸026-01-05 Mon -3d>\n"
+  },
+  "up warning only on month": {
+    "output": "<2027-‸02-05 Fri -3d>\n"
+  },
+  "down warning only on month": {
+    "output": "<2026-‸12-05 Sat -3d>\n"
+  },
+  "up warning only on day": {
+    "output": "<2027-01-‸06 Wed -3d>\n"
+  },
+  "down warning only on day": {
+    "output": "<2027-01-‸04 Mon -3d>\n"
+  },
+  "right warning only on day": {
+    "output": "<2027-01-‸06 Wed -3d>\n"
+  },
+  "left warning only on day": {
+    "output": "<2027-01-‸04 Mon -3d>\n"
+  },
+  "up warning only on name": {
+    "output": "<2027-01-06 W‸ed -3d>\n"
+  },
+  "down warning only on name": {
+    "output": "<2027-01-04 M‸on -3d>\n"
+  },
+  "up warning only on after": {
+    "output": "<2027-01-05 Tue -3d>‸\n"
+  },
+  "down warning only on after": {
+    "output": "<2027-01-05 Tue -3d>‸\n"
+  },
+  "right warning only on after": {
+    "output": "<2027-01-06 Wed -3d>‸\n"
+  },
+  "left warning only on after": {
+    "output": "<2027-01-04 Mon -3d>‸\n"
+  },
+  "up double warning on bracket": {
+    "output": "‸[2027-01-05 Tue +1y --2d]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down double warning on bracket": {
+    "output": "‸[2027-01-05 Tue +1y --2d]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up double warning on year": {
+    "output": "<2‸028-01-05 Wed +1y --2d>\n"
+  },
+  "down double warning on year": {
+    "output": "<2‸026-01-05 Mon +1y --2d>\n"
+  },
+  "up double warning on month": {
+    "output": "<2027-‸02-05 Fri +1y --2d>\n"
+  },
+  "down double warning on month": {
+    "output": "<2026-‸12-05 Sat +1y --2d>\n"
+  },
+  "up double warning on day": {
+    "output": "<2027-01-‸06 Wed +1y --2d>\n"
+  },
+  "down double warning on day": {
+    "output": "<2027-01-‸04 Mon +1y --2d>\n"
+  },
+  "right double warning on day": {
+    "output": "<2027-01-‸06 Wed +1y --2d>\n"
+  },
+  "left double warning on day": {
+    "output": "<2027-01-‸04 Mon +1y --2d>\n"
+  },
+  "up double warning on name": {
+    "output": "<2027-01-06 W‸ed +1y --2d>\n"
+  },
+  "down double warning on name": {
+    "output": "<2027-01-04 M‸on +1y --2d>\n"
+  },
+  "up double warning on after": {
+    "output": "<2027-01-05 Tue +1y --2d>‸\n"
+  },
+  "down double warning on after": {
+    "output": "<2027-01-05 Tue +1y --2d>‸\n"
+  },
+  "right double warning on after": {
+    "output": "<2027-01-06 Wed +1y --2d>‸\n"
+  },
+  "left double warning on after": {
+    "output": "<2027-01-04 Mon +1y --2d>‸\n"
+  },
+  "up yearly on bracket": {
+    "output": "‸[2027-01-05 Tue 09:00 +1y]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down yearly on bracket": {
+    "output": "‸[2027-01-05 Tue 09:00 +1y]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up yearly on year": {
+    "output": "<2‸028-01-05 Wed 09:00 +1y>\n"
+  },
+  "down yearly on year": {
+    "output": "<2‸026-01-05 Mon 09:00 +1y>\n"
+  },
+  "up yearly on month": {
+    "output": "<2027-‸02-05 Fri 09:00 +1y>\n"
+  },
+  "down yearly on month": {
+    "output": "<2026-‸12-05 Sat 09:00 +1y>\n"
+  },
+  "up yearly on day": {
+    "output": "<2027-01-‸06 Wed 09:00 +1y>\n"
+  },
+  "down yearly on day": {
+    "output": "<2027-01-‸04 Mon 09:00 +1y>\n"
+  },
+  "right yearly on day": {
+    "output": "<2027-01-‸06 Wed 09:00 +1y>\n"
+  },
+  "left yearly on day": {
+    "output": "<2027-01-‸04 Mon 09:00 +1y>\n"
+  },
+  "up yearly on name": {
+    "output": "<2027-01-06 W‸ed 09:00 +1y>\n"
+  },
+  "down yearly on name": {
+    "output": "<2027-01-04 M‸on 09:00 +1y>\n"
+  },
+  "up yearly on after": {
+    "output": "<2027-01-05 Tue 09:00 +1y>‸\n"
+  },
+  "down yearly on after": {
+    "output": "<2027-01-05 Tue 09:00 +1y>‸\n"
+  },
+  "right yearly on after": {
+    "output": "<2027-01-06 Wed 09:00 +1y>‸\n"
+  },
+  "left yearly on after": {
+    "output": "<2027-01-04 Mon 09:00 +1y>‸\n"
+  },
+  "up yearly on hour": {
+    "output": "<2027-01-05 Tue 1‸0:00 +1y>\n"
+  },
+  "down yearly on hour": {
+    "output": "<2027-01-05 Tue 0‸8:00 +1y>\n"
+  },
+  "up yearly on minute": {
+    "output": "<2027-01-05 Tue 09:0‸5 +1y>\n"
+  },
+  "down yearly on minute": {
+    "output": "<2027-01-05 Tue 08:5‸5 +1y>\n"
+  },
+  "up range to midnight on bracket": {
+    "output": "‸[2027-01-05 Tue 22:30-23:58]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down range to midnight on bracket": {
+    "output": "‸[2027-01-05 Tue 22:30-23:58]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up range to midnight on year": {
+    "output": "<2‸028-01-05 Wed 22:30-23:58>\n"
+  },
+  "down range to midnight on year": {
+    "output": "<2‸026-01-05 Mon 22:30-23:58>\n"
+  },
+  "up range to midnight on month": {
+    "output": "<2027-‸02-05 Fri 22:30-23:58>\n"
+  },
+  "down range to midnight on month": {
+    "output": "<2026-‸12-05 Sat 22:30-23:58>\n"
+  },
+  "up range to midnight on day": {
+    "output": "<2027-01-‸06 Wed 22:30-23:58>\n"
+  },
+  "down range to midnight on day": {
+    "output": "<2027-01-‸04 Mon 22:30-23:58>\n"
+  },
+  "right range to midnight on day": {
+    "output": "<2027-01-‸06 Wed 22:30-23:58>\n"
+  },
+  "left range to midnight on day": {
+    "output": "<2027-01-‸04 Mon 22:30-23:58>\n"
+  },
+  "up range to midnight on name": {
+    "output": "<2027-01-06 W‸ed 22:30-23:58>\n"
+  },
+  "down range to midnight on name": {
+    "output": "<2027-01-04 M‸on 22:30-23:58>\n"
+  },
+  "up range to midnight on after": {
+    "output": "<2027-01-05 Tue 22:30-23:58>‸\n"
+  },
+  "down range to midnight on after": {
+    "output": "<2027-01-05 Tue 22:30-23:58>‸\n"
+  },
+  "right range to midnight on after": {
+    "output": "<2027-01-06 Wed 22:30-23:58>‸\n"
+  },
+  "left range to midnight on after": {
+    "output": "<2027-01-04 Mon 22:30-23:58>‸\n"
+  },
+  "up range to midnight on hour": {
+    "output": "<2027-01-05 Tue 2‸3:30-00:58>\n"
+  },
+  "down range to midnight on hour": {
+    "output": "<2027-01-05 Tue 2‸1:30-22:58>\n"
+  },
+  "up range to midnight on minute": {
+    "output": "<2027-01-05 Tue 22:3‸5-00:00>\n"
+  },
+  "down range to midnight on minute": {
+    "output": "<2027-01-05 Tue 22:2‸5-23:55>\n"
+  },
+  "up inactive time on bracket": {
+    "output": "‸<2027-01-05 Tue 09:05>\n",
+    "message": "Timestamp is now active"
+  },
+  "down inactive time on bracket": {
+    "output": "‸<2027-01-05 Tue 09:05>\n",
+    "message": "Timestamp is now active"
+  },
+  "up inactive time on year": {
+    "output": "[2‸028-01-05 Wed 09:05]\n"
+  },
+  "down inactive time on year": {
+    "output": "[2‸026-01-05 Mon 09:05]\n"
+  },
+  "up inactive time on month": {
+    "output": "[2027-‸02-05 Fri 09:05]\n"
+  },
+  "down inactive time on month": {
+    "output": "[2026-‸12-05 Sat 09:05]\n"
+  },
+  "up inactive time on day": {
+    "output": "[2027-01-‸06 Wed 09:05]\n"
+  },
+  "down inactive time on day": {
+    "output": "[2027-01-‸04 Mon 09:05]\n"
+  },
+  "right inactive time on day": {
+    "output": "[2027-01-‸06 Wed 09:05]\n"
+  },
+  "left inactive time on day": {
+    "output": "[2027-01-‸04 Mon 09:05]\n"
+  },
+  "up inactive time on name": {
+    "output": "[2027-01-06 W‸ed 09:05]\n"
+  },
+  "down inactive time on name": {
+    "output": "[2027-01-04 M‸on 09:05]\n"
+  },
+  "up inactive time on after": {
+    "output": "[2027-01-05 Tue 09:05]‸\n"
+  },
+  "down inactive time on after": {
+    "output": "[2027-01-05 Tue 09:05]‸\n"
+  },
+  "right inactive time on after": {
+    "output": "[2027-01-06 Wed 09:05]‸\n"
+  },
+  "left inactive time on after": {
+    "output": "[2027-01-04 Mon 09:05]‸\n"
+  },
+  "up inactive time on hour": {
+    "output": "[2027-01-05 Tue 1‸0:05]\n"
+  },
+  "down inactive time on hour": {
+    "output": "[2027-01-05 Tue 0‸8:05]\n"
+  },
+  "up inactive time on minute": {
+    "output": "[2027-01-05 Tue 09:1‸0]\n"
+  },
+  "down inactive time on minute": {
+    "output": "[2027-01-05 Tue 09:0‸0]\n"
+  },
+  "up minute on step on bracket": {
+    "output": "‸[2027-01-05 Tue 10:05]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down minute on step on bracket": {
+    "output": "‸[2027-01-05 Tue 10:05]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up minute on step on year": {
+    "output": "<2‸028-01-05 Wed 10:05>\n"
+  },
+  "down minute on step on year": {
+    "output": "<2‸026-01-05 Mon 10:05>\n"
+  },
+  "up minute on step on month": {
+    "output": "<2027-‸02-05 Fri 10:05>\n"
+  },
+  "down minute on step on month": {
+    "output": "<2026-‸12-05 Sat 10:05>\n"
+  },
+  "up minute on step on day": {
+    "output": "<2027-01-‸06 Wed 10:05>\n"
+  },
+  "down minute on step on day": {
+    "output": "<2027-01-‸04 Mon 10:05>\n"
+  },
+  "right minute on step on day": {
+    "output": "<2027-01-‸06 Wed 10:05>\n"
+  },
+  "left minute on step on day": {
+    "output": "<2027-01-‸04 Mon 10:05>\n"
+  },
+  "up minute on step on name": {
+    "output": "<2027-01-06 W‸ed 10:05>\n"
+  },
+  "down minute on step on name": {
+    "output": "<2027-01-04 M‸on 10:05>\n"
+  },
+  "up minute on step on after": {
+    "output": "<2027-01-05 Tue 10:05>‸\n"
+  },
+  "down minute on step on after": {
+    "output": "<2027-01-05 Tue 10:05>‸\n"
+  },
+  "right minute on step on after": {
+    "output": "<2027-01-06 Wed 10:05>‸\n"
+  },
+  "left minute on step on after": {
+    "output": "<2027-01-04 Mon 10:05>‸\n"
+  },
+  "up minute on step on hour": {
+    "output": "<2027-01-05 Tue 1‸1:05>\n"
+  },
+  "down minute on step on hour": {
+    "output": "<2027-01-05 Tue 0‸9:05>\n"
+  },
+  "up minute on step on minute": {
+    "output": "<2027-01-05 Tue 10:1‸0>\n"
+  },
+  "down minute on step on minute": {
+    "output": "<2027-01-05 Tue 10:0‸0>\n"
+  },
+  "up minute 58 on bracket": {
+    "output": "‸[2027-01-05 Tue 10:58]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down minute 58 on bracket": {
+    "output": "‸[2027-01-05 Tue 10:58]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up minute 58 on year": {
+    "output": "<2‸028-01-05 Wed 10:58>\n"
+  },
+  "down minute 58 on year": {
+    "output": "<2‸026-01-05 Mon 10:58>\n"
+  },
+  "up minute 58 on month": {
+    "output": "<2027-‸02-05 Fri 10:58>\n"
+  },
+  "down minute 58 on month": {
+    "output": "<2026-‸12-05 Sat 10:58>\n"
+  },
+  "up minute 58 on day": {
+    "output": "<2027-01-‸06 Wed 10:58>\n"
+  },
+  "down minute 58 on day": {
+    "output": "<2027-01-‸04 Mon 10:58>\n"
+  },
+  "right minute 58 on day": {
+    "output": "<2027-01-‸06 Wed 10:58>\n"
+  },
+  "left minute 58 on day": {
+    "output": "<2027-01-‸04 Mon 10:58>\n"
+  },
+  "up minute 58 on name": {
+    "output": "<2027-01-06 W‸ed 10:58>\n"
+  },
+  "down minute 58 on name": {
+    "output": "<2027-01-04 M‸on 10:58>\n"
+  },
+  "up minute 58 on after": {
+    "output": "<2027-01-05 Tue 10:58>‸\n"
+  },
+  "down minute 58 on after": {
+    "output": "<2027-01-05 Tue 10:58>‸\n"
+  },
+  "right minute 58 on after": {
+    "output": "<2027-01-06 Wed 10:58>‸\n"
+  },
+  "left minute 58 on after": {
+    "output": "<2027-01-04 Mon 10:58>‸\n"
+  },
+  "up minute 58 on hour": {
+    "output": "<2027-01-05 Tue 1‸1:58>\n"
+  },
+  "down minute 58 on hour": {
+    "output": "<2027-01-05 Tue 0‸9:58>\n"
+  },
+  "up minute 58 on minute": {
+    "output": "<2027-01-05 Tue 11:0‸0>\n"
+  },
+  "down minute 58 on minute": {
+    "output": "<2027-01-05 Tue 10:5‸5>\n"
+  },
+  "up minute 02 on bracket": {
+    "output": "‸[2027-01-05 Tue 10:02]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down minute 02 on bracket": {
+    "output": "‸[2027-01-05 Tue 10:02]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up minute 02 on year": {
+    "output": "<2‸028-01-05 Wed 10:02>\n"
+  },
+  "down minute 02 on year": {
+    "output": "<2‸026-01-05 Mon 10:02>\n"
+  },
+  "up minute 02 on month": {
+    "output": "<2027-‸02-05 Fri 10:02>\n"
+  },
+  "down minute 02 on month": {
+    "output": "<2026-‸12-05 Sat 10:02>\n"
+  },
+  "up minute 02 on day": {
+    "output": "<2027-01-‸06 Wed 10:02>\n"
+  },
+  "down minute 02 on day": {
+    "output": "<2027-01-‸04 Mon 10:02>\n"
+  },
+  "right minute 02 on day": {
+    "output": "<2027-01-‸06 Wed 10:02>\n"
+  },
+  "left minute 02 on day": {
+    "output": "<2027-01-‸04 Mon 10:02>\n"
+  },
+  "up minute 02 on name": {
+    "output": "<2027-01-06 W‸ed 10:02>\n"
+  },
+  "down minute 02 on name": {
+    "output": "<2027-01-04 M‸on 10:02>\n"
+  },
+  "up minute 02 on after": {
+    "output": "<2027-01-05 Tue 10:02>‸\n"
+  },
+  "down minute 02 on after": {
+    "output": "<2027-01-05 Tue 10:02>‸\n"
+  },
+  "right minute 02 on after": {
+    "output": "<2027-01-06 Wed 10:02>‸\n"
+  },
+  "left minute 02 on after": {
+    "output": "<2027-01-04 Mon 10:02>‸\n"
+  },
+  "up minute 02 on hour": {
+    "output": "<2027-01-05 Tue 1‸1:02>\n"
+  },
+  "down minute 02 on hour": {
+    "output": "<2027-01-05 Tue 0‸9:02>\n"
+  },
+  "up minute 02 on minute": {
+    "output": "<2027-01-05 Tue 10:0‸5>\n"
+  },
+  "down minute 02 on minute": {
+    "output": "<2027-01-05 Tue 10:0‸0>\n"
+  },
+  "up repeater tail @0": {
+    "output": "<2027-01-06 We‸d +1w>\n"
+  },
+  "down repeater tail @0": {
+    "output": "<2027-01-04 Mo‸n +1w>\n"
+  },
+  "up repeater tail @1": {
+    "output": "<2027-01-05 Tue ‸+1w>\n"
+  },
+  "down repeater tail @1": {
+    "output": "<2027-01-05 Tue ‸+1w>\n"
+  },
+  "up repeater tail @2": {
+    "output": "<2027-01-05 Tue +‸2w>\n"
+  },
+  "down repeater tail @2": {
+    "output": "<2027-01-05 Tue +‸1w>\n"
+  },
+  "up repeater tail @3": {
+    "output": "<2027-01-05 Tue +1‸m>\n"
+  },
+  "down repeater tail @3": {
+    "output": "<2027-01-05 Tue +1‸d>\n"
+  },
+  "up repeater tail @4": {
+    "output": "[2027-01-05 Tue +1w‸]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down repeater tail @4": {
+    "output": "[2027-01-05 Tue +1w‸]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up repeater tail @5": {
+    "output": "<2027-01-05 Tue +1w>‸\n"
+  },
+  "down repeater tail @5": {
+    "output": "<2027-01-05 Tue +1w>‸\n"
+  },
+  "up repeater d tail @0": {
+    "output": "<2027-01-06 We‸d +1d>\n"
+  },
+  "down repeater d tail @0": {
+    "output": "<2027-01-04 Mo‸n +1d>\n"
+  },
+  "up repeater d tail @1": {
+    "output": "<2027-01-05 Tue ‸+1d>\n"
+  },
+  "down repeater d tail @1": {
+    "output": "<2027-01-05 Tue ‸+1d>\n"
+  },
+  "up repeater d tail @2": {
+    "output": "<2027-01-05 Tue +‸2d>\n"
+  },
+  "down repeater d tail @2": {
+    "output": "<2027-01-05 Tue +‸1d>\n"
+  },
+  "up repeater d tail @3": {
+    "output": "<2027-01-05 Tue +1‸w>\n"
+  },
+  "down repeater d tail @3": {
+    "output": "<2027-01-05 Tue +1‸d>\n"
+  },
+  "up repeater d tail @4": {
+    "output": "[2027-01-05 Tue +1d‸]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down repeater d tail @4": {
+    "output": "[2027-01-05 Tue +1d‸]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up repeater d tail @5": {
+    "output": "<2027-01-05 Tue +1d>‸\n"
+  },
+  "down repeater d tail @5": {
+    "output": "<2027-01-05 Tue +1d>‸\n"
+  },
+  "up repeater y tail @0": {
+    "output": "<2027-01-06 We‸d +3y>\n"
+  },
+  "down repeater y tail @0": {
+    "output": "<2027-01-04 Mo‸n +3y>\n"
+  },
+  "up repeater y tail @1": {
+    "output": "<2027-01-05 Tue ‸+3y>\n"
+  },
+  "down repeater y tail @1": {
+    "output": "<2027-01-05 Tue ‸+3y>\n"
+  },
+  "up repeater y tail @2": {
+    "output": "<2027-01-05 Tue +‸4y>\n"
+  },
+  "down repeater y tail @2": {
+    "output": "<2027-01-05 Tue +‸2y>\n"
+  },
+  "up repeater y tail @3": {
+    "output": "<2027-01-05 Tue +3‸y>\n"
+  },
+  "down repeater y tail @3": {
+    "output": "<2027-01-05 Tue +3‸m>\n"
+  },
+  "up repeater y tail @4": {
+    "output": "[2027-01-05 Tue +3y‸]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down repeater y tail @4": {
+    "output": "[2027-01-05 Tue +3y‸]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up repeater y tail @5": {
+    "output": "<2027-01-05 Tue +3y>‸\n"
+  },
+  "down repeater y tail @5": {
+    "output": "<2027-01-05 Tue +3y>‸\n"
+  },
+  "up warning tail @0": {
+    "output": "<2027-01-06 We‸d +1m -0d>\n"
+  },
+  "down warning tail @0": {
+    "output": "<2027-01-04 Mo‸n +1m -0d>\n"
+  },
+  "up warning tail @1": {
+    "output": "<2027-01-05 Tue ‸+1m -0d>\n"
+  },
+  "down warning tail @1": {
+    "output": "<2027-01-05 Tue ‸+1m -0d>\n"
+  },
+  "up warning tail @2": {
+    "output": "<2027-01-05 Tue +‸2m -0d>\n"
+  },
+  "down warning tail @2": {
+    "output": "<2027-01-05 Tue +‸1m -0d>\n"
+  },
+  "up warning tail @3": {
+    "output": "<2027-01-05 Tue +1‸y -0d>\n"
+  },
+  "down warning tail @3": {
+    "output": "<2027-01-05 Tue +1‸w -0d>\n"
+  },
+  "up warning tail @4": {
+    "output": "<2027-01-05 Tue +1y‸ -0d>\n"
+  },
+  "down warning tail @4": {
+    "output": "<2027-01-05 Tue +1w‸ -0d>\n"
+  },
+  "up warning tail @5": {
+    "output": "<2027-01-05 Tue +1m ‸-0d>\n"
+  },
+  "down warning tail @5": {
+    "output": "<2027-01-05 Tue +1m ‸-0d>\n"
+  },
+  "up warning tail @6": {
+    "output": "<2027-01-05 Tue +1m -‸1d>\n"
+  },
+  "down warning tail @6": {
+    "output": "<2027-01-05 Tue +1m -‸0d>\n"
+  },
+  "up warning tail @7": {
+    "output": "<2027-01-05 Tue +1m -0‸w>\n"
+  },
+  "down warning tail @7": {
+    "output": "<2027-01-05 Tue +1m -0‸d>\n"
+  },
+  "up warning tail @8": {
+    "output": "[2027-01-05 Tue +1m -0d‸]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down warning tail @8": {
+    "output": "[2027-01-05 Tue +1m -0d‸]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up warning tail @9": {
+    "output": "<2027-01-05 Tue +1m -0d>‸\n"
+  },
+  "down warning tail @9": {
+    "output": "<2027-01-05 Tue +1m -0d>‸\n"
+  },
+  "up range and repeater tail @0": {
+    "output": "<2027-01-06 Wed‸ 10:00-11:00 +2w -1w>\n"
+  },
+  "down range and repeater tail @0": {
+    "output": "<2027-01-04 Mon‸ 10:00-11:00 +2w -1w>\n"
+  },
+  "up range and repeater tail @1": {
+    "output": "<2027-01-05 Tue ‸11:00-12:00 +2w -1w>\n"
+  },
+  "down range and repeater tail @1": {
+    "output": "<2027-01-05 Tue ‸09:00-10:00 +2w -1w>\n"
+  },
+  "up range and repeater tail @2": {
+    "output": "<2027-01-05 Tue 1‸1:00-12:00 +2w -1w>\n"
+  },
+  "down range and repeater tail @2": {
+    "output": "<2027-01-05 Tue 0‸9:00-10:00 +2w -1w>\n"
+  },
+  "up range and repeater tail @3": {
+    "output": "<2027-01-05 Tue 11‸:00-12:00 +2w -1w>\n"
+  },
+  "down range and repeater tail @3": {
+    "output": "<2027-01-05 Tue 09‸:00-10:00 +2w -1w>\n"
+  },
+  "up range and repeater tail @4": {
+    "output": "<2027-01-05 Tue 10:‸05-11:05 +2w -1w>\n"
+  },
+  "down range and repeater tail @4": {
+    "output": "<2027-01-05 Tue 09:‸55-10:55 +2w -1w>\n"
+  },
+  "up range and repeater tail @5": {
+    "output": "<2027-01-05 Tue 10:0‸5-11:05 +2w -1w>\n"
+  },
+  "down range and repeater tail @5": {
+    "output": "<2027-01-05 Tue 09:5‸5-10:55 +2w -1w>\n"
+  },
+  "up range and repeater tail @6": {
+    "output": "<2027-01-05 Tue 10:0‸5-11:05 +2w -1w>\n"
+  },
+  "down range and repeater tail @6": {
+    "output": "<2027-01-05 Tue 09:5‸5-10:55 +2w -1w>\n"
+  },
+  "up range and repeater tail @7": {
+    "output": "<2027-01-05 Tue 10:00-‸12:00 +2w -1w>\n"
+  },
+  "down range and repeater tail @7": {
+    "output": "<2027-01-05 Tue 10:00-‸10:00 +2w -1w>\n"
+  },
+  "up range and repeater tail @8": {
+    "output": "<2027-01-05 Tue 10:00-1‸2:00 +2w -1w>\n"
+  },
+  "down range and repeater tail @8": {
+    "output": "<2027-01-05 Tue 10:00-1‸0:00 +2w -1w>\n"
+  },
+  "up range and repeater tail @9": {
+    "output": "<2027-01-05 Tue 10:00-12‸:00 +2w -1w>\n"
+  },
+  "down range and repeater tail @9": {
+    "output": "<2027-01-05 Tue 10:00-10‸:00 +2w -1w>\n"
+  },
+  "up range and repeater tail @10": {
+    "output": "<2027-01-05 Tue 10:00-11:‸01 +2w -1w>\n"
+  },
+  "down range and repeater tail @10": {
+    "output": "<2027-01-05 Tue 10:00-10:‸59 +2w -1w>\n"
+  },
+  "up range and repeater tail @11": {
+    "output": "<2027-01-05 Tue 10:00-11:0‸1 +2w -1w>\n"
+  },
+  "down range and repeater tail @11": {
+    "output": "<2027-01-05 Tue 10:00-10:5‸9 +2w -1w>\n"
+  },
+  "up range and repeater tail @12": {
+    "output": "<2027-01-05 Tue 10:00-11:01‸ +2w -1w>\n"
+  },
+  "down range and repeater tail @12": {
+    "output": "<2027-01-05 Tue 10:00-10:59‸ +2w -1w>\n"
+  },
+  "up range and repeater tail @13": {
+    "output": "<2027-01-05 Tue 10:00-11:00 ‸+2w -1w>\n"
+  },
+  "down range and repeater tail @13": {
+    "output": "<2027-01-05 Tue 10:00-11:00 ‸+2w -1w>\n"
+  },
+  "up range and repeater tail @14": {
+    "output": "<2027-01-05 Tue 10:00-11:00 +‸3w -1w>\n"
+  },
+  "down range and repeater tail @14": {
+    "output": "<2027-01-05 Tue 10:00-11:00 +‸1w -1w>\n"
+  },
+  "up range and repeater tail @15": {
+    "output": "<2027-01-05 Tue 10:00-11:00 +2‸m -1w>\n"
+  },
+  "down range and repeater tail @15": {
+    "output": "<2027-01-05 Tue 10:00-11:00 +2‸d -1w>\n"
+  },
+  "up range and repeater tail @16": {
+    "output": "<2027-01-05 Tue 10:00-11:00 +2m‸ -1w>\n"
+  },
+  "down range and repeater tail @16": {
+    "output": "<2027-01-05 Tue 10:00-11:00 +2d‸ -1w>\n"
+  },
+  "up range and repeater tail @17": {
+    "output": "<2027-01-05 Tue 10:00-11:00 +2w ‸-1w>\n"
+  },
+  "down range and repeater tail @17": {
+    "output": "<2027-01-05 Tue 10:00-11:00 +2w ‸-1w>\n"
+  },
+  "up range and repeater tail @18": {
+    "output": "<2027-01-05 Tue 10:00-11:00 +2w -‸2w>\n"
+  },
+  "down range and repeater tail @18": {
+    "output": "<2027-01-05 Tue 10:00-11:00 +2w -‸0w>\n"
+  },
+  "up range and repeater tail @19": {
+    "output": "<2027-01-05 Tue 10:00-11:00 +2w -1‸m>\n"
+  },
+  "down range and repeater tail @19": {
+    "output": "<2027-01-05 Tue 10:00-11:00 +2w -1‸d>\n"
+  },
+  "up range and repeater tail @20": {
+    "output": "[2027-01-05 Tue 10:00-11:00 +2w -1w‸]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down range and repeater tail @20": {
+    "output": "[2027-01-05 Tue 10:00-11:00 +2w -1w‸]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "up range and repeater tail @21": {
+    "output": "<2027-01-05 Tue 10:00-11:00 +2w -1w>‸\n"
+  },
+  "down range and repeater tail @21": {
+    "output": "<2027-01-05 Tue 10:00-11:00 +2w -1w>‸\n"
+  },
+  "up by 2 on bracket": {
+    "output": "‸[2027-01-05 Tue 10:07-11:00]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down by 2 on bracket": {
+    "output": "‸[2027-01-05 Tue 10:07-11:00]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "right by 2 on bracket": {
+    "output": "‸<2027-01-07 Thu 10:07-11:00>\n"
+  },
+  "left by 2 on bracket": {
+    "output": "‸<2027-01-03 Sun 10:07-11:00>\n"
+  },
+  "up by 2 on year": {
+    "output": "<2‸029-01-05 Fri 10:07-11:00>\n"
+  },
+  "down by 2 on year": {
+    "output": "<2‸025-01-05 Sun 10:07-11:00>\n"
+  },
+  "right by 2 on year": {
+    "output": "<2‸027-01-07 Thu 10:07-11:00>\n"
+  },
+  "left by 2 on year": {
+    "output": "<2‸027-01-03 Sun 10:07-11:00>\n"
+  },
+  "up by 2 on month": {
+    "output": "<2027-‸03-05 Fri 10:07-11:00>\n"
+  },
+  "down by 2 on month": {
+    "output": "<2026-‸11-05 Thu 10:07-11:00>\n"
+  },
+  "right by 2 on month": {
+    "output": "<2027-‸01-07 Thu 10:07-11:00>\n"
+  },
+  "left by 2 on month": {
+    "output": "<2027-‸01-03 Sun 10:07-11:00>\n"
+  },
+  "up by 2 on day": {
+    "output": "<2027-01-‸07 Thu 10:07-11:00>\n"
+  },
+  "down by 2 on day": {
+    "output": "<2027-01-‸03 Sun 10:07-11:00>\n"
+  },
+  "right by 2 on day": {
+    "output": "<2027-01-‸07 Thu 10:07-11:00>\n"
+  },
+  "left by 2 on day": {
+    "output": "<2027-01-‸03 Sun 10:07-11:00>\n"
+  },
+  "up by 2 on name": {
+    "output": "<2027-01-07 T‸hu 10:07-11:00>\n"
+  },
+  "down by 2 on name": {
+    "output": "<2027-01-03 S‸un 10:07-11:00>\n"
+  },
+  "right by 2 on name": {
+    "output": "<2027-01-07 T‸hu 10:07-11:00>\n"
+  },
+  "left by 2 on name": {
+    "output": "<2027-01-03 S‸un 10:07-11:00>\n"
+  },
+  "up by 2 on after": {
+    "output": "<2027-01-05 Tue 10:07-11:00>‸\n"
+  },
+  "down by 2 on after": {
+    "output": "<2027-01-05 Tue 10:07-11:00>‸\n"
+  },
+  "right by 2 on after": {
+    "output": "<2027-01-07 Thu 10:07-11:00>‸\n"
+  },
+  "left by 2 on after": {
+    "output": "<2027-01-03 Sun 10:07-11:00>‸\n"
+  },
+  "up by 2 on hour": {
+    "output": "<2027-01-05 Tue 1‸2:07-13:00>\n"
+  },
+  "down by 2 on hour": {
+    "output": "<2027-01-05 Tue 0‸8:07-09:00>\n"
+  },
+  "right by 2 on hour": {
+    "output": "<2027-01-07 Thu 1‸0:07-11:00>\n"
+  },
+  "left by 2 on hour": {
+    "output": "<2027-01-03 Sun 1‸0:07-11:00>\n"
+  },
+  "up by 2 on minute": {
+    "output": "<2027-01-05 Tue 10:0‸9-11:02>\n"
+  },
+  "down by 2 on minute": {
+    "output": "<2027-01-05 Tue 10:0‸5-10:58>\n"
+  },
+  "right by 2 on minute": {
+    "output": "<2027-01-07 Thu 10:0‸7-11:00>\n"
+  },
+  "left by 2 on minute": {
+    "output": "<2027-01-03 Sun 10:0‸7-11:00>\n"
+  },
+  "up by 61 on bracket": {
+    "output": "‸[2027-01-05 Tue 10:07-11:00]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "down by 61 on bracket": {
+    "output": "‸[2027-01-05 Tue 10:07-11:00]\n",
+    "message": "Timestamp is now inactive"
+  },
+  "right by 61 on bracket": {
+    "output": "‸<2027-03-07 Sun 10:07-11:00>\n"
+  },
+  "left by 61 on bracket": {
+    "output": "‸<2026-11-05 Thu 10:07-11:00>\n"
+  },
+  "up by 61 on year": {
+    "output": "<2‸088-01-05 Mon 10:07-11:00>\n"
+  },
+  "down by 61 on year": {
+    "output": "<1‸966-01-05 Wed 10:07-11:00>\n"
+  },
+  "right by 61 on year": {
+    "output": "<2‸027-03-07 Sun 10:07-11:00>\n"
+  },
+  "left by 61 on year": {
+    "output": "<2‸026-11-05 Thu 10:07-11:00>\n"
+  },
+  "up by 61 on month": {
+    "output": "<2032-‸02-05 Thu 10:07-11:00>\n"
+  },
+  "down by 61 on month": {
+    "output": "<2021-‸12-05 Sun 10:07-11:00>\n"
+  },
+  "right by 61 on month": {
+    "output": "<2027-‸03-07 Sun 10:07-11:00>\n"
+  },
+  "left by 61 on month": {
+    "output": "<2026-‸11-05 Thu 10:07-11:00>\n"
+  },
+  "up by 61 on day": {
+    "output": "<2027-03-‸07 Sun 10:07-11:00>\n"
+  },
+  "down by 61 on day": {
+    "output": "<2026-11-‸05 Thu 10:07-11:00>\n"
+  },
+  "right by 61 on day": {
+    "output": "<2027-03-‸07 Sun 10:07-11:00>\n"
+  },
+  "left by 61 on day": {
+    "output": "<2026-11-‸05 Thu 10:07-11:00>\n"
+  },
+  "up by 61 on name": {
+    "output": "<2027-03-07 S‸un 10:07-11:00>\n"
+  },
+  "down by 61 on name": {
+    "output": "<2026-11-05 T‸hu 10:07-11:00>\n"
+  },
+  "right by 61 on name": {
+    "output": "<2027-03-07 S‸un 10:07-11:00>\n"
+  },
+  "left by 61 on name": {
+    "output": "<2026-11-05 T‸hu 10:07-11:00>\n"
+  },
+  "up by 61 on after": {
+    "output": "<2027-01-05 Tue 10:07-11:00>‸\n"
+  },
+  "down by 61 on after": {
+    "output": "<2027-01-05 Tue 10:07-11:00>‸\n"
+  },
+  "right by 61 on after": {
+    "output": "<2027-03-07 Sun 10:07-11:00>‸\n"
+  },
+  "left by 61 on after": {
+    "output": "<2026-11-05 Thu 10:07-11:00>‸\n"
+  },
+  "up by 61 on hour": {
+    "output": "<2027-01-07 Thu 2‸3:07-00:00>\n"
+  },
+  "down by 61 on hour": {
+    "output": "<2027-01-02 Sat 2‸1:07-22:00>\n"
+  },
+  "right by 61 on hour": {
+    "output": "<2027-03-07 Sun 1‸0:07-11:00>\n"
+  },
+  "left by 61 on hour": {
+    "output": "<2026-11-05 Thu 1‸0:07-11:00>\n"
+  },
+  "up by 61 on minute": {
+    "output": "<2027-01-05 Tue 11:0‸8-12:01>\n"
+  },
+  "down by 61 on minute": {
+    "output": "<2027-01-05 Tue 09:0‸6-10:-1>\n"
+  },
+  "right by 61 on minute": {
+    "output": "<2027-03-07 Sun 10:0‸7-11:00>\n"
+  },
+  "left by 61 on minute": {
+    "output": "<2026-11-05 Thu 10:0‸7-11:00>\n"
+  },
+  "up step 1 from :00 @20": {
+    "output": "<2027-01-05 Tue 23:0‸1-23:01>\n"
+  },
+  "down step 1 from :00 @20": {
+    "output": "<2027-01-05 Tue 22:5‸9-22:59>\n"
+  },
+  "up step 1 from :00 @26": {
+    "output": "<2027-01-05 Tue 23:00-23:0‸1>\n"
+  },
+  "down step 1 from :00 @26": {
+    "output": "<2027-01-05 Tue 23:00-22:5‸9>\n"
+  },
+  "up step 1 from :07 @20": {
+    "output": "<2027-01-05 Tue 23:0‸8-23:08>\n"
+  },
+  "down step 1 from :07 @20": {
+    "output": "<2027-01-05 Tue 23:0‸6-23:06>\n"
+  },
+  "up step 1 from :07 @26": {
+    "output": "<2027-01-05 Tue 23:07-23:0‸8>\n"
+  },
+  "down step 1 from :07 @26": {
+    "output": "<2027-01-05 Tue 23:07-23:0‸6>\n"
+  },
+  "up step 1 from :15 @20": {
+    "output": "<2027-01-05 Tue 23:1‸6-23:16>\n"
+  },
+  "down step 1 from :15 @20": {
+    "output": "<2027-01-05 Tue 23:1‸4-23:14>\n"
+  },
+  "up step 1 from :15 @26": {
+    "output": "<2027-01-05 Tue 23:15-23:1‸6>\n"
+  },
+  "down step 1 from :15 @26": {
+    "output": "<2027-01-05 Tue 23:15-23:1‸4>\n"
+  },
+  "up step 1 from :44 @20": {
+    "output": "<2027-01-05 Tue 23:4‸5-23:45>\n"
+  },
+  "down step 1 from :44 @20": {
+    "output": "<2027-01-05 Tue 23:4‸3-23:43>\n"
+  },
+  "up step 1 from :44 @26": {
+    "output": "<2027-01-05 Tue 23:44-23:4‸5>\n"
+  },
+  "down step 1 from :44 @26": {
+    "output": "<2027-01-05 Tue 23:44-23:4‸3>\n"
+  },
+  "up step 1 from :59 @20": {
+    "output": "<2027-01-06 Wed 00:0‸0-00:00>\n"
+  },
+  "down step 1 from :59 @20": {
+    "output": "<2027-01-05 Tue 23:5‸8-23:58>\n"
+  },
+  "up step 1 from :59 @26": {
+    "output": "<2027-01-05 Tue 23:59-00:0‸0>\n"
+  },
+  "down step 1 from :59 @26": {
+    "output": "<2027-01-05 Tue 23:59-23:5‸8>\n"
+  },
+  "up step 15 from :00 @20": {
+    "output": "<2027-01-05 Tue 23:1‸5-23:15>\n"
+  },
+  "down step 15 from :00 @20": {
+    "output": "<2027-01-05 Tue 22:4‸5-22:45>\n"
+  },
+  "up step 15 from :00 @26": {
+    "output": "<2027-01-05 Tue 23:00-23:0‸1>\n"
+  },
+  "down step 15 from :00 @26": {
+    "output": "<2027-01-05 Tue 23:00-22:5‸9>\n"
+  },
+  "up step 15 from :07 @20": {
+    "output": "<2027-01-05 Tue 23:1‸5-23:15>\n"
+  },
+  "down step 15 from :07 @20": {
+    "output": "<2027-01-05 Tue 23:0‸0-23:00>\n"
+  },
+  "up step 15 from :07 @26": {
+    "output": "<2027-01-05 Tue 23:07-23:0‸8>\n"
+  },
+  "down step 15 from :07 @26": {
+    "output": "<2027-01-05 Tue 23:07-23:0‸6>\n"
+  },
+  "up step 15 from :15 @20": {
+    "output": "<2027-01-05 Tue 23:3‸0-23:30>\n"
+  },
+  "down step 15 from :15 @20": {
+    "output": "<2027-01-05 Tue 23:0‸0-23:00>\n"
+  },
+  "up step 15 from :15 @26": {
+    "output": "<2027-01-05 Tue 23:15-23:1‸6>\n"
+  },
+  "down step 15 from :15 @26": {
+    "output": "<2027-01-05 Tue 23:15-23:1‸4>\n"
+  },
+  "up step 15 from :44 @20": {
+    "output": "<2027-01-05 Tue 23:4‸5-23:45>\n"
+  },
+  "down step 15 from :44 @20": {
+    "output": "<2027-01-05 Tue 23:3‸0-23:30>\n"
+  },
+  "up step 15 from :44 @26": {
+    "output": "<2027-01-05 Tue 23:44-23:4‸5>\n"
+  },
+  "down step 15 from :44 @26": {
+    "output": "<2027-01-05 Tue 23:44-23:4‸3>\n"
+  },
+  "up step 15 from :59 @20": {
+    "output": "<2027-01-06 Wed 00:0‸0-00:00>\n"
+  },
+  "down step 15 from :59 @20": {
+    "output": "<2027-01-05 Tue 23:4‸5-23:45>\n"
+  },
+  "up step 15 from :59 @26": {
+    "output": "<2027-01-05 Tue 23:59-00:0‸0>\n"
+  },
+  "down step 15 from :59 @26": {
+    "output": "<2027-01-05 Tue 23:59-23:5‸8>\n"
+  },
+  "up step 30 from :00 @20": {
+    "output": "<2027-01-05 Tue 23:3‸0-23:30>\n"
+  },
+  "down step 30 from :00 @20": {
+    "output": "<2027-01-05 Tue 22:3‸0-22:30>\n"
+  },
+  "up step 30 from :00 @26": {
+    "output": "<2027-01-05 Tue 23:00-23:0‸1>\n"
+  },
+  "down step 30 from :00 @26": {
+    "output": "<2027-01-05 Tue 23:00-22:5‸9>\n"
+  },
+  "up step 30 from :07 @20": {
+    "output": "<2027-01-05 Tue 23:3‸0-23:30>\n"
+  },
+  "down step 30 from :07 @20": {
+    "output": "<2027-01-05 Tue 23:0‸0-23:00>\n"
+  },
+  "up step 30 from :07 @26": {
+    "output": "<2027-01-05 Tue 23:07-23:0‸8>\n"
+  },
+  "down step 30 from :07 @26": {
+    "output": "<2027-01-05 Tue 23:07-23:0‸6>\n"
+  },
+  "up step 30 from :15 @20": {
+    "output": "<2027-01-05 Tue 23:3‸0-23:30>\n"
+  },
+  "down step 30 from :15 @20": {
+    "output": "<2027-01-05 Tue 23:0‸0-23:00>\n"
+  },
+  "up step 30 from :15 @26": {
+    "output": "<2027-01-05 Tue 23:15-23:1‸6>\n"
+  },
+  "down step 30 from :15 @26": {
+    "output": "<2027-01-05 Tue 23:15-23:1‸4>\n"
+  },
+  "up step 30 from :44 @20": {
+    "output": "<2027-01-06 Wed 00:0‸0-00:00>\n"
+  },
+  "down step 30 from :44 @20": {
+    "output": "<2027-01-05 Tue 23:3‸0-23:30>\n"
+  },
+  "up step 30 from :44 @26": {
+    "output": "<2027-01-05 Tue 23:44-23:4‸5>\n"
+  },
+  "down step 30 from :44 @26": {
+    "output": "<2027-01-05 Tue 23:44-23:4‸3>\n"
+  },
+  "up step 30 from :59 @20": {
+    "output": "<2027-01-06 Wed 00:0‸0-00:00>\n"
+  },
+  "down step 30 from :59 @20": {
+    "output": "<2027-01-05 Tue 23:3‸0-23:30>\n"
+  },
+  "up step 30 from :59 @26": {
+    "output": "<2027-01-05 Tue 23:59-00:0‸0>\n"
+  },
+  "down step 30 from :59 @26": {
+    "output": "<2027-01-05 Tue 23:59-23:5‸8>\n"
+  },
+  "up range first": {
+    "output": "<20‸28-01-05 Wed>--<2027-01-07 Thu>\n"
+  },
+  "down range first": {
+    "output": "<20‸26-01-05 Mon>--<2027-01-07 Thu>\n"
+  },
+  "right range first": {
+    "output": "<20‸27-01-06 Wed>--<2027-01-07 Thu>\n"
+  },
+  "left range first": {
+    "output": "<20‸27-01-04 Mon>--<2027-01-07 Thu>\n"
+  },
+  "up range second": {
+    "output": "<2027-01-05 Tue>--<202‸8-01-07 Fri>\n"
+  },
+  "down range second": {
+    "output": "<2027-01-05 Tue>--<202‸6-01-07 Wed>\n"
+  },
+  "right range second": {
+    "output": "<2027-01-05 Tue>--<202‸7-01-08 Fri>\n"
+  },
+  "left range second": {
+    "output": "<2027-01-05 Tue>--<202‸7-01-06 Wed>\n"
+  },
+  "up range between": {
+    "output": "<2027-01-05 Tue>-‸-<2027-01-07 Thu>\n",
+    "error": "Not at a timestamp"
+  },
+  "down range between": {
+    "output": "<2027-01-05 Tue>-‸-<2027-01-07 Thu>\n",
+    "error": "Not at a timestamp"
+  },
+  "right range between": {
+    "output": "<2027-01-05 Tue>-‸-<2027-01-07 Thu>\n",
+    "error": "Not at a timestamp"
+  },
+  "left range between": {
+    "output": "<2027-01-05 Tue>-‸-<2027-01-07 Thu>\n",
+    "error": "Not at a timestamp"
+  },
+  "up range end of first": {
+    "output": "<2027-01-05 Tue>‸--<2027-01-07 Thu>\n"
+  },
+  "down range end of first": {
+    "output": "<2027-01-05 Tue>‸--<2027-01-07 Thu>\n"
+  },
+  "right range end of first": {
+    "output": "<2027-01-06 Wed>‸--<2027-01-07 Thu>\n"
+  },
+  "left range end of first": {
+    "output": "<2027-01-04 Mon>‸--<2027-01-07 Thu>\n"
+  },
+  "up two stamps second": {
+    "output": "<2027-01-05 Tue> <20‸28-01-07 Fri>\n"
+  },
+  "down two stamps second": {
+    "output": "<2027-01-05 Tue> <20‸26-01-07 Wed>\n"
+  },
+  "right two stamps second": {
+    "output": "<2027-01-05 Tue> <20‸27-01-08 Fri>\n"
+  },
+  "left two stamps second": {
+    "output": "<2027-01-05 Tue> <20‸27-01-06 Wed>\n"
+  },
+  "up planning": {
+    "output": "* TODO Task\nSCHEDULED: <‸2028-01-05 Wed +1w>\n"
+  },
+  "down planning": {
+    "output": "* TODO Task\nSCHEDULED: <‸2026-01-05 Mon +1w>\n"
+  },
+  "right planning": {
+    "output": "* TODO Task\nSCHEDULED: <‸2027-01-06 Wed +1w>\n"
+  },
+  "left planning": {
+    "output": "* TODO Task\nSCHEDULED: <‸2027-01-04 Mon +1w>\n"
+  },
+  "up heading": {
+    "output": "* Meet <20‸28-01-05 Wed 10:00>   :tag:\n"
+  },
+  "down heading": {
+    "output": "* Meet <20‸26-01-05 Mon 10:00>   :tag:\n"
+  },
+  "right heading": {
+    "output": "* Meet <20‸27-01-06 Wed 10:00>   :tag:\n"
+  },
+  "left heading": {
+    "output": "* Meet <20‸27-01-04 Mon 10:00>   :tag:\n"
+  },
+  "up property": {
+    "output": "* A\n:PROPERTIES:\n:CREATED:  [2027-02‸-05 Fri 09:05]\n:END:\n"
+  },
+  "down property": {
+    "output": "* A\n:PROPERTIES:\n:CREATED:  [2026-12‸-05 Sat 09:05]\n:END:\n"
+  },
+  "right property": {
+    "output": "* A\n:PROPERTIES:\n:CREATED:  [2027-01‸-06 Wed 09:05]\n:END:\n"
+  },
+  "left property": {
+    "output": "* A\n:PROPERTIES:\n:CREATED:  [2027-01‸-04 Mon 09:05]\n:END:\n"
+  },
+  "up end of buffer": {
+    "output": "<2027-01-05 Tue>‸"
+  },
+  "down end of buffer": {
+    "output": "<2027-01-05 Tue>‸"
+  },
+  "right end of buffer": {
+    "output": "<2027-01-06 Wed>‸"
+  },
+  "left end of buffer": {
+    "output": "<2027-01-04 Mon>‸"
+  },
+  "up not at a stamp": {
+    "output": "pla‸in text\n",
+    "error": "Not at a timestamp"
+  },
+  "down not at a stamp": {
+    "output": "pla‸in text\n",
+    "error": "Not at a timestamp"
+  },
+  "right not at a stamp": {
+    "output": "pla‸in text\n",
+    "error": "Not at a timestamp"
+  },
+  "left not at a stamp": {
+    "output": "pla‸in text\n",
+    "error": "Not at a timestamp"
+  },
+  "up unpadded is no stamp": {
+    "output": "<20‸27-1-5 Tue>\n",
+    "error": "Not at a timestamp"
+  },
+  "down unpadded is no stamp": {
+    "output": "<20‸27-1-5 Tue>\n",
+    "error": "Not at a timestamp"
+  },
+  "right unpadded is no stamp": {
+    "output": "<20‸27-1-5 Tue>\n",
+    "error": "Not at a timestamp"
+  },
+  "left unpadded is no stamp": {
+    "output": "<20‸27-1-5 Tue>\n",
+    "error": "Not at a timestamp"
+  },
+  "up table": {
+    "output": "| <20‸28-01-05 Wed> | a |\n"
+  },
+  "down table": {
+    "output": "| <20‸26-01-05 Mon> | a |\n"
+  },
+  "right table": {
+    "output": "| <20‸27-01-06 Wed> | a |\n"
+  },
+  "left table": {
+    "output": "| <20‸27-01-04 Mon> | a |\n"
+  },
+  "up clock on first day": {
+    "output": "CLOCK: [2027-01-‸06 Wed 09:05]--[2027-01-05 Tue 09:10] => -23:55\n"
+  },
+  "down clock on first day": {
+    "output": "CLOCK: [2027-01-‸04 Mon 09:05]--[2027-01-05 Tue 09:10] => 24:05\n"
+  },
+  "right clock on first day": {
+    "output": "CLOCK: [2027-01-‸06 Wed 09:05]--[2027-01-05 Tue 09:10] => -23:55\n"
+  },
+  "left clock on first day": {
+    "output": "CLOCK: [2027-01-‸04 Mon 09:05]--[2027-01-05 Tue 09:10] => 24:05\n"
+  },
+  "up clock on first hour": {
+    "output": "CLOCK: [2027-01-05 Tue 1‸0:05]--[2027-01-05 Tue 09:10] => -0:55\n"
+  },
+  "down clock on first hour": {
+    "output": "CLOCK: [2027-01-05 Tue 0‸8:05]--[2027-01-05 Tue 09:10] =>  1:05\n"
+  },
+  "up clock on first minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:1‸0]--[2027-01-05 Tue 09:10] =>  0:00\n"
+  },
+  "down clock on first minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:0‸0]--[2027-01-05 Tue 09:10] =>  0:10\n"
+  },
+  "up clock on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸06 Wed 09:10] => 24:05\n"
+  },
+  "down clock on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸04 Mon 09:10] => -23:55\n"
+  },
+  "right clock on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸06 Wed 09:10] => 24:05\n"
+  },
+  "left clock on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸04 Mon 09:10] => -23:55\n"
+  },
+  "up clock on second hour": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 1‸0:10] =>  1:05\n"
+  },
+  "down clock on second hour": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 0‸8:10] => -0:55\n"
+  },
+  "up clock on second minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 09:1‸5] =>  0:10\n"
+  },
+  "down clock on second minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 09:0‸5] =>  0:00\n"
+  },
+  "up clock on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 09:10]‸ =>  0:05\n"
+  },
+  "down clock on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 09:10]‸ =>  0:05\n"
+  },
+  "right clock on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-06 Wed 09:10]‸ => 24:05\n"
+  },
+  "left clock on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-04 Mon 09:10]‸ => -23:55\n"
+  },
+  "up indented clock on first day": {
+    "output": "  CLOCK: [2027-01-‸06 Wed 09:05]--[2027-01-05 Tue 11:10] => -21:55\n"
+  },
+  "down indented clock on first day": {
+    "output": "  CLOCK: [2027-01-‸04 Mon 09:05]--[2027-01-05 Tue 11:10] => 26:05\n"
+  },
+  "right indented clock on first day": {
+    "output": "  CLOCK: [2027-01-‸06 Wed 09:05]--[2027-01-05 Tue 11:10] => -21:55\n"
+  },
+  "left indented clock on first day": {
+    "output": "  CLOCK: [2027-01-‸04 Mon 09:05]--[2027-01-05 Tue 11:10] => 26:05\n"
+  },
+  "up indented clock on first hour": {
+    "output": "  CLOCK: [2027-01-05 Tue 1‸0:05]--[2027-01-05 Tue 11:10] =>  1:05\n"
+  },
+  "down indented clock on first hour": {
+    "output": "  CLOCK: [2027-01-05 Tue 0‸8:05]--[2027-01-05 Tue 11:10] =>  3:05\n"
+  },
+  "up indented clock on first minute": {
+    "output": "  CLOCK: [2027-01-05 Tue 09:1‸0]--[2027-01-05 Tue 11:10] =>  2:00\n"
+  },
+  "down indented clock on first minute": {
+    "output": "  CLOCK: [2027-01-05 Tue 09:0‸0]--[2027-01-05 Tue 11:10] =>  2:10\n"
+  },
+  "up indented clock on second day": {
+    "output": "  CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸06 Wed 11:10] => 26:05\n"
+  },
+  "down indented clock on second day": {
+    "output": "  CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸04 Mon 11:10] => -21:55\n"
+  },
+  "right indented clock on second day": {
+    "output": "  CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸06 Wed 11:10] => 26:05\n"
+  },
+  "left indented clock on second day": {
+    "output": "  CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸04 Mon 11:10] => -21:55\n"
+  },
+  "up indented clock on second hour": {
+    "output": "  CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 1‸2:10] =>  3:05\n"
+  },
+  "down indented clock on second hour": {
+    "output": "  CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 1‸0:10] =>  1:05\n"
+  },
+  "up indented clock on second minute": {
+    "output": "  CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 11:1‸5] =>  2:10\n"
+  },
+  "down indented clock on second minute": {
+    "output": "  CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 11:0‸5] =>  2:00\n"
+  },
+  "up indented clock on second after": {
+    "output": "  CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 11:10]‸ =>  2:05\n"
+  },
+  "down indented clock on second after": {
+    "output": "  CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 11:10]‸ =>  2:05\n"
+  },
+  "right indented clock on second after": {
+    "output": "  CLOCK: [2027-01-05 Tue 09:05]--[2027-01-06 Wed 11:10]‸ => 26:05\n"
+  },
+  "left indented clock on second after": {
+    "output": "  CLOCK: [2027-01-05 Tue 09:05]--[2027-01-04 Mon 11:10]‸ => -21:55\n"
+  },
+  "up clock with stale total on first day": {
+    "output": "CLOCK: [2027-01-‸06 Wed 09:05]--[2027-01-06 Wed 19:10] => 10:05\n"
+  },
+  "down clock with stale total on first day": {
+    "output": "CLOCK: [2027-01-‸04 Mon 09:05]--[2027-01-06 Wed 19:10] => 58:05\n"
+  },
+  "right clock with stale total on first day": {
+    "output": "CLOCK: [2027-01-‸06 Wed 09:05]--[2027-01-06 Wed 19:10] => 10:05\n"
+  },
+  "left clock with stale total on first day": {
+    "output": "CLOCK: [2027-01-‸04 Mon 09:05]--[2027-01-06 Wed 19:10] => 58:05\n"
+  },
+  "up clock with stale total on first hour": {
+    "output": "CLOCK: [2027-01-05 Tue 1‸0:05]--[2027-01-06 Wed 19:10] => 33:05\n"
+  },
+  "down clock with stale total on first hour": {
+    "output": "CLOCK: [2027-01-05 Tue 0‸8:05]--[2027-01-06 Wed 19:10] => 35:05\n"
+  },
+  "up clock with stale total on first minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:1‸0]--[2027-01-06 Wed 19:10] => 34:00\n"
+  },
+  "down clock with stale total on first minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:0‸0]--[2027-01-06 Wed 19:10] => 34:10\n"
+  },
+  "up clock with stale total on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸07 Thu 19:10] => 58:05\n"
+  },
+  "down clock with stale total on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸05 Tue 19:10] => 10:05\n"
+  },
+  "right clock with stale total on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸07 Thu 19:10] => 58:05\n"
+  },
+  "left clock with stale total on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸05 Tue 19:10] => 10:05\n"
+  },
+  "up clock with stale total on second hour": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-06 Wed 2‸0:10] => 35:05\n"
+  },
+  "down clock with stale total on second hour": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-06 Wed 1‸8:10] => 33:05\n"
+  },
+  "up clock with stale total on second minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-06 Wed 19:1‸5] => 34:10\n"
+  },
+  "down clock with stale total on second minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-06 Wed 19:0‸5] => 34:00\n"
+  },
+  "up clock with stale total on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-06 Wed 19:10]‸ => 34:05\n"
+  },
+  "down clock with stale total on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-06 Wed 19:10]‸ => 34:05\n"
+  },
+  "right clock with stale total on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-07 Thu 19:10]‸ => 58:05\n"
+  },
+  "left clock with stale total on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 19:10]‸ => 10:05\n"
+  },
+  "up clock without total on first day": {
+    "output": "CLOCK: [2027-01-‸06 Wed 09:05]--[2027-01-05 Tue 09:10] => -23:55\n"
+  },
+  "down clock without total on first day": {
+    "output": "CLOCK: [2027-01-‸04 Mon 09:05]--[2027-01-05 Tue 09:10] => 24:05\n"
+  },
+  "right clock without total on first day": {
+    "output": "CLOCK: [2027-01-‸06 Wed 09:05]--[2027-01-05 Tue 09:10] => -23:55\n"
+  },
+  "left clock without total on first day": {
+    "output": "CLOCK: [2027-01-‸04 Mon 09:05]--[2027-01-05 Tue 09:10] => 24:05\n"
+  },
+  "up clock without total on first hour": {
+    "output": "CLOCK: [2027-01-05 Tue 1‸0:05]--[2027-01-05 Tue 09:10] => -0:55\n"
+  },
+  "down clock without total on first hour": {
+    "output": "CLOCK: [2027-01-05 Tue 0‸8:05]--[2027-01-05 Tue 09:10] =>  1:05\n"
+  },
+  "up clock without total on first minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:1‸0]--[2027-01-05 Tue 09:10] =>  0:00\n"
+  },
+  "down clock without total on first minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:0‸0]--[2027-01-05 Tue 09:10] =>  0:10\n"
+  },
+  "up clock without total on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸06 Wed 09:10] => 24:05\n"
+  },
+  "down clock without total on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸04 Mon 09:10] => -23:55\n"
+  },
+  "right clock without total on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸06 Wed 09:10] => 24:05\n"
+  },
+  "left clock without total on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸04 Mon 09:10] => -23:55\n"
+  },
+  "up clock without total on second hour": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 1‸0:10] =>  1:05\n"
+  },
+  "down clock without total on second hour": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 0‸8:10] => -0:55\n"
+  },
+  "up clock without total on second minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 09:1‸5] =>  0:10\n"
+  },
+  "down clock without total on second minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 09:0‸5] =>  0:00\n"
+  },
+  "up clock without total on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 09:10]‸ =>  0:05\n"
+  },
+  "down clock without total on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 09:10]‸ =>  0:05\n"
+  },
+  "right clock without total on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-06 Wed 09:10]‸ => 24:05\n"
+  },
+  "left clock without total on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-04 Mon 09:10]‸ => -23:55\n"
+  },
+  "up clock with padded total on first day": {
+    "output": "CLOCK: [2027-01-‸06 Wed 09:05]--[2027-01-05 Tue 09:10] => -23:55\n"
+  },
+  "down clock with padded total on first day": {
+    "output": "CLOCK: [2027-01-‸04 Mon 09:05]--[2027-01-05 Tue 09:10] => 24:05\n"
+  },
+  "right clock with padded total on first day": {
+    "output": "CLOCK: [2027-01-‸06 Wed 09:05]--[2027-01-05 Tue 09:10] => -23:55\n"
+  },
+  "left clock with padded total on first day": {
+    "output": "CLOCK: [2027-01-‸04 Mon 09:05]--[2027-01-05 Tue 09:10] => 24:05\n"
+  },
+  "up clock with padded total on first hour": {
+    "output": "CLOCK: [2027-01-05 Tue 1‸0:05]--[2027-01-05 Tue 09:10] => -0:55\n"
+  },
+  "down clock with padded total on first hour": {
+    "output": "CLOCK: [2027-01-05 Tue 0‸8:05]--[2027-01-05 Tue 09:10] =>  1:05\n"
+  },
+  "up clock with padded total on first minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:1‸0]--[2027-01-05 Tue 09:10] =>  0:00\n"
+  },
+  "down clock with padded total on first minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:0‸0]--[2027-01-05 Tue 09:10] =>  0:10\n"
+  },
+  "up clock with padded total on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸06 Wed 09:10] => 24:05\n"
+  },
+  "down clock with padded total on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸04 Mon 09:10] => -23:55\n"
+  },
+  "right clock with padded total on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸06 Wed 09:10] => 24:05\n"
+  },
+  "left clock with padded total on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸04 Mon 09:10] => -23:55\n"
+  },
+  "up clock with padded total on second hour": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 1‸0:10] =>  1:05\n"
+  },
+  "down clock with padded total on second hour": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 0‸8:10] => -0:55\n"
+  },
+  "up clock with padded total on second minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 09:1‸5] =>  0:10\n"
+  },
+  "down clock with padded total on second minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 09:0‸5] =>  0:00\n"
+  },
+  "up clock with padded total on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 09:10]‸ =>  0:05\n"
+  },
+  "down clock with padded total on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 09:10]‸ =>  0:05\n"
+  },
+  "right clock with padded total on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-06 Wed 09:10]‸ => 24:05\n"
+  },
+  "left clock with padded total on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-04 Mon 09:10]‸ => -23:55\n"
+  },
+  "up running clock on first day": {
+    "output": "CLOCK: [2027-01-‸06 Wed 09:05]\n"
+  },
+  "down running clock on first day": {
+    "output": "CLOCK: [2027-01-‸04 Mon 09:05]\n"
+  },
+  "right running clock on first day": {
+    "output": "CLOCK: [2027-01-‸06 Wed 09:05]\n"
+  },
+  "left running clock on first day": {
+    "output": "CLOCK: [2027-01-‸04 Mon 09:05]\n"
+  },
+  "up running clock on first hour": {
+    "output": "CLOCK: [2027-01-05 Tue 1‸0:05]\n"
+  },
+  "down running clock on first hour": {
+    "output": "CLOCK: [2027-01-05 Tue 0‸8:05]\n"
+  },
+  "up running clock on first minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:1‸0]\n"
+  },
+  "down running clock on first minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:0‸0]\n"
+  },
+  "up clock, bad day names on first day": {
+    "output": "CLOCK: [2027-01-‸06 Wed 09:05]--[2027-01-05 Tue 09:10] => -23:55\n"
+  },
+  "down clock, bad day names on first day": {
+    "output": "CLOCK: [2027-01-‸04 Mon 09:05]--[2027-01-05 Tue 09:10] => 24:05\n"
+  },
+  "right clock, bad day names on first day": {
+    "output": "CLOCK: [2027-01-‸06 Wed 09:05]--[2027-01-05 Tue 09:10] => -23:55\n"
+  },
+  "left clock, bad day names on first day": {
+    "output": "CLOCK: [2027-01-‸04 Mon 09:05]--[2027-01-05 Tue 09:10] => 24:05\n"
+  },
+  "up clock, bad day names on first hour": {
+    "output": "CLOCK: [2027-01-05 Tue 1‸0:05]--[2027-01-05 Tue 09:10] => -0:55\n"
+  },
+  "down clock, bad day names on first hour": {
+    "output": "CLOCK: [2027-01-05 Tue 0‸8:05]--[2027-01-05 Tue 09:10] =>  1:05\n"
+  },
+  "up clock, bad day names on first minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:1‸0]--[2027-01-05 Tue 09:10] =>  0:00\n"
+  },
+  "down clock, bad day names on first minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:0‸0]--[2027-01-05 Tue 09:10] =>  0:10\n"
+  },
+  "up clock, bad day names on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸06 Wed 09:10] => 24:05\n"
+  },
+  "down clock, bad day names on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸04 Mon 09:10] => -23:55\n"
+  },
+  "right clock, bad day names on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸06 Wed 09:10] => 24:05\n"
+  },
+  "left clock, bad day names on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-‸04 Mon 09:10] => -23:55\n"
+  },
+  "up clock, bad day names on second hour": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue ‸10:10] =>  1:05\n"
+  },
+  "down clock, bad day names on second hour": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue ‸08:10] => -0:55\n"
+  },
+  "up clock, bad day names on second minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 09:‸15] =>  0:10\n"
+  },
+  "down clock, bad day names on second minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 09:‸05] =>  0:00\n"
+  },
+  "up clock, bad day names on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 09:10]‸ =>  0:05\n"
+  },
+  "down clock, bad day names on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 09:10]‸ =>  0:05\n"
+  },
+  "right clock, bad day names on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-06 Wed 09:10]‸ => 24:05\n"
+  },
+  "left clock, bad day names on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-04 Mon 09:10]‸ => -23:55\n"
+  },
+  "up clock, long first stamp on first day": {
+    "output": "CLOCK: [2027-01-‸06 Wed 09:05]--[2027-01-05 Tue 09:10] => -23:55\n"
+  },
+  "down clock, long first stamp on first day": {
+    "output": "CLOCK: [2027-01-‸04 Mon 09:05]--[2027-01-05 Tue 09:10] => 24:05\n"
+  },
+  "right clock, long first stamp on first day": {
+    "output": "CLOCK: [2027-01-‸06 Wed 09:05]--[2027-01-05 Tue 09:10] => -23:55\n"
+  },
+  "left clock, long first stamp on first day": {
+    "output": "CLOCK: [2027-01-‸04 Mon 09:05]--[2027-01-05 Tue 09:10] => 24:05\n"
+  },
+  "up clock, long first stamp on first hour": {
+    "output": "CLOCK: [2027-01-05 T‸ue 10:05]--[2027-01-05 Tue 09:10] => -0:55\n"
+  },
+  "down clock, long first stamp on first hour": {
+    "output": "CLOCK: [2027-01-05 T‸ue 08:05]--[2027-01-05 Tue 09:10] =>  1:05\n"
+  },
+  "up clock, long first stamp on first minute": {
+    "output": "CLOCK: [2027-01-05 Tue ‸09:10]--[2027-01-05 Tue 09:10] =>  0:00\n"
+  },
+  "down clock, long first stamp on first minute": {
+    "output": "CLOCK: [2027-01-05 Tue ‸09:00]--[2027-01-05 Tue 09:10] =>  0:10\n"
+  },
+  "up clock, long first stamp on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027‸-01-06 Wed 09:10] => 24:05\n"
+  },
+  "down clock, long first stamp on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027‸-01-04 Mon 09:10] => -23:55\n"
+  },
+  "right clock, long first stamp on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027‸-01-06 Wed 09:10] => 24:05\n"
+  },
+  "left clock, long first stamp on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027‸-01-04 Mon 09:10] => -23:55\n"
+  },
+  "up clock, long first stamp on second hour": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 T‸ue 10:10] =>  1:05\n"
+  },
+  "down clock, long first stamp on second hour": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 T‸ue 08:10] => -0:55\n"
+  },
+  "up clock, long first stamp on second minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue ‸09:15] =>  0:10\n"
+  },
+  "down clock, long first stamp on second minute": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue ‸09:05] =>  0:00\n"
+  },
+  "up clock, long first stamp on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 09‸:10] =>  0:05\n"
+  },
+  "down clock, long first stamp on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 09‸:10] =>  0:05\n"
+  },
+  "right clock, long first stamp on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-06 Wed 09‸:10] => 24:05\n"
+  },
+  "left clock, long first stamp on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 09:05]--[2027-01-04 Mon 09‸:10] => -23:55\n"
+  },
+  "up clock over a day on first day": {
+    "output": "CLOCK: [2027-01-‸06 Wed 23:50]--[2027-01-07 Thu 00:10] =>  0:20\n"
+  },
+  "down clock over a day on first day": {
+    "output": "CLOCK: [2027-01-‸04 Mon 23:50]--[2027-01-07 Thu 00:10] => 48:20\n"
+  },
+  "right clock over a day on first day": {
+    "output": "CLOCK: [2027-01-‸06 Wed 23:50]--[2027-01-07 Thu 00:10] =>  0:20\n"
+  },
+  "left clock over a day on first day": {
+    "output": "CLOCK: [2027-01-‸04 Mon 23:50]--[2027-01-07 Thu 00:10] => 48:20\n"
+  },
+  "up clock over a day on first hour": {
+    "output": "CLOCK: [2027-01-06 Wed 0‸0:50]--[2027-01-07 Thu 00:10] => 23:20\n"
+  },
+  "down clock over a day on first hour": {
+    "output": "CLOCK: [2027-01-05 Tue 2‸2:50]--[2027-01-07 Thu 00:10] => 25:20\n"
+  },
+  "up clock over a day on first minute": {
+    "output": "CLOCK: [2027-01-05 Tue 23:5‸5]--[2027-01-07 Thu 00:10] => 24:15\n"
+  },
+  "down clock over a day on first minute": {
+    "output": "CLOCK: [2027-01-05 Tue 23:4‸5]--[2027-01-07 Thu 00:10] => 24:25\n"
+  },
+  "up clock over a day on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 23:50]--[2027-01-‸08 Fri 00:10] => 48:20\n"
+  },
+  "down clock over a day on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 23:50]--[2027-01-‸06 Wed 00:10] =>  0:20\n"
+  },
+  "right clock over a day on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 23:50]--[2027-01-‸08 Fri 00:10] => 48:20\n"
+  },
+  "left clock over a day on second day": {
+    "output": "CLOCK: [2027-01-05 Tue 23:50]--[2027-01-‸06 Wed 00:10] =>  0:20\n"
+  },
+  "up clock over a day on second hour": {
+    "output": "CLOCK: [2027-01-05 Tue 23:50]--[2027-01-07 Thu 0‸1:10] => 25:20\n"
+  },
+  "down clock over a day on second hour": {
+    "output": "CLOCK: [2027-01-05 Tue 23:50]--[2027-01-06 Wed 2‸3:10] => 23:20\n"
+  },
+  "up clock over a day on second minute": {
+    "output": "CLOCK: [2027-01-05 Tue 23:50]--[2027-01-07 Thu 00:1‸5] => 24:25\n"
+  },
+  "down clock over a day on second minute": {
+    "output": "CLOCK: [2027-01-05 Tue 23:50]--[2027-01-07 Thu 00:0‸5] => 24:15\n"
+  },
+  "up clock over a day on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 23:50]--[2027-01-07 Thu 00:10]‸ => 24:20\n"
+  },
+  "down clock over a day on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 23:50]--[2027-01-07 Thu 00:10]‸ => 24:20\n"
+  },
+  "right clock over a day on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 23:50]--[2027-01-08 Fri 00:10]‸ => 48:20\n"
+  },
+  "left clock over a day on second after": {
+    "output": "CLOCK: [2027-01-05 Tue 23:50]--[2027-01-06 Wed 00:10]‸ =>  0:20\n"
+  },
+  "toggle active": {
+    "output": "x [20‸27-01-05 Tue 10:00 +1w] y\n",
+    "message": "Timestamp is now inactive"
+  },
+  "toggle inactive": {
+    "output": "x ‸<2027-01-05 Tue> y\n",
+    "message": "Timestamp is now active"
+  },
+  "toggle after": {
+    "output": "x <2027-01-05 Tue>‸ y\n",
+    "message": "Timestamp is now active"
+  },
+  "toggle first of range": {
+    "output": "[20‸27-01-05 Tue]--<2027-01-07 Thu>\n",
+    "message": "Timestamp is now inactive"
+  },
+  "toggle none": {
+    "output": "pl‸ain\n"
+  },
+  "normalize wrong name": {
+    "output": "<202‸7-01-05 Tue>\n"
+  },
+  "normalize no name": {
+    "output": "x [202‸7-01-05 Tue 09:05] y\n"
+  },
+  "normalize overflow": {
+    "output": "<202‸7-03-04 Thu 02:01>\n"
+  },
+  "normalize clock": {
+    "output": "CLOCK: [20‸27-01-05 Tue 09:05]--[2027-01-05 Tue 10:10] =>  1:05\n"
+  },
+  "insert active '': in text": {
+    "output": "x <2027-01-05 Tue>‸ y\n",
+    "value": "<2027-01-05 Tue>"
+  },
+  "insert active '+1d': in text": {
+    "output": "x <2027-01-06 Wed>‸ y\n",
+    "value": "<2027-01-06 Wed>"
+  },
+  "insert active 'fri 10:00': in text": {
+    "output": "x <2027-01-08 Fri 10:00>‸ y\n",
+    "value": "<2027-01-08 Fri 10:00>"
+  },
+  "insert active '11am-1pm': in text": {
+    "output": "x <2027-01-05 Tue 11:00-13:00>‸ y\n",
+    "value": "<2027-01-05 Tue 11:00-13:00>"
+  },
+  "insert active '17:30': in text": {
+    "output": "x <2027-01-05 Tue 17:30>‸ y\n",
+    "value": "<2027-01-05 Tue 17:30>"
+  },
+  "insert active '2/15': in text": {
+    "output": "x <2027-02-15 Mon>‸ y\n",
+    "value": "<2027-02-15 Mon>"
+  },
+  "insert active '+2h': in text": {
+    "output": "x <2027-01-05 Tue 11:05>‸ y\n",
+    "value": "<2027-01-05 Tue 11:05>"
+  },
+  "insert active 'w10': in text": {
+    "output": "x <2027-03-08 Mon>‸ y\n",
+    "value": "<2027-03-08 Mon>"
+  },
+  "insert active '8:00+1:30': in text": {
+    "output": "x <2027-01-05 Tue 08:00-09:30>‸ y\n",
+    "value": "<2027-01-05 Tue 08:00-09:30>"
+  },
+  "insert inactive '': in text": {
+    "output": "x [2027-01-05 Tue]‸ y\n",
+    "value": "[2027-01-05 Tue]"
+  },
+  "insert inactive '+1d': in text": {
+    "output": "x [2027-01-06 Wed]‸ y\n",
+    "value": "[2027-01-06 Wed]"
+  },
+  "insert inactive '14:30': in text": {
+    "output": "x [2027-01-05 Tue 14:30]‸ y\n",
+    "value": "[2027-01-05 Tue 14:30]"
+  },
+  "insert with time '': in text": {
+    "output": "x <2027-01-05 Tue 09:05>‸ y\n",
+    "value": "<2027-01-05 Tue 09:05>"
+  },
+  "insert with time '+1d': in text": {
+    "output": "x <2027-01-06 Wed 09:05>‸ y\n",
+    "value": "<2027-01-06 Wed 09:05>"
+  },
+  "insert with time '14:30': in text": {
+    "output": "x <2027-01-05 Tue 14:30>‸ y\n",
+    "value": "<2027-01-05 Tue 14:30>"
+  },
+  "insert inactive with time '': in text": {
+    "output": "x [2027-01-05 Tue 09:05]‸ y\n",
+    "value": "[2027-01-05 Tue 09:05]"
+  },
+  "insert inactive with time '+1d': in text": {
+    "output": "x [2027-01-06 Wed 09:05]‸ y\n",
+    "value": "[2027-01-06 Wed 09:05]"
+  },
+  "insert inactive with time '14:30': in text": {
+    "output": "x [2027-01-05 Tue 14:30]‸ y\n",
+    "value": "[2027-01-05 Tue 14:30]"
+  },
+  "insert current '': in text": {
+    "output": "x <2027-01-05 Tue 09:05>‸ y\n",
+    "value": "<2027-01-05 Tue 09:05>"
+  },
+  "insert current '+1d': in text": {
+    "output": "x <2027-01-05 Tue 09:05>‸ y\n",
+    "value": "<2027-01-05 Tue 09:05>"
+  },
+  "insert current '14:30': in text": {
+    "output": "x <2027-01-05 Tue 09:05>‸ y\n",
+    "value": "<2027-01-05 Tue 09:05>"
+  },
+  "insert inactive current '': in text": {
+    "output": "x [2027-01-05 Tue 09:05]‸ y\n",
+    "value": "[2027-01-05 Tue 09:05]"
+  },
+  "insert inactive current '+1d': in text": {
+    "output": "x [2027-01-05 Tue 09:05]‸ y\n",
+    "value": "[2027-01-05 Tue 09:05]"
+  },
+  "insert inactive current '14:30': in text": {
+    "output": "x [2027-01-05 Tue 09:05]‸ y\n",
+    "value": "[2027-01-05 Tue 09:05]"
+  },
+  "insert range '': in text": {
+    "output": "x <2027-01-05 Tue>‸ y\n",
+    "value": "<2027-01-05 Tue>"
+  },
+  "insert range '+1d': in text": {
+    "output": "x <2027-01-06 Wed>‸ y\n",
+    "value": "<2027-01-06 Wed>"
+  },
+  "insert range '14:30': in text": {
+    "output": "x <2027-01-05 Tue 14:30>‸ y\n",
+    "value": "<2027-01-05 Tue 14:30>"
+  },
+  "insert active '': empty buffer": {
+    "output": "<2027-01-05 Tue>‸",
+    "value": "<2027-01-05 Tue>"
+  },
+  "insert active '+1w': end of buffer": {
+    "output": "* H\ntext <2027-01-12 Tue>‸",
+    "value": "<2027-01-12 Tue>"
+  },
+  "insert active 'fri 9am': heading": {
+    "output": "* Meet <2027-01-08 Fri 09:00>‸\n",
+    "value": "<2027-01-08 Fri 09:00>"
+  },
+  "insert active '': date": {
+    "output": "x <2027-03-10 Wed>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active ' ++1d': date": {
+    "output": "x <2027-03-11 Thu>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active '+1d': date": {
+    "output": "x <2027-01-06 Wed>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active 'fri 9am' over the default: date": {
+    "output": "x <2027-01-08 Fri 09:00>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert inactive '': date": {
+    "output": "x [2027-03-10 Wed]‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert with time '': date": {
+    "output": "x <2027-03-10 Wed 00:00>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert current '': date": {
+    "output": "x <2027-01-05 Tue 09:05>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert range '': date": {
+    "output": "x <2027-03-1--<2027-03-10 Wed>‸0 Wed> y\n",
+    "value": "<2027-03-10 Wed>"
+  },
+  "insert active '': date, at the bracket": {
+    "output": "x <2027-03-10 Wed>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active ' ++1d': date, at the bracket": {
+    "output": "x <2027-03-11 Thu>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active '+1d': date, at the bracket": {
+    "output": "x <2027-01-06 Wed>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active 'fri 9am' over the default: date, at the bracket": {
+    "output": "x <2027-01-08 Fri 09:00>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert inactive '': date, at the bracket": {
+    "output": "x [2027-03-10 Wed]‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert with time '': date, at the bracket": {
+    "output": "x <2027-03-10 Wed 00:00>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert current '': date, at the bracket": {
+    "output": "x <2027-01-05 Tue 09:05>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert range '': date, at the bracket": {
+    "output": "x --<2027-03-10 Wed>‸<2027-03-10 Wed> y\n",
+    "value": "<2027-03-10 Wed>"
+  },
+  "insert active '': date, after it": {
+    "output": "x <2027-03-10 Wed>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active ' ++1d': date, after it": {
+    "output": "x <2027-03-11 Thu>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active '+1d': date, after it": {
+    "output": "x <2027-01-06 Wed>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active 'fri 9am' over the default: date, after it": {
+    "output": "x <2027-01-08 Fri 09:00>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert inactive '': date, after it": {
+    "output": "x [2027-03-10 Wed]‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert with time '': date, after it": {
+    "output": "x <2027-03-10 Wed 00:00>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert current '': date, after it": {
+    "output": "x <2027-01-05 Tue 09:05>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert range '': date, after it": {
+    "output": "x <2027-03-10 Wed>--<2027-03-10 Wed>‸ y\n",
+    "value": "<2027-03-10 Wed>"
+  },
+  "insert active '': inactive": {
+    "output": "x <2027-03-10 Wed>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active ' ++1d': inactive": {
+    "output": "x <2027-03-11 Thu>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active '+1d': inactive": {
+    "output": "x <2027-01-06 Wed>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active 'fri 9am' over the default: inactive": {
+    "output": "x <2027-01-08 Fri 09:00>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert inactive '': inactive": {
+    "output": "x [2027-03-10 Wed]‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert with time '': inactive": {
+    "output": "x <2027-03-10 Wed 00:00>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert current '': inactive": {
+    "output": "x <2027-01-05 Tue 09:05>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert range '': inactive": {
+    "output": "x [2027-03-10 W--<2027-03-10 Wed>‸ed] y\n",
+    "value": "<2027-03-10 Wed>"
+  },
+  "insert active '': time": {
+    "output": "x <2027-03-10 Wed 14:30>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active ' ++1d': time": {
+    "output": "x <2027-03-10 Wed 14:30>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active '+1d': time": {
+    "output": "x <2027-03-10 Wed>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active 'fri 9am' over the default: time": {
+    "output": "x <2027-01-08 Fri 09:00>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert inactive '': time": {
+    "output": "x [2027-03-10 Wed 14:30]‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert with time '': time": {
+    "output": "x <2027-03-10 Wed 14:30>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert current '': time": {
+    "output": "x <2027-01-05 Tue 09:05>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert range '': time": {
+    "output": "x <2027-03-10 Wed 1--<2027-03-10 Wed 14:30>‸4:30> y\n",
+    "value": "<2027-03-10 Wed 14:30>"
+  },
+  "insert active '': time range": {
+    "output": "x <2027-03-10 Wed 14:30-16:00>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active ' ++1d': time range": {
+    "output": "x <2027-03-10 Wed 14:30-16:00>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active '+1d': time range": {
+    "output": "x <2027-03-10 Wed-16:00>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active 'fri 9am' over the default: time range": {
+    "output": "x <2027-01-08 Fri 09:00>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert inactive '': time range": {
+    "output": "x [2027-03-10 Wed 14:30-16:00]‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert with time '': time range": {
+    "output": "x <2027-03-10 Wed 14:30-16:00>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert current '': time range": {
+    "output": "x <2027-01-05 Tue 09:05>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert range '': time range": {
+    "output": "x <2027-03-10 Wed 14:30-16:00--<2027-03-10 Wed 14:30>‸> y\n",
+    "value": "<2027-03-10 Wed 14:30>"
+  },
+  "insert active '': uneven time range": {
+    "output": "x <2027-03-10 Wed 14:45-16:15>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active ' ++1d': uneven time range": {
+    "output": "x <2027-03-10 Wed 14:45-16:15>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active '+1d': uneven time range": {
+    "output": "x <2027-03-10 Wed-16:15>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active 'fri 9am' over the default: uneven time range": {
+    "output": "x <2027-01-08 Fri 09:00>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert inactive '': uneven time range": {
+    "output": "x [2027-03-10 Wed 14:45-16:15]‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert with time '': uneven time range": {
+    "output": "x <2027-03-10 Wed 14:45-16:15>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert current '': uneven time range": {
+    "output": "x <2027-01-05 Tue 09:05>‸ y\n",
+    "message": "Timestamp updated"
+  },
+  "insert range '': uneven time range": {
+    "output": "x <2027-03-10 Wed 14:45-16:15--<2027-03-10 Wed 14:45>‸> y\n",
+    "value": "<2027-03-10 Wed 14:45>"
+  },
+  "insert active '': repeater": {
+    "output": "x <2027-03-10 Wed +1w‸> y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active ' ++1d': repeater": {
+    "output": "x <2027-03-11 Thu +1w‸> y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active '+1d': repeater": {
+    "output": "x <2027-01-06 Wed +1w‸> y\n",
+    "message": "Timestamp updated"
+  },
+  "insert active 'fri 9am' over the default: repeater": {
+    "output": "x <2027-01-08 Fri 09:00 +1w‸> y\n",
+    "message": "Timestamp updated"
+  },
+  "insert inactive '': repeater": {
+    "output": "x [2027-03-10 Wed +1w‸] y\n",
+    "message": "Timestamp updated"
+  },
+  "insert with time '': repeater": {
+    "output": "x <2027-03-10 Wed 00:00 +1w‸> y\n",
+    "message": "Timestamp updated"
+  },
+  "insert current '': repeater": {
+    "output": "x <2027-01-05 Tue 09:05 +1w‸> y\n",
+    "message": "Timestamp updated"
+  },
+  "insert range '': repeater": {
+    "output": "x <2027-03-10 Wed +1--<2027-03-10 Wed>‸w> y\n",
+    "value": "<2027-03-10 Wed>"
+  },
+  "insert active '': time, repeater, warning": {
+    "output": "<2027-03-10 Wed 14:30 ++1m -2d‸>\n",
+    "message": "Timestamp updated"
+  },
+  "insert active ' ++1d': time, repeater, warning": {
+    "output": "<2027-03-10 Wed 14:30 ++1m -2d‸>\n",
+    "message": "Timestamp updated"
+  },
+  "insert active '+1d': time, repeater, warning": {
+    "output": "<2027-03-10 Wed ++1m -2d‸>\n",
+    "message": "Timestamp updated"
+  },
+  "insert active 'fri 9am' over the default: time, repeater, warning": {
+    "output": "<2027-01-08 Fri 09:00 ++1m -2d‸>\n",
+    "message": "Timestamp updated"
+  },
+  "insert inactive '': time, repeater, warning": {
+    "output": "[2027-03-10 Wed 14:30 ++1m -2d‸]\n",
+    "message": "Timestamp updated"
+  },
+  "insert with time '': time, repeater, warning": {
+    "output": "<2027-03-10 Wed 14:30 ++1m -2d‸>\n",
+    "message": "Timestamp updated"
+  },
+  "insert current '': time, repeater, warning": {
+    "output": "<2027-01-05 Tue 09:05 ++1m -2d‸>\n",
+    "message": "Timestamp updated"
+  },
+  "insert range '': time, repeater, warning": {
+    "output": "<2027-03-10 Wed 14:30 ++1m -2d>--<2027-03-10 Wed 14:30>‸\n",
+    "value": "<2027-03-10 Wed 14:30>"
+  },
+  "insert active '': habit repeater": {
+    "output": "<2027-03-10 Wed .+2d‸>\n",
+    "message": "Timestamp updated"
+  },
+  "insert active ' ++1d': habit repeater": {
+    "output": "<2027-03-11 Thu .+2d‸>\n",
+    "message": "Timestamp updated"
+  },
+  "insert active '+1d': habit repeater": {
+    "output": "<2027-01-06 Wed .+2d‸>\n",
+    "message": "Timestamp updated"
+  },
+  "insert active 'fri 9am' over the default: habit repeater": {
+    "output": "<2027-01-08 Fri 09:00 .+2d‸>\n",
+    "message": "Timestamp updated"
+  },
+  "insert inactive '': habit repeater": {
+    "output": "[2027-03-10 Wed .+2d‸]\n",
+    "message": "Timestamp updated"
+  },
+  "insert with time '': habit repeater": {
+    "output": "<2027-03-10 Wed 00:00 .+2d‸>\n",
+    "message": "Timestamp updated"
+  },
+  "insert current '': habit repeater": {
+    "output": "<2027-01-05 Tue 09:05 .+2d‸>\n",
+    "message": "Timestamp updated"
+  },
+  "insert range '': habit repeater": {
+    "output": "<2027-03---<2027-03-10 Wed>‸10 Wed .+2d/4d>\n",
+    "value": "<2027-03-10 Wed>"
+  },
+  "insert active '': first of a range": {
+    "output": "<2027-03-10 Wed>‸--<2027-03-12 Fri>\n",
+    "message": "Timestamp updated"
+  },
+  "insert active ' ++1d': first of a range": {
+    "output": "<2027-03-11 Thu>‸--<2027-03-12 Fri>\n",
+    "message": "Timestamp updated"
+  },
+  "insert active '+1d': first of a range": {
+    "output": "<2027-01-06 Wed>‸--<2027-03-12 Fri>\n",
+    "message": "Timestamp updated"
+  },
+  "insert active 'fri 9am' over the default: first of a range": {
+    "output": "<2027-01-08 Fri 09:00>‸--<2027-03-12 Fri>\n",
+    "message": "Timestamp updated"
+  },
+  "insert inactive '': first of a range": {
+    "output": "[2027-03-10 Wed]‸--<2027-03-12 Fri>\n",
+    "message": "Timestamp updated"
+  },
+  "insert with time '': first of a range": {
+    "output": "<2027-03-10 Wed 00:00>‸--<2027-03-12 Fri>\n",
+    "message": "Timestamp updated"
+  },
+  "insert current '': first of a range": {
+    "output": "<2027-01-05 Tue 09:05>‸--<2027-03-12 Fri>\n",
+    "message": "Timestamp updated"
+  },
+  "insert range '': first of a range": {
+    "output": "<2027-03-1--<2027-03-10 Wed>‸0 Wed>--<2027-03-12 Fri>\n",
+    "value": "<2027-03-10 Wed>"
+  },
+  "insert active '': second of a range": {
+    "output": "<2027-03-10 Wed>--<2027-03-12 Fri>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert active ' ++1d': second of a range": {
+    "output": "<2027-03-10 Wed>--<2027-03-13 Sat>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert active '+1d': second of a range": {
+    "output": "<2027-03-10 Wed>--<2027-01-06 Wed>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert active 'fri 9am' over the default: second of a range": {
+    "output": "<2027-03-10 Wed>--<2027-01-08 Fri 09:00>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert inactive '': second of a range": {
+    "output": "<2027-03-10 Wed>--[2027-03-12 Fri]‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert with time '': second of a range": {
+    "output": "<2027-03-10 Wed>--<2027-03-12 Fri 00:00>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert current '': second of a range": {
+    "output": "<2027-03-10 Wed>--<2027-01-05 Tue 09:05>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert range '': second of a range": {
+    "output": "<2027-03-10 Wed>--<2027-03-1--<2027-03-12 Fri>‸2 Fri>\n",
+    "value": "<2027-03-12 Fri>"
+  },
+  "insert active '': between a range": {
+    "output": "<2027-03-10 Wed>--<2027-03-12 Fri>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert active ' ++1d': between a range": {
+    "output": "<2027-03-10 Wed>--<2027-03-13 Sat>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert active '+1d': between a range": {
+    "output": "<2027-03-10 Wed>--<2027-01-06 Wed>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert active 'fri 9am' over the default: between a range": {
+    "output": "<2027-03-10 Wed>--<2027-01-08 Fri 09:00>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert inactive '': between a range": {
+    "output": "<2027-03-10 Wed>--[2027-03-12 Fri]‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert with time '': between a range": {
+    "output": "<2027-03-10 Wed>--<2027-03-12 Fri 00:00>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert current '': between a range": {
+    "output": "<2027-03-10 Wed>--<2027-01-05 Tue 09:05>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert range '': between a range": {
+    "output": "<2027-03-10 Wed>---<2027-03-12 Fri>‸-<2027-03-12 Fri>\n",
+    "value": "<2027-03-12 Fri>"
+  },
+  "insert active '': end of the first of a range": {
+    "output": "<2027-03-10 Wed>‸--<2027-03-12 Fri>\n",
+    "message": "Timestamp updated"
+  },
+  "insert active ' ++1d': end of the first of a range": {
+    "output": "<2027-03-11 Thu>‸--<2027-03-12 Fri>\n",
+    "message": "Timestamp updated"
+  },
+  "insert active '+1d': end of the first of a range": {
+    "output": "<2027-01-06 Wed>‸--<2027-03-12 Fri>\n",
+    "message": "Timestamp updated"
+  },
+  "insert active 'fri 9am' over the default: end of the first of a range": {
+    "output": "<2027-01-08 Fri 09:00>‸--<2027-03-12 Fri>\n",
+    "message": "Timestamp updated"
+  },
+  "insert inactive '': end of the first of a range": {
+    "output": "[2027-03-10 Wed]‸--<2027-03-12 Fri>\n",
+    "message": "Timestamp updated"
+  },
+  "insert with time '': end of the first of a range": {
+    "output": "<2027-03-10 Wed 00:00>‸--<2027-03-12 Fri>\n",
+    "message": "Timestamp updated"
+  },
+  "insert current '': end of the first of a range": {
+    "output": "<2027-01-05 Tue 09:05>‸--<2027-03-12 Fri>\n",
+    "message": "Timestamp updated"
+  },
+  "insert range '': end of the first of a range": {
+    "output": "<2027-03-10 Wed>--<2027-03-10 Wed>‸--<2027-03-12 Fri>\n",
+    "value": "<2027-03-10 Wed>"
+  },
+  "insert active '': start of the second of a range": {
+    "output": "<2027-03-10 Wed>--<2027-03-12 Fri>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert active ' ++1d': start of the second of a range": {
+    "output": "<2027-03-10 Wed>--<2027-03-13 Sat>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert active '+1d': start of the second of a range": {
+    "output": "<2027-03-10 Wed>--<2027-01-06 Wed>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert active 'fri 9am' over the default: start of the second of a range": {
+    "output": "<2027-03-10 Wed>--<2027-01-08 Fri 09:00>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert inactive '': start of the second of a range": {
+    "output": "<2027-03-10 Wed>--[2027-03-12 Fri]‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert with time '': start of the second of a range": {
+    "output": "<2027-03-10 Wed>--<2027-03-12 Fri 00:00>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert current '': start of the second of a range": {
+    "output": "<2027-03-10 Wed>--<2027-01-05 Tue 09:05>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert range '': start of the second of a range": {
+    "output": "<2027-03-10 Wed>----<2027-03-12 Fri>‸<2027-03-12 Fri>\n",
+    "value": "<2027-03-12 Fri>"
+  },
+  "insert active '': range with times": {
+    "output": "<2027-03-10 Wed 10:00>--<2027-03-12 Fri 12:00>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert active ' ++1d': range with times": {
+    "output": "<2027-03-10 Wed 10:00>--<2027-03-12 Fri 12:00>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert active '+1d': range with times": {
+    "output": "<2027-03-10 Wed 10:00>--<2027-03-12 Fri>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert active 'fri 9am' over the default: range with times": {
+    "output": "<2027-03-10 Wed 10:00>--<2027-01-08 Fri 09:00>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert inactive '': range with times": {
+    "output": "<2027-03-10 Wed 10:00>--[2027-03-12 Fri 12:00]‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert with time '': range with times": {
+    "output": "<2027-03-10 Wed 10:00>--<2027-03-12 Fri 12:00>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert current '': range with times": {
+    "output": "<2027-03-10 Wed 10:00>--<2027-01-05 Tue 09:05>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert range '': range with times": {
+    "output": "<2027-03-10 Wed 10:00>--<2027-03-12 Fri 1--<2027-03-12 Fri 12:00>‸2:00>\n",
+    "value": "<2027-03-12 Fri 12:00>"
+  },
+  "insert active '': planning line": {
+    "output": "* A\nSCHEDULED: <2027-03-10 Wed +1w‸>\n",
+    "message": "Timestamp updated"
+  },
+  "insert active ' ++1d': planning line": {
+    "output": "* A\nSCHEDULED: <2027-03-11 Thu +1w‸>\n",
+    "message": "Timestamp updated"
+  },
+  "insert active '+1d': planning line": {
+    "output": "* A\nSCHEDULED: <2027-01-06 Wed +1w‸>\n",
+    "message": "Timestamp updated"
+  },
+  "insert active 'fri 9am' over the default: planning line": {
+    "output": "* A\nSCHEDULED: <2027-01-08 Fri 09:00 +1w‸>\n",
+    "message": "Timestamp updated"
+  },
+  "insert inactive '': planning line": {
+    "output": "* A\nSCHEDULED: [2027-03-10 Wed +1w‸]\n",
+    "message": "Timestamp updated"
+  },
+  "insert with time '': planning line": {
+    "output": "* A\nSCHEDULED: <2027-03-10 Wed 00:00 +1w‸>\n",
+    "message": "Timestamp updated"
+  },
+  "insert current '': planning line": {
+    "output": "* A\nSCHEDULED: <2027-01-05 Tue 09:05 +1w‸>\n",
+    "message": "Timestamp updated"
+  },
+  "insert range '': planning line": {
+    "output": "* A\nSCHEDULED: <2027-03-1--<2027-03-10 Wed>‸0 Wed +1w>\n",
+    "value": "<2027-03-10 Wed>"
+  },
+  "insert inactive range '+3d': date, after it": {
+    "output": "x <2027-03-10 Wed>--[2027-01-08 Fri]‸ y\n",
+    "value": "[2027-01-08 Fri]"
+  },
+  "insert inactive range ' ++3d': date, after it": {
+    "output": "x <2027-03-10 Wed>--[2027-03-13 Sat]‸ y\n",
+    "value": "[2027-03-13 Sat]"
+  },
+  "insert range with time '+3d': date, after it": {
+    "output": "x <2027-03-10 Wed>--<2027-01-08 Fri 00:00>‸ y\n",
+    "value": "<2027-01-08 Fri 00:00>"
+  },
+  "insert range with time ' ++3d': date, after it": {
+    "output": "x <2027-03-10 Wed>--<2027-03-13 Sat 00:00>‸ y\n",
+    "value": "<2027-03-13 Sat 00:00>"
+  },
+  "insert with time '': creation rounding 5": {
+    "output": "x <2027-01-05 Tue 09:05>‸\n",
+    "value": "<2027-01-05 Tue 09:05>"
+  },
+  "insert with time '': creation rounding 5 at a stamp": {
+    "output": "x <2027-03-10 Wed 14:33>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert current '': creation rounding 5": {
+    "output": "x <2027-01-05 Tue 09:05>‸\n",
+    "value": "<2027-01-05 Tue 09:05>"
+  },
+  "insert current '': creation rounding 5 at a stamp": {
+    "output": "x <2027-01-05 Tue 09:05>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert active '': creation rounding 5": {
+    "output": "x <2027-01-05 Tue>‸\n",
+    "value": "<2027-01-05 Tue>"
+  },
+  "insert active '': creation rounding 5 at a stamp": {
+    "output": "x <2027-03-10 Wed 14:33>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert with time '': creation rounding 15": {
+    "output": "x <2027-01-05 Tue 09:00>‸\n",
+    "value": "<2027-01-05 Tue 09:00>"
+  },
+  "insert with time '': creation rounding 15 at a stamp": {
+    "output": "x <2027-03-10 Wed 14:33>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert current '': creation rounding 15": {
+    "output": "x <2027-01-05 Tue 09:05>‸\n",
+    "value": "<2027-01-05 Tue 09:05>"
+  },
+  "insert current '': creation rounding 15 at a stamp": {
+    "output": "x <2027-01-05 Tue 09:05>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert active '': creation rounding 15": {
+    "output": "x <2027-01-05 Tue>‸\n",
+    "value": "<2027-01-05 Tue>"
+  },
+  "insert active '': creation rounding 15 at a stamp": {
+    "output": "x <2027-03-10 Wed 14:33>‸\n",
+    "message": "Timestamp updated"
+  },
+  "insert active '3': past day without prefer-future": {
+    "output": "x <2027-01-03 Sun>‸\n",
+    "value": "<2027-01-03 Sun>"
+  },
+  "insert active '8:00': past time with prefer-future time": {
+    "output": "x <2027-01-06 Wed 08:00>‸\n",
+    "value": "<2027-01-06 Wed 08:00>"
+  }
+}
