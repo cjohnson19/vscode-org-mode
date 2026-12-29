@@ -277,7 +277,11 @@
         "lint": "eslint src --ext .ts",
         "fix": "eslint --fix src --ext .ts",
         "test": "npm run compile && vscode-test",
-        "generate-syntax": "node syntaxes/populate-syntax.js"
+        "test-core": "npm run compile && mocha --ui tdd \"out/test/core/**/*.test.js\"",
+        "generate-syntax": "node syntaxes/populate-syntax.js",
+        "generate-oracle": "node scripts/org-element-oracle.js generate",
+        "diff-oracle": "npm run compile && node scripts/org-element-oracle.js diff",
+        "fuzz-oracle": "npm run compile && node scripts/org-element-oracle.js fuzz"
     },
     "devDependencies": {
         "@types/mocha": "^2.2.48",

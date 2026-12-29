@@ -1,0 +1,119 @@
+{"oracle":"org-element","org":"9.7.11","emacs":"30.2"}
+{"type":"org-data","begin":0,"end":1377,"postAffiliated":0,"contentsBegin":0,"contentsEnd":1377,"postBlank":0}
+{"type":"section","begin":0,"end":1377,"postAffiliated":0,"contentsBegin":0,"contentsEnd":1377,"postBlank":0}
+{"type":"plain-list","begin":0,"end":864,"postAffiliated":0,"contentsBegin":0,"contentsEnd":864,"postBlank":0,"listType":"unordered"}
+{"type":"item","begin":0,"end":16,"postAffiliated":0,"contentsBegin":2,"contentsEnd":16,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":2,"end":16,"postAffiliated":2,"contentsBegin":2,"contentsEnd":16,"postBlank":0}
+{"type":"item","begin":16,"end":61,"postAffiliated":16,"contentsBegin":18,"contentsEnd":61,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":18,"end":61,"postAffiliated":18,"contentsBegin":18,"contentsEnd":61,"postBlank":0}
+{"type":"item","begin":61,"end":144,"postAffiliated":61,"contentsBegin":63,"contentsEnd":143,"postBlank":1,"bullet":"+ ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":63,"end":93,"postAffiliated":63,"contentsBegin":63,"contentsEnd":93,"postBlank":0}
+{"type":"plain-list","begin":93,"end":143,"postAffiliated":93,"contentsBegin":93,"contentsEnd":143,"postBlank":0,"listType":"unordered"}
+{"type":"item","begin":93,"end":127,"postAffiliated":93,"contentsBegin":97,"contentsEnd":127,"postBlank":0,"bullet":"* ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":97,"end":127,"postAffiliated":97,"contentsBegin":97,"contentsEnd":127,"postBlank":0}
+{"type":"item","begin":127,"end":143,"postAffiliated":127,"contentsBegin":131,"contentsEnd":143,"postBlank":0,"bullet":"* ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":131,"end":143,"postAffiliated":131,"contentsBegin":131,"contentsEnd":143,"postBlank":0}
+{"type":"item","begin":144,"end":159,"postAffiliated":144,"contentsBegin":147,"contentsEnd":159,"postBlank":0,"bullet":"1. ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":147,"end":159,"postAffiliated":147,"contentsBegin":147,"contentsEnd":159,"postBlank":0}
+{"type":"item","begin":159,"end":224,"postAffiliated":159,"contentsBegin":162,"contentsEnd":224,"postBlank":0,"bullet":"2. ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":162,"end":174,"postAffiliated":162,"contentsBegin":162,"contentsEnd":174,"postBlank":0}
+{"type":"plain-list","begin":174,"end":224,"postAffiliated":174,"contentsBegin":174,"contentsEnd":224,"postBlank":0,"listType":"ordered"}
+{"type":"item","begin":174,"end":204,"postAffiliated":174,"contentsBegin":180,"contentsEnd":204,"postBlank":0,"bullet":"1) ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":180,"end":204,"postAffiliated":180,"contentsBegin":180,"contentsEnd":204,"postBlank":0}
+{"type":"item","begin":204,"end":224,"postAffiliated":204,"contentsBegin":210,"contentsEnd":224,"postBlank":0,"bullet":"2) ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":210,"end":224,"postAffiliated":210,"contentsBegin":210,"contentsEnd":224,"postBlank":0}
+{"type":"item","begin":224,"end":248,"postAffiliated":224,"contentsBegin":233,"contentsEnd":248,"postBlank":0,"bullet":"3. ","checkbox":null,"counter":10,"tag":null}
+{"type":"paragraph","begin":233,"end":248,"postAffiliated":233,"contentsBegin":233,"contentsEnd":248,"postBlank":0}
+{"type":"item","begin":248,"end":284,"postAffiliated":248,"contentsBegin":262,"contentsEnd":283,"postBlank":1,"bullet":"4. ","checkbox":null,"counter":5,"tag":null}
+{"type":"paragraph","begin":262,"end":283,"postAffiliated":262,"contentsBegin":262,"contentsEnd":283,"postBlank":0}
+{"type":"item","begin":284,"end":300,"postAffiliated":284,"contentsBegin":290,"contentsEnd":300,"postBlank":0,"bullet":"- ","checkbox":"off","counter":null,"tag":null}
+{"type":"paragraph","begin":290,"end":300,"postAffiliated":290,"contentsBegin":290,"contentsEnd":300,"postBlank":0}
+{"type":"item","begin":300,"end":314,"postAffiliated":300,"contentsBegin":306,"contentsEnd":314,"postBlank":0,"bullet":"- ","checkbox":"on","counter":null,"tag":null}
+{"type":"paragraph","begin":306,"end":314,"postAffiliated":306,"contentsBegin":306,"contentsEnd":314,"postBlank":0}
+{"type":"item","begin":314,"end":328,"postAffiliated":314,"contentsBegin":320,"contentsEnd":328,"postBlank":0,"bullet":"- ","checkbox":"trans","counter":null,"tag":null}
+{"type":"paragraph","begin":320,"end":328,"postAffiliated":320,"contentsBegin":320,"contentsEnd":328,"postBlank":0}
+{"type":"item","begin":328,"end":362,"postAffiliated":328,"contentsBegin":334,"contentsEnd":362,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":334,"end":362,"postAffiliated":334,"contentsBegin":334,"contentsEnd":362,"postBlank":0}
+{"type":"item","begin":362,"end":394,"postAffiliated":362,"contentsBegin":373,"contentsEnd":394,"postBlank":0,"bullet":"- ","checkbox":"on","counter":3,"tag":null}
+{"type":"paragraph","begin":373,"end":394,"postAffiliated":373,"contentsBegin":373,"contentsEnd":394,"postBlank":0}
+{"type":"item","begin":394,"end":400,"postAffiliated":394,"contentsBegin":null,"contentsEnd":null,"postBlank":1,"bullet":"- ","checkbox":"off","counter":null,"tag":null}
+{"type":"item","begin":400,"end":422,"postAffiliated":400,"contentsBegin":410,"contentsEnd":422,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":"Term"}
+{"type":"paragraph","begin":410,"end":422,"postAffiliated":410,"contentsBegin":410,"contentsEnd":422,"postBlank":0}
+{"type":"item","begin":422,"end":461,"postAffiliated":422,"contentsBegin":447,"contentsEnd":461,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":"Term with :: inside"}
+{"type":"paragraph","begin":447,"end":461,"postAffiliated":447,"contentsBegin":447,"contentsEnd":461,"postBlank":0}
+{"type":"item","begin":461,"end":495,"postAffiliated":461,"contentsBegin":483,"contentsEnd":495,"postBlank":0,"bullet":"- ","checkbox":"on","counter":null,"tag":"Checked term"}
+{"type":"paragraph","begin":483,"end":495,"postAffiliated":483,"contentsBegin":483,"contentsEnd":495,"postBlank":0}
+{"type":"item","begin":495,"end":511,"postAffiliated":495,"contentsBegin":497,"contentsEnd":511,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":497,"end":511,"postAffiliated":497,"contentsBegin":497,"contentsEnd":511,"postBlank":0}
+{"type":"item","begin":511,"end":535,"postAffiliated":511,"contentsBegin":null,"contentsEnd":null,"postBlank":1,"bullet":"- ","checkbox":null,"counter":null,"tag":"Trailing separator"}
+{"type":"item","begin":535,"end":569,"postAffiliated":535,"contentsBegin":538,"contentsEnd":568,"postBlank":1,"bullet":"1. ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":538,"end":568,"postAffiliated":538,"contentsBegin":538,"contentsEnd":568,"postBlank":0}
+{"type":"item","begin":569,"end":661,"postAffiliated":569,"contentsBegin":571,"contentsEnd":661,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":571,"end":594,"postAffiliated":571,"contentsBegin":571,"contentsEnd":593,"postBlank":1}
+{"type":"paragraph","begin":594,"end":631,"postAffiliated":594,"contentsBegin":594,"contentsEnd":630,"postBlank":1}
+{"type":"plain-list","begin":631,"end":661,"postAffiliated":631,"contentsBegin":631,"contentsEnd":661,"postBlank":0,"listType":"unordered"}
+{"type":"item","begin":631,"end":661,"postAffiliated":631,"contentsBegin":635,"contentsEnd":661,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":635,"end":661,"postAffiliated":635,"contentsBegin":635,"contentsEnd":661,"postBlank":0}
+{"type":"item","begin":661,"end":673,"postAffiliated":661,"contentsBegin":663,"contentsEnd":673,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":663,"end":673,"postAffiliated":663,"contentsBegin":663,"contentsEnd":673,"postBlank":0}
+{"type":"item","begin":673,"end":766,"postAffiliated":673,"contentsBegin":675,"contentsEnd":766,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":675,"end":696,"postAffiliated":675,"contentsBegin":675,"contentsEnd":696,"postBlank":0}
+{"type":"example-block","begin":696,"end":766,"postAffiliated":696,"contentsBegin":null,"contentsEnd":null,"postBlank":0}
+{"type":"item","begin":766,"end":829,"postAffiliated":766,"contentsBegin":768,"contentsEnd":829,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":768,"end":790,"postAffiliated":768,"contentsBegin":768,"contentsEnd":790,"postBlank":0}
+{"type":"drawer","begin":790,"end":829,"postAffiliated":790,"contentsBegin":800,"contentsEnd":821,"postBlank":0,"name":"NOTES"}
+{"type":"plain-list","begin":800,"end":821,"postAffiliated":800,"contentsBegin":800,"contentsEnd":821,"postBlank":0,"listType":"unordered"}
+{"type":"item","begin":800,"end":821,"postAffiliated":800,"contentsBegin":802,"contentsEnd":821,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":802,"end":821,"postAffiliated":802,"contentsBegin":802,"contentsEnd":821,"postBlank":0}
+{"type":"item","begin":829,"end":864,"postAffiliated":829,"contentsBegin":831,"contentsEnd":864,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":831,"end":864,"postAffiliated":831,"contentsBegin":831,"contentsEnd":864,"postBlank":0}
+{"type":"paragraph","begin":864,"end":884,"postAffiliated":864,"contentsBegin":864,"contentsEnd":884,"postBlank":0}
+{"type":"plain-list","begin":884,"end":917,"postAffiliated":884,"contentsBegin":884,"contentsEnd":915,"postBlank":2,"listType":"unordered"}
+{"type":"item","begin":884,"end":915,"postAffiliated":884,"contentsBegin":886,"contentsEnd":915,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":886,"end":915,"postAffiliated":886,"contentsBegin":886,"contentsEnd":915,"postBlank":0}
+{"type":"plain-list","begin":917,"end":1026,"postAffiliated":917,"contentsBegin":917,"contentsEnd":1026,"postBlank":0,"listType":"unordered"}
+{"type":"item","begin":917,"end":941,"postAffiliated":917,"contentsBegin":919,"contentsEnd":941,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":919,"end":941,"postAffiliated":919,"contentsBegin":919,"contentsEnd":941,"postBlank":0}
+{"type":"item","begin":941,"end":943,"postAffiliated":941,"contentsBegin":null,"contentsEnd":null,"postBlank":1,"bullet":"-","checkbox":null,"counter":null,"tag":null}
+{"type":"item","begin":943,"end":1013,"postAffiliated":943,"contentsBegin":945,"contentsEnd":1013,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":945,"end":962,"postAffiliated":945,"contentsBegin":945,"contentsEnd":962,"postBlank":0}
+{"type":"plain-list","begin":962,"end":1000,"postAffiliated":962,"contentsBegin":962,"contentsEnd":1000,"postBlank":0,"listType":"unordered"}
+{"type":"item","begin":962,"end":1000,"postAffiliated":962,"contentsBegin":966,"contentsEnd":1000,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":966,"end":971,"postAffiliated":966,"contentsBegin":966,"contentsEnd":971,"postBlank":0}
+{"type":"plain-list","begin":971,"end":986,"postAffiliated":971,"contentsBegin":971,"contentsEnd":986,"postBlank":0,"listType":"unordered"}
+{"type":"item","begin":971,"end":986,"postAffiliated":971,"contentsBegin":979,"contentsEnd":986,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":979,"end":986,"postAffiliated":979,"contentsBegin":979,"contentsEnd":986,"postBlank":0}
+{"type":"plain-list","begin":986,"end":1000,"postAffiliated":986,"contentsBegin":986,"contentsEnd":1000,"postBlank":0,"listType":"unordered"}
+{"type":"item","begin":986,"end":1000,"postAffiliated":986,"contentsBegin":992,"contentsEnd":1000,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":992,"end":1000,"postAffiliated":992,"contentsBegin":992,"contentsEnd":1000,"postBlank":0}
+{"type":"plain-list","begin":1000,"end":1013,"postAffiliated":1000,"contentsBegin":1000,"contentsEnd":1013,"postBlank":0,"listType":"unordered"}
+{"type":"item","begin":1000,"end":1013,"postAffiliated":1000,"contentsBegin":1003,"contentsEnd":1013,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":1003,"end":1013,"postAffiliated":1003,"contentsBegin":1003,"contentsEnd":1013,"postBlank":0}
+{"type":"item","begin":1013,"end":1021,"postAffiliated":1013,"contentsBegin":1015,"contentsEnd":1020,"postBlank":1,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":1015,"end":1020,"postAffiliated":1015,"contentsBegin":1015,"contentsEnd":1020,"postBlank":0}
+{"type":"item","begin":1021,"end":1026,"postAffiliated":1021,"contentsBegin":1024,"contentsEnd":1026,"postBlank":0,"bullet":"1. ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":1024,"end":1026,"postAffiliated":1024,"contentsBegin":1024,"contentsEnd":1026,"postBlank":0}
+{"type":"paragraph","begin":1026,"end":1083,"postAffiliated":1026,"contentsBegin":1026,"contentsEnd":1082,"postBlank":1}
+{"type":"plain-list","begin":1083,"end":1115,"postAffiliated":1083,"contentsBegin":1083,"contentsEnd":1115,"postBlank":0,"listType":"unordered"}
+{"type":"item","begin":1083,"end":1115,"postAffiliated":1083,"contentsBegin":1086,"contentsEnd":1115,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":1086,"end":1115,"postAffiliated":1086,"contentsBegin":1086,"contentsEnd":1115,"postBlank":0}
+{"type":"paragraph","begin":1115,"end":1138,"postAffiliated":1115,"contentsBegin":1115,"contentsEnd":1137,"postBlank":1}
+{"type":"plain-list","begin":1138,"end":1170,"postAffiliated":1138,"contentsBegin":1138,"contentsEnd":1170,"postBlank":0,"listType":"unordered"}
+{"type":"item","begin":1138,"end":1170,"postAffiliated":1138,"contentsBegin":1140,"contentsEnd":1170,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":1140,"end":1158,"postAffiliated":1140,"contentsBegin":1140,"contentsEnd":1158,"postBlank":0}
+{"type":"table","begin":1158,"end":1185,"postAffiliated":1158,"contentsBegin":1158,"contentsEnd":1170,"postBlank":0,"tableType":"org","tblfm":["$2=$1"]}
+{"type":"table-row","begin":1158,"end":1170,"postAffiliated":1158,"contentsBegin":1161,"contentsEnd":1169,"postBlank":0,"rowType":"standard"}
+{"type":"keyword","begin":1170,"end":1185,"postAffiliated":1170,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"key":"TBLFM","value":"$2=$1"}
+{"type":"plain-list","begin":1185,"end":1224,"postAffiliated":1185,"contentsBegin":1185,"contentsEnd":1224,"postBlank":0,"listType":"unordered"}
+{"type":"item","begin":1185,"end":1224,"postAffiliated":1185,"contentsBegin":1187,"contentsEnd":1224,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":1187,"end":1224,"postAffiliated":1187,"contentsBegin":1187,"contentsEnd":1224,"postBlank":0}
+{"type":"paragraph","begin":1224,"end":1247,"postAffiliated":1224,"contentsBegin":1224,"contentsEnd":1247,"postBlank":0}
+{"type":"plain-list","begin":1247,"end":1319,"postAffiliated":1247,"contentsBegin":1247,"contentsEnd":1318,"postBlank":1,"listType":"unordered"}
+{"type":"item","begin":1247,"end":1291,"postAffiliated":1247,"contentsBegin":1249,"contentsEnd":1291,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":1249,"end":1291,"postAffiliated":1249,"contentsBegin":1249,"contentsEnd":1291,"postBlank":0}
+{"type":"item","begin":1291,"end":1318,"postAffiliated":1291,"contentsBegin":1293,"contentsEnd":1318,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":1293,"end":1318,"postAffiliated":1293,"contentsBegin":1293,"contentsEnd":1318,"postBlank":0}
+{"type":"paragraph","begin":1319,"end":1346,"postAffiliated":1319,"contentsBegin":1319,"contentsEnd":1346,"postBlank":0}
+{"type":"plain-list","begin":1346,"end":1377,"postAffiliated":1346,"contentsBegin":1346,"contentsEnd":1376,"postBlank":1,"listType":"unordered"}
+{"type":"item","begin":1346,"end":1376,"postAffiliated":1346,"contentsBegin":1348,"contentsEnd":1376,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":1348,"end":1376,"postAffiliated":1348,"contentsBegin":1348,"contentsEnd":1376,"postBlank":0}

@@ -1,0 +1,16 @@
+#+TITLE: Ünïcödé 😀
+* TODO 😀 Emoji heading :tag_é:日本:
+SCHEDULED: <2026-12-28 Mon>
+Paragraph with astral 𝒳 characters and a combining é.
+- 😀 :: emoji term
+- [ ] 日本語
+| 😀 | é |
+[fn:é] 脚注 😀
+: 😀 fixed
+# 😀 comment
+#+BEGIN_QUOTE
+😀
+#+END_QUOTE
+:été:
+drawer with a non-ASCII name
+:END:

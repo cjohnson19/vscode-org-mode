@@ -1,0 +1,27 @@
+{"oracle":"org-element","org":"9.7.11","emacs":"30.2"}
+{"type":"org-data","begin":0,"end":548,"postAffiliated":0,"contentsBegin":0,"contentsEnd":548,"postBlank":0}
+{"type":"section","begin":0,"end":518,"postAffiliated":0,"contentsBegin":0,"contentsEnd":518,"postBlank":0}
+{"type":"paragraph","begin":0,"end":57,"postAffiliated":0,"contentsBegin":0,"contentsEnd":56,"postBlank":1}
+{"type":"footnote-definition","begin":57,"end":84,"postAffiliated":57,"contentsBegin":64,"contentsEnd":84,"postBlank":0,"label":"1"}
+{"type":"paragraph","begin":64,"end":84,"postAffiliated":64,"contentsBegin":64,"contentsEnd":84,"postBlank":0}
+{"type":"footnote-definition","begin":84,"end":216,"postAffiliated":84,"contentsBegin":100,"contentsEnd":215,"postBlank":1,"label":"long-label"}
+{"type":"paragraph","begin":100,"end":142,"postAffiliated":100,"contentsBegin":100,"contentsEnd":141,"postBlank":1}
+{"type":"paragraph","begin":142,"end":215,"postAffiliated":142,"contentsBegin":142,"contentsEnd":215,"postBlank":0}
+{"type":"footnote-definition","begin":216,"end":262,"postAffiliated":216,"contentsBegin":223,"contentsEnd":260,"postBlank":2,"label":"2"}
+{"type":"paragraph","begin":223,"end":260,"postAffiliated":223,"contentsBegin":223,"contentsEnd":260,"postBlank":0}
+{"type":"footnote-definition","begin":262,"end":314,"postAffiliated":262,"contentsBegin":269,"contentsEnd":314,"postBlank":0,"label":"3"}
+{"type":"paragraph","begin":269,"end":314,"postAffiliated":269,"contentsBegin":269,"contentsEnd":314,"postBlank":0}
+{"type":"footnote-definition","begin":314,"end":403,"postAffiliated":338,"contentsBegin":345,"contentsEnd":403,"postBlank":0,"label":"4"}
+{"type":"paragraph","begin":345,"end":389,"postAffiliated":345,"contentsBegin":345,"contentsEnd":389,"postBlank":0}
+{"type":"plain-list","begin":389,"end":403,"postAffiliated":389,"contentsBegin":389,"contentsEnd":403,"postBlank":0,"listType":"unordered"}
+{"type":"item","begin":389,"end":403,"postAffiliated":389,"contentsBegin":391,"contentsEnd":403,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":391,"end":403,"postAffiliated":391,"contentsBegin":391,"contentsEnd":403,"postBlank":0}
+{"type":"footnote-definition","begin":403,"end":410,"postAffiliated":403,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"label":"5"}
+{"type":"footnote-definition","begin":410,"end":477,"postAffiliated":410,"contentsBegin":417,"contentsEnd":477,"postBlank":0,"label":"6"}
+{"type":"paragraph","begin":417,"end":477,"postAffiliated":417,"contentsBegin":417,"contentsEnd":477,"postBlank":0}
+{"type":"footnote-definition","begin":477,"end":518,"postAffiliated":477,"contentsBegin":484,"contentsEnd":517,"postBlank":1,"label":"8"}
+{"type":"paragraph","begin":484,"end":517,"postAffiliated":484,"contentsBegin":484,"contentsEnd":517,"postBlank":0}
+{"type":"headline","begin":518,"end":548,"postAffiliated":518,"contentsBegin":528,"contentsEnd":548,"postBlank":0,"level":1,"rawValue":"Heading","todoKeyword":null,"todoType":null,"priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"section","begin":528,"end":548,"postAffiliated":528,"contentsBegin":528,"contentsEnd":548,"postBlank":0}
+{"type":"footnote-definition","begin":528,"end":548,"postAffiliated":528,"contentsBegin":535,"contentsEnd":548,"postBlank":0,"label":"9"}
+{"type":"paragraph","begin":535,"end":548,"postAffiliated":535,"contentsBegin":535,"contentsEnd":548,"postBlank":0}

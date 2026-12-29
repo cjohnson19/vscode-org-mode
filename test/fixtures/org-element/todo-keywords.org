@@ -1,0 +1,27 @@
+#+TODO: TODO NEXT(n) WAIT(w@/!) | DONE(d!) CANCELED(c@)
+#+SEQ_TODO: OPEN CLOSED
+#+TYP_TODO: Fred Sara | Finished
+#+TODO: DRAFT REVIEW |
+
+* TODO first sequence
+* DRAFT active
+* REVIEW a bar with nothing after it leaves the sequence without a done state
+* NEXT with fast key
+* WAIT with logging flags
+* DONE done state
+* CANCELED second done state
+* OPEN no bar, so only the last keyword is done
+* CLOSED the last keyword
+* Fred a type keyword
+* Finished its done state
+* next keywords are case sensitive
+* WAITING is not WAIT
+** DONE [#A] Nested :tag:
+* Later
+#+TODO: LATE | FINISHED
+#+BEGIN_EXAMPLE
+#+TODO: IGNORED
+#+END_EXAMPLE
+** LATE defined below the first headings
+** FINISHED and its done state
+** IGNORED lines inside blocks do not count

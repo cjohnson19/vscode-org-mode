@@ -1,0 +1,23 @@
+Text with a reference[fn:1] and another[fn:long-label].
+
+[fn:1] A short definition.
+[fn:long-label] A definition
+continued on the next line.
+
+  second paragraph, still inside because only one blank line came before
+
+[fn:2]
+definition starting on the next line
+
+
+[fn:3] two blank lines above ended the previous one
+#+NAME: belongs-to-next
+[fn:4] affiliated keyword above goes with this one
+- list inside
+[fn:5]
+[fn:6] the one above is empty
+ [fn:7] indented is not a definition
+[fn:8] last definition before a heading
+
+* Heading
+[fn:9] in a section

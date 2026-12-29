@@ -1,0 +1,2 @@
+# Offsets in the golden files depend on every byte of these, line endings included.
+test/fixtures/org-element/* -text

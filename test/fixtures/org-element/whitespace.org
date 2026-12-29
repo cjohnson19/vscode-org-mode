@@ -1,0 +1,29 @@
+* 
+* Heading with trailing spaces  
+* Tags then spaces :a:b:  
+* Tab before tags	:tag:
+*	tab after the star is not a heading
+	- tab indented item
+	  continuation
+        - eight spaces equal one tab
+ 	a space then a tab is nine columns, so this stays in the item above
+  - two spaces end both
+- trailing space item 
+- 
+-
+| cell |  
+|------|	
+#+TBLFM: $1=1 
+  
+text with trailing spaces  
+  
+  #+BEGIN_SRC  sh  -r  :var x=1  
+  #+END_SRC  
+#+KEY:  value  
+:DRAWER: 
+:END:	
+----- 
+: 
+: x 
+# 
+# c 

@@ -1,0 +1,6 @@
+{"oracle":"org-element","org":"9.7.11","emacs":"30.2"}
+{"type":"org-data","begin":0,"end":36,"postAffiliated":0,"contentsBegin":0,"contentsEnd":36,"postBlank":0}
+{"type":"headline","begin":0,"end":36,"postAffiliated":0,"contentsBegin":4,"contentsEnd":36,"postBlank":0,"level":1,"rawValue":"H","todoKeyword":null,"todoType":null,"priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"section","begin":4,"end":36,"postAffiliated":4,"contentsBegin":4,"contentsEnd":36,"postBlank":0}
+{"type":"clock","begin":4,"end":34,"postAffiliated":4,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"value":"[2026-12-27 Sun 10:00]","duration":null,"status":"running"}
+{"type":"paragraph","begin":34,"end":36,"postAffiliated":34,"contentsBegin":34,"contentsEnd":36,"postBlank":0}

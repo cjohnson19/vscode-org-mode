@@ -1,0 +1,10 @@
+#+SEQ_TODO: OPEN SHUT |
+#+TODO: DRAFT REVIEW |
+#+TYP_TODO: Fred Sara |
+
+* OPEN no sequence names a done state
+* SHUT so the last keyword is done, and Org reads this sequence last
+* DRAFT active
+* REVIEW active
+* Fred active
+* Sara active, although its line comes last in the file

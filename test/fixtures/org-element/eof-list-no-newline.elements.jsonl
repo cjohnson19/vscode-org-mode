@@ -1,0 +1,9 @@
+{"oracle":"org-element","org":"9.7.11","emacs":"30.2"}
+{"type":"org-data","begin":0,"end":9,"postAffiliated":0,"contentsBegin":0,"contentsEnd":9,"postBlank":0}
+{"type":"section","begin":0,"end":9,"postAffiliated":0,"contentsBegin":0,"contentsEnd":9,"postBlank":0}
+{"type":"plain-list","begin":0,"end":9,"postAffiliated":0,"contentsBegin":0,"contentsEnd":9,"postBlank":0,"listType":"unordered"}
+{"type":"item","begin":0,"end":9,"postAffiliated":0,"contentsBegin":2,"contentsEnd":9,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":2,"end":4,"postAffiliated":2,"contentsBegin":2,"contentsEnd":4,"postBlank":0}
+{"type":"plain-list","begin":4,"end":9,"postAffiliated":4,"contentsBegin":4,"contentsEnd":9,"postBlank":0,"listType":"unordered"}
+{"type":"item","begin":4,"end":9,"postAffiliated":4,"contentsBegin":8,"contentsEnd":9,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":8,"end":9,"postAffiliated":8,"contentsBegin":8,"contentsEnd":9,"postBlank":0}

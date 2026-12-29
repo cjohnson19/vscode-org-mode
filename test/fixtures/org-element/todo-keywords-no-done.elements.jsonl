@@ -1,0 +1,12 @@
+{"oracle":"org-element","org":"9.7.11","emacs":"30.2"}
+{"type":"org-data","begin":0,"end":280,"postAffiliated":0,"contentsBegin":0,"contentsEnd":280,"postBlank":0}
+{"type":"section","begin":0,"end":72,"postAffiliated":0,"contentsBegin":0,"contentsEnd":72,"postBlank":0}
+{"type":"keyword","begin":0,"end":24,"postAffiliated":0,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"key":"SEQ_TODO","value":"OPEN SHUT |"}
+{"type":"keyword","begin":24,"end":47,"postAffiliated":24,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"key":"TODO","value":"DRAFT REVIEW |"}
+{"type":"keyword","begin":47,"end":72,"postAffiliated":47,"contentsBegin":null,"contentsEnd":null,"postBlank":1,"key":"TYP_TODO","value":"Fred Sara |"}
+{"type":"headline","begin":72,"end":110,"postAffiliated":72,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"level":1,"rawValue":"no sequence names a done state","todoKeyword":"OPEN","todoType":"todo","priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"headline","begin":110,"end":179,"postAffiliated":110,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"level":1,"rawValue":"so the last keyword is done, and Org reads this sequence last","todoKeyword":"SHUT","todoType":"done","priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"headline","begin":179,"end":194,"postAffiliated":179,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"level":1,"rawValue":"active","todoKeyword":"DRAFT","todoType":"todo","priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"headline","begin":194,"end":210,"postAffiliated":194,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"level":1,"rawValue":"active","todoKeyword":"REVIEW","todoType":"todo","priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"headline","begin":210,"end":224,"postAffiliated":210,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"level":1,"rawValue":"active","todoKeyword":"Fred","todoType":"todo","priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"headline","begin":224,"end":280,"postAffiliated":224,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"level":1,"rawValue":"active, although its line comes last in the file","todoKeyword":"Sara","todoType":"todo","priority":null,"tags":[],"commented":false,"archived":false}

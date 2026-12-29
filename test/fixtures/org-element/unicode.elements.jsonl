@@ -1,0 +1,23 @@
+{"oracle":"org-element","org":"9.7.11","emacs":"30.2"}
+{"type":"org-data","begin":0,"end":286,"postAffiliated":0,"contentsBegin":0,"contentsEnd":286,"postBlank":0}
+{"type":"section","begin":0,"end":20,"postAffiliated":0,"contentsBegin":0,"contentsEnd":20,"postBlank":0}
+{"type":"keyword","begin":0,"end":20,"postAffiliated":0,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"key":"TITLE","value":"\u00dcn\u00efc\u00f6d\u00e9 \ud83d\ude00"}
+{"type":"headline","begin":20,"end":286,"postAffiliated":20,"contentsBegin":55,"contentsEnd":286,"postBlank":0,"level":1,"rawValue":"\ud83d\ude00 Emoji heading","todoKeyword":"TODO","todoType":"todo","priority":null,"tags":["tag_\u00e9","\u65e5\u672c"],"commented":false,"archived":false}
+{"type":"section","begin":55,"end":286,"postAffiliated":55,"contentsBegin":55,"contentsEnd":286,"postBlank":0}
+{"type":"planning","begin":55,"end":83,"postAffiliated":55,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"scheduled":"<2026-12-28 Mon>","deadline":null,"closed":null}
+{"type":"paragraph","begin":83,"end":139,"postAffiliated":83,"contentsBegin":83,"contentsEnd":139,"postBlank":0}
+{"type":"plain-list","begin":139,"end":168,"postAffiliated":139,"contentsBegin":139,"contentsEnd":168,"postBlank":0,"listType":"descriptive"}
+{"type":"item","begin":139,"end":158,"postAffiliated":139,"contentsBegin":147,"contentsEnd":158,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":"\ud83d\ude00"}
+{"type":"paragraph","begin":147,"end":158,"postAffiliated":147,"contentsBegin":147,"contentsEnd":158,"postBlank":0}
+{"type":"item","begin":158,"end":168,"postAffiliated":158,"contentsBegin":164,"contentsEnd":168,"postBlank":0,"bullet":"- ","checkbox":"off","counter":null,"tag":null}
+{"type":"paragraph","begin":164,"end":168,"postAffiliated":164,"contentsBegin":164,"contentsEnd":168,"postBlank":0}
+{"type":"table","begin":168,"end":179,"postAffiliated":168,"contentsBegin":168,"contentsEnd":179,"postBlank":0,"tableType":"org","tblfm":[]}
+{"type":"table-row","begin":168,"end":179,"postAffiliated":168,"contentsBegin":169,"contentsEnd":178,"postBlank":0,"rowType":"standard"}
+{"type":"footnote-definition","begin":179,"end":286,"postAffiliated":179,"contentsBegin":186,"contentsEnd":286,"postBlank":0,"label":"\u00e9"}
+{"type":"paragraph","begin":186,"end":192,"postAffiliated":186,"contentsBegin":186,"contentsEnd":192,"postBlank":0}
+{"type":"fixed-width","begin":192,"end":203,"postAffiliated":192,"contentsBegin":null,"contentsEnd":null,"postBlank":1,"value":"\ud83d\ude00 fixed"}
+{"type":"comment","begin":203,"end":216,"postAffiliated":203,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"value":"\ud83d\ude00 comment"}
+{"type":"quote-block","begin":216,"end":245,"postAffiliated":216,"contentsBegin":230,"contentsEnd":233,"postBlank":0}
+{"type":"paragraph","begin":230,"end":233,"postAffiliated":230,"contentsBegin":230,"contentsEnd":233,"postBlank":0}
+{"type":"drawer","begin":245,"end":286,"postAffiliated":245,"contentsBegin":251,"contentsEnd":280,"postBlank":0,"name":"\u00e9t\u00e9"}
+{"type":"paragraph","begin":251,"end":280,"postAffiliated":251,"contentsBegin":251,"contentsEnd":280,"postBlank":0}

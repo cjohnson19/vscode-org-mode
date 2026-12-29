@@ -1,0 +1,87 @@
+#+TITLE: Keywords
+#+author:   lowercase key, padded value
+#+EMPTY:
+#+OPTIONS: toc:nil num:t
+# A comment
+#
+# after an empty comment line
+#not a comment
+
+  # indented comment
+: fixed width
+:
+:   keeps extra spaces
+:not fixed width
+
+-----
+----
+  -----
+%%(diary-anniversary 10 31 1948) Arthur
+ %%(not at column zero)
+
+#+CALL: square(x=2)
+#+call: lower[:results output](x=1) :exports none
+#+CALL: no-brackets
+
+\begin{equation}
+x = 1
+\end{equation}
+
+\begin{align*}
+a &= b \\
+\end{align*} trailing text is not an end
+
+\begin{equation}
+unclosed environment is a paragraph
+
+#+NAME: affiliated
+#+CAPTION[short]: long caption
+#+ATTR_HTML: :width 100
+A paragraph with three affiliated keywords.
+
+#+NAME: orphan followed by a blank line
+
+#+NAME: orphan before a comment
+# comment
+#+RESULTS: named
+: 42
+
+#+RESULTS[abc123]: cached
+: 43
+
+#+HEADER: :var x=1
+#+BEGIN_SRC python
+x
+#+END_SRC
+
+#+NAME: on a list
+- item
+
+#+FOO[bar]: brackets in a key
+text before
+#+CAPTION[x]: inside a paragraph this ends it
+text after
+
+paragraph
+#+KEY: keyword ends a paragraph
+paragraph
+: so does fixed width
+paragraph
+-----
+paragraph
+- and a list
+paragraph
+# and a comment
+paragraph
+[fn:1] and a footnote definition
+paragraph
+%%(and a sexp)
+paragraph
+:DRAWER:
+:END:
+paragraph
+:NOTDRAWER:
+still the paragraph
+#+NAME: orphan before a heading
+* Heading
+#+NAME: last line orphan
