@@ -1,0 +1,1596 @@
+{
+  "M-RET: - a‸⏎": {
+    "output": "- a\n- ‸\n"
+  },
+  "M-RET: - a‸": {
+    "output": "- a\n- ‸"
+  },
+  "M-RET: - ‸a⏎": {
+    "output": "- ‸\n- a\n"
+  },
+  "M-RET: ‸- a⏎": {
+    "output": "- ‸\n- a\n"
+  },
+  "M-RET: - a to‸ split⏎": {
+    "output": "- a to\n- ‸split\n"
+  },
+  "M-RET: - a ‸  b⏎": {
+    "output": "- a\n- ‸b\n"
+  },
+  "M-RET: - a⏎- b‸⏎- c⏎": {
+    "output": "- a\n- b\n- ‸\n- c\n"
+  },
+  "M-RET: - a‸⏎- b⏎- c⏎": {
+    "output": "- a\n- ‸\n- b\n- c\n"
+  },
+  "M-RET: 1. a‸⏎2. b⏎": {
+    "output": "1. a\n2. ‸\n3. b\n"
+  },
+  "M-RET: 1. a⏎2. b‸⏎": {
+    "output": "1. a\n2. b\n3. ‸\n"
+  },
+  "M-RET: 1. ‸a⏎2. b⏎": {
+    "output": "1. ‸\n2. a\n3. b\n"
+  },
+  "M-RET: 1) a‸⏎": {
+    "output": "1) a\n2) ‸\n"
+  },
+  "M-RET: + a‸⏎": {
+    "output": "+ a\n+ ‸\n"
+  },
+  "M-RET:   - a‸⏎": {
+    "output": "  - a\n  - ‸\n"
+  },
+  "M-RET: - a⏎  - b‸⏎- c⏎": {
+    "output": "- a\n  - b\n  - ‸\n- c\n"
+  },
+  "M-RET: - a‸⏎  - b⏎- c⏎": {
+    "output": "- a\n- ‸\n  - b\n- c\n"
+  },
+  "M-RET: - a to‸ split⏎  - b⏎  - c⏎- d⏎": {
+    "output": "- a to\n- ‸split\n  - b\n  - c\n- d\n"
+  },
+  "M-RET: - a⏎⏎- b‸⏎": {
+    "output": "- a\n\n- b\n\n- ‸\n"
+  },
+  "M-RET: - a‸⏎⏎- b⏎": {
+    "output": "- a\n\n- ‸\n\n- b\n"
+  },
+  "M-RET: - a⏎⏎- b⏎⏎- c‸⏎": {
+    "output": "- a\n\n- b\n\n- c\n\n- ‸\n"
+  },
+  "M-RET: - [ ] a‸⏎": {
+    "output": "- [ ] a\n- ‸\n"
+  },
+  "M-RET: - [X] a‸⏎- [ ] b⏎": {
+    "output": "- [X] a\n- ‸\n- [ ] b\n"
+  },
+  "M-RET: - tag :: desc‸⏎": {
+    "output": "- tag :: desc\n- ‸ :: \n"
+  },
+  "M-RET: - tag :: desc⏎- other :: ‸text⏎": {
+    "output": "- tag :: desc\n- other ::\n- ‸ :: text\n"
+  },
+  "M-RET: - a⏎  continued‸⏎- b⏎": {
+    "output": "- a\n  continued\n- ‸\n- b\n"
+  },
+  "M-RET: - a⏎‸  continued⏎": {
+    "output": "- a\n- ‸\n  continued\n"
+  },
+  "M-RET: - a‸⏎  continued⏎": {
+    "output": "- a\n- ‸\n  continued\n"
+  },
+  "M-RET: - a‸⏎⏎  para⏎- b⏎": {
+    "output": "- a\n- ‸\n\n  para\n- b\n"
+  },
+  "M-RET: - a⏎⏎  para‸⏎": {
+    "output": "- a\n\n  para\n\n- ‸\n"
+  },
+  "M-RET: - a⏎‸": {
+    "output": "- a\n- ‸\n"
+  },
+  "M-RET: - a⏎⏎‸": {
+    "output": "- a\n\n- ‸"
+  },
+  "M-RET: - a⏎⏎‸⏎": {
+    "output": "- a\n\n- ‸\n"
+  },
+  "M-RET: - a⏎⏎⏎‸": {
+    "output": "- a\n\n\n‸"
+  },
+  "M-RET: - a⏎  - b⏎‸": {
+    "output": "- a\n  - b\n  - ‸\n"
+  },
+  "M-RET: * H⏎- a‸⏎* H2⏎": {
+    "output": "* H\n- a\n- ‸\n* H2\n"
+  },
+  "M-RET: text⏎- a‸⏎more⏎": {
+    "output": "text\n- a\n- ‸\nmore\n"
+  },
+  "M-RET: 1. [@5] a‸⏎": {
+    "output": "5. [@5] a\n6. ‸\n"
+  },
+  "M-RET: - a⏎  1. x‸⏎  2. y⏎": {
+    "output": "- a\n  1. x\n  2. ‸\n  3. y\n"
+  },
+  "M-RET: - a⏎  1. x⏎  2. y‸⏎- b⏎": {
+    "output": "- a\n  1. x\n  2. y\n  3. ‸\n- b\n"
+  },
+  "M-RET: ‸text⏎": {
+    "output": "‸text\n"
+  },
+  "M-RET: - a⏎text‸⏎": {
+    "output": "- a\ntext‸\n"
+  },
+  "M-RET: - a⏎  #+begin_src c⏎  x‸⏎  #+end_src⏎": {
+    "output": "- a\n  #+begin_src c\n  x‸\n  #+end_src\n"
+  },
+  "M-RET: - a⏎  #+begin_quote⏎  x‸⏎  #+end_quote⏎": {
+    "output": "- a\n  #+begin_quote\n  x‸\n  #+end_quote\n"
+  },
+  "M-RET: - ‸⏎": {
+    "output": "- ‸\n- \n"
+  },
+  "M-RET: - a⏎- ‸⏎": {
+    "output": "- a\n- ‸\n- \n"
+  },
+  "M-RET: - a⏎  #+begin_quote⏎  - q‸⏎  #+end_quote⏎- b⏎": {
+    "output": "- a\n  #+begin_quote\n  - q\n  - ‸\n  #+end_quote\n- b\n"
+  },
+  "M-RET: #+begin_quote⏎- q‸⏎#+end_quote⏎": {
+    "output": "#+begin_quote\n- q\n- ‸\n#+end_quote\n"
+  },
+  "M-RET: :LOGBOOK:⏎- note‸⏎:END:⏎": {
+    "output": ":LOGBOOK:\n- note\n- ‸\n:END:\n"
+  },
+  "M-RET: #+NAME: l⏎- a‸⏎- b⏎": {
+    "output": "#+NAME: l\n- a\n- ‸\n- b\n"
+  },
+  "M-RET: - a⏎  - b⏎    - c‸⏎  - d⏎- e⏎": {
+    "output": "- a\n  - b\n    - c\n    - ‸\n  - d\n- e\n"
+  },
+  "M-RET: - a⏎  - b⏎    - c⏎  - d‸⏎- e⏎": {
+    "output": "- a\n  - b\n    - c\n  - d\n  - ‸\n- e\n"
+  },
+  "M-RET: - a⏎  - b⏎⏎  - c‸⏎⏎- d⏎": {
+    "output": "- a\n  - b\n\n  - c\n\n  - ‸\n\n- d\n"
+  },
+  "M-RET: - a⏎  text⏎  - b⏎  more‸ text⏎- c⏎": {
+    "output": "- a\n  text\n  - b\n  more\n- ‸text\n- c\n"
+  },
+  "M-RET: - a⏎  text ‸here⏎  - b⏎  more⏎- c⏎": {
+    "output": "- a\n  text\n- ‸here\n  - b\n  more\n- c\n"
+  },
+  "M-RET: - a⏎⏎⏎- b‸⏎": {
+    "output": "- a\n\n\n- b\n- ‸\n"
+  },
+  "M-RET: para⏎⏎- a‸⏎⏎para⏎": {
+    "output": "para\n\n- a\n- ‸\n\npara\n"
+  },
+  "M-RET: - a‸⏎para⏎": {
+    "output": "- a\n- ‸\npara\n"
+  },
+  "M-RET: - [ ] a⏎  - [ ] b‸⏎- [X] c⏎": {
+    "output": "- [ ] a\n  - [ ] b\n  - ‸\n- [X] c\n"
+  },
+  "M-RET: - [@3] a‸⏎": {
+    "output": "- [@3] a\n- ‸\n"
+  },
+  "M-RET: 1. a⏎2. b‸⏎⏎3. c⏎": {
+    "output": "1. a\n2. b\n\n3. ‸\n\n4. c\n"
+  },
+  "M-RET: - a :: b :: c‸⏎": {
+    "output": "- a :: b :: c\n- ‸ :: \n"
+  },
+  "M-RET: 1. tag :: desc‸⏎": {
+    "output": "1. tag :: desc\n2. ‸\n"
+  },
+  "M-RET: - a⏎  b⏎  c‸⏎": {
+    "output": "- a\n  b\n  c\n- ‸\n"
+  },
+  "M-RET: - a‸  ⏎": {
+    "output": "- a\n- ‸\n"
+  },
+  "M-RET:   1. a⏎  2. b‸⏎     - c⏎": {
+    "output": "  1. a\n  2. b\n  3. ‸\n     - c\n"
+  },
+  "M-RET: - a⏎- b⏎⏎‸⏎- c⏎": {
+    "output": "- a\n- b\n- ‸\n- c\n"
+  },
+  "M-RET: - a⏎  ‸⏎": {
+    "output": "- a\n- ‸\n"
+  },
+  "M-RET: - a⏎‸⏎- b⏎": {
+    "output": "- a\n\n- ‸\n\n- b\n"
+  },
+  "M-RET: * H⏎- a⏎‸* H2⏎": {
+    "output": "* H\n- a\n‸* H2\n"
+  },
+  "M-RET: 10. a‸⏎": {
+    "output": "1. a\n2. ‸\n"
+  },
+  "M-RET: 9. a⏎10. b‸ c⏎": {
+    "output": "1. a\n2. b\n3. ‸c\n"
+  },
+  "M-RET: - a⏎   ‸- b⏎": {
+    "output": "- a\n  - ‸\n  - b\n"
+  },
+  "M-RET: - a⏎  - b⏎  ‸⏎": {
+    "output": "- a\n  - b\n  - ‸\n"
+  },
+  "M-S-RET: - a‸⏎": {
+    "output": "- a\n- [ ] ‸\n"
+  },
+  "M-S-RET: - a‸": {
+    "output": "- a\n- [ ] ‸"
+  },
+  "M-S-RET: - ‸a⏎": {
+    "output": "- [ ] ‸\n- a\n"
+  },
+  "M-S-RET: ‸- a⏎": {
+    "output": "- [ ] ‸\n- a\n"
+  },
+  "M-S-RET: - a to‸ split⏎": {
+    "output": "- a to\n- [ ] ‸split\n"
+  },
+  "M-S-RET: - a ‸  b⏎": {
+    "output": "- a\n- [ ] ‸b\n"
+  },
+  "M-S-RET: - a⏎- b‸⏎- c⏎": {
+    "output": "- a\n- b\n- [ ] ‸\n- c\n"
+  },
+  "M-S-RET: - a‸⏎- b⏎- c⏎": {
+    "output": "- a\n- [ ] ‸\n- b\n- c\n"
+  },
+  "M-S-RET: 1. a‸⏎2. b⏎": {
+    "output": "1. a\n2. [ ] ‸\n3. b\n"
+  },
+  "M-S-RET: 1. a⏎2. b‸⏎": {
+    "output": "1. a\n2. b\n3. [ ] ‸\n"
+  },
+  "M-S-RET: 1. ‸a⏎2. b⏎": {
+    "output": "1. [ ] ‸\n2. a\n3. b\n"
+  },
+  "M-S-RET: 1) a‸⏎": {
+    "output": "1) a\n2) [ ] ‸\n"
+  },
+  "M-S-RET: + a‸⏎": {
+    "output": "+ a\n+ [ ] ‸\n"
+  },
+  "M-S-RET:   - a‸⏎": {
+    "output": "  - a\n  - [ ] ‸\n"
+  },
+  "M-S-RET: - a⏎  - b‸⏎- c⏎": {
+    "output": "- a\n  - b\n  - [ ] ‸\n- c\n"
+  },
+  "M-S-RET: - a‸⏎  - b⏎- c⏎": {
+    "output": "- a\n- [ ] ‸\n  - b\n- c\n"
+  },
+  "M-S-RET: - a to‸ split⏎  - b⏎  - c⏎- d⏎": {
+    "output": "- a to\n- [ ] ‸split\n  - b\n  - c\n- d\n"
+  },
+  "M-S-RET: - a⏎⏎- b‸⏎": {
+    "output": "- a\n\n- b\n\n- [ ] ‸\n"
+  },
+  "M-S-RET: - a‸⏎⏎- b⏎": {
+    "output": "- a\n\n- [ ] ‸\n\n- b\n"
+  },
+  "M-S-RET: - a⏎⏎- b⏎⏎- c‸⏎": {
+    "output": "- a\n\n- b\n\n- c\n\n- [ ] ‸\n"
+  },
+  "M-S-RET: - [ ] a‸⏎": {
+    "output": "- [ ] a\n- [ ] ‸\n"
+  },
+  "M-S-RET: - [X] a‸⏎- [ ] b⏎": {
+    "output": "- [X] a\n- [ ] ‸\n- [ ] b\n"
+  },
+  "M-S-RET: - tag :: desc‸⏎": {
+    "output": "- tag :: desc\n- [ ] ‸ :: \n"
+  },
+  "M-S-RET: - tag :: desc⏎- other :: ‸text⏎": {
+    "output": "- tag :: desc\n- other ::\n- [ ] ‸ :: text\n"
+  },
+  "M-S-RET: - a⏎  continued‸⏎- b⏎": {
+    "output": "- a\n  continued\n- [ ] ‸\n- b\n"
+  },
+  "M-S-RET: - a⏎‸  continued⏎": {
+    "output": "- a\n- [ ] ‸\n  continued\n"
+  },
+  "M-S-RET: - a‸⏎  continued⏎": {
+    "output": "- a\n- [ ] ‸\n  continued\n"
+  },
+  "M-S-RET: - a‸⏎⏎  para⏎- b⏎": {
+    "output": "- a\n- [ ] ‸\n\n  para\n- b\n"
+  },
+  "M-S-RET: - a⏎⏎  para‸⏎": {
+    "output": "- a\n\n  para\n\n- [ ] ‸\n"
+  },
+  "M-S-RET: - a⏎‸": {
+    "output": "- a\n- [ ] ‸\n"
+  },
+  "M-S-RET: - a⏎⏎‸": {
+    "output": "- a\n\n- [ ] ‸"
+  },
+  "M-S-RET: - a⏎⏎‸⏎": {
+    "output": "- a\n\n- [ ] ‸\n"
+  },
+  "M-S-RET: - a⏎⏎⏎‸": {
+    "output": "- a\n\n\n‸"
+  },
+  "M-S-RET: - a⏎  - b⏎‸": {
+    "output": "- a\n  - b\n  - [ ] ‸\n"
+  },
+  "M-S-RET: * H⏎- a‸⏎* H2⏎": {
+    "output": "* H\n- a\n- [ ] ‸\n* H2\n"
+  },
+  "M-S-RET: text⏎- a‸⏎more⏎": {
+    "output": "text\n- a\n- [ ] ‸\nmore\n"
+  },
+  "M-S-RET: 1. [@5] a‸⏎": {
+    "output": "5. [@5] a\n6. [ ] ‸\n"
+  },
+  "M-S-RET: - a⏎  1. x‸⏎  2. y⏎": {
+    "output": "- a\n  1. x\n  2. [ ] ‸\n  3. y\n"
+  },
+  "M-S-RET: - a⏎  1. x⏎  2. y‸⏎- b⏎": {
+    "output": "- a\n  1. x\n  2. y\n  3. [ ] ‸\n- b\n"
+  },
+  "M-S-RET: ‸text⏎": {
+    "output": "‸text\n"
+  },
+  "M-S-RET: - a⏎text‸⏎": {
+    "output": "- a\ntext‸\n"
+  },
+  "M-S-RET: - a⏎  #+begin_src c⏎  x‸⏎  #+end_src⏎": {
+    "output": "- a\n  #+begin_src c\n  x‸\n  #+end_src\n"
+  },
+  "M-S-RET: - a⏎  #+begin_quote⏎  x‸⏎  #+end_quote⏎": {
+    "output": "- a\n  #+begin_quote\n  x‸\n  #+end_quote\n"
+  },
+  "M-S-RET: - ‸⏎": {
+    "output": "- [ ] ‸\n- \n"
+  },
+  "M-S-RET: - a⏎- ‸⏎": {
+    "output": "- a\n- [ ] ‸\n- \n"
+  },
+  "M-S-RET: - a⏎  #+begin_quote⏎  - q‸⏎  #+end_quote⏎- b⏎": {
+    "output": "- a\n  #+begin_quote\n  - q\n  - [ ] ‸\n  #+end_quote\n- b\n"
+  },
+  "M-S-RET: #+begin_quote⏎- q‸⏎#+end_quote⏎": {
+    "output": "#+begin_quote\n- q\n- [ ] ‸\n#+end_quote\n"
+  },
+  "M-S-RET: :LOGBOOK:⏎- note‸⏎:END:⏎": {
+    "output": ":LOGBOOK:\n- note\n- [ ] ‸\n:END:\n"
+  },
+  "M-S-RET: #+NAME: l⏎- a‸⏎- b⏎": {
+    "output": "#+NAME: l\n- a\n- [ ] ‸\n- b\n"
+  },
+  "M-S-RET: - a⏎  - b⏎    - c‸⏎  - d⏎- e⏎": {
+    "output": "- a\n  - b\n    - c\n    - [ ] ‸\n  - d\n- e\n"
+  },
+  "M-S-RET: - a⏎  - b⏎    - c⏎  - d‸⏎- e⏎": {
+    "output": "- a\n  - b\n    - c\n  - d\n  - [ ] ‸\n- e\n"
+  },
+  "M-S-RET: - a⏎  - b⏎⏎  - c‸⏎⏎- d⏎": {
+    "output": "- a\n  - b\n\n  - c\n\n  - [ ] ‸\n\n- d\n"
+  },
+  "M-S-RET: - a⏎  text⏎  - b⏎  more‸ text⏎- c⏎": {
+    "output": "- a\n  text\n  - b\n  more\n- [ ] ‸text\n- c\n"
+  },
+  "M-S-RET: - a⏎  text ‸here⏎  - b⏎  more⏎- c⏎": {
+    "output": "- a\n  text\n- [ ] ‸here\n  - b\n  more\n- c\n"
+  },
+  "M-S-RET: - a⏎⏎⏎- b‸⏎": {
+    "output": "- a\n\n\n- b\n- [ ] ‸\n"
+  },
+  "M-S-RET: para⏎⏎- a‸⏎⏎para⏎": {
+    "output": "para\n\n- a\n- [ ] ‸\n\npara\n"
+  },
+  "M-S-RET: - a‸⏎para⏎": {
+    "output": "- a\n- [ ] ‸\npara\n"
+  },
+  "M-S-RET: - [ ] a⏎  - [ ] b‸⏎- [X] c⏎": {
+    "output": "- [ ] a\n  - [ ] b\n  - [ ] ‸\n- [X] c\n"
+  },
+  "M-S-RET: - [@3] a‸⏎": {
+    "output": "- [@3] a\n- [ ] ‸\n"
+  },
+  "M-S-RET: 1. a⏎2. b‸⏎⏎3. c⏎": {
+    "output": "1. a\n2. b\n\n3. [ ] ‸\n\n4. c\n"
+  },
+  "M-S-RET: - a :: b :: c‸⏎": {
+    "output": "- a :: b :: c\n- [ ] ‸ :: \n"
+  },
+  "M-S-RET: 1. tag :: desc‸⏎": {
+    "output": "1. tag :: desc\n2. [ ] ‸\n"
+  },
+  "M-S-RET: - a⏎  b⏎  c‸⏎": {
+    "output": "- a\n  b\n  c\n- [ ] ‸\n"
+  },
+  "M-S-RET: - a‸  ⏎": {
+    "output": "- a\n- [ ] ‸\n"
+  },
+  "M-S-RET:   1. a⏎  2. b‸⏎     - c⏎": {
+    "output": "  1. a\n  2. b\n  3. [ ] ‸\n     - c\n"
+  },
+  "M-S-RET: - a⏎- b⏎⏎‸⏎- c⏎": {
+    "output": "- a\n- b\n- [ ] ‸\n- c\n"
+  },
+  "M-S-RET: - a⏎  ‸⏎": {
+    "output": "- a\n- [ ] ‸\n"
+  },
+  "M-S-RET: - a⏎‸⏎- b⏎": {
+    "output": "- a\n\n- [ ] ‸\n\n- b\n"
+  },
+  "M-S-RET: * H⏎- a⏎‸* H2⏎": {
+    "output": "* H\n- a\n‸* H2\n"
+  },
+  "M-S-RET: 10. a‸⏎": {
+    "output": "1. a\n2. [ ] ‸\n"
+  },
+  "M-S-RET: 9. a⏎10. b‸ c⏎": {
+    "output": "1. a\n2. b\n3. [ ] ‸c\n"
+  },
+  "M-S-RET: - a⏎   ‸- b⏎": {
+    "output": "- a\n  - [ ] ‸\n  - b\n"
+  },
+  "M-S-RET: - a⏎  - b⏎  ‸⏎": {
+    "output": "- a\n  - b\n  - [ ] ‸\n"
+  },
+  "M-RET, blank always: - a‸⏎": {
+    "output": "- a\n\n- ‸\n"
+  },
+  "M-RET, blank always: - a‸": {
+    "output": "- a\n\n- ‸"
+  },
+  "M-RET, blank always: - ‸a⏎": {
+    "output": "- ‸\n\n- a\n"
+  },
+  "M-RET, blank always: ‸- a⏎": {
+    "output": "- ‸\n\n- a\n"
+  },
+  "M-RET, blank always: - a to‸ split⏎": {
+    "output": "- a to\n\n- ‸split\n"
+  },
+  "M-RET, blank always: - a ‸  b⏎": {
+    "output": "- a\n\n- ‸b\n"
+  },
+  "M-RET, blank always: - a⏎- b‸⏎- c⏎": {
+    "output": "- a\n- b\n\n- ‸\n- c\n"
+  },
+  "M-RET, blank always: - a‸⏎- b⏎- c⏎": {
+    "output": "- a\n\n- ‸\n- b\n- c\n"
+  },
+  "M-RET, blank always: 1. a‸⏎2. b⏎": {
+    "output": "1. a\n\n2. ‸\n3. b\n"
+  },
+  "M-RET, blank always: 1. a⏎2. b‸⏎": {
+    "output": "1. a\n2. b\n\n3. ‸\n"
+  },
+  "M-RET, blank always: 1. ‸a⏎2. b⏎": {
+    "output": "1. ‸\n\n2. a\n3. b\n"
+  },
+  "M-RET, blank always: 1) a‸⏎": {
+    "output": "1) a\n\n2) ‸\n"
+  },
+  "M-RET, blank always: + a‸⏎": {
+    "output": "+ a\n\n+ ‸\n"
+  },
+  "M-RET, blank always:   - a‸⏎": {
+    "output": "  - a\n\n  - ‸\n"
+  },
+  "M-RET, blank always: - a⏎  - b‸⏎- c⏎": {
+    "output": "- a\n  - b\n\n  - ‸\n- c\n"
+  },
+  "M-RET, blank always: - a‸⏎  - b⏎- c⏎": {
+    "output": "- a\n\n- ‸\n  - b\n- c\n"
+  },
+  "M-RET, blank always: - a to‸ split⏎  - b⏎  - c⏎- d⏎": {
+    "output": "- a to\n\n- ‸split\n  - b\n  - c\n- d\n"
+  },
+  "M-RET, blank always: - a⏎⏎- b‸⏎": {
+    "output": "- a\n\n- b\n\n- ‸\n"
+  },
+  "M-RET, blank always: - a‸⏎⏎- b⏎": {
+    "output": "- a\n\n- ‸\n\n- b\n"
+  },
+  "M-RET, blank always: - a⏎⏎- b⏎⏎- c‸⏎": {
+    "output": "- a\n\n- b\n\n- c\n\n- ‸\n"
+  },
+  "M-RET, blank never: - a‸⏎": {
+    "output": "- a\n- ‸\n"
+  },
+  "M-RET, blank never: - a‸": {
+    "output": "- a\n- ‸"
+  },
+  "M-RET, blank never: - ‸a⏎": {
+    "output": "- ‸\n- a\n"
+  },
+  "M-RET, blank never: ‸- a⏎": {
+    "output": "- ‸\n- a\n"
+  },
+  "M-RET, blank never: - a to‸ split⏎": {
+    "output": "- a to\n- ‸split\n"
+  },
+  "M-RET, blank never: - a ‸  b⏎": {
+    "output": "- a\n- ‸b\n"
+  },
+  "M-RET, blank never: - a⏎- b‸⏎- c⏎": {
+    "output": "- a\n- b\n- ‸\n- c\n"
+  },
+  "M-RET, blank never: - a‸⏎- b⏎- c⏎": {
+    "output": "- a\n- ‸\n- b\n- c\n"
+  },
+  "M-RET, blank never: 1. a‸⏎2. b⏎": {
+    "output": "1. a\n2. ‸\n3. b\n"
+  },
+  "M-RET, blank never: 1. a⏎2. b‸⏎": {
+    "output": "1. a\n2. b\n3. ‸\n"
+  },
+  "M-RET, blank never: 1. ‸a⏎2. b⏎": {
+    "output": "1. ‸\n2. a\n3. b\n"
+  },
+  "M-RET, blank never: 1) a‸⏎": {
+    "output": "1) a\n2) ‸\n"
+  },
+  "M-RET, blank never: + a‸⏎": {
+    "output": "+ a\n+ ‸\n"
+  },
+  "M-RET, blank never:   - a‸⏎": {
+    "output": "  - a\n  - ‸\n"
+  },
+  "M-RET, blank never: - a⏎  - b‸⏎- c⏎": {
+    "output": "- a\n  - b\n  - ‸\n- c\n"
+  },
+  "M-RET, blank never: - a‸⏎  - b⏎- c⏎": {
+    "output": "- a\n- ‸\n  - b\n- c\n"
+  },
+  "M-RET, blank never: - a to‸ split⏎  - b⏎  - c⏎- d⏎": {
+    "output": "- a to\n- ‸split\n  - b\n  - c\n- d\n"
+  },
+  "M-RET, blank never: - a⏎⏎- b‸⏎": {
+    "output": "- a\n\n- b\n- ‸\n"
+  },
+  "M-RET, blank never: - a‸⏎⏎- b⏎": {
+    "output": "- a\n- ‸\n\n- b\n"
+  },
+  "M-RET, blank never: - a⏎⏎- b⏎⏎- c‸⏎": {
+    "output": "- a\n\n- b\n\n- c\n- ‸\n"
+  },
+  "M-DOWN: - a‸⏎- b⏎": {
+    "output": "- b\n- a‸\n"
+  },
+  "M-DOWN: - a⏎- b‸⏎": {
+    "output": "- a\n- b‸\n",
+    "error": "Cannot move this item further down"
+  },
+  "M-DOWN: - a⏎- b‸": {
+    "output": "- a\n- b‸",
+    "error": "Cannot move this item further down"
+  },
+  "M-DOWN: - a‸⏎- b": {
+    "output": "- b\n- a‸"
+  },
+  "M-DOWN: ‸- a⏎- b⏎": {
+    "output": "- b\n‸- a\n"
+  },
+  "M-DOWN: - a⏎‸- b⏎": {
+    "output": "- a\n‸- b\n",
+    "error": "Cannot move this item further down"
+  },
+  "M-DOWN: 1. a‸⏎2. b⏎3. c⏎": {
+    "output": "1. b\n2. a‸\n3. c\n"
+  },
+  "M-DOWN: 1. a⏎2. b‸⏎3. c⏎": {
+    "output": "1. a\n2. c\n3. b‸\n"
+  },
+  "M-DOWN: 1. a⏎2‸. b⏎3. c⏎": {
+    "output": "1. a\n2. c\n3‸. b\n"
+  },
+  "M-DOWN: - a⏎  - a1⏎- b‸⏎  - b1⏎- c⏎": {
+    "output": "- a\n  - a1\n- c\n- b‸\n  - b1\n"
+  },
+  "M-DOWN: - a‸⏎  - a1⏎- b⏎  - b1⏎- c⏎": {
+    "output": "- b\n  - b1\n- a‸\n  - a1\n- c\n"
+  },
+  "M-DOWN: - a⏎  - a1‸⏎  - a2⏎- b⏎": {
+    "output": "- a\n  - a2\n  - a1‸\n- b\n"
+  },
+  "M-DOWN: - a⏎  - a1⏎  - a2‸⏎- b⏎": {
+    "output": "- a\n  - a1\n  - a2‸\n- b\n",
+    "error": "Cannot move this item further down"
+  },
+  "M-DOWN: - a⏎⏎- b‸⏎⏎- c⏎": {
+    "output": "- a\n\n- c\n\n- b‸\n"
+  },
+  "M-DOWN: - a⏎⏎- b‸⏎- c⏎": {
+    "output": "- a\n\n- c\n- b‸\n"
+  },
+  "M-DOWN: - a long item te‸xt⏎- b⏎": {
+    "output": "- b\n- a long item te‸xt\n"
+  },
+  "M-DOWN: - a⏎- b long item te‸xt⏎": {
+    "output": "- a\n- b long item te‸xt\n",
+    "error": "Cannot move this item further down"
+  },
+  "M-DOWN: - [ ] a‸⏎- [X] b⏎": {
+    "output": "- [X] b\n- [ ] a‸\n"
+  },
+  "M-DOWN: - a⏎  body‸⏎- b⏎": {
+    "output": "- a\n  body‸\n- b\n",
+    "error": "Not at an item"
+  },
+  "M-DOWN:   - a⏎  - b‸⏎": {
+    "output": "  - a\n  - b‸\n",
+    "error": "Cannot move this item further down"
+  },
+  "M-DOWN: 1. a⏎   more⏎2. b‸⏎   text⏎": {
+    "output": "1. a\n   more\n2. b‸\n   text\n",
+    "error": "Cannot move this item further down"
+  },
+  "M-DOWN: - only‸⏎": {
+    "output": "- only‸\n",
+    "error": "Cannot move this item further down"
+  },
+  "M-DOWN: * H⏎- a‸⏎- b⏎* H2⏎": {
+    "output": "* H\n- b\n- a‸\n* H2\n"
+  },
+  "M-DOWN: - a⏎- b‸⏎text⏎": {
+    "output": "- a\n- b‸\ntext\n",
+    "error": "Cannot move this item further down"
+  },
+  "M-DOWN: - t1 :: a‸⏎- t2 :: b⏎": {
+    "output": "- t2 :: b\n- t1 :: a‸\n"
+  },
+  "M-DOWN: - a⏎  text⏎  - b‸⏎  more⏎  - c⏎": {
+    "output": "- a\n  text\n  - b‸\n  more\n  - c\n",
+    "error": "Cannot move this item further down"
+  },
+  "M-DOWN: - a⏎  - b⏎⏎  - c‸⏎- d⏎": {
+    "output": "- a\n  - b\n\n  - c‸\n- d\n",
+    "error": "Cannot move this item further down"
+  },
+  "M-DOWN: - a⏎- b‸⏎⏎⏎- c⏎": {
+    "output": "- a\n- b‸\n\n\n- c\n",
+    "error": "Cannot move this item further down"
+  },
+  "M-DOWN: #+begin_quote⏎- a‸⏎- b⏎#+end_quote⏎": {
+    "output": "#+begin_quote\n- b\n- a‸\n#+end_quote\n"
+  },
+  "M-DOWN: 1. a⏎2. [@5] b‸⏎3. c⏎": {
+    "output": "1. a\n2. c\n5. [@5] b‸\n"
+  },
+  "M-DOWN: - a⏎- b‸⏎⏎para⏎": {
+    "output": "- a\n- b‸\n\npara\n",
+    "error": "Cannot move this item further down"
+  },
+  "M-DOWN: - a⏎- b⏎  - c⏎    - d‸⏎    - e⏎": {
+    "output": "- a\n- b\n  - c\n    - e\n    - d‸\n"
+  },
+  "M-DOWN:    - a⏎   - b‸⏎": {
+    "output": "   - a\n   - b‸\n",
+    "error": "Cannot move this item further down"
+  },
+  "M-DOWN: - a‸⏎- b⏎⏎": {
+    "output": "- b\n- a‸\n\n"
+  },
+  "M-UP: - a‸⏎- b⏎": {
+    "output": "- a‸\n- b\n",
+    "error": "Cannot move this item further up"
+  },
+  "M-UP: - a⏎- b‸⏎": {
+    "output": "- b‸\n- a\n"
+  },
+  "M-UP: - a⏎- b‸": {
+    "output": "- b‸\n- a"
+  },
+  "M-UP: - a‸⏎- b": {
+    "output": "- a‸\n- b",
+    "error": "Cannot move this item further up"
+  },
+  "M-UP: ‸- a⏎- b⏎": {
+    "output": "‸- a\n- b\n",
+    "error": "Cannot move this item further up"
+  },
+  "M-UP: - a⏎‸- b⏎": {
+    "output": "‸- b\n- a\n"
+  },
+  "M-UP: 1. a‸⏎2. b⏎3. c⏎": {
+    "output": "1. a‸\n2. b\n3. c\n",
+    "error": "Cannot move this item further up"
+  },
+  "M-UP: 1. a⏎2. b‸⏎3. c⏎": {
+    "output": "1. b‸\n2. a\n3. c\n"
+  },
+  "M-UP: 1. a⏎2‸. b⏎3. c⏎": {
+    "output": "1‸. b\n2. a\n3. c\n"
+  },
+  "M-UP: - a⏎  - a1⏎- b‸⏎  - b1⏎- c⏎": {
+    "output": "- b‸\n  - b1\n- a\n  - a1\n- c\n"
+  },
+  "M-UP: - a‸⏎  - a1⏎- b⏎  - b1⏎- c⏎": {
+    "output": "- a‸\n  - a1\n- b\n  - b1\n- c\n",
+    "error": "Cannot move this item further up"
+  },
+  "M-UP: - a⏎  - a1‸⏎  - a2⏎- b⏎": {
+    "output": "- a\n  - a1‸\n  - a2\n- b\n",
+    "error": "Cannot move this item further up"
+  },
+  "M-UP: - a⏎  - a1⏎  - a2‸⏎- b⏎": {
+    "output": "- a\n  - a2‸\n  - a1\n- b\n"
+  },
+  "M-UP: - a⏎⏎- b‸⏎⏎- c⏎": {
+    "output": "- b‸\n\n- a\n\n- c\n"
+  },
+  "M-UP: - a⏎⏎- b‸⏎- c⏎": {
+    "output": "- b‸\n\n- a\n- c\n"
+  },
+  "M-UP: - a long item te‸xt⏎- b⏎": {
+    "output": "- a long item te‸xt\n- b\n",
+    "error": "Cannot move this item further up"
+  },
+  "M-UP: - a⏎- b long item te‸xt⏎": {
+    "output": "- b long item te‸xt\n- a\n"
+  },
+  "M-UP: - [ ] a‸⏎- [X] b⏎": {
+    "output": "- [ ] a‸\n- [X] b\n",
+    "error": "Cannot move this item further up"
+  },
+  "M-UP: - a⏎  body‸⏎- b⏎": {
+    "output": "- a\n  body‸\n- b\n",
+    "error": "Not at an item"
+  },
+  "M-UP:   - a⏎  - b‸⏎": {
+    "output": "  - b‸\n  - a\n"
+  },
+  "M-UP: 1. a⏎   more⏎2. b‸⏎   text⏎": {
+    "output": "1. b‸\n   text\n2. a\n   more\n"
+  },
+  "M-UP: - only‸⏎": {
+    "output": "- only‸\n",
+    "error": "Cannot move this item further up"
+  },
+  "M-UP: * H⏎- a‸⏎- b⏎* H2⏎": {
+    "output": "* H\n- a‸\n- b\n* H2\n",
+    "error": "Cannot move this item further up"
+  },
+  "M-UP: - a⏎- b‸⏎text⏎": {
+    "output": "- b‸\n- a\ntext\n"
+  },
+  "M-UP: - t1 :: a‸⏎- t2 :: b⏎": {
+    "output": "- t1 :: a‸\n- t2 :: b\n",
+    "error": "Cannot move this item further up"
+  },
+  "M-UP: - a⏎  text⏎  - b‸⏎  more⏎  - c⏎": {
+    "output": "- a\n  text\n  - b‸\n  more\n  - c\n",
+    "error": "Cannot move this item further up"
+  },
+  "M-UP: - a⏎  - b⏎⏎  - c‸⏎- d⏎": {
+    "output": "- a\n  - c‸\n\n  - b\n- d\n"
+  },
+  "M-UP: - a⏎- b‸⏎⏎⏎- c⏎": {
+    "output": "- b‸\n- a\n\n\n- c\n"
+  },
+  "M-UP: #+begin_quote⏎- a‸⏎- b⏎#+end_quote⏎": {
+    "output": "#+begin_quote\n- a‸\n- b\n#+end_quote\n",
+    "error": "Cannot move this item further up"
+  },
+  "M-UP: 1. a⏎2. [@5] b‸⏎3. c⏎": {
+    "output": "5. [@5] b‸\n6. a\n7. c\n"
+  },
+  "M-UP: - a⏎- b‸⏎⏎para⏎": {
+    "output": "- b‸\n- a\n\npara\n"
+  },
+  "M-UP: - a⏎- b⏎  - c⏎    - d‸⏎    - e⏎": {
+    "output": "- a\n- b\n  - c\n    - d‸\n    - e\n",
+    "error": "Cannot move this item further up"
+  },
+  "M-UP:    - a⏎   - b‸⏎": {
+    "output": "   - b‸\n   - a\n"
+  },
+  "M-UP: - a‸⏎- b⏎⏎": {
+    "output": "- a‸\n- b\n\n",
+    "error": "Cannot move this item further up"
+  },
+  "M-RIGHT: - a⏎- b‸⏎": {
+    "output": "- a\n  - b‸\n"
+  },
+  "M-RIGHT: - a‸⏎- b⏎": {
+    "output": "- a‸\n- b\n",
+    "error": "At first item: use S-M-<left/right> to move the whole list"
+  },
+  "M-RIGHT: - a⏎  - b‸⏎": {
+    "output": "- a\n  - b‸\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-RIGHT: - a⏎  - b‸⏎  - c⏎": {
+    "output": "- a\n  - b‸\n  - c\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-RIGHT: - a⏎  - b⏎  - c‸⏎": {
+    "output": "- a\n  - b\n    - c‸\n"
+  },
+  "M-RIGHT: - a⏎- b‸⏎  - c⏎- d⏎": {
+    "output": "- a\n  - b‸\n  - c\n- d\n"
+  },
+  "M-RIGHT: - a⏎  - b‸⏎    - c⏎": {
+    "output": "- a\n  - b‸\n    - c\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-RIGHT: - a⏎  - b⏎    - c‸⏎": {
+    "output": "- a\n  - b\n    - c‸\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-RIGHT: 1. a⏎2. b‸⏎3. c⏎": {
+    "output": "1. a\n   1. b‸\n2. c\n"
+  },
+  "M-RIGHT: 1. a⏎   1. b‸⏎2. c⏎": {
+    "output": "1. a\n   1. b‸\n2. c\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-RIGHT: 1. a⏎   1. b⏎   2. c‸⏎2. d⏎": {
+    "output": "1. a\n   1. b\n      1. c‸\n2. d\n"
+  },
+  "M-RIGHT: - a⏎- b‸⏎  body⏎- c⏎": {
+    "output": "- a\n  - b‸\n    body\n- c\n"
+  },
+  "M-RIGHT: - a⏎- b⏎  body⏎  - c‸⏎  more⏎- d⏎": {
+    "output": "- a\n- b\n  body\n  - c‸\n  more\n- d\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-RIGHT: - a⏎⁁- b⏎- c‸⏎- d⏎": {
+    "output": "- a\n  - b\n  - c‸\n- d\n"
+  },
+  "M-RIGHT: - a⏎  ⁁- b⏎  - c‸⏎": {
+    "output": "- a\n  - b\n    - c‸\n"
+  },
+  "M-RIGHT: - a⏎⁁- b⏎  - c⏎- d‸⏎": {
+    "output": "- a\n  - b\n    - c\n  - d‸\n"
+  },
+  "M-RIGHT:   - a‸⏎  - b⏎": {
+    "output": "  - a‸\n  - b\n",
+    "error": "At first item: use S-M-<left/right> to move the whole list"
+  },
+  "M-RIGHT:   * a‸⏎  * b⏎": {
+    "output": "  * a‸\n  * b\n",
+    "error": "At first item: use S-M-<left/right> to move the whole list"
+  },
+  "M-RIGHT:  * a‸⏎ * b⏎": {
+    "output": " * a‸\n * b\n",
+    "error": "At first item: use S-M-<left/right> to move the whole list"
+  },
+  "M-RIGHT: - a⏎- [ ] b‸⏎- [X] c⏎": {
+    "output": "- a\n  - [ ] b‸\n- [X] c\n"
+  },
+  "M-RIGHT: - [ ] a⏎- [X] b‸⏎": {
+    "output": "- [X] a\n  - [X] b‸\n"
+  },
+  "M-RIGHT: - [X] a⏎  - [X] b‸⏎  - [ ] c⏎": {
+    "output": "- [X] a\n  - [X] b‸\n  - [ ] c\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-RIGHT: - a⏎- b⏎‸- c⏎": {
+    "output": "- a\n- b\n‸  - c\n"
+  },
+  "M-RIGHT: - a⏎-‸ b⏎": {
+    "output": "- a\n  -‸ b\n"
+  },
+  "M-RIGHT: - a⏎- ‸b⏎": {
+    "output": "- a\n  - ‸b\n"
+  },
+  "M-RIGHT: - a⏎  ‸- b⏎": {
+    "output": "- a\n  ‸- b\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-RIGHT: - a⏎ ‸ - b⏎": {
+    "output": "- a\n ‸ - b\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-RIGHT: - a⏎- b⏎  ‸text⏎": {
+    "output": "- a\n- b\n  ‸text\n",
+    "error": "Not at an item"
+  },
+  "M-RIGHT: - a⏎⏎- b‸⏎⏎- c⏎": {
+    "output": "- a\n\n  - b‸\n\n- c\n"
+  },
+  "M-RIGHT: 9. a⏎10. b‸⏎11. c⏎": {
+    "output": "1. a\n   1. b‸\n2. c\n"
+  },
+  "M-RIGHT: 1. a⏎2. b⏎3. c⏎4. d⏎5. e⏎6. f⏎7. g⏎8. h⏎9. i⏎   - x‸⏎": {
+    "output": "1. a\n2. b\n3. c\n4. d\n5. e\n6. f\n7. g\n8. h\n9. i\n   - x‸\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-RIGHT: * H⏎- a⏎- b‸⏎* H2⏎": {
+    "output": "* H\n- a\n  - b‸\n* H2\n"
+  },
+  "M-RIGHT: - a⏎- b‸": {
+    "output": "- a\n  - b‸"
+  },
+  "M-RIGHT: - a⏎  text⏎- b‸⏎  body⏎  - c⏎    deep⏎  tail⏎- d⏎": {
+    "output": "- a\n  text\n  - b‸\n    body\n  - c\n    deep\n  tail\n- d\n"
+  },
+  "M-RIGHT: - a⏎  - b⏎    text⏎  - c‸⏎    text⏎    - d⏎      text⏎": {
+    "output": "- a\n  - b\n    text\n    - c‸\n      text\n    - d\n      text\n"
+  },
+  "M-RIGHT: - t1 :: a⏎- t2 :: b‸⏎": {
+    "output": "- t1 :: a\n  - t2 :: b‸\n"
+  },
+  "M-RIGHT: - a⏎⁁  - b⏎  - c⏎- d‸⏎": {
+    "output": "- a\n  - b\n  - c\n- d‸\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-RIGHT: - a⏎- b⏎⁁text⏎- c‸⏎": {
+    "output": "- a\n- b\ntext\n- c‸\n",
+    "error": "Wrong type argument: number-or-marker-p, nil"
+  },
+  "M-RIGHT: ⁁- a⏎- b‸⏎": {
+    "output": "- a\n- b‸\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-RIGHT: - a⏎- ⁁b⏎- c⏎- d‸⏎- e⏎": {
+    "output": "- a\n- b\n  - c\n  - d‸\n- e\n"
+  },
+  "M-RIGHT: - a⏎  - b⏎  - c⏎    - d‸⏎    - e⏎": {
+    "output": "- a\n  - b\n  - c\n    - d‸\n    - e\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-RIGHT: 1. a⏎2. b⏎   - c‸⏎3. d⏎": {
+    "output": "1. a\n2. b\n   - c‸\n3. d\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-RIGHT: - a⏎  1. b⏎  2. c‸⏎  3. d⏎": {
+    "output": "- a\n  1. b\n     1. c‸\n  2. d\n"
+  },
+  "M-RIGHT: - a⏎  1. b‸⏎  2. c⏎  3. d⏎": {
+    "output": "- a\n  1. b‸\n  2. c\n  3. d\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-RIGHT: #+begin_quote⏎- a⏎- b‸⏎#+end_quote⏎": {
+    "output": "#+begin_quote\n- a\n  - b‸\n#+end_quote\n"
+  },
+  "M-RIGHT: - a⏎- b‸⏎⏎  para⏎⏎- c⏎": {
+    "output": "- a\n  - b‸\n\n    para\n\n- c\n"
+  },
+  "M-RIGHT:     - a⏎    - b‸⏎": {
+    "output": "    - a\n      - b‸\n"
+  },
+  "M-RIGHT: - a⏎      - b‸⏎": {
+    "output": "- a\n      - b‸\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-RIGHT: - a⏎- b⏎- c‸⏎- d⏎- e⏎": {
+    "output": "- a\n- b\n  - c‸\n- d\n- e\n"
+  },
+  "M-RIGHT: - [ ] a⏎  - [X] b⏎- [ ] c‸⏎": {
+    "output": "- [-] a\n  - [X] b\n  - [ ] c‸\n"
+  },
+  "M-LEFT: - a⏎- b‸⏎": {
+    "output": "- a\n- b‸\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-LEFT: - a‸⏎- b⏎": {
+    "output": "- a‸\n- b\n",
+    "error": "At first item: use S-M-<left/right> to move the whole list"
+  },
+  "M-LEFT: - a⏎  - b‸⏎": {
+    "output": "- a\n- b‸\n"
+  },
+  "M-LEFT: - a⏎  - b‸⏎  - c⏎": {
+    "output": "- a\n- b‸\n  - c\n"
+  },
+  "M-LEFT: - a⏎  - b⏎  - c‸⏎": {
+    "output": "- a\n  - b\n- c‸\n"
+  },
+  "M-LEFT: - a⏎- b‸⏎  - c⏎- d⏎": {
+    "output": "- a\n- b‸\n  - c\n- d\n",
+    "error": "Cannot outdent an item without its children"
+  },
+  "M-LEFT: - a⏎  - b‸⏎    - c⏎": {
+    "output": "- a\n  - b‸\n    - c\n",
+    "error": "Cannot outdent an item without its children"
+  },
+  "M-LEFT: - a⏎  - b⏎    - c‸⏎": {
+    "output": "- a\n  - b\n  - c‸\n"
+  },
+  "M-LEFT: 1. a⏎2. b‸⏎3. c⏎": {
+    "output": "1. a\n2. b‸\n3. c\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-LEFT: 1. a⏎   1. b‸⏎2. c⏎": {
+    "output": "1. a\n2. b‸\n3. c\n"
+  },
+  "M-LEFT: 1. a⏎   1. b⏎   2. c‸⏎2. d⏎": {
+    "output": "1. a\n   1. b\n2. c‸\n3. d\n"
+  },
+  "M-LEFT: - a⏎- b‸⏎  body⏎- c⏎": {
+    "output": "- a\n- b‸\n  body\n- c\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-LEFT: - a⏎- b⏎  body⏎  - c‸⏎  more⏎- d⏎": {
+    "output": "- a\n- b\n  body\n- c‸\nmore\n- d\n"
+  },
+  "M-LEFT: - a⏎⁁- b⏎- c‸⏎- d⏎": {
+    "output": "- a\n- b\n- c‸\n- d\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-LEFT: - a⏎  ⁁- b⏎  - c‸⏎": {
+    "output": "- a\n  - b\n- c‸\n"
+  },
+  "M-LEFT: - a⏎⁁- b⏎  - c⏎- d‸⏎": {
+    "output": "- a\n- b\n  - c\n- d‸\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-LEFT:   - a‸⏎  - b⏎": {
+    "output": "  - a‸\n  - b\n",
+    "error": "At first item: use S-M-<left/right> to move the whole list"
+  },
+  "M-LEFT:   * a‸⏎  * b⏎": {
+    "output": "  * a‸\n  * b\n",
+    "error": "At first item: use S-M-<left/right> to move the whole list"
+  },
+  "M-LEFT:  * a‸⏎ * b⏎": {
+    "output": " * a‸\n * b\n",
+    "error": "At first item: use S-M-<left/right> to move the whole list"
+  },
+  "M-LEFT: - a⏎- [ ] b‸⏎- [X] c⏎": {
+    "output": "- a\n- [ ] b‸\n- [X] c\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-LEFT: - [ ] a⏎- [X] b‸⏎": {
+    "output": "- [ ] a\n- [X] b‸\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-LEFT: - [X] a⏎  - [X] b‸⏎  - [ ] c⏎": {
+    "output": "- [X] a\n- [ ] b‸\n  - [ ] c\n"
+  },
+  "M-LEFT: - a⏎- b⏎‸- c⏎": {
+    "output": "- a\n- b\n‸- c\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-LEFT: - a⏎-‸ b⏎": {
+    "output": "- a\n-‸ b\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-LEFT: - a⏎- ‸b⏎": {
+    "output": "- a\n- ‸b\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-LEFT: - a⏎  ‸- b⏎": {
+    "output": "- a\n‸- b\n"
+  },
+  "M-LEFT: - a⏎ ‸ - b⏎": {
+    "output": "- a\n‸- b\n"
+  },
+  "M-LEFT: - a⏎- b⏎  ‸text⏎": {
+    "output": "- a\n- b\n  ‸text\n",
+    "error": "Not at an item"
+  },
+  "M-LEFT: - a⏎⏎- b‸⏎⏎- c⏎": {
+    "output": "- a\n\n- b‸\n\n- c\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-LEFT: 9. a⏎10. b‸⏎11. c⏎": {
+    "output": "9. a\n10. b‸\n11. c\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-LEFT: 1. a⏎2. b⏎3. c⏎4. d⏎5. e⏎6. f⏎7. g⏎8. h⏎9. i⏎   - x‸⏎": {
+    "output": "1. a\n2. b\n3. c\n4. d\n5. e\n6. f\n7. g\n8. h\n9. i\n10. x‸\n"
+  },
+  "M-LEFT: * H⏎- a⏎- b‸⏎* H2⏎": {
+    "output": "* H\n- a\n- b‸\n* H2\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-LEFT: - a⏎- b‸": {
+    "output": "- a\n- b‸",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-LEFT: - a⏎  text⏎- b‸⏎  body⏎  - c⏎    deep⏎  tail⏎- d⏎": {
+    "output": "- a\n  text\n- b‸\n  body\n  - c\n    deep\n  tail\n- d\n",
+    "error": "Cannot outdent an item without its children"
+  },
+  "M-LEFT: - a⏎  - b⏎    text⏎  - c‸⏎    text⏎    - d⏎      text⏎": {
+    "output": "- a\n  - b\n    text\n  - c‸\n    text\n    - d\n      text\n",
+    "error": "Cannot outdent an item without its children"
+  },
+  "M-LEFT: - t1 :: a⏎- t2 :: b‸⏎": {
+    "output": "- t1 :: a\n- t2 :: b‸\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-LEFT: - a⏎⁁  - b⏎  - c⏎- d‸⏎": {
+    "output": "- a\n  - b\n  - c\n- d‸\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-LEFT: - a⏎- b⏎⁁text⏎- c‸⏎": {
+    "output": "- a\n- b\ntext\n- c‸\n",
+    "error": "Wrong type argument: number-or-marker-p, nil"
+  },
+  "M-LEFT: ⁁- a⏎- b‸⏎": {
+    "output": "- a\n- b‸\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-LEFT: - a⏎- ⁁b⏎- c⏎- d‸⏎- e⏎": {
+    "output": "- a\n- b\n- c\n- d‸\n- e\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-LEFT: - a⏎  - b⏎  - c⏎    - d‸⏎    - e⏎": {
+    "output": "- a\n  - b\n  - c\n  - d‸\n    - e\n"
+  },
+  "M-LEFT: 1. a⏎2. b⏎   - c‸⏎3. d⏎": {
+    "output": "1. a\n2. b\n3. c‸\n4. d\n"
+  },
+  "M-LEFT: - a⏎  1. b⏎  2. c‸⏎  3. d⏎": {
+    "output": "- a\n  1. b\n- c‸\n  1. d\n"
+  },
+  "M-LEFT: - a⏎  1. b‸⏎  2. c⏎  3. d⏎": {
+    "output": "- a\n- b‸\n  1. c\n  2. d\n"
+  },
+  "M-LEFT: #+begin_quote⏎- a⏎- b‸⏎#+end_quote⏎": {
+    "output": "#+begin_quote\n- a\n- b‸\n#+end_quote\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-LEFT: - a⏎- b‸⏎⏎  para⏎⏎- c⏎": {
+    "output": "- a\n- b‸\n\n  para\n\n- c\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-LEFT:     - a⏎    - b‸⏎": {
+    "output": "    - a\n    - b‸\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-LEFT: - a⏎      - b‸⏎": {
+    "output": "- a\n- b‸\n"
+  },
+  "M-LEFT: - a⏎- b⏎- c‸⏎- d⏎- e⏎": {
+    "output": "- a\n- b\n- c‸\n- d\n- e\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-LEFT: - [ ] a⏎  - [X] b⏎- [ ] c‸⏎": {
+    "output": "- [ ] a\n  - [X] b\n- [ ] c‸\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-RIGHT: - a⏎- b‸⏎": {
+    "output": "- a\n  - b‸\n"
+  },
+  "M-S-RIGHT: - a‸⏎- b⏎": {
+    "output": " - a‸\n - b\n"
+  },
+  "M-S-RIGHT: - a⏎  - b‸⏎": {
+    "output": "- a\n  - b‸\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-S-RIGHT: - a⏎  - b‸⏎  - c⏎": {
+    "output": "- a\n  - b‸\n  - c\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-S-RIGHT: - a⏎  - b⏎  - c‸⏎": {
+    "output": "- a\n  - b\n    - c‸\n"
+  },
+  "M-S-RIGHT: - a⏎- b‸⏎  - c⏎- d⏎": {
+    "output": "- a\n  - b‸\n    - c\n- d\n"
+  },
+  "M-S-RIGHT: - a⏎  - b‸⏎    - c⏎": {
+    "output": "- a\n  - b‸\n    - c\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-S-RIGHT: - a⏎  - b⏎    - c‸⏎": {
+    "output": "- a\n  - b\n    - c‸\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-S-RIGHT: 1. a⏎2. b‸⏎3. c⏎": {
+    "output": "1. a\n   1. b‸\n2. c\n"
+  },
+  "M-S-RIGHT: 1. a⏎   1. b‸⏎2. c⏎": {
+    "output": "1. a\n   1. b‸\n2. c\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-S-RIGHT: 1. a⏎   1. b⏎   2. c‸⏎2. d⏎": {
+    "output": "1. a\n   1. b\n      1. c‸\n2. d\n"
+  },
+  "M-S-RIGHT: - a⏎- b‸⏎  body⏎- c⏎": {
+    "output": "- a\n  - b‸\n    body\n- c\n"
+  },
+  "M-S-RIGHT: - a⏎- b⏎  body⏎  - c‸⏎  more⏎- d⏎": {
+    "output": "- a\n- b\n  body\n  - c‸\n  more\n- d\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-S-RIGHT: - a⏎⁁- b⏎- c‸⏎- d⏎": {
+    "output": "- a\n  - b\n  - c‸\n- d\n"
+  },
+  "M-S-RIGHT: - a⏎  ⁁- b⏎  - c‸⏎": {
+    "output": "- a\n  - b\n    - c‸\n"
+  },
+  "M-S-RIGHT: - a⏎⁁- b⏎  - c⏎- d‸⏎": {
+    "output": "- a\n  - b\n    - c\n  - d‸\n"
+  },
+  "M-S-RIGHT:   - a‸⏎  - b⏎": {
+    "output": "   - a‸\n   - b\n"
+  },
+  "M-S-RIGHT:   * a‸⏎  * b⏎": {
+    "output": "   * a‸\n   * b\n"
+  },
+  "M-S-RIGHT:  * a‸⏎ * b⏎": {
+    "output": "  * a‸\n  * b\n"
+  },
+  "M-S-RIGHT: - a⏎- [ ] b‸⏎- [X] c⏎": {
+    "output": "- a\n  - [ ] b‸\n- [X] c\n"
+  },
+  "M-S-RIGHT: - [ ] a⏎- [X] b‸⏎": {
+    "output": "- [X] a\n  - [X] b‸\n"
+  },
+  "M-S-RIGHT: - [X] a⏎  - [X] b‸⏎  - [ ] c⏎": {
+    "output": "- [X] a\n  - [X] b‸\n  - [ ] c\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-S-RIGHT: - a⏎- b⏎‸- c⏎": {
+    "output": "- a\n- b\n‸  - c\n"
+  },
+  "M-S-RIGHT: - a⏎-‸ b⏎": {
+    "output": "- a\n  -‸ b\n"
+  },
+  "M-S-RIGHT: - a⏎- ‸b⏎": {
+    "output": "- a\n  - ‸b\n"
+  },
+  "M-S-RIGHT: - a⏎  ‸- b⏎": {
+    "output": "- a\n  ‸- b\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-S-RIGHT: - a⏎ ‸ - b⏎": {
+    "output": "- a\n ‸ - b\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-S-RIGHT: - a⏎- b⏎  ‸text⏎": {
+    "output": "- a\n- b\n  ‸text\n",
+    "error": "Not at an item"
+  },
+  "M-S-RIGHT: - a⏎⏎- b‸⏎⏎- c⏎": {
+    "output": "- a\n\n  - b‸\n\n- c\n"
+  },
+  "M-S-RIGHT: 9. a⏎10. b‸⏎11. c⏎": {
+    "output": "1. a\n   1. b‸\n2. c\n"
+  },
+  "M-S-RIGHT: 1. a⏎2. b⏎3. c⏎4. d⏎5. e⏎6. f⏎7. g⏎8. h⏎9. i⏎   - x‸⏎": {
+    "output": "1. a\n2. b\n3. c\n4. d\n5. e\n6. f\n7. g\n8. h\n9. i\n   - x‸\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-S-RIGHT: * H⏎- a⏎- b‸⏎* H2⏎": {
+    "output": "* H\n- a\n  - b‸\n* H2\n"
+  },
+  "M-S-RIGHT: - a⏎- b‸": {
+    "output": "- a\n  - b‸"
+  },
+  "M-S-RIGHT: - a⏎  text⏎- b‸⏎  body⏎  - c⏎    deep⏎  tail⏎- d⏎": {
+    "output": "- a\n  text\n  - b‸\n    body\n    - c\n      deep\n    tail\n- d\n"
+  },
+  "M-S-RIGHT: - a⏎  - b⏎    text⏎  - c‸⏎    text⏎    - d⏎      text⏎": {
+    "output": "- a\n  - b\n    text\n    - c‸\n      text\n      - d\n        text\n"
+  },
+  "M-S-RIGHT: - t1 :: a⏎- t2 :: b‸⏎": {
+    "output": "- t1 :: a\n  - t2 :: b‸\n"
+  },
+  "M-S-RIGHT: - a⏎⁁  - b⏎  - c⏎- d‸⏎": {
+    "output": "- a\n  - b\n  - c\n- d‸\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-S-RIGHT: - a⏎- b⏎⁁text⏎- c‸⏎": {
+    "output": "- a\n- b\ntext\n- c‸\n",
+    "error": "Wrong type argument: number-or-marker-p, nil"
+  },
+  "M-S-RIGHT: ⁁- a⏎- b‸⏎": {
+    "output": "- a\n- b‸\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-S-RIGHT: - a⏎- ⁁b⏎- c⏎- d‸⏎- e⏎": {
+    "output": "- a\n- b\n  - c\n  - d‸\n- e\n"
+  },
+  "M-S-RIGHT: - a⏎  - b⏎  - c⏎    - d‸⏎    - e⏎": {
+    "output": "- a\n  - b\n  - c\n    - d‸\n    - e\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-S-RIGHT: 1. a⏎2. b⏎   - c‸⏎3. d⏎": {
+    "output": "1. a\n2. b\n   - c‸\n3. d\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-S-RIGHT: - a⏎  1. b⏎  2. c‸⏎  3. d⏎": {
+    "output": "- a\n  1. b\n     1. c‸\n  2. d\n"
+  },
+  "M-S-RIGHT: - a⏎  1. b‸⏎  2. c⏎  3. d⏎": {
+    "output": "- a\n  1. b‸\n  2. c\n  3. d\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-S-RIGHT: #+begin_quote⏎- a⏎- b‸⏎#+end_quote⏎": {
+    "output": "#+begin_quote\n- a\n  - b‸\n#+end_quote\n"
+  },
+  "M-S-RIGHT: - a⏎- b‸⏎⏎  para⏎⏎- c⏎": {
+    "output": "- a\n  - b‸\n\n    para\n\n- c\n"
+  },
+  "M-S-RIGHT:     - a⏎    - b‸⏎": {
+    "output": "    - a\n      - b‸\n"
+  },
+  "M-S-RIGHT: - a⏎      - b‸⏎": {
+    "output": "- a\n      - b‸\n",
+    "error": "Cannot indent the first item of a list"
+  },
+  "M-S-RIGHT: - a⏎- b⏎- c‸⏎- d⏎- e⏎": {
+    "output": "- a\n- b\n  - c‸\n- d\n- e\n"
+  },
+  "M-S-RIGHT: - [ ] a⏎  - [X] b⏎- [ ] c‸⏎": {
+    "output": "- [-] a\n  - [X] b\n  - [ ] c‸\n"
+  },
+  "M-S-LEFT: - a⏎- b‸⏎": {
+    "output": "- a\n- b‸\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT: - a‸⏎- b⏎": {
+    "output": "- a‸\n- b\n",
+    "error": "Cannot outdent beyond margin"
+  },
+  "M-S-LEFT: - a⏎  - b‸⏎": {
+    "output": "- a\n- b‸\n"
+  },
+  "M-S-LEFT: - a⏎  - b‸⏎  - c⏎": {
+    "output": "- a\n- b‸\n  - c\n"
+  },
+  "M-S-LEFT: - a⏎  - b⏎  - c‸⏎": {
+    "output": "- a\n  - b\n- c‸\n"
+  },
+  "M-S-LEFT: - a⏎- b‸⏎  - c⏎- d⏎": {
+    "output": "- a\n- b‸\n  - c\n- d\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT: - a⏎  - b‸⏎    - c⏎": {
+    "output": "- a\n- b‸\n  - c\n"
+  },
+  "M-S-LEFT: - a⏎  - b⏎    - c‸⏎": {
+    "output": "- a\n  - b\n  - c‸\n"
+  },
+  "M-S-LEFT: 1. a⏎2. b‸⏎3. c⏎": {
+    "output": "1. a\n2. b‸\n3. c\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT: 1. a⏎   1. b‸⏎2. c⏎": {
+    "output": "1. a\n2. b‸\n3. c\n"
+  },
+  "M-S-LEFT: 1. a⏎   1. b⏎   2. c‸⏎2. d⏎": {
+    "output": "1. a\n   1. b\n2. c‸\n3. d\n"
+  },
+  "M-S-LEFT: - a⏎- b‸⏎  body⏎- c⏎": {
+    "output": "- a\n- b‸\n  body\n- c\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT: - a⏎- b⏎  body⏎  - c‸⏎  more⏎- d⏎": {
+    "output": "- a\n- b\n  body\n- c‸\nmore\n- d\n"
+  },
+  "M-S-LEFT: - a⏎⁁- b⏎- c‸⏎- d⏎": {
+    "output": "- a\n- b\n- c‸\n- d\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT: - a⏎  ⁁- b⏎  - c‸⏎": {
+    "output": "- a\n  - b\n- c‸\n"
+  },
+  "M-S-LEFT: - a⏎⁁- b⏎  - c⏎- d‸⏎": {
+    "output": "- a\n- b\n  - c\n- d‸\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT:   - a‸⏎  - b⏎": {
+    "output": " - a‸\n - b\n"
+  },
+  "M-S-LEFT:   * a‸⏎  * b⏎": {
+    "output": " * a‸\n * b\n"
+  },
+  "M-S-LEFT:  * a‸⏎ * b⏎": {
+    "output": "- a‸\n- b\n"
+  },
+  "M-S-LEFT: - a⏎- [ ] b‸⏎- [X] c⏎": {
+    "output": "- a\n- [ ] b‸\n- [X] c\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT: - [ ] a⏎- [X] b‸⏎": {
+    "output": "- [ ] a\n- [X] b‸\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT: - [X] a⏎  - [X] b‸⏎  - [ ] c⏎": {
+    "output": "- [X] a\n- [ ] b‸\n  - [ ] c\n"
+  },
+  "M-S-LEFT: - a⏎- b⏎‸- c⏎": {
+    "output": "- a\n- b\n‸- c\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT: - a⏎-‸ b⏎": {
+    "output": "- a\n-‸ b\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT: - a⏎- ‸b⏎": {
+    "output": "- a\n- ‸b\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT: - a⏎  ‸- b⏎": {
+    "output": "- a\n‸- b\n"
+  },
+  "M-S-LEFT: - a⏎ ‸ - b⏎": {
+    "output": "- a\n‸- b\n"
+  },
+  "M-S-LEFT: - a⏎- b⏎  ‸text⏎": {
+    "output": "- a\n- b\n  ‸text\n",
+    "error": "Not at an item"
+  },
+  "M-S-LEFT: - a⏎⏎- b‸⏎⏎- c⏎": {
+    "output": "- a\n\n- b‸\n\n- c\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT: 9. a⏎10. b‸⏎11. c⏎": {
+    "output": "9. a\n10. b‸\n11. c\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT: 1. a⏎2. b⏎3. c⏎4. d⏎5. e⏎6. f⏎7. g⏎8. h⏎9. i⏎   - x‸⏎": {
+    "output": "1. a\n2. b\n3. c\n4. d\n5. e\n6. f\n7. g\n8. h\n9. i\n10. x‸\n"
+  },
+  "M-S-LEFT: * H⏎- a⏎- b‸⏎* H2⏎": {
+    "output": "* H\n- a\n- b‸\n* H2\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT: - a⏎- b‸": {
+    "output": "- a\n- b‸",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT: - a⏎  text⏎- b‸⏎  body⏎  - c⏎    deep⏎  tail⏎- d⏎": {
+    "output": "- a\n  text\n- b‸\n  body\n  - c\n    deep\n  tail\n- d\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT: - a⏎  - b⏎    text⏎  - c‸⏎    text⏎    - d⏎      text⏎": {
+    "output": "- a\n  - b\n    text\n- c‸\n  text\n  - d\n    text\n"
+  },
+  "M-S-LEFT: - t1 :: a⏎- t2 :: b‸⏎": {
+    "output": "- t1 :: a\n- t2 :: b‸\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT: - a⏎⁁  - b⏎  - c⏎- d‸⏎": {
+    "output": "- a\n  - b\n  - c\n- d‸\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT: - a⏎- b⏎⁁text⏎- c‸⏎": {
+    "output": "- a\n- b\ntext\n- c‸\n",
+    "error": "Wrong type argument: number-or-marker-p, nil"
+  },
+  "M-S-LEFT: ⁁- a⏎- b‸⏎": {
+    "output": "- a\n- b‸\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT: - a⏎- ⁁b⏎- c⏎- d‸⏎- e⏎": {
+    "output": "- a\n- b\n- c\n- d‸\n- e\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT: - a⏎  - b⏎  - c⏎    - d‸⏎    - e⏎": {
+    "output": "- a\n  - b\n  - c\n  - d‸\n    - e\n"
+  },
+  "M-S-LEFT: 1. a⏎2. b⏎   - c‸⏎3. d⏎": {
+    "output": "1. a\n2. b\n3. c‸\n4. d\n"
+  },
+  "M-S-LEFT: - a⏎  1. b⏎  2. c‸⏎  3. d⏎": {
+    "output": "- a\n  1. b\n- c‸\n  1. d\n"
+  },
+  "M-S-LEFT: - a⏎  1. b‸⏎  2. c⏎  3. d⏎": {
+    "output": "- a\n- b‸\n  1. c\n  2. d\n"
+  },
+  "M-S-LEFT: #+begin_quote⏎- a⏎- b‸⏎#+end_quote⏎": {
+    "output": "#+begin_quote\n- a\n- b‸\n#+end_quote\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT: - a⏎- b‸⏎⏎  para⏎⏎- c⏎": {
+    "output": "- a\n- b‸\n\n  para\n\n- c\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT:     - a⏎    - b‸⏎": {
+    "output": "    - a\n    - b‸\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT: - a⏎      - b‸⏎": {
+    "output": "- a\n- b‸\n"
+  },
+  "M-S-LEFT: - a⏎- b⏎- c‸⏎- d⏎- e⏎": {
+    "output": "- a\n- b\n- c‸\n- d\n- e\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "M-S-LEFT: - [ ] a⏎  - [X] b⏎- [ ] c‸⏎": {
+    "output": "- [ ] a\n  - [X] b\n- [ ] c‸\n",
+    "error": "Cannot outdent top-level items"
+  },
+  "S-DOWN: - a‸⏎- b⏎": {
+    "output": "- a\n‸- b\n"
+  },
+  "S-DOWN: - a⏎- b‸⏎": {
+    "output": "- a\n‸- b\n",
+    "error": "On last item"
+  },
+  "S-DOWN: - a⏎  - a1‸⏎- b⏎": {
+    "output": "- a\n‸  - a1\n- b\n",
+    "error": "On last item"
+  },
+  "S-DOWN: - a⏎  body‸⏎- b⏎": {
+    "output": "- a\n  body\n‸- b\n"
+  },
+  "S-DOWN: - a⏎  - a1⏎  - a2‸⏎- b⏎": {
+    "output": "- a\n  - a1\n‸  - a2\n- b\n",
+    "error": "On last item"
+  },
+  "S-DOWN: text‸⏎": {
+    "output": "text‸\n",
+    "error": "Not in an item"
+  },
+  "S-DOWN: - a⏎⏎- b‸⏎⏎- c⏎": {
+    "output": "- a\n\n- b\n\n‸- c\n"
+  },
+  "S-DOWN: - a⏎- b⏎‸": {
+    "output": "- a\n‸- b\n",
+    "error": "On last item"
+  },
+  "S-DOWN:   - a‸⏎  - b⏎": {
+    "output": "  - a\n‸  - b\n"
+  },
+  "S-UP: - a‸⏎- b⏎": {
+    "output": "‸- a\n- b\n",
+    "error": "On first item"
+  },
+  "S-UP: - a⏎- b‸⏎": {
+    "output": "‸- a\n- b\n"
+  },
+  "S-UP: - a⏎  - a1‸⏎- b⏎": {
+    "output": "- a\n‸  - a1\n- b\n",
+    "error": "On first item"
+  },
+  "S-UP: - a⏎  body‸⏎- b⏎": {
+    "output": "‸- a\n  body\n- b\n",
+    "error": "On first item"
+  },
+  "S-UP: - a⏎  - a1⏎  - a2‸⏎- b⏎": {
+    "output": "- a\n‸  - a1\n  - a2\n- b\n"
+  },
+  "S-UP: text‸⏎": {
+    "output": "text‸\n",
+    "error": "Not in an item"
+  },
+  "S-UP: - a⏎⏎- b‸⏎⏎- c⏎": {
+    "output": "‸- a\n\n- b\n\n- c\n"
+  },
+  "S-UP: - a⏎- b⏎‸": {
+    "output": "‸- a\n- b\n"
+  },
+  "S-UP:   - a‸⏎  - b⏎": {
+    "output": "‸  - a\n  - b\n",
+    "error": "On first item"
+  },
+  "repair: 1. a⏎1. b‸⏎5. c⏎": {
+    "output": "1. a\n2. b‸\n3. c\n"
+  },
+  "repair: - a⏎ + b‸⏎": {
+    "output": "- a\n  + b‸\n"
+  },
+  "repair: - [ ] a‸⏎  - [X] b⏎  - [X] c⏎": {
+    "output": "- [X] a‸\n  - [X] b\n  - [X] c\n"
+  },
+  "repair: 3. a‸⏎": {
+    "output": "1. a‸\n"
+  },
+  "repair: - a⏎   - b‸⏎   - c⏎": {
+    "output": "- a\n  - b‸\n  - c\n"
+  },
+  "repair: 1. a⏎2. [@7] b‸⏎3. c⏎": {
+    "output": "1. a\n7. [@7] b‸\n8. c\n"
+  },
+  "repair: - a⏎  body⏎    - b‸⏎      text⏎": {
+    "output": "- a\n  body\n  - b‸\n    text\n"
+  },
+  "repair: - a⏎- b‸⏎  - c⏎      - d⏎": {
+    "output": "- a\n- b‸\n  - c\n    - d\n"
+  },
+  "repair: 1. a⏎   - x⏎3. b‸⏎": {
+    "output": "1. a\n   - x\n2. b‸\n"
+  },
+  "repair: - [X] a‸⏎  - [ ] b⏎": {
+    "output": "- [ ] a‸\n  - [ ] b\n"
+  },
+  "repair: 1) a⏎1) b‸⏎": {
+    "output": "1) a\n2) b‸\n"
+  },
+  "repair: - a⏎  text⏎ * b‸⏎   text⏎": {
+    "output": "- a\n  text\n  * b‸\n    text\n"
+  }
+}
