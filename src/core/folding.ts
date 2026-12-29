@@ -59,11 +59,21 @@ const foldRange = (src: Source, element: OrgElement): FoldRange[] => {
     : [];
 };
 
+/** A fold range with the element it folds. */
+export interface ElementFold extends FoldRange {
+  element: OrgElement;
+}
+
 /**
  * What Org's visibility cycling can fold, outermost first: subtrees, drawers,
  * blocks and list items, wherever they run over more than one line.
  */
-export const foldingRanges = (src: Source, tree: OrgData): FoldRange[] =>
+export const elementFolds = (src: Source, tree: OrgData): ElementFold[] =>
   flattenElements(tree)
-    .flatMap((element) => foldRange(src, element))
+    .flatMap((element) =>
+      foldRange(src, element).map((range) => ({ ...range, element })),
+    )
     .filter(({ start, end }) => start < end);
+
+export const foldingRanges = (src: Source, tree: OrgData): FoldRange[] =>
+  elementFolds(src, tree).map(({ start, end }) => ({ start, end }));

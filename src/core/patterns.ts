@@ -5,11 +5,11 @@
 // What Emacs calls a word character comes from its syntax table. ASCII is
 // exact here. Beyond ASCII this goes by Unicode category, which agrees with
 // Emacs on letters, marks and digits but only on most symbols and punctuation.
-const WORD_CHAR =
+export const WORD_CHAR =
   String.raw`[A-Za-z0-9$%']` +
   String.raw`|[^\x00-\x7F\p{Z}\p{Pd}\p{Ps}\p{Pe}\p{Pi}\p{Pf}\p{Sm}]`;
 /** Characters of drawer names and footnote labels: Org's `[-_[:word:]]`. */
-const WORD = `(?:[-_]|${WORD_CHAR})`;
+export const WORD = `(?:[-_]|${WORD_CHAR})`;
 const INACTIVE_TIMESTAMP = String.raw`\[\d{4}-\d{2}-\d{2}(?: .*?)?\]`;
 const DURATION = String.raw`[ \t]+=>[ \t]+\d+:\d\d`;
 const CLOCK_BODY =
@@ -93,7 +93,7 @@ export const PARAGRAPH_SEPARATOR = new RegExp(
   "iu",
 );
 
-const escapeRegExp = (text: string): string =>
+export const escapeRegExp = (text: string): string =>
   text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 export const blockEnd = (name: string): RegExp =>

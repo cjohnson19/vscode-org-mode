@@ -46,3 +46,14 @@ export function findLastIndexBefore<T>(
   while (index >= floor && !test(items[index], index)) index--;
   return index >= floor ? index : -1;
 }
+
+/** Every match of a global `pattern` in `text`, as `String.matchAll` gives them. */
+export function matchAll(pattern: RegExp, text: string): RegExpExecArray[] {
+  const scanner = new RegExp(pattern.source, pattern.flags);
+  return unfold(0, () => {
+    const match = scanner.exec(text);
+    if (match === null) return undefined;
+    if (match[0] === "") scanner.lastIndex++;
+    return [match, 0];
+  });
+}

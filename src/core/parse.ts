@@ -6,14 +6,22 @@ import { HEADLINE } from "./patterns";
 import { Source, createSource, skipBlank } from "./source";
 import {
   DEFAULT_TODO_KEYWORDS,
+  KeywordLine,
   TodoKeywords,
-  inBufferTodoKeywords,
+  keywordLines,
+  todoKeywordLines,
+  todoKeywordsOf,
+  todoSettings,
 } from "./todo-keywords";
 import { flattenElements } from "./traverse";
+
+export { KeywordLine };
 
 export interface ParseOptions {
   /** Keywords to use when the text has no `#+TODO:` line of its own. */
   todoKeywords?: TodoKeywords;
+  /** Keyword lines of the text's `#+SETUPFILE:` files, which count as its own. */
+  setupLines?: KeywordLine[];
 }
 
 interface Heading {
@@ -148,8 +156,12 @@ export function parseOrg(text: string, options: ParseOptions = {}): OrgData {
   };
   // Heading lines can only be read once the whole tree is known, because a
   // `#+TODO:` line anywhere in the text changes which words are keywords.
-  const inBuffer = inBufferTodoKeywords(flattenElements(tree));
-  if (inBuffer === null) return tree;
+  const todoLines = todoKeywordLines([
+    ...(options.setupLines ?? []),
+    ...keywordLines(flattenElements(tree)),
+  ]);
+  if (todoLines.length === 0) return tree;
+  const inBuffer = todoKeywordsOf(todoSettings(todoLines));
   const headingLines = new Map(
     headings.map(({ line }): [number, string] => [
       src.starts[line],

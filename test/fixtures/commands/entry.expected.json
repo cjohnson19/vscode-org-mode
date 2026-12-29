@@ -1,0 +1,107 @@
+{
+  "property: new drawer": {
+    "output": "* A\n:PROPERTIES:\n:KEY:      value\n:END:\n‸body\n"
+  },
+  "property: new drawer on last line": {
+    "output": "* A‸\n:PROPERTIES:\n:KEY:      value\n:END:\n"
+  },
+  "property: after planning": {
+    "output": "* A‸\nSCHEDULED: <2027-01-05 Tue>\n:PROPERTIES:\n:KEY:      value\n:END:\nbody\n"
+  },
+  "property: add to drawer": {
+    "output": "* A\n:PROPERTIES:\n:KEY:      value\n:LONGER_KEY: v w\n:END:\n‸body\n"
+  },
+  "property: replace": {
+    "output": "* A\n:PROPERTIES:\n:OTHER: 1\n:key:      new\n:END:\n‸body\n"
+  },
+  "property: nested entry": {
+    "output": "* A\n** B\n:PROPERTIES:\n:K:        1\n:END:\ntext‸\n** C\n"
+  },
+  "property: empty value": {
+    "output": "* A‸\n:PROPERTIES:\n:K:\n:END:\n"
+  },
+  "property: indented drawer": {
+    "output": "* A‸\n  :PROPERTIES:\n  :J: 0\n  :K:        1\n  :END:\n"
+  },
+  "property: delete one": {
+    "output": "* A\n:PROPERTIES:\n:OTHER: 1\n:END:\n‸body\n"
+  },
+  "property: delete last": {
+    "output": "* A\n‸body\n"
+  },
+  "property: delete missing": {
+    "output": "* A\n:PROPERTIES:\n:KEY: value\n:END:\n‸body\n"
+  },
+  "planning: schedule bare heading": {
+    "output": "* A‸\nSCHEDULED: <2027-01-06 Wed>\nbody\n",
+    "value": "<2027-01-06 Wed>"
+  },
+  "planning: schedule last line": {
+    "output": "* A‸\nSCHEDULED: <2027-01-06 Wed>",
+    "value": "<2027-01-06 Wed>"
+  },
+  "planning: deadline beside scheduled": {
+    "output": "* A\nDEADLINE: <2027-01-08 Fri> SCHEDULED: <2027-01-06 Wed>\n‸body\n",
+    "value": "<2027-01-08 Fri>"
+  },
+  "planning: replace scheduled": {
+    "output": "* A\nSCHEDULED: <2027-01-09 Sat> DEADLINE: <2027-01-08 Fri>\n‸body\n",
+    "value": "<2027-01-09 Sat>"
+  },
+  "planning: replace first of two": {
+    "output": "* A\nDEADLINE: <2027-01-09 Sat> SCHEDULED: <2027-01-06 Wed>\n‸body\n",
+    "value": "<2027-01-09 Sat>"
+  },
+  "planning: remove one of two": {
+    "output": "* A\nSCHEDULED: <2027-01-06 Wed>\n‸body\n"
+  },
+  "planning: remove second of two": {
+    "output": "* A\nDEADLINE: <2027-01-08 Fri>\n‸body\n"
+  },
+  "planning: remove the only one": {
+    "output": "* A\n‸body\n"
+  },
+  "planning: remove from none": {
+    "output": "* A\n‸body\n"
+  },
+  "planning: closed beside scheduled": {
+    "output": "* A\n  CLOSED: [2027-01-05 Tue 09:05] SCHEDULED: <2027-01-06 Wed>\n‸body\n",
+    "value": "[2027-01-05 Tue 09:05]"
+  },
+  "heading: set tags": {
+    "output": "* TODO [#A] Title‸                                                       :a:b:\n"
+  },
+  "heading: replace tags": {
+    "output": "** Ti‸tle                                                                  :c:\nbody\n"
+  },
+  "heading: remove tags": {
+    "output": "** Title‸\n"
+  },
+  "heading: tags past the column": {
+    "output": "* A very long title that runs all the way out to the column where tags go and past‸ :tag:\n"
+  },
+  "heading: set priority": {
+    "output": "* TODO [#A] Title‸                                                         :a:\n",
+    "message": "Priority of current item set to A"
+  },
+  "heading: priority without keyword": {
+    "output": "*** [#B] Tit‸le\n",
+    "message": "Priority of current item set to B"
+  },
+  "heading: set keyword": {
+    "output": "* TODO Tit‸le\n",
+    "message": "TODO state changed to TODO"
+  },
+  "heading: keyword with tags": {
+    "output": "* DONE Title                                                            :a:b:\n‸body\n",
+    "message": "TODO state changed to DONE"
+  },
+  "heading: remove keyword": {
+    "output": "* [#A] Ti‸tle                                                              :a:\n",
+    "message": "TODO state changed to "
+  },
+  "heading: keyword on empty title": {
+    "output": "* TODO ‸\n",
+    "message": "TODO state changed to TODO"
+  }
+}
