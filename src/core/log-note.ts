@@ -105,11 +105,13 @@ const insertItem = (ctx: CommandContext, spot: LogSpot, lines: string[]): EditRe
       index === 0 ? `${pad}- ${line}` : line === "" ? "" : `${pad}  ${line}`,
     )
     .join("\n");
-  // Org writes over a blank line, which is how a text can end without a newline after it.
+  // Org writes over a blank line. When that is the empty last line of the text,
+  // Emacs ends the text with a newline again on saving it.
+  const last = spot.at + rest.length === text.length && ctx.src.text.endsWith("\n");
   const change = {
     start: spot.at,
     end: spot.at + (onBlankLine ? rest.length : 0),
-    text: `${atLineStart ? "" : "\n"}${item}${atLineStart && !onBlankLine ? "\n" : ""}`,
+    text: `${atLineStart ? "" : "\n"}${item}${atLineStart && (!onBlankLine || last) ? "\n" : ""}`,
   };
   return {
     changes: composeChanges(ctx.src.text, spot.changes, [change]),

@@ -677,7 +677,7 @@ const withPlanningLog = (
   return settleLog(ctx, { ...result, note: { ...log, time: ctx.now, at } });
 };
 
-/** The changes `changes` that give `headline` another date from elsewhere, with what Org logs of it. */
+/** `changes`, made elsewhere to give `headline` the date `stamp`, with what Org logs of it. */
 export const loggedPlanning = (
   ctx: CommandContext,
   headline: Headline,

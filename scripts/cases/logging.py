@@ -30,15 +30,19 @@ def lisp(value):
 # Batch Emacs has no command loop, so what `org-add-log-setup' leaves for
 # `post-command-hook' is run here. A note is typed into the note buffer and
 # stored; the value of the form is what the buffer starts out with. Without a
-# note the buffer is closed as C-c C-k does.
+# note the buffer is closed as C-c C-k does. Org writes over the empty last line
+# of the text, and Emacs ends it with a newline again when it saves the file,
+# which is the text recorded here.
 def logged(call, note):
     store = (f"(goto-char (point-max)) (insert {json.dumps(note, ensure_ascii=False)}) (org-store-log-note)" if note is not None
              else "(let ((org-note-abort t)) (org-store-log-note))")
-    return ("(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil)"
+    return ("(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil)"
             f" {call}"
             " (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\""
             f" (setq value (buffer-string)) {store})))"
-            " (set-buffer buffer) value)")
+            " (set-buffer buffer)"
+            " (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\"))))"
+            " value)")
 
 def case(name, input, command, call, args, note=None, **options):
     extra = {key: options.pop(key) for key in ["cursor", "differs"] if key in options}

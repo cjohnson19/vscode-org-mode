@@ -113,7 +113,7 @@
     "message": "Keyword-Set 2/2: BUG FIXED"
   },
   "todo: no space for long states": {
-    "output": "#+TODO: TODO SOMETHING_LONG(!) | DONE\n* SOMETHING_LONG Task‸\n- State \"SOMETHING_LONG\" from \"TODO\"       [2027-01-05 Tue 09:05]",
+    "output": "#+TODO: TODO SOMETHING_LONG(!) | DONE\n* SOMETHING_LONG Task‸\n- State \"SOMETHING_LONG\" from \"TODO\"       [2027-01-05 Tue 09:05]\n",
     "message": "Note stored"
   },
   "todo: keyword listed twice": {
@@ -125,24 +125,24 @@
     "message": "TODO state changed to WAIT"
   },
   "todo: configured keywords": {
-    "output": "* WAIT Task‸\n- State \"WAIT\"       from \"TODO\"       [2027-01-05 Tue 09:05]",
+    "output": "* WAIT Task‸\n- State \"WAIT\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
     "message": "Note stored"
   },
   "todo: under heading: heading only": {
-    "output": "#+TODO: TODO WAIT(w!) | DONE(d!)\n* WAIT Task‸\n- State \"WAIT\"       from \"TODO\"       [2027-01-05 Tue 09:05]",
+    "output": "#+TODO: TODO WAIT(w!) | DONE(d!)\n* WAIT Task‸\n- State \"WAIT\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
     "message": "Note stored"
   },
   "note: under heading: heading only": {
-    "output": "* TODO Task‸\n- Note taken on [2027-01-05 Tue 09:05] \\\\\n  a note\n  of two lines",
+    "output": "* TODO Task‸\n- Note taken on [2027-01-05 Tue 09:05] \\\\\n  a note\n  of two lines\n",
     "message": "Note stored",
     "value": "# Insert note for this entry.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
   },
   "todo: under heading, oldest first: heading only": {
-    "output": "#+TODO: TODO WAIT(w!) | DONE(d!)\n* WAIT Task‸\n- State \"WAIT\"       from \"TODO\"       [2027-01-05 Tue 09:05]",
+    "output": "#+TODO: TODO WAIT(w!) | DONE(d!)\n* WAIT Task‸\n- State \"WAIT\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
     "message": "Note stored"
   },
   "note: under heading, oldest first: heading only": {
-    "output": "* TODO Task‸\n- Note taken on [2027-01-05 Tue 09:05] \\\\\n  a note\n  of two lines",
+    "output": "* TODO Task‸\n- Note taken on [2027-01-05 Tue 09:05] \\\\\n  a note\n  of two lines\n",
     "message": "Note stored",
     "value": "# Insert note for this entry.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
   },
@@ -273,20 +273,20 @@
     "value": "# Insert note for this entry.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
   },
   "todo: under heading: cursor on the next heading's start": {
-    "output": "#+TODO: TODO WAIT(w!) | DONE(d!)\n* TODO Task\n‸* WAIT Next\n- State \"WAIT\"       from              [2027-01-05 Tue 09:05]",
+    "output": "#+TODO: TODO WAIT(w!) | DONE(d!)\n* TODO Task\n‸* WAIT Next\n- State \"WAIT\"       from              [2027-01-05 Tue 09:05]\n",
     "message": "Note stored"
   },
   "note: under heading: cursor on the next heading's start": {
-    "output": "* TODO Task\n‸* Next\n- Note taken on [2027-01-05 Tue 09:05] \\\\\n  a note\n  of two lines",
+    "output": "* TODO Task\n‸* Next\n- Note taken on [2027-01-05 Tue 09:05] \\\\\n  a note\n  of two lines\n",
     "message": "Note stored",
     "value": "# Insert note for this entry.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
   },
   "todo: under heading, oldest first: cursor on the next heading's start": {
-    "output": "#+TODO: TODO WAIT(w!) | DONE(d!)\n* TODO Task\n‸* WAIT Next\n- State \"WAIT\"       from              [2027-01-05 Tue 09:05]",
+    "output": "#+TODO: TODO WAIT(w!) | DONE(d!)\n* TODO Task\n‸* WAIT Next\n- State \"WAIT\"       from              [2027-01-05 Tue 09:05]\n",
     "message": "Note stored"
   },
   "note: under heading, oldest first: cursor on the next heading's start": {
-    "output": "* TODO Task\n‸* Next\n- Note taken on [2027-01-05 Tue 09:05] \\\\\n  a note\n  of two lines",
+    "output": "* TODO Task\n‸* Next\n- Note taken on [2027-01-05 Tue 09:05] \\\\\n  a note\n  of two lines\n",
     "message": "Note stored",
     "value": "# Insert note for this entry.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
   },
@@ -417,11 +417,11 @@
     "value": "# Insert note for this entry.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
   },
   "todo: under heading: blank lines at the end": {
-    "output": "#+TODO: TODO WAIT(w!) | DONE(d!)\n* WAIT Task‸\n\n\n- State \"WAIT\"       from \"TODO\"       [2027-01-05 Tue 09:05]",
+    "output": "#+TODO: TODO WAIT(w!) | DONE(d!)\n* WAIT Task‸\n\n\n- State \"WAIT\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
     "message": "Note stored"
   },
   "note: under heading: blank lines at the end": {
-    "output": "* TODO Task‸\n\n\n- Note taken on [2027-01-05 Tue 09:05] \\\\\n  a note\n  of two lines",
+    "output": "* TODO Task‸\n\n\n- Note taken on [2027-01-05 Tue 09:05] \\\\\n  a note\n  of two lines\n",
     "message": "Note stored",
     "value": "# Insert note for this entry.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
   },
@@ -1101,16 +1101,16 @@
     "value": "# Insert note for closed todo item.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
   },
   "todo: done note from #+STARTUP": {
-    "output": "#+STARTUP: lognotedone\n* DONE Task‸\nCLOSED: [2027-01-05 Tue 09:05]\n- CLOSING NOTE [2027-01-05 Tue 09:05] \\\\\n  fine",
+    "output": "#+STARTUP: lognotedone\n* DONE Task‸\nCLOSED: [2027-01-05 Tue 09:05]\n- CLOSING NOTE [2027-01-05 Tue 09:05] \\\\\n  fine\n",
     "message": "Note stored",
     "value": "# Insert note for closed todo item.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
   },
   "todo: state marker wins over the done note": {
-    "output": "#+TODO: TODO WAIT(w!) | DONE(d!)\n* DONE Task‸\nCLOSED: [2027-01-05 Tue 09:05]\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]",
+    "output": "#+TODO: TODO WAIT(w!) | DONE(d!)\n* DONE Task‸\nCLOSED: [2027-01-05 Tue 09:05]\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
     "message": "Note stored"
   },
   "todo: done note of a state without a marker": {
-    "output": "#+TODO: TODO(/!) WAIT(w/!) | DONE(d) DROPPED(/!)\n* DROPPED Task‸\nCLOSED: [2027-01-05 Tue 09:05]\n- State \"DROPPED\"    from \"TODO\"       [2027-01-05 Tue 09:05]",
+    "output": "#+TODO: TODO(/!) WAIT(w/!) | DONE(d) DROPPED(/!)\n* DROPPED Task‸\nCLOSED: [2027-01-05 Tue 09:05]\n- State \"DROPPED\"    from \"TODO\"       [2027-01-05 Tue 09:05]\n",
     "message": "Note stored"
   },
   "todo: done to done gives no done note": {
@@ -1126,11 +1126,11 @@
     "message": "TODO state changed to TODO"
   },
   "todo: parent's cookie": {
-    "output": "#+TODO: TODO WAIT(w!) | DONE(d!)\n* Parent [1/1]\n** DONE Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]",
+    "output": "#+TODO: TODO WAIT(w!) | DONE(d!)\n* Parent [1/1]\n** DONE Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
     "message": "Note stored"
   },
   "todo: tags": {
-    "output": "#+TODO: TODO WAIT(w!) | DONE(d!)\n* WAIT Task‸                                                               :a:\n- State \"WAIT\"       from \"TODO\"       [2027-01-05 Tue 09:05]",
+    "output": "#+TODO: TODO WAIT(w!) | DONE(d!)\n* WAIT Task‸                                                               :a:\n- State \"WAIT\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
     "message": "Note stored"
   },
   "forced: plain keywords": {
@@ -1153,12 +1153,12 @@
     "message": "TODO state changed to "
   },
   "forced: over a time marker": {
-    "output": "#+TODO: TODO WAIT(w!) | DONE(d!)\n* DONE Task‸\n- State \"DONE\"       from \"WAIT\"       [2027-01-05 Tue 09:05] \\\\\n  because",
+    "output": "#+TODO: TODO WAIT(w!) | DONE(d!)\n* DONE Task‸\n- State \"DONE\"       from \"WAIT\"       [2027-01-05 Tue 09:05] \\\\\n  because\n",
     "message": "Note stored",
     "value": "# Insert note for state change from \"WAIT\" to \"DONE\".\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
   },
   "forced: with closed": {
-    "output": "* DONE Task‸\nCLOSED: [2027-01-05 Tue 09:05]\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05] \\\\\n  because",
+    "output": "* DONE Task‸\nCLOSED: [2027-01-05 Tue 09:05]\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05] \\\\\n  because\n",
     "message": "Note stored",
     "value": "# Insert note for state change from \"TODO\" to \"DONE\".\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
   },
@@ -1167,16 +1167,16 @@
     "message": "TODO state changed to WAIT"
   },
   "todo: LOGGING with a marker": {
-    "output": "* DONE Task‸\n:PROPERTIES:\n:LOGGING: DONE(!)\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]",
+    "output": "* DONE Task‸\n:PROPERTIES:\n:LOGGING: DONE(!)\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
     "message": "Note stored"
   },
   "todo: LOGGING with a marker and key": {
-    "output": "* DONE Task‸\n:PROPERTIES:\n:LOGGING: TODO(t!) DONE(d@/!)\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05] \\\\\n  local",
+    "output": "* DONE Task‸\n:PROPERTIES:\n:LOGGING: TODO(t!) DONE(d@/!)\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05] \\\\\n  local\n",
     "message": "Note stored",
     "value": "# Insert note for state change from \"TODO\" to \"DONE\".\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
   },
   "todo: LOGGING with a leaving marker": {
-    "output": "* DONE Task‸\n:PROPERTIES:\n:LOGGING: TODO(/!)\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]",
+    "output": "* DONE Task‸\n:PROPERTIES:\n:LOGGING: TODO(/!)\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
     "message": "Note stored"
   },
   "todo: LOGGING with an unknown keyword": {
@@ -1192,7 +1192,7 @@
     "message": "TODO state changed to DONE"
   },
   "todo: LOGGING lognotedone": {
-    "output": "* DONE Task‸\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:LOGGING: lognotedone\n:END:\n- CLOSING NOTE [2027-01-05 Tue 09:05] \\\\\n  local",
+    "output": "* DONE Task‸\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:LOGGING: lognotedone\n:END:\n- CLOSING NOTE [2027-01-05 Tue 09:05] \\\\\n  local\n",
     "message": "Note stored",
     "value": "# Insert note for closed todo item.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
   },
@@ -1201,7 +1201,7 @@
     "message": "TODO state changed to DONE"
   },
   "todo: LOGGING without logdone": {
-    "output": "* DONE Task‸\n:PROPERTIES:\n:LOGGING: DONE(!)\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]",
+    "output": "* DONE Task‸\n:PROPERTIES:\n:LOGGING: DONE(!)\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
     "message": "Note stored"
   },
   "todo: LOGGING keeps closed when it logs nothing": {
@@ -1209,7 +1209,7 @@
     "message": "TODO state changed to TODO"
   },
   "todo: LOGGING from #+PROPERTY": {
-    "output": "#+PROPERTY: LOGGING DONE(!)\n* DONE Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]",
+    "output": "#+PROPERTY: LOGGING DONE(!)\n* DONE Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
     "message": "Note stored"
   },
   "todo: region logs once": {
@@ -1226,7 +1226,7 @@
     "message": "Note stored"
   },
   "note: empty": {
-    "output": "* Task‸\n- Note taken on [2027-01-05 Tue 09:05]",
+    "output": "* Task‸\n- Note taken on [2027-01-05 Tue 09:05]\n",
     "message": "Note stored",
     "value": "# Insert note for this entry.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
   },
@@ -1240,7 +1240,7 @@
     "value": "# Insert note for this entry.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
   },
   "note: with a link and markup": {
-    "output": "* Task‸\n- Note taken on [2027-01-05 Tue 09:05] \\\\\n  see [[https://orgmode.org][Org]] *now*",
+    "output": "* Task‸\n- Note taken on [2027-01-05 Tue 09:05] \\\\\n  see [[https://orgmode.org][Org]] *now*\n",
     "message": "Note stored",
     "value": "# Insert note for this entry.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
   },
@@ -1411,7 +1411,7 @@
     "message": "Note stored"
   },
   "schedule: a LOGGING property has no say": {
-    "output": "* TODO Task‸\nSCHEDULED: <2027-04-01 Thu>\n:PROPERTIES:\n:LOGGING: nil\n:END:\n- Rescheduled from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]",
+    "output": "* TODO Task‸\nSCHEDULED: <2027-04-01 Thu>\n:PROPERTIES:\n:LOGGING: nil\n:END:\n- Rescheduled from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\n",
     "message": "Note stored"
   },
   "schedule: #+STARTUP turns it on": {
@@ -1546,7 +1546,7 @@
     "message": "Note stored"
   },
   "deadline: a LOGGING property has no say": {
-    "output": "* TODO Task‸\nDEADLINE: <2027-04-01 Thu>\n:PROPERTIES:\n:LOGGING: nil\n:END:\n- New deadline from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]",
+    "output": "* TODO Task‸\nDEADLINE: <2027-04-01 Thu>\n:PROPERTIES:\n:LOGGING: nil\n:END:\n- New deadline from \"[2027-03-10 Wed]\" on [2027-01-05 Tue 09:05]\n",
     "message": "Note stored"
   },
   "deadline: #+STARTUP turns it on": {

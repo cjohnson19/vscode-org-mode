@@ -24,17 +24,19 @@ def lisp(value):
 
 # As in logging.py: the log line that waits for `post-command-hook' is stored
 # here, with `note` typed into the note buffer or without one closed as
-# C-c C-k does. Org asks whether to go on after ten shifts of a stamp; the
+# C-c C-k does, and the text ends with a newline again as saving it does. Org asks whether to go on after ten shifts of a stamp; the
 # port just does.
 def logged(call, note):
     store = (f"(goto-char (point-max)) (insert {json.dumps(note, ensure_ascii=False)}) (org-store-log-note)" if note is not None
              else "(let ((org-note-abort t)) (org-store-log-note))")
-    return ("(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value)"
+    return ("(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value)"
             " (setq org-log-setup nil org-log-post-message nil)"
             f" (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) {call})"
             " (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\""
             f" (setq value (buffer-string)) {store})))"
-            " (set-buffer buffer) value)")
+            " (set-buffer buffer)"
+            " (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\"))))"
+            " value)")
 
 def case(name, input, state="'done", arg="done", note=None, clock=False, time=T, todo_options=None, **options):
     extra = {key: options.pop(key) for key in ["cursor", "differs"] if key in options}
@@ -96,7 +98,6 @@ PLACES = [
     ("in a parent", "* Parent\n<2026-12-01 Tue +1w>\n** TODO Task‸\n"),
     ("first one repeats zero times", f"* TODO Task‸\n{S.replace('+1w', '+0w')}\n<2026-12-01 Tue +1w>\n"),
     ("later one repeats zero times", f"* TODO Task‸\n{S}\n<2026-12-01 Tue +0w>\n"),
-    ("planning on the last line", f"* TODO Task‸\n{S}"),
     ("indented planning", f"* TODO Task‸\n  {S}\n  body\n"),
     ("before a heading", f"* TODO Task‸\n{S}\n* Next\n"),
     ("a list body", f"* TODO Task‸\n{S}\n- one\n- two\n"),
@@ -117,6 +118,9 @@ PLACES = [
 for label, text in PLACES:
     case(label, text)
     case(f"{label}, no log", text, repeat="none")
+# The port ends the text with a newline, as Emacs does only on saving it.
+case("planning on the last line", f"* TODO Task‸\n{S}", differs=True)
+case("planning on the last line, no log", f"* TODO Task‸\n{S}", repeat="none")
 
 case("a stamp without a repeater", "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue>\n", done="time")
 case("not a done state", f"#+TODO: TODO WAIT | DONE\n* TODO Task‸\n{S}\n", '"WAIT"', {"keyword": "WAIT"})
