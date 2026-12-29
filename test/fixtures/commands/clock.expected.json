@@ -980,5 +980,253 @@
   },
   "update: total already right": {
     "output": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30]‸ =>  1:30\n"
+  },
+  "display: this year by default": {
+    "output": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+    "message": "Total file time: 7:21 (7 hours and 21 minutes)",
+    "value": "3|Project·········································      5:15 \n9|Sub task with a long title that goes on and on until it is past the column      0:30 \n11|Deep···············································      0:30 \n16|Other·····················································      2:05 \n19|Wide 日本語 title·········································      0:01 "
+  },
+  "display: today": {
+    "output": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+    "message": "Total file time for today: 4:50 (4 hours and 50 minutes)",
+    "value": "3|Project·········································      2:45 \n9|Sub task with a long title that goes on and on until it is past the column      0:30 \n11|Deep···············································      0:30 \n16|Other·····················································      2:05 "
+  },
+  "display: all": {
+    "output": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+    "message": "Total file time: 2d 11:41 (59 hours and 41 minutes)",
+    "value": "3|Project·········································      6:35 \n9|Sub task with a long title that goes on and on until it is past the column      0:50 \n11|Deep···············································      0:30 \n16|Other·····················································   2d 5:05 \n19|Wide 日本語 title·········································      0:01 "
+  },
+  "display: yesterday": {
+    "output": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+    "message": "Total file time (custom): 2:35 (2 hours and 35 minutes)",
+    "value": "3|Project·········································      0:30 \n16|Other·····················································      2:05 "
+  },
+  "display: thisweek": {
+    "output": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+    "message": "Total file time (custom): 5:20 (5 hours and 20 minutes)",
+    "value": "3|Project·········································      3:15 \n9|Sub task with a long title that goes on and on until it is past the column      0:30 \n11|Deep···············································      0:30 \n16|Other·····················································      2:05 "
+  },
+  "display: lastweek": {
+    "output": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+    "message": "Total file time (custom): 5:26 (5 hours and 26 minutes)",
+    "value": "3|Project·········································      3:20 \n9|Sub task with a long title that goes on and on until it is past the column      0:20 \n16|Other·····················································      2:05 \n19|Wide 日本語 title·········································      0:01 "
+  },
+  "display: thismonth": {
+    "output": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+    "message": "Total file time (custom): 7:21 (7 hours and 21 minutes)",
+    "value": "3|Project·········································      5:15 \n9|Sub task with a long title that goes on and on until it is past the column      0:30 \n11|Deep···············································      0:30 \n16|Other·····················································      2:05 \n19|Wide 日本語 title·········································      0:01 "
+  },
+  "display: lastmonth": {
+    "output": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+    "message": "Total file time (custom): 3:25 (3 hours and 25 minutes)",
+    "value": "3|Project·········································      1:20 \n9|Sub task with a long title that goes on and on until it is past the column      0:20 \n16|Other·····················································      2:05 "
+  },
+  "display: thisyear": {
+    "output": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+    "message": "Total file time (custom): 7:21 (7 hours and 21 minutes)",
+    "value": "3|Project·········································      5:15 \n9|Sub task with a long title that goes on and on until it is past the column      0:30 \n11|Deep···············································      0:30 \n16|Other·····················································      2:05 \n19|Wide 日本語 title·········································      0:01 "
+  },
+  "display: lastyear": {
+    "output": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+    "message": "Total file time (custom): 2d 6:25 (54 hours and 25 minutes)",
+    "value": "3|Project·········································      1:20 \n9|Sub task with a long title that goes on and on until it is past the column      0:20 \n16|Other·····················································   2d 5:05 "
+  },
+  "display: untilnow": {
+    "output": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+    "message": "Total file time (custom): 2d 11:26 (59 hours and 26 minutes)",
+    "value": "3|Project·········································      6:20 \n9|Sub task with a long title that goes on and on until it is past the column      0:35 \n11|Deep···············································      0:15 \n16|Other·····················································   2d 5:05 \n19|Wide 日本語 title·········································      0:01 "
+  },
+  "display: default range from the setting": {
+    "output": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+    "message": "Total file time: 2d 6:25 (54 hours and 25 minutes)",
+    "value": "3|Project·········································      1:20 \n9|Sub task with a long title that goes on and on until it is past the column      0:20 \n16|Other·····················································   2d 5:05 "
+  },
+  "display: nothing clocked": {
+    "output": "* Task‸\nbody\n",
+    "message": "Total file time: 0:00 (0 hours and 0 minutes)",
+    "value": ""
+  },
+  "display: no heading": {
+    "output": "CLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10‸\n",
+    "message": "Total file time: 0:00 (0 hours and 0 minutes)",
+    "value": ""
+  },
+  "display: more than a day": {
+    "output": "* Long‸\nCLOCK: [2027-01-01 Fri 08:00]--[2027-01-03 Sun 10:15] => 50:15\n",
+    "message": "Total file time: 2d 2:15 (50 hours and 15 minutes)",
+    "value": "1|Long······················································   2d 2:15 "
+  },
+  "shift: first stamp, year": {
+    "output": "* Task\nCLOCK: [20‸28-01-04 Tue 10:00]--[2028-01-04 Tue 11:00] =>  1:00\n"
+  },
+  "shift: first stamp, year, down": {
+    "output": "* Task\nCLOCK: [20‸26-01-04 Sun 10:00]--[2026-01-04 Sun 11:00] =>  1:00\n"
+  },
+  "shift: first stamp, month": {
+    "output": "* Task\nCLOCK: [2027-0‸2-04 Thu 10:00]--[2027-02-04 Thu 11:00] =>  1:00\n"
+  },
+  "shift: first stamp, month, down": {
+    "output": "* Task\nCLOCK: [2026-1‸2-04 Fri 10:00]--[2026-12-04 Fri 11:00] =>  1:00\n"
+  },
+  "shift: first stamp, day": {
+    "output": "* Task\nCLOCK: [2027-01-0‸5 Tue 10:00]--[2027-01-05 Tue 11:00] =>  1:00\n"
+  },
+  "shift: first stamp, day, down": {
+    "output": "* Task\nCLOCK: [2027-01-0‸3 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\n"
+  },
+  "shift: first stamp, day name": {
+    "output": "* Task\nCLOCK: [2027-01-05 T‸ue 10:00]--[2027-01-05 Tue 11:00] =>  1:00\n"
+  },
+  "shift: first stamp, day name, down": {
+    "output": "* Task\nCLOCK: [2027-01-03 S‸un 10:00]--[2027-01-03 Sun 11:00] =>  1:00\n"
+  },
+  "shift: first stamp, hour": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 1‸1:00]--[2027-01-04 Mon 12:00] =>  1:00\n"
+  },
+  "shift: first stamp, hour, down": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 0‸9:00]--[2027-01-04 Mon 10:00] =>  1:00\n"
+  },
+  "shift: first stamp, minute": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:0‸5]--[2027-01-04 Mon 11:05] =>  1:00\n"
+  },
+  "shift: first stamp, minute, down": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 09:5‸5]--[2027-01-04 Mon 10:55] =>  1:00\n"
+  },
+  "shift: first stamp, opening bracket": {
+    "output": "* Task\nCLOCK: ‸<2027-01-04 Mon 10:00>--[2027-01-04 Mon 11:00] =>  1:00\n",
+    "error": "Wrong type argument: number-or-marker-p, nil",
+    "message": "Timestamp is now active"
+  },
+  "shift: first stamp, opening bracket, down": {
+    "output": "* Task\nCLOCK: ‸<2027-01-04 Mon 10:00>--[2027-01-04 Mon 11:00] =>  1:00\n",
+    "error": "Wrong type argument: number-or-marker-p, nil",
+    "message": "Timestamp is now active"
+  },
+  "shift: first stamp, closing bracket": {
+    "output": "* Task\nCLOCK: <2027-01-04 Mon 10:00‸>--[2027-01-04 Mon 11:00] =>  1:00\n",
+    "error": "Wrong type argument: number-or-marker-p, nil",
+    "message": "Timestamp is now active"
+  },
+  "shift: first stamp, closing bracket, down": {
+    "output": "* Task\nCLOCK: <2027-01-04 Mon 10:00‸>--[2027-01-04 Mon 11:00] =>  1:00\n",
+    "error": "Wrong type argument: number-or-marker-p, nil",
+    "message": "Timestamp is now active"
+  },
+  "shift: first stamp, after the stamp": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:00]‸--[2027-01-04 Mon 11:00] =>  1:00\n",
+    "error": "Wrong type argument: number-or-marker-p, nil"
+  },
+  "shift: first stamp, after the stamp, down": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:00]‸--[2027-01-04 Mon 11:00] =>  1:00\n",
+    "error": "Wrong type argument: number-or-marker-p, nil"
+  },
+  "shift: second stamp, year": {
+    "output": "* Task\nCLOCK: [2028-01-04 Tue 10:00]--[20‸28-01-04 Tue 11:00] =>  1:00\n"
+  },
+  "shift: second stamp, year, down": {
+    "output": "* Task\nCLOCK: [2026-01-04 Sun 10:00]--[20‸26-01-04 Sun 11:00] =>  1:00\n"
+  },
+  "shift: second stamp, month": {
+    "output": "* Task\nCLOCK: [2027-02-04 Thu 10:00]--[2027-0‸2-04 Thu 11:00] =>  1:00\n"
+  },
+  "shift: second stamp, month, down": {
+    "output": "* Task\nCLOCK: [2026-12-04 Fri 10:00]--[2026-1‸2-04 Fri 11:00] =>  1:00\n"
+  },
+  "shift: second stamp, day": {
+    "output": "* Task\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-0‸5 Tue 11:00] =>  1:00\n"
+  },
+  "shift: second stamp, day, down": {
+    "output": "* Task\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-0‸3 Sun 11:00] =>  1:00\n"
+  },
+  "shift: second stamp, hour": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 11:00]--[2027-01-04 Mon 1‸2:00] =>  1:00\n"
+  },
+  "shift: second stamp, hour, down": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 09:00]--[2027-01-04 Mon 1‸0:00] =>  1:00\n"
+  },
+  "shift: second stamp, minute": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:05]--[2027-01-04 Mon 11:0‸5] =>  1:00\n"
+  },
+  "shift: second stamp, minute, down": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 09:55]--[2027-01-04 Mon 10:5‸5] =>  1:00\n"
+  },
+  "shift: second stamp, after the stamp": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00]‸ =>  1:00\n",
+    "error": "Wrong type argument: number-or-marker-p, nil"
+  },
+  "shift: second stamp, after the stamp, down": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00]‸ =>  1:00\n",
+    "error": "Wrong type argument: number-or-marker-p, nil"
+  },
+  "shift: minutes off the step": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:0‸5]--[2027-01-04 Mon 12:00] =>  1:55\n"
+  },
+  "shift: minutes off the step, down": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:0‸0]--[2027-01-04 Mon 11:55] =>  1:55\n"
+  },
+  "shift: minutes off the step, second stamp": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:05]--[2027-01-04 Mon 12:0‸0] =>  1:55\n"
+  },
+  "shift: minutes off the step, second stamp, down": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:5‸5] =>  1:55\n"
+  },
+  "shift: rounding step of 15": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:1‸5]--[2027-01-04 Mon 11:15] =>  1:00\n"
+  },
+  "shift: over midnight": {
+    "output": "* Task\nCLOCK: [2027-01-05 Tue 0‸0:30]--[2027-01-05 Tue 01:15] =>  0:45\n"
+  },
+  "shift: month from the 31st": {
+    "output": "* Task\nCLOCK: [2027-02-0‸1 Mon 10:00]--[2027-02-02 Tue 11:00] => 25:00\n"
+  },
+  "shift: month on the 31st": {
+    "output": "* Task\nCLOCK: [2027-0‸3-03 Wed 10:00]--[2027-03-01 Mon 11:00] => -47:00\n"
+  },
+  "shift: year in a leap year": {
+    "output": "* Task\nCLOCK: [202‸9-03-01 Thu 10:00]--[2029-03-01 Thu 11:00] =>  1:00\n"
+  },
+  "shift: stamps without day names": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-‸04 Mon 12:00] =>  2:00\n",
+    "error": "Args out of range: #<buffer  *temp*>, 0, 20"
+  },
+  "shift: stamps without day names, first": {
+    "output": "* Task\nCLOCK: [2027-01-04 M‸on 12:00]--[2027-01-04 Mon 11:00] => -1:00\n"
+  },
+  "shift: total wrong": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 1‸1:00]--[2027-01-04 Mon 12:00] =>  1:00\n"
+  },
+  "shift: no total": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 1‸1:00]--[2027-01-04 Mon 12:00] =>  1:00\n"
+  },
+  "shift: indented in a drawer": {
+    "output": "* Task\n:LOGBOOK:\n  CLOCK: [2027-01-04 Mon 11:00]--[2027-01-04 Mon 1‸2:00] =>  1:00\n:END:\n"
+  },
+  "shift: open clock": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 1‸0:00]\n",
+    "error": "Wrong type argument: number-or-marker-p, nil"
+  },
+  "shift: open clock, down": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:0‸0]\n",
+    "error": "Wrong type argument: number-or-marker-p, nil"
+  },
+  "shift: between the stamps": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:00]-‸-[2027-01-04 Mon 11:00] =>  1:00\n",
+    "error": "Not at a clock log"
+  },
+  "shift: on the keyword": {
+    "output": "* Task\nCL‸OCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+    "error": "Not at a clock log"
+  },
+  "shift: in the total": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:0‸0\n",
+    "error": "Not at a clock log"
+  },
+  "shift: not a clock line": {
+    "output": "* Task\nSCHEDULED: <2027-01-04 Mon 1‸0:00>\n",
+    "error": "Not at a clock log"
+  },
+  "shift: stamp in text": {
+    "output": "* Task\nmet [2027-01-04 Mon 1‸0:00]--[2027-01-04 Mon 11:00]\n",
+    "error": "Not at a clock log"
   }
 }

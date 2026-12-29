@@ -1,7 +1,13 @@
 import * as assert from "assert";
 import * as vscode from "vscode";
 import { clockStatusText, restoreClock } from "../src/clock-commands";
-import { dropClock, trackedClock } from "../src/clock-state";
+import {
+  clockHistory,
+  dropClock,
+  setClockHistory,
+  trackedClock,
+} from "../src/clock-state";
+import { shownClockTotals } from "../src/clock-totals";
 import {
   acceptPicker,
   closeEditors,
@@ -37,7 +43,10 @@ suite("Clock", function () {
     await vscode.extensions.getExtension("vscode-org-mode.org-mode")!.activate();
   });
 
-  setup(() => dropClock());
+  setup(() => {
+    dropClock();
+    setClockHistory([]);
+  });
 
   teardown(async () => {
     dropClock();
@@ -180,6 +189,61 @@ suite("Clock", function () {
     assert.strictEqual(editor?.selection.active.character, 0);
   });
 
+  test("org.clockGoto shows the task clocked last when no clock runs", async () => {
+    const recent = writeFile(directory, "recent.org", "* One\n* Recent\n");
+    await openFile(recent, 8);
+    await run("org.clockin");
+    await run("org.clockout");
+    await openText("* Elsewhere\n");
+    await run("org.clockGoto");
+    const editor = vscode.window.activeTextEditor;
+    assert.strictEqual(editor?.document.uri.fsPath, recent);
+    assert.strictEqual(editor?.selection.active.line, 1);
+  });
+
+  test("org.clockInLast starts the clock again on the task clocked last", async () => {
+    const last = writeFile(directory, "last.org", "* First\n* Last\n");
+    const editor = await openFile(last, 10);
+    await run("org.clockInLast");
+    assert.strictEqual(trackedClock(), undefined);
+    await run("org.clockin");
+    await run("org.clockout");
+    await openText("* Elsewhere\n");
+    await run("org.clockInLast");
+    assert.strictEqual(trackedClock()?.heading, "Last");
+    assert.match(
+      editor.document.getText(),
+      new RegExp(
+        `^\\* First\\n\\* Last\\n:LOGBOOK:\\nCLOCK: ${STAMP}\\n` +
+          `CLOCK: ${STAMP}--${STAMP} =>  0:00\\n:END:\\n$`,
+      ),
+    );
+  });
+
+  test("the clock history offers its tasks to go to and to clock in on", async () => {
+    const file = writeFile(directory, "history.org", "* Older\n* Newer\n");
+    const editor = await openFile(file);
+    await run("org.clockin");
+    const newer = editor.document.positionAt(editor.document.getText().indexOf("* Newer"));
+    editor.selection = new vscode.Selection(newer, newer);
+    await run("org.clockin");
+    await run("org.clockout");
+    assert.deepStrictEqual(
+      clockHistory().map((task) => task.heading),
+      ["Newer", "Older"],
+    );
+    await openText("* Elsewhere\n");
+    const shown = acceptPicker();
+    await run("org.clockGotoRecent");
+    await shown;
+    assert.strictEqual(vscode.window.activeTextEditor?.document.uri.fsPath, file);
+    assert.strictEqual(vscode.window.activeTextEditor?.selection.active.line, newer.line);
+    const started = acceptPicker();
+    await run("org.clockInRecent");
+    await started;
+    assert.strictEqual(trackedClock()?.heading, "Newer");
+  });
+
   test("org.clockMenu offers clocking out first", async () => {
     const editor = await openText("* Task\n", 2);
     await run("org.clockin");
@@ -219,6 +283,48 @@ suite("Clock", function () {
     assert.match(editor.document.getText(), CLOSED);
     await restoreClock(saved);
     assert.strictEqual(trackedClock(), undefined);
+  });
+
+  test("org.clockDisplay shows clocked totals until the file is edited", async () => {
+    const editor = await openText(
+      "* Project :work:\n" +
+        "CLOCK: [2020-03-02 Mon 10:00]--[2020-03-02 Mon 11:30] =>  1:30\n" +
+        "** Part\n" +
+        "CLOCK: [2020-03-03 Tue 10:00]--[2020-03-03 Tue 10:45] =>  0:45\n" +
+        "* Idle\n",
+    );
+    await run("org.clockDisplay", "all");
+    assert.deepStrictEqual(shownClockTotals()?.lines, [
+      { line: 0, text: "·".repeat(44) + "      2:15 " },
+      { line: 2, text: "·".repeat(53) + "      0:45 " },
+    ]);
+    await run("org.clockDisplay");
+    assert.deepStrictEqual(shownClockTotals()?.lines, []);
+    await run("org.clockDisplay", "all");
+    await run("org.clockRemoveOverlays");
+    assert.strictEqual(shownClockTotals(), undefined);
+    await run("org.clockDisplay", "all");
+    await editor.edit((edit) => edit.insert(new vscode.Position(4, 6), "!"));
+    assert.strictEqual(shownClockTotals(), undefined);
+  });
+
+  test("org.clockTimestampsUp and Down move both stamps of a clock line", async () => {
+    const editor = await openText(
+      "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30] =>  1:30\n",
+      31,
+    );
+    await run("org.clockTimestampsUp");
+    assert.strictEqual(
+      editor.document.getText(),
+      "* Task\nCLOCK: [2027-01-04 Mon 11:00]--[2027-01-04 Mon 12:30] =>  1:30\n",
+    );
+    await run("org.clockTimestampsDown");
+    await run("org.clockTimestampsDown");
+    assert.strictEqual(
+      editor.document.getText(),
+      "* Task\nCLOCK: [2027-01-04 Mon 09:00]--[2027-01-04 Mon 10:30] =>  1:30\n",
+    );
+    assert.strictEqual(editor.document.offsetAt(editor.selection.active), 31);
   });
 
   test("org.updateclock works the total out again from both stamps", async () => {

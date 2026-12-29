@@ -1,6 +1,8 @@
 import * as vscode from "vscode";
-import { RunningClock, clockStart, runningClock } from "./core/clock";
-import { CommandContext, shiftLineStart } from "./core/edit";
+import { RunningClock, clockHeading, clockStart, runningClock } from "./core/clock";
+import { CommandContext, TextChange, shiftLineStart } from "./core/edit";
+import { headlineAt } from "./core/entry";
+import { allHeadlines } from "./core/selection";
 import { Source, createSource, lineAt } from "./core/source";
 import { localDateTime } from "./core/timestamp";
 import { editorConfig, parsedDocument } from "./org-document";
@@ -11,13 +13,30 @@ export interface TrackedClock extends RunningClock {
   uri: string;
 }
 
+/** A task the clock ran on, as `org-clock-history' keeps it. */
+export interface ClockedTask {
+  uri: string;
+  /** Where the heading starts. */
+  offset: number;
+  /** The heading as the status bar shows it, to find the task again when its place is lost. */
+  heading: string;
+}
+
 let tracked: TrackedClock | undefined;
+let history: ClockedTask[] = [];
 const changed = new vscode.EventEmitter<void>();
 
-/** Fires when a clock starts or stops, or the running one gets another start time. */
+/** Fires when a clock starts or stops, the running one gets another start time, or the history changes. */
 export const onDidChangeClock = changed.event;
 
 export const trackedClock = (): TrackedClock | undefined => tracked;
+
+/** The tasks clocked lately, the latest first. */
+export const clockHistory = (): ClockedTask[] => history;
+
+export const setClockHistory = (tasks: ClockedTask[]): void => {
+  history = tasks;
+};
 
 const set = (clock: TrackedClock | undefined): void => {
   tracked = clock;
@@ -92,8 +111,31 @@ export function reportClock(document: vscode.TextDocument, clock: number | null)
     if (tracked?.uri === uri) set(undefined);
     return;
   }
-  const running = runningClock(documentContext(document), clock);
+  const ctx = documentContext(document);
+  const running = runningClock(ctx, clock);
+  const headline = running && headlineAt(ctx.src, ctx.tree, running.offset);
+  if (headline) {
+    const length = Math.max(ctx.config.get<number>("clockHistoryLength", 5), 1);
+    const task = { uri, offset: headline.begin, heading: running.heading };
+    history = [
+      task,
+      ...history.filter((other) => other.uri !== uri || other.offset !== task.offset),
+    ].slice(0, length);
+  }
   set(running === null ? undefined : { ...running, uri });
+}
+
+/**
+ * Where the heading of `task` starts in `ctx`, the text of its file as it is
+ * now: where edits left it, or else at the nearest heading of that name.
+ */
+export function taskOffset(task: ClockedTask, ctx: CommandContext): number | undefined {
+  return nearest(
+    allHeadlines(ctx.tree)
+      .filter((headline) => clockHeading(headline) === task.heading)
+      .map((headline) => headline.begin),
+    task.offset,
+  );
 }
 
 /** Forgets the running clock without touching its file. */
@@ -103,12 +145,18 @@ export const dropClock = (): void => set(undefined);
 export const trackClockEdits = (): vscode.Disposable =>
   vscode.Disposable.from(
     vscode.workspace.onDidChangeTextDocument(({ document, contentChanges }) => {
-      if (tracked === undefined || tracked.uri !== document.uri.toString()) return;
-      const changes = contentChanges.map((change) => ({
-        start: change.rangeOffset,
-        end: change.rangeOffset + change.rangeLength,
-        text: change.text,
-      }));
+      const uri = document.uri.toString();
+      const changes = contentChanges.map(
+        (change): TextChange => ({
+          start: change.rangeOffset,
+          end: change.rangeOffset + change.rangeLength,
+          text: change.text,
+        }),
+      );
+      history = history.map((task) =>
+        task.uri === uri ? { ...task, offset: shiftLineStart(changes, task.offset) } : task,
+      );
+      if (tracked === undefined || tracked.uri !== uri) return;
       tracked = { ...tracked, offset: shiftLineStart(changes, tracked.offset) };
       const line = document.lineAt(document.positionAt(tracked.offset)).text;
       if (stampOf(line) !== tracked.stamp) {
@@ -116,7 +164,9 @@ export const trackClockEdits = (): vscode.Disposable =>
       }
     }),
     vscode.workspace.onDidRenameFiles(({ files }) => {
-      const renamed = files.find(({ oldUri }) => oldUri.toString() === tracked?.uri);
-      if (tracked !== undefined && renamed) set({ ...tracked, uri: renamed.newUri.toString() });
+      const renamedTo = (uri: string): string =>
+        files.find(({ oldUri }) => oldUri.toString() === uri)?.newUri.toString() ?? uri;
+      history = history.map((task) => ({ ...task, uri: renamedTo(task.uri) }));
+      set(tracked && { ...tracked, uri: renamedTo(tracked.uri) });
     }),
   );

@@ -2332,5 +2332,521 @@
   "form": "(org-clock-update-time-maybe)",
   "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30] =>  1:30‸\n",
   "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "display: this year by default",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": []
+ },
+ {
+  "name": "display: today",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display '(4)) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "today"
+  ]
+ },
+ {
+  "name": "display: all",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 1) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "all"
+  ]
+ },
+ {
+  "name": "display: yesterday",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'yesterday) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "yesterday"
+  ]
+ },
+ {
+  "name": "display: thisweek",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'thisweek) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "thisweek"
+  ]
+ },
+ {
+  "name": "display: lastweek",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'lastweek) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "lastweek"
+  ]
+ },
+ {
+  "name": "display: thismonth",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'thismonth) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "thismonth"
+  ]
+ },
+ {
+  "name": "display: lastmonth",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'lastmonth) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "lastmonth"
+  ]
+ },
+ {
+  "name": "display: thisyear",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'thisyear) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "thisyear"
+  ]
+ },
+ {
+  "name": "display: lastyear",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'lastyear) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "lastyear"
+  ]
+ },
+ {
+  "name": "display: untilnow",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'untilnow) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "untilnow"
+  ]
+ },
+ {
+  "name": "display: default range from the setting",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": [],
+  "vars": {
+   "org-clock-display-default-range": "'lastyear"
+  },
+  "config": {
+   "clockDisplayDefaultRange": "lastyear"
+  }
+ },
+ {
+  "name": "display: nothing clocked",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "* Task‸\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": []
+ },
+ {
+  "name": "display: no heading",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "CLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10‸\n",
+  "time": "2027-01-05 10:15",
+  "args": []
+ },
+ {
+  "name": "display: more than a day",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "* Long‸\nCLOCK: [2027-01-01 Fri 08:00]--[2027-01-03 Sun 10:15] => 50:15\n",
+  "time": "2027-01-05 10:15",
+  "args": []
+ },
+ {
+  "name": "shift: first stamp, year",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [20‸27-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, year, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [20‸27-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, month",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-0‸1-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, month, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-0‸1-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, day",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-0‸4 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, day, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-0‸4 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, day name",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 M‸on 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, day name, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 M‸on 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, hour",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 1‸0:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, hour, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 1‸0:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, minute",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:0‸0]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, minute, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:0‸0]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, opening bracket",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: ‸[2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, opening bracket, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: ‸[2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, closing bracket",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00‸]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, closing bracket, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00‸]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, after the stamp",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]‸--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, after the stamp, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]‸--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, year",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[20‸27-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, year, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[20‸27-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, month",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-0‸1-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, month, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-0‸1-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, day",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-0‸4 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, day, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-0‸4 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, hour",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 1‸1:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, hour, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 1‸1:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, minute",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:0‸0] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, minute, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:0‸0] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, after the stamp",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00]‸ =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, after the stamp, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00]‸ =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: minutes off the step",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:0‸3]--[2027-01-04 Mon 11:58] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: minutes off the step, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:0‸3]--[2027-01-04 Mon 11:58] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: minutes off the step, second stamp",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:03]--[2027-01-04 Mon 11:5‸8] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: minutes off the step, second stamp, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:03]--[2027-01-04 Mon 11:5‸8] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: rounding step of 15",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:0‸0]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-time-stamp-rounding-minutes": "'(0 15)"
+  },
+  "config": {
+   "timestampRoundingMinutes": [
+    0,
+    15
+   ]
+  }
+ },
+ {
+  "name": "shift: over midnight",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 2‸3:30]--[2027-01-05 Tue 00:15] =>  0:45\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: month from the 31st",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-3‸1 Sun 10:00]--[2027-02-01 Mon 11:00] => 25:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: month on the 31st",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-0‸1-31 Sun 10:00]--[2027-02-01 Mon 11:00] => 25:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: year in a leap year",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [202‸8-02-29 Tue 10:00]--[2028-03-01 Wed 11:00] => 25:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: stamps without day names",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 10:00]--[2027-01-04 1‸1:00] =>  1:00\n",
+  "time": "2027-01-05 10:15",
+  "differs": true
+ },
+ {
+  "name": "shift: stamps without day names, first",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 1‸0:00]--[2027-01-04 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15",
+  "differs": true
+ },
+ {
+  "name": "shift: total wrong",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 1‸0:00]--[2027-01-04 Mon 11:00] =>  9:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: no total",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 1‸0:00]--[2027-01-04 Mon 11:00]\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: indented in a drawer",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\n:LOGBOOK:\n  CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 1‸1:00] =>  1:00\n:END:\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: open clock",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 1‸0:00]\n",
+  "time": "2027-01-05 10:15",
+  "differs": true
+ },
+ {
+  "name": "shift: open clock, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:0‸0]\n",
+  "time": "2027-01-05 10:15",
+  "differs": true
+ },
+ {
+  "name": "shift: between the stamps",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]-‸-[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: on the keyword",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCL‸OCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: in the total",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:0‸0\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: not a clock line",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nSCHEDULED: <2027-01-04 Mon 1‸0:00>\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: stamp in text",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nmet [2027-01-04 Mon 1‸0:00]--[2027-01-04 Mon 11:00]\n",
+  "time": "2027-01-05 10:15"
  }
 ]

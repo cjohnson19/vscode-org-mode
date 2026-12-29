@@ -14,6 +14,7 @@ import {
 import { Headline } from "./element-types";
 import { PlanningKind, headlineAt, planningOf, setPlanning } from "./entry";
 import { matchAll } from "./iterate";
+import { CLOCK_PREFIX } from "./patterns";
 import { PreferFuture, ReadDateResult, describeReadDate, readDate } from "./read-date";
 import { lineAt, lineEnd } from "./source";
 import {
@@ -376,6 +377,66 @@ export const timestampDownDay = (ctx: CommandContext, count = 1): EditResult | u
 /** C-c C-c on a timestamp: rewrites it in standard form, fixing the day name and a CLOCK line's total. */
 export const normalizeTimestamp = (ctx: CommandContext): EditResult | undefined =>
   changeTimestamp(ctx, 0, "day");
+
+/** What Org takes a step of each field to last, in minutes, when it turns a change into steps. */
+const FIELD_MINUTES: Record<StampField, number> = {
+  minute: 1,
+  hour: 60,
+  day: 1440,
+  month: 1440 * 31,
+  year: 1440 * 365.2,
+};
+
+const isField = (part: StampPart): part is StampField =>
+  typeof part === "string" && part in FIELD_MINUTES;
+
+/**
+ * `org-clock-timestamps-change': on a CLOCK line moves the stamp at the
+ * cursor as S-up and S-down do and the line's other stamp by as much, so the
+ * time clocked stays what it was. Undefined off a CLOCK line or its stamps.
+ */
+const changeClockTimestamps = (
+  ctx: CommandContext,
+  direction: 1 | -1,
+): EditResult | undefined => {
+  const { start, text, column } = cursorLine(ctx);
+  const stamp = CLOCK_PREFIX.test(text) ? stampAtColumn(text, column) : null;
+  if (stamp === null) return undefined;
+  const one = changeTimestamp(ctx, direction, null, { rounded: true });
+  const stamps = stampsIn(text);
+  const part = partAt(stamp, column);
+  if (one === undefined || stamps.length < 2 || !isField(part)) return one;
+  const [moved] = applyChanges(ctx.src.text, one.changes).slice(start).split("\n", 1);
+  const onSecond = stamps[1].begin <= column;
+  const [first, second] = stampsIn(moved);
+  const [changed, other] = onSecond ? [second, first] : [first, second];
+  const minutes =
+    minutesOf(stampTime(changed.text) as LocalDateTime) -
+    minutesOf(stampTime(stamp.text) as LocalDateTime);
+  const follower = changedStamp(other.text, {
+    amount: Math.round(minutes / FIELD_MINUTES[part]),
+    field: part,
+    part,
+    minuteStep: null,
+  });
+  const updated = clockLineUpdated(
+    moved.slice(0, other.begin) + follower + moved.slice(other.end),
+  );
+  const cursor = (one.cursor ?? ctx.cursor) - start;
+  return {
+    changes: text === updated ? [] : [minimalChange(start, text, updated)],
+    cursor:
+      start + (onSecond ? cursor + follower.length - other.text.length : cursor),
+  };
+};
+
+/** C-S-UP on a CLOCK line. */
+export const clockTimestampsUp = (ctx: CommandContext): EditResult | undefined =>
+  changeClockTimestamps(ctx, 1);
+
+/** C-S-DOWN on a CLOCK line. */
+export const clockTimestampsDown = (ctx: CommandContext): EditResult | undefined =>
+  changeClockTimestamps(ctx, -1);
 
 /** What the date prompt starts from. */
 export interface TimestampPrompt {

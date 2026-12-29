@@ -92,6 +92,34 @@
                 "title": "Org: Clock Goto"
             },
             {
+                "command": "org.clockGotoRecent",
+                "title": "Org: Clock Goto Recent Task"
+            },
+            {
+                "command": "org.clockInRecent",
+                "title": "Org: Clock In Recent Task"
+            },
+            {
+                "command": "org.clockInLast",
+                "title": "Org: Clock In Last"
+            },
+            {
+                "command": "org.clockDisplay",
+                "title": "Org: Clock Display"
+            },
+            {
+                "command": "org.clockRemoveOverlays",
+                "title": "Org: Clock Remove Overlays"
+            },
+            {
+                "command": "org.clockTimestampsUp",
+                "title": "Org: Clock Timestamps Up"
+            },
+            {
+                "command": "org.clockTimestampsDown",
+                "title": "Org: Clock Timestamps Down"
+            },
+            {
                 "command": "org.clockMenu",
                 "title": "Org: Clock Menu"
             },
@@ -818,6 +846,29 @@
                     "default": "",
                     "description": "The TODO keyword an entry moves to when its clock is stopped; empty leaves the state alone."
                 },
+                "org.clockDisplayDefaultRange": {
+                    "type": "string",
+                    "enum": [
+                        "today",
+                        "yesterday",
+                        "thisweek",
+                        "lastweek",
+                        "thismonth",
+                        "lastmonth",
+                        "thisyear",
+                        "lastyear",
+                        "untilnow",
+                        "all"
+                    ],
+                    "default": "thisyear",
+                    "description": "The time that counts when clocked totals are shown on the headings."
+                },
+                "org.clockHistoryLength": {
+                    "type": "integer",
+                    "default": 5,
+                    "minimum": 1,
+                    "description": "How many recently clocked tasks are remembered, to clock in on again or go to."
+                },
                 "org.clockModeLineTotal": {
                     "type": "string",
                     "enum": [
@@ -1381,6 +1432,26 @@
                 "when": "editorLangId == 'org'"
             },
             {
+                "command": "org.clockInLast",
+                "key": "ctrl+alt+o ctrl+x ctrl+x",
+                "when": "editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockDisplay",
+                "key": "ctrl+alt+o ctrl+x ctrl+d",
+                "when": "editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockTimestampsUp",
+                "key": "ctrl+shift+up",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atClock && org.atTimestamp && !editorHasSelection"
+            },
+            {
+                "command": "org.clockTimestampsDown",
+                "key": "ctrl+shift+down",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atClock && org.atTimestamp && !editorHasSelection"
+            },
+            {
                 "command": "org.bold",
                 "key": "ctrl+alt+o b",
                 "when": "editorLangId == 'org'"
@@ -1873,6 +1944,16 @@
             {
                 "command": "org.clockGoto",
                 "mac": "ctrl+c ctrl+x ctrl+j",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockInLast",
+                "mac": "ctrl+c ctrl+x ctrl+x",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockDisplay",
+                "mac": "ctrl+c ctrl+x ctrl+d",
                 "when": "editorTextFocus && editorLangId == 'org'"
             },
             {

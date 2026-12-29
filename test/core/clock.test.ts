@@ -14,6 +14,11 @@ import {
   updateClockTotal,
 } from "../../src/core/clock-commands";
 import {
+  ClockRangeName,
+  clockDisplay,
+  clockOverlayText,
+} from "../../src/core/clock-display";
+import {
   CommandContext,
   EditResult,
   applyChanges,
@@ -26,6 +31,10 @@ import { Headline } from "../../src/core/element-types";
 import { logBeginning } from "../../src/core/log-drawer";
 import { allHeadlines, entryAtCursor } from "../../src/core/selection";
 import { lineAt } from "../../src/core/source";
+import {
+  clockTimestampsDown,
+  clockTimestampsUp,
+} from "../../src/core/timestamp-commands";
 import { TodoAction, todo } from "../../src/core/todo";
 import {
   OracleCase,
@@ -50,6 +59,9 @@ const running = (ctx: CommandContext): CommandContext => {
   return line === -1 ? ctx : { ...ctx, clock: starts[line] };
 };
 
+/** What the editor says where C-S-up and C-S-down do not apply. */
+const NOT_AT_CLOCK: EditResult = { changes: [], message: "Not at a clock log" };
+
 const commands: Record<string, TestCommand> = {
   clockIn,
   clockInRunning: (ctx) => clockIn(running(ctx)),
@@ -57,6 +69,12 @@ const commands: Record<string, TestCommand> = {
   clockCancel: (ctx) => clockCancel(running(ctx)),
   todo: (ctx, action?: TodoAction) => todo(running(ctx), action),
   updateClockTotal,
+  clockTimestampsUp: (ctx) => clockTimestampsUp(ctx) ?? NOT_AT_CLOCK,
+  clockTimestampsDown: (ctx) => clockTimestampsDown(ctx) ?? NOT_AT_CLOCK,
+  clockDisplay: (ctx, range?: ClockRangeName) => ({
+    changes: [],
+    message: clockDisplay(ctx, range).message,
+  }),
 };
 
 suite("clock commands agree with Emacs", () => checkAgainstEmacs("clock", commands));
@@ -76,21 +94,10 @@ const said = (entry: OracleCase): string | null =>
   (entry.error ?? entry.message ?? null)?.replace(/[‘’]/g, '"') ?? null;
 
 const BEFORE_FIRST_HEADING = /^Before first headline/;
+/** Errors of Emacs Lisp itself, where Org fails on a bracket or past a stamp after doing its work. */
+const LISP_ERROR = /^(Wrong type argument|Args out of range)/;
 
 suite("clock", () => {
-  test("says what Emacs says", () => {
-    const differing = oracleCases("clock")
-      .filter((entry) => !entry.differs && !BEFORE_FIRST_HEADING.test(entry.error ?? ""))
-      .filter((entry) => entry.command !== "todo" || /^Clock stopped/.test(entry.message ?? ""))
-      .map((entry) => ({
-        name: entry.name,
-        emacs: said(entry),
-        port: run(commands[entry.command], entry.input, entry).result?.message ?? null,
-      }))
-      .filter(({ emacs, port }) => emacs !== port);
-    assert.deepStrictEqual(differing, []);
-  });
-
   const at = (
     marked: string,
     config: Record<string, unknown> = {},
@@ -104,6 +111,37 @@ suite("clock", () => {
       now: { year, month, day, hour, minute },
     });
   };
+
+  test("shows the totals Emacs shows on the headings", () => {
+    const differing = oracleCases("clock")
+      .filter((entry) => entry.command === "clockDisplay")
+      .map((entry) => {
+        const ctx = at(entry.input, entry.config, entry.time);
+        const shown = clockDisplay(ctx, entry.args?.[0] as ClockRangeName | undefined)
+          .totals.map(
+            (total) =>
+              `${lineAt(ctx.src, total.headline.begin) + 1}|${clockOverlayText(ctx.src, total)}`,
+          )
+          .join("\n");
+        return { name: entry.name, shown, emacs: entry.value ?? "" };
+      })
+      .filter(({ shown, emacs }) => shown !== emacs);
+    assert.deepStrictEqual(differing, []);
+  });
+
+  test("says what Emacs says", () => {
+    const differing = oracleCases("clock")
+      .filter((entry) => !entry.differs && !BEFORE_FIRST_HEADING.test(entry.error ?? ""))
+      .filter((entry) => !LISP_ERROR.test(entry.error ?? ""))
+      .filter((entry) => entry.command !== "todo" || /^Clock stopped/.test(entry.message ?? ""))
+      .map((entry) => ({
+        name: entry.name,
+        emacs: said(entry),
+        port: run(commands[entry.command], entry.input, entry).result?.message ?? null,
+      }))
+      .filter(({ emacs, port }) => emacs !== port);
+    assert.deepStrictEqual(differing, []);
+  });
 
   const clockOf = (result: EditResult | undefined, before: string): string | null => {
     if (result?.clock === undefined || result.clock === null) return null;

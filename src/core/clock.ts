@@ -340,13 +340,17 @@ export const clockHeading = (headline: Headline): string =>
 const stampMinutes = ({ date, time }: Timestamp): number =>
   minutesOf({ ...date, hour: time?.hour ?? 0, minute: time?.minute ?? 0 });
 
-/** The minutes one CLOCK line counts for in `org-clock-sum', from `since` on. */
-const clockedMinutes = (clock: Clock, since: number | null): number => {
+/** The minutes one CLOCK line counts for in `org-clock-sum', between `since` and `until`. */
+const clockedMinutes = (clock: Clock, since: number | null, until: number | null): number => {
   const [range] = timestampsIn(clock.value ?? "");
   if (range?.rangeEnd) {
     const from = stampMinutes(range.stamp);
     const to = stampMinutes(range.rangeEnd);
-    return Math.max(to - (since === null ? from : Math.max(from, since)), 0);
+    return Math.max(
+      (until === null ? to : Math.min(to, until)) -
+        (since === null ? from : Math.max(from, since)),
+      0,
+    );
   }
   const naked = clock.value === null ? /^(\d+):(\d+)$/.exec(clock.duration ?? "") : null;
   return naked ? Number(naked[1]) * 60 + Number(naked[2]) : 0;
@@ -354,14 +358,24 @@ const clockedMinutes = (clock: Clock, since: number | null): number => {
 
 /**
  * `org-clock-sum' for one subtree: the minutes clocked in `headline` and the
- * entries below it, counting only time from `since` on when that is given.
- * Clocks that still run count for nothing.
+ * entries below it, counting only time from `since` on and up to `until`
+ * when those are given. Clocks that still run count for nothing.
  */
-export const clockSum = (headline: Headline, since: LocalDateTime | null = null): number =>
+export const clockSum = (
+  headline: Headline,
+  since: LocalDateTime | null = null,
+  until: LocalDateTime | null = null,
+): number =>
   flattenElements(headline)
     .filter((element): element is Clock => element.type === "clock")
     .reduce(
-      (sum, clock) => sum + clockedMinutes(clock, since === null ? null : minutesOf(since)),
+      (sum, clock) =>
+        sum +
+        clockedMinutes(
+          clock,
+          since === null ? null : minutesOf(since),
+          until === null ? null : minutesOf(until),
+        ),
       0,
     );
 

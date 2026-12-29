@@ -1,13 +1,19 @@
+import * as path from "path";
 import * as vscode from "vscode";
 import {
+  ClockedTask,
   TrackedClock,
+  clockHistory,
   documentContext,
   dropClock,
   onDidChangeClock,
   reportClock,
+  setClockHistory,
+  taskOffset,
   trackClockEdits,
   trackedClock,
 } from "./clock-state";
+import { registerClockTotals } from "./clock-totals";
 import { applyResult, commandContext } from "./core-command";
 import { clockStart, clockString } from "./core/clock";
 import {
@@ -16,14 +22,16 @@ import {
   clockOut,
   updateClockTotal,
 } from "./core/clock-commands";
-import { CommandContext, EditResult } from "./core/edit";
+import { CommandContext, CoreCommand, EditResult } from "./core/edit";
 import { headlineAt } from "./core/entry";
 import { entryAtCursor } from "./core/selection";
 import { localDateTime } from "./core/timestamp";
+import { clockTimestampsDown, clockTimestampsUp } from "./core/timestamp-commands";
 import { editFile } from "./org-workspace";
 
 const MESSAGE_TIME = 5000;
 const STATE_KEY = "org.clock";
+const HISTORY_KEY = "org.clockHistory";
 const NO_CLOCK = "No active clock";
 const NO_ENTRY = "Before first headline";
 
@@ -119,18 +127,8 @@ async function clockInAtCursor(editor: vscode.TextEditor): Promise<boolean> {
   return result === undefined ? false : applyResult(editor, result);
 }
 
-/** C-c C-x C-j, `org-clock-goto': shows the heading of the task the clock runs on. */
-async function gotoClock(): Promise<boolean> {
-  const running = trackedClock();
-  const document = running && (await openClockDocument(running.uri));
-  if (running === undefined || document === undefined) {
-    say(NO_CLOCK);
-    return false;
-  }
-  const ctx = documentContext(document);
-  const headline =
-    ctx.clock === undefined ? null : headlineAt(ctx.src, ctx.tree, ctx.clock);
-  const position = document.positionAt(headline?.begin ?? ctx.clock ?? running.offset);
+async function showHeading(document: vscode.TextDocument, offset: number): Promise<void> {
+  const position = document.positionAt(offset);
   const editor = await vscode.window.showTextDocument(document, {
     selection: new vscode.Range(position, position),
   });
@@ -138,6 +136,105 @@ async function gotoClock(): Promise<boolean> {
     new vscode.Range(position, position),
     vscode.TextEditorRevealType.InCenterIfOutsideViewport,
   );
+}
+
+interface FoundTask {
+  task: ClockedTask;
+  document: vscode.TextDocument;
+  /** Where the task's heading starts now. */
+  offset: number;
+}
+
+/** The tasks of the clock history that are still where a heading of their name is. */
+async function recentTasks(): Promise<FoundTask[]> {
+  const found = await Promise.all(
+    clockHistory().map(async (task): Promise<FoundTask | undefined> => {
+      const document = await openClockDocument(task.uri);
+      const offset = document && taskOffset(task, documentContext(document));
+      return document === undefined || offset === undefined
+        ? undefined
+        : { task, document, offset };
+    }),
+  );
+  return found.filter((task): task is FoundTask => task !== undefined);
+}
+
+/**
+ * C-c C-x C-j, `org-clock-goto': shows the heading of the task the clock
+ * runs on, or without a running clock the task clocked last.
+ */
+async function gotoClock(): Promise<boolean> {
+  const running = trackedClock();
+  const document = running && (await openClockDocument(running.uri));
+  if (running !== undefined && document !== undefined) {
+    const ctx = documentContext(document);
+    const headline =
+      ctx.clock === undefined ? null : headlineAt(ctx.src, ctx.tree, ctx.clock);
+    await showHeading(document, headline?.begin ?? ctx.clock ?? running.offset);
+    return true;
+  }
+  const [recent] = await recentTasks();
+  if (recent === undefined) {
+    say("No active or recent clock task");
+    return false;
+  }
+  await showHeading(recent.document, recent.offset);
+  say("No running clock, this is the most recently clocked task");
+  return true;
+}
+
+interface TaskEntry extends vscode.QuickPickItem {
+  found: FoundTask;
+}
+
+/** `org-clock-select-task': asks for one of the tasks clocked lately. */
+async function selectTask(prompt: string): Promise<FoundTask | undefined> {
+  const tasks = await recentTasks();
+  if (tasks.length === 0) {
+    say("No recent clock");
+    return undefined;
+  }
+  const running = trackedClock();
+  const entries = tasks.map(
+    (found): TaskEntry => ({
+      label: found.task.heading,
+      description: vscode.workspace.asRelativePath(found.document.uri),
+      detail:
+        running?.uri === found.task.uri && running.heading === found.task.heading
+          ? "Current clocking task"
+          : undefined,
+      found,
+    }),
+  );
+  return (await vscode.window.showQuickPick(entries, { title: prompt }))?.found;
+}
+
+/** C-u C-c C-x C-j: goes to a task picked from the clock history. */
+async function gotoRecentTask(): Promise<boolean> {
+  const picked = await selectTask("Select task to go to");
+  if (picked) await showHeading(picked.document, picked.offset);
+  return picked !== undefined;
+}
+
+/** C-u C-c C-x C-i: starts the clock on a task picked from the clock history. */
+async function clockInRecentTask(): Promise<boolean> {
+  const picked = await selectTask("Select task for clocking");
+  const message = picked && (await clockInEntry(picked.document.uri, picked.offset));
+  if (message) say(message);
+  return picked !== undefined;
+}
+
+/** C-c C-x C-x, `org-clock-in-last': starts the clock again on the task clocked last. */
+async function clockInLast(): Promise<boolean> {
+  const [last] = await recentTasks();
+  if (last === undefined) {
+    say("No last clock");
+    return false;
+  }
+  const alreadyClocking = trackedClock() !== undefined;
+  const message = await clockInEntry(last.document.uri, last.offset);
+  const file = path.basename(last.document.uri.path);
+  say(alreadyClocking && message ? message : `Clocking back: ${last.task.heading} (in ${file})`);
   return true;
 }
 
@@ -213,6 +310,7 @@ export function registerClock(context: vscode.ExtensionContext): void {
       STATE_KEY,
       running && { uri: running.uri, offset: running.offset, stamp: running.stamp },
     );
+    void context.workspaceState.update(HISTORY_KEY, clockHistory());
   };
   const withEditor =
     (handler: (editor: vscode.TextEditor) => Promise<boolean>) =>
@@ -222,6 +320,12 @@ export function registerClock(context: vscode.ExtensionContext): void {
     };
   const saying = (command: () => Promise<string>) => async (): Promise<void> =>
     say(await command());
+  const onClockLine = (command: CoreCommand, elsewhere: string) =>
+    withEditor(async (editor) => {
+      const result = command(commandContext(editor));
+      if (result === undefined) say(elsewhere);
+      return result === undefined ? false : applyResult(editor, result);
+    });
   context.subscriptions.push(
     item,
     trackClockEdits(),
@@ -234,16 +338,25 @@ export function registerClock(context: vscode.ExtensionContext): void {
     vscode.commands.registerCommand("org.clockout", saying(clockOutRunning)),
     vscode.commands.registerCommand("org.clockCancel", saying(cancelRunningClock)),
     vscode.commands.registerCommand("org.clockGoto", gotoClock),
+    vscode.commands.registerCommand("org.clockGotoRecent", gotoRecentTask),
+    vscode.commands.registerCommand("org.clockInRecent", clockInRecentTask),
+    vscode.commands.registerCommand("org.clockInLast", clockInLast),
     vscode.commands.registerCommand("org.clockMenu", clockMenu),
     vscode.commands.registerCommand(
       "org.updateclock",
-      withEditor(async (editor) => {
-        const result = updateClockTotal(commandContext(editor));
-        if (result === undefined) say("Not on a CLOCK line");
-        return result === undefined ? false : applyResult(editor, result);
-      }),
+      onClockLine(updateClockTotal, "Not on a CLOCK line"),
+    ),
+    vscode.commands.registerCommand(
+      "org.clockTimestampsUp",
+      onClockLine(clockTimestampsUp, "Not at a clock log"),
+    ),
+    vscode.commands.registerCommand(
+      "org.clockTimestampsDown",
+      onClockLine(clockTimestampsDown, "Not at a clock log"),
     ),
   );
+  registerClockTotals(context);
   tick();
+  setClockHistory(context.workspaceState.get<ClockedTask[]>(HISTORY_KEY, []));
   void restoreClock(context.workspaceState.get<SavedClock>(STATE_KEY)).then(save);
 }

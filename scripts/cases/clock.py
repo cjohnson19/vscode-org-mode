@@ -329,4 +329,111 @@ update("open clock", "* Task\nCLOCK: [2027-01-04 Mon 10:00]‸\n")
 update("not a clock line", "* Task\nbody‸ [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30]\n")
 update("total already right", "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30] =>  1:30‸\n")
 
+# The value recorded is what the overlays show, one per line: the number of
+# the heading's line and the text put in place of its title and tags.
+OVERLAYS = ("(mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o))"
+            " (overlay-get o 'display)))"
+            " (sort (copy-sequence org-clock-overlays)"
+            " (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\")")
+DISPLAY_ARGS = {None: "", "today": " '(4)", "all": " 1"}
+
+def display(name, input, range=None, **options):
+    arg = DISPLAY_ARGS.get(range, " '%s" % range)
+    case("display: " + name, "clockDisplay", "(progn (org-clock-display%s) %s)" % (arg, OVERLAYS),
+         input, OUT_TIME, args=[] if range is None else [range], **options)
+
+OPTIONS["default_range"] = ("org-clock-display-default-range", "clockDisplayDefaultRange")
+SYMBOLS.append("default_range")
+
+CLOCKED = (
+    "#+TITLE: Clocked\n"
+    "CLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n"
+    "* TODO [#A] Project‸ :work:\n"
+    ":LOGBOOK:\n"
+    "CLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n"
+    "CLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\n"
+    "CLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n"
+    ":END:\n"
+    "** Sub task with a long title that goes on and on until it is past the column\n"
+    "CLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n"
+    "*** DONE Deep\n"
+    "CLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\n"
+    "CLOCK: [2027-01-05 Tue 10:00]\n"
+    "** Nothing clocked\n"
+    "body\n"
+    "* Other\n"
+    "CLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\n"
+    "CLOCK: => 2:05\n"
+    "* Wide 日本語 title\n"
+    "CLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n"
+    "* Empty\n"
+)
+display("this year by default", CLOCKED)
+display("today", CLOCKED, "today")
+display("all", CLOCKED, "all")
+[display(name, CLOCKED, name) for name in
+ ["yesterday", "thisweek", "lastweek", "thismonth", "lastmonth", "thisyear", "lastyear", "untilnow"]]
+display("default range from the setting", CLOCKED, default_range="lastyear")
+display("nothing clocked", "* Task‸\nbody\n")
+display("no heading", "CLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10‸\n")
+display("more than a day", "* Long‸\nCLOCK: [2027-01-01 Fri 08:00]--[2027-01-03 Sun 10:15] => 50:15\n")
+
+def shift(name, input, down=False, **options):
+    case("shift: " + name, "clockTimestampsDown" if down else "clockTimestampsUp",
+         "(org-shiftcontroldown)" if down else "(org-shiftcontrolup)", input, OUT_TIME, **options)
+
+OPTIONS["rounding"] = ("org-time-stamp-rounding-minutes", "timestampRoundingMinutes")
+RANGE = "* Task\nCLOCK: [2027-01-04 Mon 10:%s]--[2027-01-04 Mon 11:%s] =>  1:00\n"
+SPOTS = {
+    "year": "[20‸27-01-04 Mon 10:00]",
+    "month": "[2027-0‸1-04 Mon 10:00]",
+    "day": "[2027-01-0‸4 Mon 10:00]",
+    "day name": "[2027-01-04 M‸on 10:00]",
+    "hour": "[2027-01-04 Mon 1‸0:00]",
+    "minute": "[2027-01-04 Mon 10:0‸0]",
+    "opening bracket": "‸[2027-01-04 Mon 10:00]",
+    "closing bracket": "[2027-01-04 Mon 10:00‸]",
+    "after the stamp": "[2027-01-04 Mon 10:00]‸",
+}
+LINE = "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n"
+SECOND_SPOTS = {
+    "year": "--[20‸27-01-04 Mon 11:00]",
+    "month": "--[2027-0‸1-04 Mon 11:00]",
+    "day": "--[2027-01-0‸4 Mon 11:00]",
+    "hour": "--[2027-01-04 Mon 1‸1:00]",
+    "minute": "--[2027-01-04 Mon 11:0‸0]",
+    "after the stamp": "--[2027-01-04 Mon 11:00]‸",
+}
+for spot, marked in SPOTS.items():
+    shift("first stamp, " + spot, LINE.replace(marked.replace("‸", ""), marked, 1))
+    shift("first stamp, " + spot + ", down", LINE.replace(marked.replace("‸", ""), marked, 1), down=True)
+for spot, marked in SECOND_SPOTS.items():
+    shift("second stamp, " + spot, LINE.replace(marked.replace("‸", ""), marked, 1))
+    shift("second stamp, " + spot + ", down", LINE.replace(marked.replace("‸", ""), marked, 1), down=True)
+shift("minutes off the step", RANGE % ("0‸3", "58"))
+shift("minutes off the step, down", RANGE % ("0‸3", "58"), down=True)
+shift("minutes off the step, second stamp", RANGE % ("03", "5‸8"))
+shift("minutes off the step, second stamp, down", RANGE % ("03", "5‸8"), down=True)
+shift("rounding step of 15", RANGE % ("0‸0", "00"), rounding=[0, 15])
+shift("over midnight", "* Task\nCLOCK: [2027-01-04 Mon 2‸3:30]--[2027-01-05 Tue 00:15] =>  0:45\n")
+shift("month from the 31st", "* Task\nCLOCK: [2027-01-3‸1 Sun 10:00]--[2027-02-01 Mon 11:00] => 25:00\n")
+shift("month on the 31st", "* Task\nCLOCK: [2027-0‸1-31 Sun 10:00]--[2027-02-01 Mon 11:00] => 25:00\n")
+shift("year in a leap year", "* Task\nCLOCK: [202‸8-02-29 Tue 10:00]--[2028-03-01 Wed 11:00] => 25:00\n")
+# Org looks for the second stamp where it was before the first change gave
+# the stamps their day names, and so moves only one of them; the port moves both.
+shift("stamps without day names", "* Task\nCLOCK: [2027-01-04 10:00]--[2027-01-04 1‸1:00] =>  1:00\n", differs=True)
+shift("stamps without day names, first", "* Task\nCLOCK: [2027-01-04 1‸0:00]--[2027-01-04 11:00] =>  1:00\n", differs=True)
+shift("total wrong", "* Task\nCLOCK: [2027-01-04 Mon 1‸0:00]--[2027-01-04 Mon 11:00] =>  9:00\n")
+shift("no total", "* Task\nCLOCK: [2027-01-04 Mon 1‸0:00]--[2027-01-04 Mon 11:00]\n")
+shift("indented in a drawer", "* Task\n:LOGBOOK:\n  CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 1‸1:00] =>  1:00\n:END:\n")
+# Org means to change the one stamp of a running clock as S-up does, but
+# fails on the missing second stamp before it gets there; the port changes it.
+shift("open clock", "* Task\nCLOCK: [2027-01-04 Mon 1‸0:00]\n", differs=True)
+shift("open clock, down", "* Task\nCLOCK: [2027-01-04 Mon 10:0‸0]\n", down=True, differs=True)
+shift("between the stamps", "* Task\nCLOCK: [2027-01-04 Mon 10:00]-‸-[2027-01-04 Mon 11:00] =>  1:00\n")
+shift("on the keyword", "* Task\nCL‸OCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n")
+shift("in the total", "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:0‸0\n")
+shift("not a clock line", "* Task\nSCHEDULED: <2027-01-04 Mon 1‸0:00>\n")
+shift("stamp in text", "* Task\nmet [2027-01-04 Mon 1‸0:00]--[2027-01-04 Mon 11:00]\n")
+
 json.dump(cases, sys.stdout, ensure_ascii=False, indent=1)
