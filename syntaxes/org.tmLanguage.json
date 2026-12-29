@@ -1,64 +1,346 @@
 {
     "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
     "name": "Org Markup",
+    "scopeName": "source.org",
     "patterns": [
         {
-            "name": "markup.heading.org",
-            "begin": "^\\s*[*]{1}\\s+",
-            "end": "$",
-            "patterns": [
-                {
-                    "include": "#header-matches"
-                }
-            ]
+            "include": "#headings"
         },
         {
-            "name": "entity.name.type.org",
-            "begin": "^\\s*[*]{2}\\s+",
-            "end": "$",
-            "patterns": [
-                {
-                    "include": "#header-matches"
-                }
-            ]
-        },
-        {
-            "name": "entity.name.function.org",
-            "begin": "^\\s*[*]{3}\\s+",
-            "end": "$",
-            "patterns": [
-                {
-                    "include": "#header-matches"
-                }
-            ]
-        },
-        {
-            "name": "entity.other.attribute-name.org",
-            "begin": "^\\s*[*]{4}\\s+",
-            "end": "$",
-            "patterns": [
-                {
-                    "include": "#header-matches"
-                }
-            ]
-        },
-        {
-            "include": "#common"
-        },
-        {
-            "include": "#src-blocks"
-        },
-        {
-            "include": "#blocks"
+            "include": "#elements"
         }
     ],
     "repository": {
+        "headings": {
+            "patterns": [
+                {
+                    "name": "markup.heading.1.org",
+                    "match": "^((?:\\*{8})*\\*{1}) +(?:(?:(TODO)|(DONE))(?=[ \\t]|$)[ \\t]*)?(?:(\\[#[A-Z0-9]+\\])[ \\t]*)?(?:(COMMENT)(?=[ \\t]|$)[ \\t]*)?(.*?)(?:[ \\t]+(:[[:alnum:]_@#%:]+:))?[ \\t]*$",
+                    "captures": {
+                        "1": {
+                            "name": "punctuation.definition.heading.org"
+                        },
+                        "2": {
+                            "name": "keyword.other.todo.org"
+                        },
+                        "3": {
+                            "name": "keyword.other.done.org"
+                        },
+                        "4": {
+                            "name": "keyword.control.priority.org"
+                        },
+                        "5": {
+                            "name": "keyword.other.comment.org"
+                        },
+                        "6": {
+                            "patterns": [
+                                {
+                                    "include": "#inline"
+                                }
+                            ]
+                        },
+                        "7": {
+                            "patterns": [
+                                {
+                                    "name": "punctuation.separator.tag.org",
+                                    "match": ":"
+                                },
+                                {
+                                    "name": "entity.name.tag.org",
+                                    "match": "[^:]+"
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "markup.heading.2.org",
+                    "match": "^((?:\\*{8})*\\*{2}) +(?:(?:(TODO)|(DONE))(?=[ \\t]|$)[ \\t]*)?(?:(\\[#[A-Z0-9]+\\])[ \\t]*)?(?:(COMMENT)(?=[ \\t]|$)[ \\t]*)?(.*?)(?:[ \\t]+(:[[:alnum:]_@#%:]+:))?[ \\t]*$",
+                    "captures": {
+                        "1": {
+                            "name": "punctuation.definition.heading.org"
+                        },
+                        "2": {
+                            "name": "keyword.other.todo.org"
+                        },
+                        "3": {
+                            "name": "keyword.other.done.org"
+                        },
+                        "4": {
+                            "name": "keyword.control.priority.org"
+                        },
+                        "5": {
+                            "name": "keyword.other.comment.org"
+                        },
+                        "6": {
+                            "patterns": [
+                                {
+                                    "include": "#inline"
+                                }
+                            ]
+                        },
+                        "7": {
+                            "patterns": [
+                                {
+                                    "name": "punctuation.separator.tag.org",
+                                    "match": ":"
+                                },
+                                {
+                                    "name": "entity.name.tag.org",
+                                    "match": "[^:]+"
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "markup.heading.3.org",
+                    "match": "^((?:\\*{8})*\\*{3}) +(?:(?:(TODO)|(DONE))(?=[ \\t]|$)[ \\t]*)?(?:(\\[#[A-Z0-9]+\\])[ \\t]*)?(?:(COMMENT)(?=[ \\t]|$)[ \\t]*)?(.*?)(?:[ \\t]+(:[[:alnum:]_@#%:]+:))?[ \\t]*$",
+                    "captures": {
+                        "1": {
+                            "name": "punctuation.definition.heading.org"
+                        },
+                        "2": {
+                            "name": "keyword.other.todo.org"
+                        },
+                        "3": {
+                            "name": "keyword.other.done.org"
+                        },
+                        "4": {
+                            "name": "keyword.control.priority.org"
+                        },
+                        "5": {
+                            "name": "keyword.other.comment.org"
+                        },
+                        "6": {
+                            "patterns": [
+                                {
+                                    "include": "#inline"
+                                }
+                            ]
+                        },
+                        "7": {
+                            "patterns": [
+                                {
+                                    "name": "punctuation.separator.tag.org",
+                                    "match": ":"
+                                },
+                                {
+                                    "name": "entity.name.tag.org",
+                                    "match": "[^:]+"
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "markup.heading.4.org",
+                    "match": "^((?:\\*{8})*\\*{4}) +(?:(?:(TODO)|(DONE))(?=[ \\t]|$)[ \\t]*)?(?:(\\[#[A-Z0-9]+\\])[ \\t]*)?(?:(COMMENT)(?=[ \\t]|$)[ \\t]*)?(.*?)(?:[ \\t]+(:[[:alnum:]_@#%:]+:))?[ \\t]*$",
+                    "captures": {
+                        "1": {
+                            "name": "punctuation.definition.heading.org"
+                        },
+                        "2": {
+                            "name": "keyword.other.todo.org"
+                        },
+                        "3": {
+                            "name": "keyword.other.done.org"
+                        },
+                        "4": {
+                            "name": "keyword.control.priority.org"
+                        },
+                        "5": {
+                            "name": "keyword.other.comment.org"
+                        },
+                        "6": {
+                            "patterns": [
+                                {
+                                    "include": "#inline"
+                                }
+                            ]
+                        },
+                        "7": {
+                            "patterns": [
+                                {
+                                    "name": "punctuation.separator.tag.org",
+                                    "match": ":"
+                                },
+                                {
+                                    "name": "entity.name.tag.org",
+                                    "match": "[^:]+"
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "markup.heading.5.org",
+                    "match": "^((?:\\*{8})*\\*{5}) +(?:(?:(TODO)|(DONE))(?=[ \\t]|$)[ \\t]*)?(?:(\\[#[A-Z0-9]+\\])[ \\t]*)?(?:(COMMENT)(?=[ \\t]|$)[ \\t]*)?(.*?)(?:[ \\t]+(:[[:alnum:]_@#%:]+:))?[ \\t]*$",
+                    "captures": {
+                        "1": {
+                            "name": "punctuation.definition.heading.org"
+                        },
+                        "2": {
+                            "name": "keyword.other.todo.org"
+                        },
+                        "3": {
+                            "name": "keyword.other.done.org"
+                        },
+                        "4": {
+                            "name": "keyword.control.priority.org"
+                        },
+                        "5": {
+                            "name": "keyword.other.comment.org"
+                        },
+                        "6": {
+                            "patterns": [
+                                {
+                                    "include": "#inline"
+                                }
+                            ]
+                        },
+                        "7": {
+                            "patterns": [
+                                {
+                                    "name": "punctuation.separator.tag.org",
+                                    "match": ":"
+                                },
+                                {
+                                    "name": "entity.name.tag.org",
+                                    "match": "[^:]+"
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "markup.heading.6.org",
+                    "match": "^((?:\\*{8})*\\*{6}) +(?:(?:(TODO)|(DONE))(?=[ \\t]|$)[ \\t]*)?(?:(\\[#[A-Z0-9]+\\])[ \\t]*)?(?:(COMMENT)(?=[ \\t]|$)[ \\t]*)?(.*?)(?:[ \\t]+(:[[:alnum:]_@#%:]+:))?[ \\t]*$",
+                    "captures": {
+                        "1": {
+                            "name": "punctuation.definition.heading.org"
+                        },
+                        "2": {
+                            "name": "keyword.other.todo.org"
+                        },
+                        "3": {
+                            "name": "keyword.other.done.org"
+                        },
+                        "4": {
+                            "name": "keyword.control.priority.org"
+                        },
+                        "5": {
+                            "name": "keyword.other.comment.org"
+                        },
+                        "6": {
+                            "patterns": [
+                                {
+                                    "include": "#inline"
+                                }
+                            ]
+                        },
+                        "7": {
+                            "patterns": [
+                                {
+                                    "name": "punctuation.separator.tag.org",
+                                    "match": ":"
+                                },
+                                {
+                                    "name": "entity.name.tag.org",
+                                    "match": "[^:]+"
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "markup.heading.7.org",
+                    "match": "^((?:\\*{8})*\\*{7}) +(?:(?:(TODO)|(DONE))(?=[ \\t]|$)[ \\t]*)?(?:(\\[#[A-Z0-9]+\\])[ \\t]*)?(?:(COMMENT)(?=[ \\t]|$)[ \\t]*)?(.*?)(?:[ \\t]+(:[[:alnum:]_@#%:]+:))?[ \\t]*$",
+                    "captures": {
+                        "1": {
+                            "name": "punctuation.definition.heading.org"
+                        },
+                        "2": {
+                            "name": "keyword.other.todo.org"
+                        },
+                        "3": {
+                            "name": "keyword.other.done.org"
+                        },
+                        "4": {
+                            "name": "keyword.control.priority.org"
+                        },
+                        "5": {
+                            "name": "keyword.other.comment.org"
+                        },
+                        "6": {
+                            "patterns": [
+                                {
+                                    "include": "#inline"
+                                }
+                            ]
+                        },
+                        "7": {
+                            "patterns": [
+                                {
+                                    "name": "punctuation.separator.tag.org",
+                                    "match": ":"
+                                },
+                                {
+                                    "name": "entity.name.tag.org",
+                                    "match": "[^:]+"
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "markup.heading.8.org",
+                    "match": "^((?:\\*{8})*\\*{8}) +(?:(?:(TODO)|(DONE))(?=[ \\t]|$)[ \\t]*)?(?:(\\[#[A-Z0-9]+\\])[ \\t]*)?(?:(COMMENT)(?=[ \\t]|$)[ \\t]*)?(.*?)(?:[ \\t]+(:[[:alnum:]_@#%:]+:))?[ \\t]*$",
+                    "captures": {
+                        "1": {
+                            "name": "punctuation.definition.heading.org"
+                        },
+                        "2": {
+                            "name": "keyword.other.todo.org"
+                        },
+                        "3": {
+                            "name": "keyword.other.done.org"
+                        },
+                        "4": {
+                            "name": "keyword.control.priority.org"
+                        },
+                        "5": {
+                            "name": "keyword.other.comment.org"
+                        },
+                        "6": {
+                            "patterns": [
+                                {
+                                    "include": "#inline"
+                                }
+                            ]
+                        },
+                        "7": {
+                            "patterns": [
+                                {
+                                    "name": "punctuation.separator.tag.org",
+                                    "match": ":"
+                                },
+                                {
+                                    "name": "entity.name.tag.org",
+                                    "match": "[^:]+"
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
         "src-blocks": {
             "patterns": [
                 {
                     "name": "meta.block.source.js.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(js|javascript|mjs|es6|jsx)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(js|javascript|mjs|es6|jsx)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -78,9 +360,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.js",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.js"
                                 }
@@ -90,8 +375,8 @@
                 },
                 {
                     "name": "meta.block.source.js.regexp.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(js.regexp|regexp)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(js.regexp|regexp)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -111,9 +396,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.js.regexp",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.js.regexp"
                                 }
@@ -123,8 +411,8 @@
                 },
                 {
                     "name": "meta.block.source.ts.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(ts|typescript)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(ts|typescript)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -144,9 +432,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.ts",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.ts"
                                 }
@@ -156,8 +447,8 @@
                 },
                 {
                     "name": "meta.block.source.tsx.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(tsx)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(tsx)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -177,9 +468,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.tsx",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.tsx"
                                 }
@@ -189,8 +483,8 @@
                 },
                 {
                     "name": "meta.block.source.java.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(java)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(java)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -210,9 +504,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.java",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.java"
                                 }
@@ -222,8 +519,8 @@
                 },
                 {
                     "name": "meta.block.source.python.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(python|py|py3|rpy|pyw|cpy|SConstruct|Sconstruct|sconstruct|SConscript|gyp|gypi)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(python|py|py3|rpy|pyw|cpy|SConstruct|Sconstruct|sconstruct|SConscript|gyp|gypi)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -243,9 +540,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.python",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.python"
                                 }
@@ -255,8 +555,8 @@
                 },
                 {
                     "name": "meta.block.source.regexp.python.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(regexp.python|re)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(regexp.python|re)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -276,9 +576,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.regexp.python",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.regexp.python"
                                 }
@@ -288,8 +591,8 @@
                 },
                 {
                     "name": "meta.block.source.css.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(css)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(css)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -309,9 +612,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.css",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.css"
                                 }
@@ -321,8 +627,8 @@
                 },
                 {
                     "name": "meta.block.source.lua.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(lua)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(lua)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -342,9 +648,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.lua",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.lua"
                                 }
@@ -354,8 +663,8 @@
                 },
                 {
                     "name": "meta.block.source.ini.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(ini|conf|properties)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(ini|conf|properties)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -375,9 +684,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.ini",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.ini"
                                 }
@@ -387,8 +699,8 @@
                 },
                 {
                     "name": "meta.block.source.makefile.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(makefile|Malefile)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(makefile|Malefile)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -408,9 +720,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.makefile",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.makefile"
                                 }
@@ -420,8 +735,8 @@
                 },
                 {
                     "name": "meta.block.source.perl.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(perl|pl|pm)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(perl|pl|pm)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -441,9 +756,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.perl",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.perl"
                                 }
@@ -453,8 +771,8 @@
                 },
                 {
                     "name": "meta.block.source.r.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(r|R|s|S|Rprofile)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(r|R|s|S|Rprofile)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -474,9 +792,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.r",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.r"
                                 }
@@ -486,8 +807,8 @@
                 },
                 {
                     "name": "meta.block.source.ruby.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(ruby|rb|rbx|rjs|Rakefile|rake|cgi|fcgi|gemspec|irbrc|Capfile|ru|prawn|Cheffile|Gemfile|Guardfile|Hobofile|Vagrantfile|Appraisals|Rantfile|Berksfile|Berksfile.lock|Thorfile|Puppetfile)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(ruby|rb|rbx|rjs|Rakefile|rake|cgi|fcgi|gemspec|irbrc|Capfile|ru|prawn|Cheffile|Gemfile|Guardfile|Hobofile|Vagrantfile|Appraisals|Rantfile|Berksfile|Berksfile.lock|Thorfile|Puppetfile)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -507,9 +828,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.ruby",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.ruby"
                                 }
@@ -519,8 +843,8 @@
                 },
                 {
                     "name": "meta.block.source.php.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(php|php3|php4|php5|phpt|phtml|aw|ctp)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(php|php3|php4|php5|phpt|phtml|aw|ctp)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -540,9 +864,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.php",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.php"
                                 }
@@ -552,8 +879,8 @@
                 },
                 {
                     "name": "meta.block.source.sql.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(sql|ddl|dml)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(sql|ddl|dml)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -573,9 +900,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.sql",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.sql"
                                 }
@@ -585,8 +915,8 @@
                 },
                 {
                     "name": "meta.block.source.asp.vb.net.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(asp.vb.net|vb)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(asp.vb.net|vb)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -606,9 +936,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.asp.vb.net",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.asp.vb.net"
                                 }
@@ -618,8 +951,8 @@
                 },
                 {
                     "name": "meta.block.source.dosbatch.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(dosbatch|batch|bat)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(dosbatch|batch|bat)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -639,11 +972,14 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.dosbatch",
                             "patterns": [
                                 {
-                                    "include": "source.dosbatch"
+                                    "include": "#comma-escape"
+                                },
+                                {
+                                    "include": "source.batchfile"
                                 }
                             ]
                         }
@@ -651,8 +987,8 @@
                 },
                 {
                     "name": "meta.block.source.clojure.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(clojure|clj|cljs)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(clojure|clj|cljs)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -672,9 +1008,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.clojure",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.clojure"
                                 }
@@ -684,8 +1023,8 @@
                 },
                 {
                     "name": "meta.block.source.coffee.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(coffee|Cakefile|coffe.erb)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(coffee|Cakefile|coffe.erb)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -705,9 +1044,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.coffee",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.coffee"
                                 }
@@ -717,8 +1059,8 @@
                 },
                 {
                     "name": "meta.block.source.c.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(c|h)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(c|h)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -738,9 +1080,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.c",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.c"
                                 }
@@ -750,8 +1095,8 @@
                 },
                 {
                     "name": "meta.block.source.cpp.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(cpp|c\\+\\+|cxx)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(cpp|c\\+\\+|cxx)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -771,9 +1116,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.cpp",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.cpp"
                                 }
@@ -783,8 +1131,8 @@
                 },
                 {
                     "name": "meta.block.source.objc.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(objc|objectivec|objective-c|mm|m|obj-c)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(objc|objectivec|objective-c|mm|m|obj-c)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -804,9 +1152,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.objc",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.objc"
                                 }
@@ -816,8 +1167,8 @@
                 },
                 {
                     "name": "meta.block.source.diff.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(diff|patch|rej)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(diff|patch|rej)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -837,9 +1188,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.diff",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.diff"
                                 }
@@ -849,8 +1203,8 @@
                 },
                 {
                     "name": "meta.block.source.dockerfile.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(dockerfile|Dockerfile)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(dockerfile|Dockerfile)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -870,9 +1224,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.dockerfile",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.dockerfile"
                                 }
@@ -882,8 +1239,8 @@
                 },
                 {
                     "name": "meta.block.source.go.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(go|golang)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(go|golang)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -903,9 +1260,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.go",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.go"
                                 }
@@ -915,8 +1275,8 @@
                 },
                 {
                     "name": "meta.block.source.groovy.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(groovy|gvy)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(groovy|gvy)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -936,9 +1296,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.groovy",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.groovy"
                                 }
@@ -948,8 +1311,8 @@
                 },
                 {
                     "name": "meta.block.source.lisp.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(lisp|emacs-lisp|common-lisp)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(lisp|emacs-lisp|common-lisp)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -969,9 +1332,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.lisp",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.lisp"
                                 }
@@ -981,8 +1347,8 @@
                 },
                 {
                     "name": "meta.block.source.pug.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(pug|jade)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(pug|jade)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1002,11 +1368,14 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.pug",
                             "patterns": [
                                 {
-                                    "include": "source.pug"
+                                    "include": "#comma-escape"
+                                },
+                                {
+                                    "include": "text.pug"
                                 }
                             ]
                         }
@@ -1014,8 +1383,8 @@
                 },
                 {
                     "name": "meta.block.source.css.less.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(css.less|less)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(css.less|less)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1035,9 +1404,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.css.less",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.css.less"
                                 }
@@ -1047,8 +1419,8 @@
                 },
                 {
                     "name": "meta.block.source.css.scss.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(css.scss|scss)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(css.scss|scss)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1068,9 +1440,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.css.scss",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.css.scss"
                                 }
@@ -1080,8 +1455,8 @@
                 },
                 {
                     "name": "meta.block.source.perl.6.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(perl.6|perl6|p6|pl6|pm6|nqp)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(perl.6|perl6|p6|pl6|pm6|nqp)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1101,9 +1476,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.perl.6",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.perl.6"
                                 }
@@ -1113,8 +1491,8 @@
                 },
                 {
                     "name": "meta.block.source.rust.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(rust|rs)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(rust|rs)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1134,9 +1512,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.rust",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.rust"
                                 }
@@ -1146,8 +1527,8 @@
                 },
                 {
                     "name": "meta.block.source.scala.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(scala|sbt)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(scala|sbt)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1167,9 +1548,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.scala",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.scala"
                                 }
@@ -1179,8 +1563,8 @@
                 },
                 {
                     "name": "meta.block.source.shell.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(shell|sh|bash|zsh|bashrc|bash_profile)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(shell|sh|bash|zsh|bashrc|bash_profile)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1200,9 +1584,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.shell",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.shell"
                                 }
@@ -1212,8 +1599,8 @@
                 },
                 {
                     "name": "meta.block.source.cs.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(cs|csharp|c#)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(cs|csharp|c#)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1233,9 +1620,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.cs",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.cs"
                                 }
@@ -1245,8 +1635,8 @@
                 },
                 {
                     "name": "meta.block.source.fs.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(fs|fsharp|f#)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(fs|fsharp|f#)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1266,11 +1656,14 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.fs",
                             "patterns": [
                                 {
-                                    "include": "source.fs"
+                                    "include": "#comma-escape"
+                                },
+                                {
+                                    "include": "source.fsharp"
                                 }
                             ]
                         }
@@ -1278,8 +1671,8 @@
                 },
                 {
                     "name": "meta.block.source.dart.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(dart)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(dart)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1299,9 +1692,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.dart",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.dart"
                                 }
@@ -1311,8 +1707,8 @@
                 },
                 {
                     "name": "meta.block.source.nim.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(nim)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(nim)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1332,9 +1728,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.nim",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.nim"
                                 }
@@ -1344,8 +1743,8 @@
                 },
                 {
                     "name": "meta.block.source.elixir.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(elixir)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(elixir)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1365,9 +1764,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.elixir",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.elixir"
                                 }
@@ -1377,8 +1779,8 @@
                 },
                 {
                     "name": "meta.block.source.erlang.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(erlang|erl|grl)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(erlang|erl|hrl)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1398,9 +1800,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.erlang",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.erlang"
                                 }
@@ -1410,8 +1815,8 @@
                 },
                 {
                     "name": "meta.block.source.ocaml.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(ocaml)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(ocaml)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1431,9 +1836,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.ocaml",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.ocaml"
                                 }
@@ -1443,8 +1851,8 @@
                 },
                 {
                     "name": "meta.block.source.zig.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(zig)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(zig)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1464,9 +1872,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.zig",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.zig"
                                 }
@@ -1475,9 +1886,9 @@
                     ]
                 },
                 {
-                    "name": "meta.block.source.yaml.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(yaml|yml)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "name": "meta.block.source.julia.org",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(julia|jl)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1497,9 +1908,120 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
+                            "contentName": "meta.embedded.block.julia",
+                            "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
+                                {
+                                    "include": "source.julia"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "meta.block.source.swift.org",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(swift)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
+                    "beginCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        },
+                        "2": {
+                            "name": "constant.other.language.org"
+                        },
+                        "3": {
+                            "name": "string.other.header-args.org"
+                        }
+                    },
+                    "endCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        }
+                    },
+                    "patterns": [
+                        {
+                            "begin": "(^|\\G)(\\s*)(.*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
+                            "contentName": "meta.embedded.block.swift",
+                            "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
+                                {
+                                    "include": "source.swift"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "meta.block.source.powershell.org",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(powershell|ps1|pwsh)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
+                    "beginCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        },
+                        "2": {
+                            "name": "constant.other.language.org"
+                        },
+                        "3": {
+                            "name": "string.other.header-args.org"
+                        }
+                    },
+                    "endCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        }
+                    },
+                    "patterns": [
+                        {
+                            "begin": "(^|\\G)(\\s*)(.*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
+                            "contentName": "meta.embedded.block.powershell",
+                            "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
+                                {
+                                    "include": "source.powershell"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "meta.block.source.yaml.org",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(yaml|yml)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
+                    "beginCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        },
+                        "2": {
+                            "name": "constant.other.language.org"
+                        },
+                        "3": {
+                            "name": "string.other.header-args.org"
+                        }
+                    },
+                    "endCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        }
+                    },
+                    "patterns": [
+                        {
+                            "begin": "(^|\\G)(\\s*)(.*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.yaml",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.yaml"
                                 }
@@ -1509,8 +2031,8 @@
                 },
                 {
                     "name": "meta.block.source.json.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(json)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(json)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1530,9 +2052,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.json",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.json"
                                 }
@@ -1542,8 +2067,8 @@
                 },
                 {
                     "name": "meta.block.source.xml.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(xml|xsd|tld|jsp|pt|cpt|dtml|rss|opml)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(xml|xsd|tld|jsp|pt|cpt|dtml|rss|opml)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1563,9 +2088,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.xml",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "text.xml"
                                 }
@@ -1575,8 +2103,8 @@
                 },
                 {
                     "name": "meta.block.source.xsl.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(xsl|xslt)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(xsl|xslt)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1596,9 +2124,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.xsl",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "text.xml.xsl"
                                 }
@@ -1608,8 +2139,8 @@
                 },
                 {
                     "name": "meta.block.source.markdown.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(markdown|md)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(markdown|md)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1629,9 +2160,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.markdown",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "text.html.markdown"
                                 }
@@ -1641,8 +2175,8 @@
                 },
                 {
                     "name": "meta.block.source.orgmode.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(orgmode|org)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(orgmode|org)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1662,9 +2196,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.orgmode",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "source.org"
                                 }
@@ -1674,8 +2211,8 @@
                 },
                 {
                     "name": "meta.block.source.html.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(html|htm|shtml|xhtml|inc|tmpl|tpl)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(html|htm|shtml|xhtml|inc|tmpl|tpl)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1695,9 +2232,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.html",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "text.html.basic"
                                 }
@@ -1707,8 +2247,8 @@
                 },
                 {
                     "name": "meta.block.source.COMMIT_EDITMSG.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(COMMIT_EDITMSG|MERGE_MSG)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(COMMIT_EDITMSG|MERGE_MSG)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1728,9 +2268,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.COMMIT_EDITMSG",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "text.git-commit"
                                 }
@@ -1740,8 +2283,8 @@
                 },
                 {
                     "name": "meta.block.source.git-rebase-todo.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(git-rebase-todo)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(git-rebase-todo)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1761,9 +2304,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.git-rebase-todo",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "text.git-rebase"
                                 }
@@ -1773,8 +2319,8 @@
                 },
                 {
                     "name": "meta.block.source.latex.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(latex|tex)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)[ \\t]+(latex|tex)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1794,9 +2340,12 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
                             "contentName": "meta.embedded.block.latex",
                             "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
                                 {
                                     "include": "text.tex.latex"
                                 }
@@ -1806,8 +2355,8 @@
                 },
                 {
                     "name": "meta.block.source.unknown.org",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_SRC)\\s+(\\w+)\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_SRC)\\s*$",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_SRC)(?=[ \\t]|$)[ \\t]*([^\\s:-]\\S*)?[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_SRC)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -1827,22 +2376,30 @@
                     "patterns": [
                         {
                             "begin": "(^|\\G)(\\s*)(.*)",
-                            "while": "(?i)(^|\\G)(?!\\s*#\\+END_SRC\\s*)",
-                            "contentName": "meta.embedded.block.unknown"
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_SRC[ \\t]*$)",
+                            "contentName": "meta.embedded.block.unknown",
+                            "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                }
+                            ]
                         }
                     ]
                 }
             ]
         },
-        "blocks": {
+        "export-blocks": {
             "patterns": [
                 {
-                    "name": "meta.block.${2:/downcase}",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_(\\w+))\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_\\2)\\s*$",
+                    "name": "meta.block.export.html.org",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_EXPORT)[ \\t]+(html)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_EXPORT)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
+                        },
+                        "2": {
+                            "name": "constant.other.language.org"
                         },
                         "3": {
                             "name": "string.other.header-args.org"
@@ -1855,20 +2412,129 @@
                     },
                     "patterns": [
                         {
-                            "include": "#common"
+                            "begin": "(^|\\G)(\\s*)(.*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_EXPORT[ \\t]*$)",
+                            "contentName": "meta.embedded.block.html",
+                            "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
+                                {
+                                    "include": "text.html.basic"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "meta.block.export.latex.org",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_EXPORT)[ \\t]+(latex)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_EXPORT)[ \\t]*$|(?=^\\*+ )",
+                    "beginCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        },
+                        "2": {
+                            "name": "constant.other.language.org"
+                        },
+                        "3": {
+                            "name": "string.other.header-args.org"
+                        }
+                    },
+                    "endCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        }
+                    },
+                    "patterns": [
+                        {
+                            "begin": "(^|\\G)(\\s*)(.*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_EXPORT[ \\t]*$)",
+                            "contentName": "meta.embedded.block.latex",
+                            "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
+                                {
+                                    "include": "text.tex.latex"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "meta.block.export.markdown.org",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_EXPORT)[ \\t]+(markdown|md)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_EXPORT)[ \\t]*$|(?=^\\*+ )",
+                    "beginCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        },
+                        "2": {
+                            "name": "constant.other.language.org"
+                        },
+                        "3": {
+                            "name": "string.other.header-args.org"
+                        }
+                    },
+                    "endCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        }
+                    },
+                    "patterns": [
+                        {
+                            "begin": "(^|\\G)(\\s*)(.*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_EXPORT[ \\t]*$)",
+                            "contentName": "meta.embedded.block.markdown",
+                            "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                },
+                                {
+                                    "include": "text.html.markdown"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "meta.block.export.unknown.org",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_EXPORT)(?=[ \\t]|$)[ \\t]*(\\S+)?[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_EXPORT)[ \\t]*$|(?=^\\*+ )",
+                    "beginCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        },
+                        "2": {
+                            "name": "constant.other.language.org"
+                        },
+                        "3": {
+                            "name": "string.other.header-args.org"
+                        }
+                    },
+                    "endCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        }
+                    },
+                    "patterns": [
+                        {
+                            "begin": "(^|\\G)(\\s*)(.*)",
+                            "while": "(?i)(^|\\G)(?!\\*+ |[ \\t]*#\\+END_EXPORT[ \\t]*$)",
+                            "contentName": "meta.embedded.block.unknown",
+                            "patterns": [
+                                {
+                                    "include": "#comma-escape"
+                                }
+                            ]
                         }
                     ]
                 }
             ]
         },
-        "common": {
+        "emphasis": {
             "patterns": [
-                {
-                    "include": "#timestamp"
-                },
-                {
-                    "include": "#link"
-                },
                 {
                     "include": "#bold"
                 },
@@ -1879,182 +2545,905 @@
                     "include": "#underline"
                 },
                 {
-                    "include": "#literal"
-                },
-                {
-                    "include": "#code"
-                },
-                {
-                    "include": "#verbatim"
-                },
-                {
-                    "include": "#comment"
-                },
-                {
-                    "include": "#keywords"
-                }
-            ]
-        },
-        "header-matches": {
-            "patterns": [
-                {
-                    "include": "#common"
-                },
-                {
-                    "include": "#todo"
-                },
-                {
-                    "include": "#done"
-                },
-                {
-                    "include": "#userKeywords"
-                }
-            ]
-        },
-        "timestamp": {
-            "patterns": [
-                {
-                    "name": "variable.org",
-                    "match": "\\[\\d{4}-\\d{1,2}-\\d{1,2}(?: \\w{3})?\\]"
-                }
-            ]
-        },
-        "link": {
-            "patterns": [
-                {
-                    "name": "meta.link.inline.org",
-                    "match": "(\\[\\[)([^\\[\\]]+)(\\])(?:(\\[)([^\\[\\]]+)(\\]))?(\\])",
-                    "captures": {
-                        "1": {
-                            "name": "punctuation.definition.string.begin.org"
-                        },
-                        "2": {
-                            "name": "markup.underline.link.org"
-                        },
-                        "3": {
-                            "name": "punctuation.definition.string.end.org"
-                        },
-                        "4": {
-                            "name": "punctuation.definition.string.begin.org"
-                        },
-                        "5": {
-                            "name": "string.other.link.title.org"
-                        },
-                        "6": {
-                            "name": "punctuation.definition.string.end.org"
-                        },
-                        "7": {
-                            "name": "punctuation.definition.string.end.org"
-                        },
-                        "8": {
-                            "name": "punctuation.definition.string.end.org"
-                        }
-                    }
-                }
-            ]
-        },
-        "todo": {
-            "patterns": [
-                {
-                    "name": "invalid.illegal.org",
-                    "match": "\\bTODO\\b"
-                }
-            ]
-        },
-        "done": {
-            "patterns": [
-                {
-                    "name": "keyword.control.org",
-                    "match": "\\bDONE\\b"
-                }
-            ]
-        },
-        "userKeywords": {
-            "patterns": [
-                {
-                    "name": "string.quoted.double.org",
-                    "match": "\\b([A-Z]{3,})\\b"
-                }
-            ]
-        },
-        "bold": {
-            "patterns": [
-                {
-                    "name": "markup.bold.org",
-                    "match": "(^|\\s)\\*[^\\s](.*?[^\\s])?\\*($|\\W)"
-                }
-            ]
-        },
-        "italic": {
-            "patterns": [
-                {
-                    "name": "markup.italic.org",
-                    "match": "(^|\\s)/[^\\s](.*?[^\\s])?/($|\\W)"
-                }
-            ]
-        },
-        "underline": {
-            "patterns": [
-                {
-                    "name": "markup.underline.org",
-                    "match": "(^|\\s)\\_[^\\s](.*?[^\\s])?\\_($|\\W)"
-                }
-            ]
-        },
-        "literal": {
-            "patterns": [
-                {
-                    "name": "markup.italic.org",
-                    "match": "^:.+"
-                }
-            ]
-        },
-        "code": {
-            "patterns": [
-                {
-                    "name": "variable.org",
-                    "match": "(^|\\s)\\~[^\\s](.*?[^\\s])?\\~($|\\W)"
+                    "include": "#strikethrough"
                 }
             ]
         },
         "verbatim": {
             "patterns": [
                 {
-                    "name": "variable.org",
-                    "match": "(^|\\s)\\=[^\\s](.*?[^\\s])?\\=($|\\W)"
-                }
-            ]
-        },
-        "comment": {
-            "patterns": [
-                {
-                    "match": "(^|\\s)(#)\\s(.*)$",
+                    "name": "markup.inline.raw.code.org",
+                    "match": "(?:^|(?<=[-\\s('\"{]))(~)(?=\\S).+?(?<=\\S)(~)(?=[-\\s.,:!?;'\")}\\\\\\[]|$)",
                     "captures": {
-                        "2": {
-                            "name": "punctuation.definition.comment"
+                        "1": {
+                            "name": "punctuation.definition.raw.org"
                         },
-                        "3": {
-                            "name": "comment.line"
+                        "2": {
+                            "name": "punctuation.definition.raw.org"
+                        }
+                    }
+                },
+                {
+                    "name": "markup.inline.raw.verbatim.org",
+                    "match": "(?:^|(?<=[-\\s('\"{]))(=)(?=\\S).+?(?<=\\S)(=)(?=[-\\s.,:!?;'\")}\\\\\\[]|$)",
+                    "captures": {
+                        "1": {
+                            "name": "punctuation.definition.raw.org"
+                        },
+                        "2": {
+                            "name": "punctuation.definition.raw.org"
                         }
                     }
                 }
             ]
         },
-        "keywords": {
+        "plain-links": {
             "patterns": [
                 {
-                    "match": "^(#\\+\\w+:)\\s(.*)$",
+                    "name": "meta.link.angle.org",
+                    "match": "(<)((?:attachment|bbdb|bibtex|docview|doi|elisp|eww|file\\+emacs|file\\+sys|file|ftp|gnus|help|https|http|id|info|irc|mailto|mhe|news|rmail|shell|w3m):[^>\\n]+)(>)",
+                    "captures": {
+                        "1": {
+                            "name": "punctuation.definition.link.begin.org"
+                        },
+                        "2": {
+                            "name": "markup.underline.link.org"
+                        },
+                        "3": {
+                            "name": "punctuation.definition.link.end.org"
+                        }
+                    }
+                },
+                {
+                    "name": "markup.underline.link.org",
+                    "match": "\\b(?:attachment|bbdb|bibtex|docview|doi|elisp|eww|file\\+emacs|file\\+sys|file|ftp|gnus|help|https|http|id|info|irc|mailto|mhe|news|rmail|shell|w3m):(?:[^\\]\\[\\s()<>]|[<(\\[](?:[^\\]\\[\\s()<>]|[<(\\[][^\\]\\[\\s()<>]*[\\])>])*[\\])>])+(?:[^[:punct:]\\s]|/|[<(\\[](?:[^\\]\\[\\s()<>]|[<(\\[][^\\]\\[\\s()<>]*[\\])>])*[\\])>])"
+                }
+            ]
+        },
+        "elements": {
+            "patterns": [
+                {
+                    "include": "#src-blocks"
+                },
+                {
+                    "include": "#export-blocks"
+                },
+                {
+                    "include": "#blocks"
+                },
+                {
+                    "include": "#dynamic-block"
+                },
+                {
+                    "include": "#latex-environment"
+                },
+                {
+                    "include": "#property-drawer"
+                },
+                {
+                    "include": "#drawer"
+                },
+                {
+                    "include": "#keyword"
+                },
+                {
+                    "include": "#comment"
+                },
+                {
+                    "include": "#fixed-width"
+                },
+                {
+                    "include": "#planning"
+                },
+                {
+                    "include": "#clock"
+                },
+                {
+                    "include": "#table"
+                },
+                {
+                    "include": "#horizontal-rule"
+                },
+                {
+                    "include": "#list-item"
+                },
+                {
+                    "include": "#footnote-definition"
+                },
+                {
+                    "include": "#inline"
+                }
+            ]
+        },
+        "inline": {
+            "patterns": [
+                {
+                    "include": "#inline-objects"
+                },
+                {
+                    "include": "#emphasis"
+                }
+            ]
+        },
+        "inline-objects": {
+            "patterns": [
+                {
+                    "include": "#timestamp"
+                },
+                {
+                    "include": "#link"
+                },
+                {
+                    "include": "#plain-links"
+                },
+                {
+                    "include": "#footnote-reference"
+                },
+                {
+                    "include": "#statistics-cookie"
+                },
+                {
+                    "include": "#target"
+                },
+                {
+                    "include": "#macro"
+                },
+                {
+                    "include": "#export-snippet"
+                },
+                {
+                    "include": "#inline-src"
+                },
+                {
+                    "include": "#verbatim"
+                }
+            ]
+        },
+        "blocks": {
+            "patterns": [
+                {
+                    "name": "meta.block.example.org",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_EXAMPLE)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_EXAMPLE)[ \\t]*$|(?=^\\*+ )",
+                    "beginCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        },
+                        "2": {
+                            "name": "string.other.header-args.org"
+                        }
+                    },
+                    "endCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        }
+                    },
+                    "contentName": "markup.raw.block.org",
+                    "patterns": [
+                        {
+                            "include": "#comma-escape"
+                        }
+                    ]
+                },
+                {
+                    "name": "meta.block.comment.org",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_COMMENT)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_COMMENT)[ \\t]*$|(?=^\\*+ )",
+                    "beginCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        },
+                        "2": {
+                            "name": "string.other.header-args.org"
+                        }
+                    },
+                    "endCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        }
+                    },
+                    "contentName": "comment.block.org"
+                },
+                {
+                    "name": "meta.block.verse.org",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_VERSE)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_VERSE)[ \\t]*$|(?=^\\*+ )",
+                    "beginCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        },
+                        "2": {
+                            "name": "string.other.header-args.org"
+                        }
+                    },
+                    "endCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        }
+                    },
+                    "patterns": [
+                        {
+                            "include": "#inline"
+                        }
+                    ]
+                },
+                {
+                    "name": "meta.block.quote.org",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_QUOTE)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_QUOTE)[ \\t]*$|(?=^\\*+ )",
+                    "beginCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        },
+                        "2": {
+                            "name": "string.other.header-args.org"
+                        }
+                    },
+                    "endCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        }
+                    },
+                    "contentName": "markup.quote.org",
+                    "patterns": [
+                        {
+                            "include": "#elements"
+                        }
+                    ]
+                },
+                {
+                    "name": "meta.block.${2:/downcase}.org",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_(\\S+))(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_\\2)[ \\t]*$|(?=^\\*+ )",
+                    "beginCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        },
+                        "3": {
+                            "name": "string.other.header-args.org"
+                        }
+                    },
+                    "endCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        }
+                    },
+                    "patterns": [
+                        {
+                            "include": "#elements"
+                        }
+                    ]
+                }
+            ]
+        },
+        "comma-escape": {
+            "match": "^[ \\t]*(,)(?=,*(?:\\*|#\\+))",
+            "captures": {
+                "1": {
+                    "name": "constant.character.escape.org"
+                }
+            }
+        },
+        "dynamic-block": {
+            "name": "meta.block.dynamic.org",
+            "begin": "(?i)^[ \\t]*(#\\+BEGIN:)[ \\t]*(\\S+)?[ \\t]*(.*)$",
+            "end": "(?i)^[ \\t]*(#\\+END:?)[ \\t]*$|(?=^\\*+ )",
+            "beginCaptures": {
+                "1": {
+                    "name": "keyword.control.block.org"
+                },
+                "2": {
+                    "name": "entity.name.function.dynamic-block.org"
+                },
+                "3": {
+                    "name": "string.other.header-args.org"
+                }
+            },
+            "endCaptures": {
+                "1": {
+                    "name": "keyword.control.block.org"
+                }
+            },
+            "patterns": [
+                {
+                    "include": "#elements"
+                }
+            ]
+        },
+        "latex-environment": {
+            "name": "meta.environment.latex.org",
+            "begin": "^[ \\t]*(\\\\begin\\{([A-Za-z0-9*]+)\\})",
+            "end": "(\\\\end\\{\\2\\})|(?=^\\*+ )",
+            "beginCaptures": {
+                "1": {
+                    "name": "support.function.be.latex.org"
+                }
+            },
+            "endCaptures": {
+                "1": {
+                    "name": "support.function.be.latex.org"
+                }
+            },
+            "contentName": "meta.embedded.block.latex",
+            "patterns": [
+                {
+                    "include": "text.tex.latex"
+                }
+            ]
+        },
+        "property-drawer": {
+            "name": "meta.drawer.properties.org",
+            "begin": "(?i)^[ \\t]*((:)PROPERTIES(:))[ \\t]*$",
+            "end": "(?i)^[ \\t]*((:)END(:))[ \\t]*$|(?=^\\*+ )",
+            "beginCaptures": {
+                "1": {
+                    "name": "entity.name.tag.drawer.org"
+                },
+                "2": {
+                    "name": "punctuation.definition.drawer.org"
+                },
+                "3": {
+                    "name": "punctuation.definition.drawer.org"
+                }
+            },
+            "endCaptures": {
+                "1": {
+                    "name": "entity.name.tag.drawer.org"
+                },
+                "2": {
+                    "name": "punctuation.definition.drawer.org"
+                },
+                "3": {
+                    "name": "punctuation.definition.drawer.org"
+                }
+            },
+            "patterns": [
+                {
+                    "name": "meta.property.org",
+                    "match": "^[ \\t]*((:)\\S+?(:))(?:[ \\t]+(.*?))?[ \\t]*$",
                     "captures": {
                         "1": {
                             "name": "support.type.property-name.org"
                         },
                         "2": {
-                            "name": "meta.structure.dictionary.value.org"
+                            "name": "punctuation.definition.property.org"
+                        },
+                        "3": {
+                            "name": "punctuation.definition.property.org"
+                        },
+                        "4": {
+                            "name": "string.unquoted.property-value.org"
                         }
                     }
                 }
             ]
+        },
+        "drawer": {
+            "name": "meta.drawer.org",
+            "begin": "(?i)^[ \\t]*((:)(?!END:)(?:[-_]|\\w)+(:))[ \\t]*$",
+            "end": "(?i)^[ \\t]*((:)END(:))[ \\t]*$|(?=^\\*+ )",
+            "beginCaptures": {
+                "1": {
+                    "name": "entity.name.tag.drawer.org"
+                },
+                "2": {
+                    "name": "punctuation.definition.drawer.org"
+                },
+                "3": {
+                    "name": "punctuation.definition.drawer.org"
+                }
+            },
+            "endCaptures": {
+                "1": {
+                    "name": "entity.name.tag.drawer.org"
+                },
+                "2": {
+                    "name": "punctuation.definition.drawer.org"
+                },
+                "3": {
+                    "name": "punctuation.definition.drawer.org"
+                }
+            },
+            "patterns": [
+                {
+                    "include": "#elements"
+                }
+            ]
+        },
+        "keyword": {
+            "patterns": [
+                {
+                    "name": "meta.keyword.title.org",
+                    "match": "(?i)^[ \\t]*(#\\+TITLE:)[ \\t]*(.*?)[ \\t]*$",
+                    "captures": {
+                        "1": {
+                            "name": "keyword.other.meta.org"
+                        },
+                        "2": {
+                            "name": "markup.heading.title.org"
+                        }
+                    }
+                },
+                {
+                    "name": "meta.keyword.document-info.org",
+                    "match": "(?i)^[ \\t]*(#\\+(?:SUBTITLE|AUTHOR|EMAIL|DATE):)[ \\t]*(.*?)[ \\t]*$",
+                    "captures": {
+                        "1": {
+                            "name": "keyword.other.meta.org"
+                        },
+                        "2": {
+                            "name": "string.unquoted.document-info.org"
+                        }
+                    }
+                },
+                {
+                    "name": "meta.keyword.tblfm.org",
+                    "match": "(?i)^[ \\t]*(#\\+TBLFM:)[ \\t]*(.*?)[ \\t]*$",
+                    "captures": {
+                        "1": {
+                            "name": "keyword.other.meta.org"
+                        },
+                        "2": {
+                            "name": "string.other.formula.org"
+                        }
+                    }
+                },
+                {
+                    "name": "meta.keyword.caption.org",
+                    "match": "(?i)^[ \\t]*(#\\+CAPTION)(\\[[^\\]]*\\])?(:)[ \\t]*(.*?)[ \\t]*$",
+                    "captures": {
+                        "1": {
+                            "name": "keyword.other.meta.org"
+                        },
+                        "2": {
+                            "name": "variable.parameter.optional.org"
+                        },
+                        "3": {
+                            "name": "keyword.other.meta.org"
+                        },
+                        "4": {
+                            "patterns": [
+                                {
+                                    "include": "#inline"
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "meta.keyword.org",
+                    "match": "^[ \\t]*(#\\+[^\\s:\\[]+)(\\[[^\\]]*\\])?(:)[ \\t]*(.*?)[ \\t]*$",
+                    "captures": {
+                        "1": {
+                            "name": "keyword.other.meta.org"
+                        },
+                        "2": {
+                            "name": "variable.parameter.optional.org"
+                        },
+                        "3": {
+                            "name": "keyword.other.meta.org"
+                        },
+                        "4": {
+                            "name": "string.unquoted.meta.org"
+                        }
+                    }
+                }
+            ]
+        },
+        "comment": {
+            "name": "comment.line.number-sign.org",
+            "match": "^[ \\t]*(#)(?: .*)?$",
+            "captures": {
+                "1": {
+                    "name": "punctuation.definition.comment.org"
+                }
+            }
+        },
+        "fixed-width": {
+            "name": "markup.inline.raw.fixed-width.org",
+            "match": "^[ \\t]*(:)(?: .*)?$",
+            "captures": {
+                "1": {
+                    "name": "punctuation.definition.raw.org"
+                }
+            }
+        },
+        "planning": {
+            "name": "meta.planning.org",
+            "begin": "^[ \\t]*(?=(?:SCHEDULED|DEADLINE|CLOSED):)",
+            "end": "$",
+            "patterns": [
+                {
+                    "name": "keyword.other.planning.org",
+                    "match": "\\b(?:SCHEDULED|DEADLINE|CLOSED):"
+                },
+                {
+                    "include": "#timestamp"
+                }
+            ]
+        },
+        "clock": {
+            "name": "meta.clock.org",
+            "begin": "^[ \\t]*(CLOCK:)",
+            "end": "$",
+            "beginCaptures": {
+                "1": {
+                    "name": "keyword.other.clock.org"
+                }
+            },
+            "patterns": [
+                {
+                    "include": "#timestamp"
+                },
+                {
+                    "match": "(=>)[ \\t]+(\\d+:\\d\\d)",
+                    "captures": {
+                        "1": {
+                            "name": "keyword.operator.duration.org"
+                        },
+                        "2": {
+                            "name": "constant.numeric.duration.org"
+                        }
+                    }
+                }
+            ]
+        },
+        "table": {
+            "patterns": [
+                {
+                    "name": "markup.table.org",
+                    "match": "^[ \\t]*(\\|-.*)$",
+                    "captures": {
+                        "1": {
+                            "name": "punctuation.definition.table.rule.org"
+                        }
+                    }
+                },
+                {
+                    "name": "markup.table.org",
+                    "begin": "^[ \\t]*(?=\\|)",
+                    "end": "$",
+                    "patterns": [
+                        {
+                            "match": "(?<=\\|)[ \\t]*(<(?:[lrc]\\d*|\\d+)>)[ \\t]*(?=\\||$)",
+                            "captures": {
+                                "1": {
+                                    "name": "constant.language.cookie.org"
+                                }
+                            }
+                        },
+                        {
+                            "match": "(?<=\\|)[ \\t]*(:?=[^|\\n]*)",
+                            "captures": {
+                                "1": {
+                                    "name": "string.other.formula.org"
+                                }
+                            }
+                        },
+                        {
+                            "name": "punctuation.separator.table.org",
+                            "match": "\\|"
+                        },
+                        {
+                            "match": "[^|]+",
+                            "captures": {
+                                "0": {
+                                    "patterns": [
+                                        {
+                                            "include": "#inline"
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "markup.table.table-el.org",
+                    "match": "^[ \\t]*(\\+(?:-+\\+)+)[ \\t]*$",
+                    "captures": {
+                        "1": {
+                            "name": "punctuation.definition.table.rule.org"
+                        }
+                    }
+                }
+            ]
+        },
+        "horizontal-rule": {
+            "name": "meta.separator.org",
+            "match": "^[ \\t]*-{5,}[ \\t]*$"
+        },
+        "list-item": {
+            "patterns": [
+                {
+                    "name": "markup.list.unnumbered.org",
+                    "match": "^[ \\t]*([-+]|(?<=[ \\t])\\*)(?=[ \\t]|$)(?:[ \\t]+(\\[@(?:start:)?(?:\\d+|[A-Za-z])\\]))?(?:[ \\t]+(?:(\\[ \\])|(\\[X\\])|(\\[-\\]))(?=[ \\t]|$))?(?:[ \\t]+(\\S.*?)[ \\t]+(::)(?=[ \\t]|$))?",
+                    "captures": {
+                        "1": {
+                            "name": "punctuation.definition.list.begin.org"
+                        },
+                        "2": {
+                            "name": "constant.numeric.counter.org"
+                        },
+                        "3": {
+                            "name": "constant.language.checkbox.unchecked.org"
+                        },
+                        "4": {
+                            "name": "constant.language.checkbox.checked.org"
+                        },
+                        "5": {
+                            "name": "constant.language.checkbox.partial.org"
+                        },
+                        "6": {
+                            "name": "markup.bold.term.org",
+                            "patterns": [
+                                {
+                                    "include": "#inline"
+                                }
+                            ]
+                        },
+                        "7": {
+                            "name": "punctuation.separator.term.org"
+                        }
+                    }
+                },
+                {
+                    "name": "markup.list.numbered.org",
+                    "match": "^[ \\t]*(\\d+[.)])(?=[ \\t]|$)(?:[ \\t]+(\\[@(?:start:)?(?:\\d+|[A-Za-z])\\]))?(?:[ \\t]+(?:(\\[ \\])|(\\[X\\])|(\\[-\\]))(?=[ \\t]|$))?",
+                    "captures": {
+                        "1": {
+                            "name": "punctuation.definition.list.begin.org"
+                        },
+                        "2": {
+                            "name": "constant.numeric.counter.org"
+                        },
+                        "3": {
+                            "name": "constant.language.checkbox.unchecked.org"
+                        },
+                        "4": {
+                            "name": "constant.language.checkbox.checked.org"
+                        },
+                        "5": {
+                            "name": "constant.language.checkbox.partial.org"
+                        }
+                    }
+                }
+            ]
+        },
+        "footnote-definition": {
+            "name": "markup.underline.link.footnote.org",
+            "match": "^\\[fn:(?:[-_]|\\w)+\\]"
+        },
+        "footnote-reference": {
+            "name": "markup.underline.link.footnote.org",
+            "match": "\\[fn:(?:[-_]|\\w)+\\]|\\[fn:(?:[-_]|\\w)*:"
+        },
+        "timestamp": {
+            "patterns": [
+                {
+                    "name": "meta.timestamp.range.org",
+                    "match": "([<\\[]\\d{4}-\\d{2}-\\d{2} ?[^\\]\\r\\n>]*?[\\]>])(--?-?)([<\\[]\\d{4}-\\d{2}-\\d{2} ?[^\\]\\r\\n>]*?[\\]>])",
+                    "captures": {
+                        "1": {
+                            "patterns": [
+                                {
+                                    "include": "#timestamp-single"
+                                }
+                            ]
+                        },
+                        "2": {
+                            "name": "punctuation.separator.range.org"
+                        },
+                        "3": {
+                            "patterns": [
+                                {
+                                    "include": "#timestamp-single"
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "include": "#timestamp-single"
+                },
+                {
+                    "name": "constant.numeric.timestamp.sexp.org",
+                    "match": "<%%\\([^>\\n]+\\)[^\\n>]*>"
+                }
+            ]
+        },
+        "timestamp-single": {
+            "patterns": [
+                {
+                    "name": "constant.numeric.timestamp.active.org",
+                    "match": "<\\d{4}-\\d{2}-\\d{2} ?[^\\]\\r\\n>]*?>"
+                },
+                {
+                    "name": "constant.numeric.timestamp.inactive.org",
+                    "match": "\\[\\d{4}-\\d{2}-\\d{2} ?[^\\]\\r\\n>]*?\\]"
+                }
+            ]
+        },
+        "link": {
+            "name": "meta.link.org",
+            "match": "(\\[\\[)((?:[^\\]\\[\\\\]|\\\\(?:\\\\\\\\)*[\\]\\[]|\\\\+[^\\]\\[])+)(?:(\\]\\[)(.+?))?(\\]\\])",
+            "captures": {
+                "1": {
+                    "name": "punctuation.definition.link.begin.org"
+                },
+                "2": {
+                    "name": "markup.underline.link.org"
+                },
+                "3": {
+                    "name": "punctuation.separator.link.org"
+                },
+                "4": {
+                    "name": "string.other.link.title.org",
+                    "patterns": [
+                        {
+                            "include": "#verbatim"
+                        },
+                        {
+                            "include": "#emphasis"
+                        }
+                    ]
+                },
+                "5": {
+                    "name": "punctuation.definition.link.end.org"
+                }
+            }
+        },
+        "statistics-cookie": {
+            "patterns": [
+                {
+                    "name": "constant.numeric.statistics.done.org",
+                    "match": "\\[100%\\]|\\[(\\d+)/\\1\\]"
+                },
+                {
+                    "name": "constant.numeric.statistics.todo.org",
+                    "match": "\\[\\d*%\\]|\\[\\d*/\\d*\\]"
+                }
+            ]
+        },
+        "target": {
+            "patterns": [
+                {
+                    "name": "entity.name.label.radio-target.org",
+                    "match": "<<<(?:[^<>\\s][^<>\\n]*[^<>\\s]|[^<>\\s])>>>"
+                },
+                {
+                    "name": "entity.name.label.target.org",
+                    "match": "<<(?:[^<>\\s][^<>\\n]*[^<>\\s]|[^<>\\s])>>"
+                }
+            ]
+        },
+        "macro": {
+            "name": "support.function.macro.org",
+            "match": "\\{\\{\\{[A-Za-z][-\\w]*(?:\\(.*?\\))?\\}\\}\\}"
+        },
+        "export-snippet": {
+            "name": "markup.inline.raw.export-snippet.org",
+            "match": "@@[-\\w]+:.*?@@"
+        },
+        "inline-src": {
+            "name": "markup.inline.raw.src.org",
+            "match": "\\bsrc_[^\\s\\[{]+(?:\\[[^\\]\\n]*\\])?\\{[^}\\n]*\\}"
+        },
+        "bold": {
+            "name": "markup.bold.org",
+            "begin": "(?:^|(?<=[-\\s('\"{]))(\\*)(?=\\S)(?=.*?\\S\\*(?=[-\\s.,:!?;'\")}\\\\\\[]|$))",
+            "end": "(?!\\G)(?<=\\S)(\\*)(?=[-\\s.,:!?;'\")}\\\\\\[]|$)|$",
+            "beginCaptures": {
+                "1": {
+                    "name": "punctuation.definition.bold.org"
+                }
+            },
+            "endCaptures": {
+                "1": {
+                    "name": "punctuation.definition.bold.org"
+                }
+            },
+            "patterns": [
+                {
+                    "include": "#inline-objects"
+                },
+                {
+                    "include": "#italic"
+                },
+                {
+                    "include": "#underline"
+                },
+                {
+                    "include": "#strikethrough"
+                }
+            ]
+        },
+        "italic": {
+            "name": "markup.italic.org",
+            "begin": "(?:^|(?<=[-\\s('\"{]))(/)(?=\\S)(?=.*?\\S/(?=[-\\s.,:!?;'\")}\\\\\\[]|$))",
+            "end": "(?!\\G)(?<=\\S)(/)(?=[-\\s.,:!?;'\")}\\\\\\[]|$)|$",
+            "beginCaptures": {
+                "1": {
+                    "name": "punctuation.definition.italic.org"
+                }
+            },
+            "endCaptures": {
+                "1": {
+                    "name": "punctuation.definition.italic.org"
+                }
+            },
+            "patterns": [
+                {
+                    "include": "#inline-objects"
+                },
+                {
+                    "include": "#bold"
+                },
+                {
+                    "include": "#underline"
+                },
+                {
+                    "include": "#strikethrough"
+                }
+            ]
+        },
+        "underline": {
+            "name": "markup.underline.org",
+            "begin": "(?:^|(?<=[-\\s('\"{]))(_)(?=\\S)(?=.*?\\S_(?=[-\\s.,:!?;'\")}\\\\\\[]|$))",
+            "end": "(?!\\G)(?<=\\S)(_)(?=[-\\s.,:!?;'\")}\\\\\\[]|$)|$",
+            "beginCaptures": {
+                "1": {
+                    "name": "punctuation.definition.underline.org"
+                }
+            },
+            "endCaptures": {
+                "1": {
+                    "name": "punctuation.definition.underline.org"
+                }
+            },
+            "patterns": [
+                {
+                    "include": "#inline-objects"
+                },
+                {
+                    "include": "#bold"
+                },
+                {
+                    "include": "#italic"
+                },
+                {
+                    "include": "#strikethrough"
+                }
+            ]
+        },
+        "strikethrough": {
+            "name": "markup.strikethrough.org",
+            "begin": "(?:^|(?<=[-\\s('\"{]))(\\+)(?=\\S)(?=.*?\\S\\+(?=[-\\s.,:!?;'\")}\\\\\\[]|$))",
+            "end": "(?!\\G)(?<=\\S)(\\+)(?=[-\\s.,:!?;'\")}\\\\\\[]|$)|$",
+            "beginCaptures": {
+                "1": {
+                    "name": "punctuation.definition.strikethrough.org"
+                }
+            },
+            "endCaptures": {
+                "1": {
+                    "name": "punctuation.definition.strikethrough.org"
+                }
+            },
+            "patterns": [
+                {
+                    "include": "#inline-objects"
+                },
+                {
+                    "include": "#bold"
+                },
+                {
+                    "include": "#italic"
+                },
+                {
+                    "include": "#underline"
+                }
+            ]
         }
-    },
-    "scopeName": "source.org"
+    }
 }
