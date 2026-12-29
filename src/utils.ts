@@ -144,36 +144,12 @@ export function getStarPrefixCount(prefix: string) {
     return currentLevel;
 }
 
-export function surroundWithText(textEditor: vscode.TextEditor, edit: vscode.TextEditorEdit, surroundingText: string, errorMessage: string) {
-    const selection = vscode.window.activeTextEditor.selection;
-    if (selection.isEmpty) {
-        vscode.window.showErrorMessage(errorMessage);
-    } else {
-        edit.insert(selection.start, surroundingText);
-        edit.insert(selection.end, surroundingText);
-    }
-}
-
-export function prependTextToLine(textEditor: vscode.TextEditor, edit: vscode.TextEditorEdit, prependingText: string) {
-    const cursorPos = getCursorPosition();
-
-    const insertPos = new vscode.Position(cursorPos.line, 0);
-    edit.insert(insertPos, prependingText);
-}
-
 // pos is a position anywhere on the target line
 export function moveToEndOfLine(editor: vscode.TextEditor, pos: vscode.Position) {
     const curLine = getLine(editor.document, pos);
     const endOfLine = curLine.length;
     const endOfLinePos = new vscode.Position(pos.line, endOfLine);
     editor.selections = [new vscode.Selection(endOfLinePos, endOfLinePos)];
-}
-
-export function getKeywords() {
-    const settings = vscode.workspace.getConfiguration("org");
-    const todoKeywords = settings.get<string[]>("todoKeywords");
-    todoKeywords.push(""); // Since 'nothing' can be a TODO
-    return todoKeywords;
 }
 
 export function getExternalLinkSchemes(): string[] {

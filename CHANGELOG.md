@@ -3,7 +3,26 @@ All notable changes to VS Code Org Mode will be documented in this file.
 
 ## [1.1.0-SNAPSHOT]
 ### Added
+- Org's key layout: `TAB`, `S-TAB`, `RET`, `M-RET`, `M-S-RET`, the arrow keys with `alt` and `shift`, and `C-c C-c` act on what the cursor is on, and Org's `C-c` chords are bound (`ctrl+c` on macOS, `ctrl+alt+o` everywhere). The README lists them.
+- Visibility cycling for subtrees and the whole file, and startup visibility
+- Heading commands: insert at point, insert TODO headings, move subtrees, move between headings
+- Plain lists: insert, move, indent and renumber items; checkboxes and statistics cookies
+- TODO sequences per file, fast state selection, `CLOSED` logging, priorities, tags and properties
+- Org's date prompt, timestamp shifting by field, inactive timestamps, `SCHEDULED` and `DEADLINE`
+- Tables: alignment, cell motion, create and convert, rows, columns and rules
+- Source blocks: execute with results, header arguments, tangle, edit in a separate editor, structure templates
+- Capture with templates, refile, archive
+- Store and insert links, `id:` links, descriptive link display
+- Agenda: day and week views, TODO list, tag and property matches, custom commands
+- HTML export and the export dispatcher
+- Emphasis command that replaces and removes markers, and strike-through
+- Highlighting for priorities, tags, cookies, planning lines, drawers, tables, lists and blocks
 ### Changed
+- `alt+left` and `alt+right` promote and demote headings, indent list items and move table columns, as in Org. Changing a TODO state or a date is now on `shift+left` and `shift+right`.
+- `org.timestamp` asks for a date instead of inserting today's
+- The emphasis commands insert an empty pair when nothing is selected
+- "Org: Verbose" is now titled "Org: Verbatim"
+- Requires VS Code 1.87 or later
 
 ## [1.0.0]
 ### Added

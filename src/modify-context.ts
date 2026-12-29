@@ -1,44 +1,31 @@
-import * as vscode from 'vscode';
-import getCursorContext, { DATE, TODO } from './cursor-context';
-import * as Datetime from './simple-datetime';
-import nextTodo from './todo-switch';
+import * as vscode from "vscode";
+import { runCoreCommand } from "./core-command";
+import { CoreCommand, firstOf } from "./core/edit";
+import { timestampDownDay, timestampUpDay } from "./core/timestamp-commands";
+import { todoLeft, todoRight } from "./core/todo";
 
-export const UP = "UP";
-export const DOWN = "DOWN";
+/** Org's S-RIGHT: the timestamp at the cursor a day later, else the heading's next TODO state. */
+export const incrementContext: CoreCommand = firstOf(
+  (ctx) => timestampUpDay(ctx),
+  todoRight,
+);
 
-// If any new contexts are created (Such as TODO), switch for the dataLabel here
-function modifyContext(textEditor: vscode.TextEditor, edit: vscode.TextEditorEdit, action: string) {
-    const ctx = getCursorContext(textEditor, edit);
+/** Org's S-LEFT: a day earlier, or the previous TODO state. */
+export const decrementContext: CoreCommand = firstOf(
+  (ctx) => timestampDownDay(ctx),
+  todoLeft,
+);
 
-    if (!ctx) {
-        vscode.window.showErrorMessage("No context to modify");
-        return;
-    }
-
-    switch (ctx.dataLabel) {
-        case DATE: {
-            const newDateString = Datetime.modifyDate(ctx.data, action);
-            edit.replace(ctx.range, newDateString);
-            break;
-        } case TODO: {
-            const newTodoString = nextTodo(ctx.data, action);
-            if (newTodoString === "") {
-                // Must remove extra space
-                const oldEnd = ctx.range.end;
-                const newEnd = oldEnd.with({ character: oldEnd.character + 1 });
-                const oldRange = ctx.range;
-                ctx.range = oldRange.with({ end: newEnd });
-            }
-            edit.replace(ctx.range, newTodoString);
-            break;
+export function registerModifyContext(context: vscode.ExtensionContext): void {
+  const register = (id: string, command: CoreCommand) =>
+    context.subscriptions.push(
+      vscode.commands.registerCommand(id, async () => {
+        const editor = vscode.window.activeTextEditor;
+        if (editor && !(await runCoreCommand(editor, command))) {
+          vscode.window.showErrorMessage("No context to modify");
         }
-    }
-}
-
-export function incrementContext(textEditor: vscode.TextEditor, edit: vscode.TextEditorEdit) {
-    modifyContext(textEditor, edit, UP);
-}
-
-export function decrementContext(textEditor: vscode.TextEditor, edit: vscode.TextEditorEdit) {
-    modifyContext(textEditor, edit, DOWN);
+      }),
+    );
+  register("org.incrementContext", incrementContext);
+  register("org.decrementContext", decrementContext);
 }

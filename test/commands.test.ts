@@ -224,7 +224,7 @@ suite('Commands', () => {
         const expected = `<${datefns.format(new Date(), 'YYYY-MM-DD ddd')}>`;
 
         await inTextEditor({ language: 'org', content: initial }, async (_, document) => {
-            await vscode.commands.executeCommand('org.timestamp');
+            await vscode.commands.executeCommand('org.timestamp', { input: '' });
             assert.equal(document.getText(), expected);
         });
     });
@@ -247,7 +247,7 @@ suite('Commands', () => {
             '** \n' +
             '** Header again\n' +
             '    And some more content here\n' +
-            '* ';
+            '* \n';
 
         await inTextEditor({ language: 'org', content: initial }, async (editor, document) => {
             // Invoke while standing on 'Header'

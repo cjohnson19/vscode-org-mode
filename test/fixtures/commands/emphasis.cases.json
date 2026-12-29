@@ -1,0 +1,326 @@
+[
+  {
+    "name": "word in a sentence",
+    "command": "emphasize",
+    "form": "(org-emphasize ?*)",
+    "input": "Some ⁁text‸ here\n",
+    "args": [
+      "*"
+    ]
+  },
+  {
+    "name": "point before mark",
+    "command": "emphasize",
+    "form": "(org-emphasize ?*)",
+    "input": "Some ‸text⁁ here\n",
+    "args": [
+      "*"
+    ]
+  },
+  {
+    "name": "swap the marker",
+    "command": "emphasize",
+    "form": "(org-emphasize ?/)",
+    "input": "Some ⁁*text*‸ here\n",
+    "args": [
+      "/"
+    ]
+  },
+  {
+    "name": "same marker again",
+    "command": "emphasize",
+    "form": "(org-emphasize ?*)",
+    "input": "Some ⁁*text*‸ here\n",
+    "args": [
+      "*"
+    ]
+  },
+  {
+    "name": "remove the marker",
+    "command": "emphasize",
+    "form": "(org-emphasize ?\\s)",
+    "input": "Some ⁁*text*‸ here\n",
+    "args": [
+      " "
+    ]
+  },
+  {
+    "name": "remove where there is none",
+    "command": "emphasize",
+    "form": "(org-emphasize ?\\s)",
+    "input": "Some ⁁text‸ here\n",
+    "args": [
+      " "
+    ]
+  },
+  {
+    "name": "nested markers",
+    "command": "emphasize",
+    "form": "(org-emphasize ?_)",
+    "input": "Some ⁁*/text/*‸ here\n",
+    "args": [
+      "_"
+    ]
+  },
+  {
+    "name": "verbatim",
+    "command": "emphasize",
+    "form": "(org-emphasize ?=)",
+    "input": "Some ⁁text‸ here\n",
+    "args": [
+      "="
+    ]
+  },
+  {
+    "name": "code",
+    "command": "emphasize",
+    "form": "(org-emphasize ?~)",
+    "input": "Some ⁁text‸ here\n",
+    "args": [
+      "~"
+    ]
+  },
+  {
+    "name": "strike-through",
+    "command": "emphasize",
+    "form": "(org-emphasize ?+)",
+    "input": "Some ⁁text‸ here\n",
+    "args": [
+      "+"
+    ]
+  },
+  {
+    "name": "part of a word",
+    "command": "emphasize",
+    "form": "(org-emphasize ?~)",
+    "input": "so⁁me te‸xt\n",
+    "args": [
+      "~"
+    ]
+  },
+  {
+    "name": "before punctuation",
+    "command": "emphasize",
+    "form": "(org-emphasize ?*)",
+    "input": "⁁word‸, next\n",
+    "args": [
+      "*"
+    ]
+  },
+  {
+    "name": "inside parentheses",
+    "command": "emphasize",
+    "form": "(org-emphasize ?*)",
+    "input": "(⁁word‸)\n",
+    "args": [
+      "*"
+    ]
+  },
+  {
+    "name": "after a quote",
+    "command": "emphasize",
+    "form": "(org-emphasize ?*)",
+    "input": "\"⁁word‸\"\n",
+    "args": [
+      "*"
+    ]
+  },
+  {
+    "name": "after a letter",
+    "command": "emphasize",
+    "form": "(org-emphasize ?*)",
+    "input": "a⁁word‸ b\n",
+    "args": [
+      "*"
+    ]
+  },
+  {
+    "name": "before a letter",
+    "command": "emphasize",
+    "form": "(org-emphasize ?*)",
+    "input": "a ⁁word‸b\n",
+    "args": [
+      "*"
+    ]
+  },
+  {
+    "name": "one character",
+    "command": "emphasize",
+    "form": "(org-emphasize ?*)",
+    "input": "a ⁁b‸ c\n",
+    "args": [
+      "*"
+    ]
+  },
+  {
+    "name": "a lone marker",
+    "command": "emphasize",
+    "form": "(org-emphasize ?/)",
+    "input": "a ⁁*‸ c\n",
+    "args": [
+      "/"
+    ]
+  },
+  {
+    "name": "two markers",
+    "command": "emphasize",
+    "form": "(org-emphasize ?/)",
+    "input": "a ⁁**‸ c\n",
+    "args": [
+      "/"
+    ]
+  },
+  {
+    "name": "at the start of the file",
+    "command": "emphasize",
+    "form": "(org-emphasize ?*)",
+    "input": "⁁word‸ b\n",
+    "args": [
+      "*"
+    ]
+  },
+  {
+    "name": "at the end of the file",
+    "command": "emphasize",
+    "form": "(org-emphasize ?*)",
+    "input": "a ⁁word‸",
+    "args": [
+      "*"
+    ]
+  },
+  {
+    "name": "across lines",
+    "command": "emphasize",
+    "form": "(org-emphasize ?*)",
+    "input": "a ⁁one\ntwo‸ b\n",
+    "args": [
+      "*"
+    ]
+  },
+  {
+    "name": "whole line",
+    "command": "emphasize",
+    "form": "(org-emphasize ?*)",
+    "input": "a\n⁁word‸\nb\n",
+    "args": [
+      "*"
+    ]
+  },
+  {
+    "name": "no selection inside a word",
+    "command": "emphasize",
+    "form": "(org-emphasize ?*)",
+    "input": "ab‸cd\n",
+    "args": [
+      "*"
+    ]
+  },
+  {
+    "name": "no selection at the start of a line",
+    "command": "emphasize",
+    "form": "(org-emphasize ?*)",
+    "input": "‸text\n",
+    "args": [
+      "*"
+    ]
+  },
+  {
+    "name": "no selection after a space",
+    "command": "emphasize",
+    "form": "(org-emphasize ?*)",
+    "input": "text ‸\n",
+    "args": [
+      "*"
+    ]
+  },
+  {
+    "name": "no selection at the end of the file",
+    "command": "emphasize",
+    "form": "(org-emphasize ?*)",
+    "input": "text‸",
+    "args": [
+      "*"
+    ]
+  },
+  {
+    "name": "no selection on an empty line",
+    "command": "emphasize",
+    "form": "(org-emphasize ?*)",
+    "input": "a\n‸\nb\n",
+    "args": [
+      "*"
+    ]
+  },
+  {
+    "name": "no selection between spaces",
+    "command": "emphasize",
+    "form": "(org-emphasize ?/)",
+    "input": "a ‸ b\n",
+    "args": [
+      "/"
+    ]
+  },
+  {
+    "name": "no selection, remove",
+    "command": "emphasize",
+    "form": "(org-emphasize ?\\s)",
+    "input": "ab‸cd\n",
+    "args": [
+      " "
+    ]
+  },
+  {
+    "name": "unknown marker",
+    "command": "emphasize",
+    "form": "(org-emphasize ?x)",
+    "input": "Some ⁁text‸ here\n",
+    "args": [
+      "x"
+    ]
+  },
+  {
+    "name": "before a bracket",
+    "command": "emphasize",
+    "form": "(org-emphasize ?*)",
+    "input": "⁁word‸[1]\n",
+    "args": [
+      "*"
+    ]
+  },
+  {
+    "name": "before a backslash",
+    "command": "emphasize",
+    "form": "(org-emphasize ?*)",
+    "input": "⁁word‸\\\\\n",
+    "args": [
+      "*"
+    ]
+  },
+  {
+    "name": "after a dash",
+    "command": "emphasize",
+    "form": "(org-emphasize ?*)",
+    "input": "a-⁁word‸-b\n",
+    "args": [
+      "*"
+    ]
+  },
+  {
+    "name": "after a brace",
+    "command": "emphasize",
+    "form": "(org-emphasize ?*)",
+    "input": "{⁁word‸}\n",
+    "args": [
+      "*"
+    ]
+  },
+  {
+    "name": "after a tab",
+    "command": "emphasize",
+    "form": "(org-emphasize ?*)",
+    "input": "a\t⁁word‸\tb\n",
+    "args": [
+      "*"
+    ]
+  }
+]
