@@ -1,16 +1,12 @@
 # VS Code Org Mode
-[![Version](https://vsmarketplacebadge.apphb.com/version/vscode-org-mode.org-mode.svg)](https://marketplace.visualstudio.com/items?itemName=vscode-org-mode.org-mode)
-[![Installs](https://vsmarketplacebadge.apphb.com/installs/vscode-org-mode.org-mode.svg)](https://marketplace.visualstudio.com/items?itemName=vscode-org-mode.org-mode)
-[![Ratings](https://vsmarketplacebadge.apphb.com/rating/vscode-org-mode.org-mode.svg)](https://marketplace.visualstudio.com/items?itemName=vscode-org-mode.org-mode)
-[![Travis](https://img.shields.io/travis/com/vscode-org-mode/vscode-org-mode.svg)](https://travis-ci.com/vscode-org-mode/vscode-org-mode)
-[![codecov](https://codecov.io/gh/vscode-org-mode/vscode-org-mode/branch/master/graph/badge.svg)](https://codecov.io/gh/vscode-org-mode/vscode-org-mode)
-[![License](https://img.shields.io/github/license/vscode-org-mode/vscode-org-mode.svg)](./LICENSE.txt)
 
-:warning: The publisher name was changed, **tootone/org-mode has become vscode-org-mode/org-mode** :warning:
+VS Code Org Mode is a port of [Org mode for Emacs](https://orgmode.org/) to Visual Studio Code. Org lets you keep notes, maintain TODO lists, and author documents, all in plain text.
 
-VS Code Org Mode is an extension for Visual Studio Code inspired by the venerable [Org mode for Emacs](http://orgmode.org/). Org lets you keep notes, maintain TODO lists, and author documents, all in plain text.
+This is a rewrite of [vscode-org-mode](https://github.com/vscode-org-mode/vscode-org-mode), and this repository is a fork of that project. Every command the original had is still here. They were rebuilt on a parser that follows Emacs's `org-element`, and much more of Org was added on top. Most commands are tested against recordings of what Emacs does with the same input.
 
-We welcome issues, feature requests, and contributions to the [repo](https://github.com/vscode-org-mode/vscode-org-mode).
+The rewrite covers the core of Org mode and leaves some of it out. For example, table formulas are not evaluated, and HTML is the only export back-end.
+
+It is not published on the VS Code Marketplace. The Org Mode extension listed there is an old release of the original. See [Installation](#installation) to build this one.
 
 ## Features
 
@@ -177,42 +173,42 @@ TODO keywords can be customized in `settings.json`. For example:
 
 ## Installation
 
-Org Mode can be installed in a number of ways:
-  - Launch VS Code Quick Open (Linux / Windows: <kbd>ctrl</kbd>+<kbd>P</kbd>; Mac: <kbd>cmd</kbd>+<kbd>P</kbd>) and type `ext install org-mode`.
-  - Search for `org mode` in the `Extensions` view in VS Code.
+The rewrite is not on the VS Code Marketplace, so it is built from source. You need [Node.js](https://nodejs.org/) and the `code` command on your `PATH`.
 
-![install](images/screenshots/14_install.gif)
+```sh
+git clone https://github.com/cjohnson19/vscode-org-mode.git
+cd vscode-org-mode
+npm install
+npx @vscode/vsce package --out org-mode.vsix
+code --install-extension org-mode.vsix
+```
+
+If you have the Org Mode extension from the Marketplace installed, uninstall or disable it first. Both extensions handle `.org` files and register commands under the same names.
 
 ## Activation
 
 The extension can be activated in two ways:
 1. Save a file with the extension `.org`.
 2. Change the language mode to `Org` by either
-    - Clicking in the lower right corner to the left of the smiley face
+    - Clicking the language name in the lower right corner of the window
     - Typing `change language mode` into the command palette
     - Using the default shortcut
         - Linux / Windows: <kbd>ctrl</kbd>+<kbd>k</kbd> <kbd>m</kbd>
         - Mac: <kbd>cmd</kbd>+<kbd>k</kbd> <kbd>m</kbd>
 
-## Docs
-
-Detailed documentation is kept in the [GitHub Wiki](https://github.com/vscode-org-mode/vscode-org-mode/wiki).
-
 ## Contributing
 
-We welcome contributions to the GitHub repo. Here are basic guidelines for conventions.
-
-Join the community [here](https://gitter.im/vscode-org-mode/Lobby).
+Contributions are welcome as pull requests to [this repository](https://github.com/cjohnson19/vscode-org-mode). Here are basic guidelines for conventions.
 
 ### Naming
 
-The full name of this project is `VS Code Org Mode`. It is abbreviated `vscode-org-mode`. In the VS Code Marketplace, it is listed as `Org Mode`.
+The full name of this project is `VS Code Org Mode`. It is abbreviated `vscode-org-mode`. In VS Code, the extension is listed as `Org Mode`.
 
 Commands are prefixed with `org.` and followed by camel case, eg `org.insertHeadingRespectContent`. Command titles are prefixed with `Org: ` and followed by capitalized words separated by spaces, eg `Org: Insert Heading Respect Content`.
 
 Filenames use kebab case, eg `header-functions.ts`.
 
-When referring to the original Org mode, we capitalize the "O" and leave the "m" lower case. This is in keeping with the original team's usage on [orgmode.org](http://orgmode.org/).
+When referring to Org mode for Emacs, we capitalize the "O" and leave the "m" lower case. This follows the usage on [orgmode.org](https://orgmode.org/).
 
 ### Code
 
@@ -224,11 +220,13 @@ Use ESLint: `npm run lint`.
 - `develop` is the main branch into which new features are merged. It is protected from direct pushes, so all changes come from pull requests.
 - Features: For all new additions, create a new feature branch. When complete, create a pull request into `develop` for that branch. Optionally, prefix feature branch names with `feature/`.
 
-## Gratitude
+## Credits
 
-The original Org mode was written for Emacs by Carsten Dominik, with the help and support of [an impressive list of geniuses](http://orgmode.org/org.html#History-and-Acknowledgments). Our work is inspired by though not associated with their original masterpiece. In addition, many aspects of the extension were inspired by [the Spacemacs Org layer](https://github.com/syl20bnr/spacemacs/tree/master/layers/%2Bemacs/org).
+This project started from [vscode-org-mode](https://github.com/vscode-org-mode/vscode-org-mode). Thanks to its authors and contributors for the extension this rewrite grew out of.
 
-Our unicorn icon is based on an image by [M. Turan Ercan](https://thenounproject.com/mte/) for [the Noun Project](https://thenounproject.com/). We're grateful to them for making the image available under the Creative Commons license.
+Org mode was written for Emacs by Carsten Dominik, with help from [many contributors](https://orgmode.org/org.html#History-and-Acknowledgments). This extension is a port of their work and is not affiliated with the Org mode project. The original extension also drew on [the Spacemacs Org layer](https://github.com/syl20bnr/spacemacs/tree/master/layers/%2Bemacs/org).
+
+The unicorn icon comes from the original project. It is based on an image by [M. Turan Ercan](https://thenounproject.com/mte/) for [the Noun Project](https://thenounproject.com/), made available under the Creative Commons license.
 
 ## License
 
@@ -236,18 +234,16 @@ This work is available under the [GNU General Public License v3](https://www.gnu
 
 ## Requirements
 
-Install the extension. The rest will be taken care of.
+VS Code 1.87 or later.
+
+Running a source block needs the program for its language installed, e.g., `python3` for Python or `node` for JavaScript. `org.babel.commands` sets which command runs each language.
 
 ## Known Issues
 
 ### Colorization
 
-Colorization, bolding, italicization, and other modes of highlighting are handled differently by different themes. We have prioritized supporting the default VS Code themes (Dark+ and Light+). This prioritization means that some colors may not appear as expected in other themes, or that opportunities for more variance have been missed.
-
-### Others
-
-See [GitHub Issues](https://github.com/vscode-org-mode/vscode-org-mode/issues).
+Themes handle colors, bold and italics differently. The default VS Code themes (Dark+ and Light+) were supported first, so some colors may not appear as expected in other themes.
 
 ## Release Notes
 
-See [CHANGELOG.md](https://github.com/vscode-org-mode/vscode-org-mode/blob/develop/CHANGELOG.md).
+See [CHANGELOG.md](./CHANGELOG.md).
