@@ -1,14 +1,14 @@
 === smart quotes
 #+OPTIONS: ':t
 He said "hello" and it's 'fine'.
-=== citation | differs
+=== citation | differs | md:differs
 See [cite:@key] for details.
-=== babel call | differs
+=== babel call | differs | md:differs
 #+CALL: nothing()
 Text.
-=== inline babel call | differs
+=== inline babel call | differs | md:differs
 A call_nothing() here.
-=== eval macro | differs
+=== eval macro | differs | md:differs
 #+MACRO: sum (eval (+ 1 2))
 {{{sum}}}
 === heading with link to itself and code

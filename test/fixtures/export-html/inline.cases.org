@@ -104,7 +104,7 @@ Second paragraph with a list:
 Text[fn:missing].
 === export snippets
 Text @@html:<span class="x">raw</span>@@ and @@latex:\LaTeX@@ gone and @@html:@@.
-=== inline source | differs
+=== inline source | differs | md:differs
 Call src_python{print("a < b")} and src_sh[:results output]{echo hi}.
 === latex fragments
 Inline $a < b$ and \(c > d\) and display $$e = mc^2$$ and \[x\] and \begin{equation}y\end{equation}.

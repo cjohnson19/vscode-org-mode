@@ -22,7 +22,6 @@ import {
   Info,
   Transcoder,
   exportData,
-  exportDataWith,
   mapNodes,
   nextElements,
   previousElement,
@@ -38,12 +37,10 @@ import {
 import {
   closeTag,
   encode,
-  isBlank,
   isFancy,
   isHtml5,
   plainText,
   translated,
-  trim,
 } from "./html-common";
 import { infoUrl } from "./info-links";
 import { pageTemplate } from "./html-template";
@@ -58,6 +55,7 @@ import {
   resolveRadioLink,
 } from "./links";
 import { OptionSpec, isOn, item, keyword, textOf } from "./options";
+import { isBlank, numberText, trim } from "./strings";
 import {
   cellAlignment,
   endsColumnGroup,
@@ -68,6 +66,7 @@ import {
   startsColumnGroup,
   startsRowGroup,
 } from "./tables";
+import { headlinesToc, tocEntryTitle } from "./toc";
 import {
   ExportNode,
   NodeType,
@@ -77,7 +76,6 @@ import {
   fromObject,
   isObject,
   parentElement,
-  parseSecondary,
 } from "./tree";
 
 const HTML_OPTIONS: OptionSpec[] = [
@@ -102,7 +100,8 @@ const HTML_OPTIONS: OptionSpec[] = [
 
 const TOPLEVEL_HLEVEL = 2;
 const IMAGE = /\.(?:avif|gif|jpe?g|png|svg|webp)/i;
-const IMAGE_RULES: ImageRules = [
+/** `org-html-inline-image-rules`. */
+export const IMAGE_RULES: ImageRules = [
   ["file", IMAGE],
   ["http", IMAGE],
   ["https", IMAGE],
@@ -168,7 +167,8 @@ const reference = (node: ExportNode, info: Info, namedOnly = false): string | nu
     : getReference(node, info);
 };
 
-const anchor = (id: string | null, text: string, attributes: string): string =>
+/** `org-html--anchor`. */
+export const anchor = (id: string | null, text: string, attributes: string): string =>
   `<a${id === null ? "" : ` id="${id}"`}${attributes}>${text}</a>`;
 
 const fixClassName = (name: string): string => name.replace(/[^a-zA-Z0-9_]/g, "_");
@@ -318,29 +318,12 @@ const headline: Transcoder = (node, contents, info) => {
   ].join("");
 };
 
-const TOC_TRANSCODERS: Backend["transcoders"] = {
-  "footnote-reference": () => null,
-  link: (node, contents, info) =>
-    contents ?? plainText(node.rawLink, info),
-  "radio-target": (_node, contents) => contents,
-  target: () => null,
-};
-
-const tocTitle = (node: ExportNode, info: Info): string => {
-  const alternative = node.properties.ALT_TITLE;
-  return exportDataWith(
-    alternative === undefined ? node.secondary : parseSecondary(alternative, "headline"),
-    TOC_TRANSCODERS,
-    info,
-  );
-};
-
 /** `org-html--format-toc-headline`. */
 const tocEntry = (node: ExportNode, info: Info): string => {
   const number = headlineNumber(node, info);
   const text = formatHeadline(
     node,
-    tocTitle(node, info),
+    tocEntryTitle(node, info),
     info.options.withTags === true ? node.tags : [],
     info,
   );
@@ -442,13 +425,8 @@ const keywordLine: Transcoder = (node, _contents, info) => {
   if (node.key === "HTML") return node.value;
   if (node.key !== "TOC") return null;
   if (node.value in LISTINGS) return listOf(LISTINGS[node.value], info);
-  if (!/\bheadlines\b/i.test(node.value)) return null;
-  const depth = /\b[0-9]+\b/.exec(node.value);
-  return tableOfContents(
-    depth ? Number(depth[0]) : null,
-    info,
-    /\blocal\b/i.test(node.value) ? node : null,
-  );
+  const toc = headlinesToc(node.value);
+  return toc && tableOfContents(toc.depth, info, toc.local ? node : null);
 };
 
 /** `org-html-do-format-code`, without colors: htmlize is an Emacs package. */
@@ -726,11 +704,6 @@ const linkAttributes = (link: ExportNode, info: Info): Plist => {
     : [];
 };
 
-const numberText = (number: number | number[] | null): string | null => {
-  if (number === null) return null;
-  return Array.isArray(number) ? number.join(".") : String(number);
-};
-
 const internalLink = (
   link: ExportNode,
   description: string | null,
@@ -932,7 +905,7 @@ const transcoders: Backend["transcoders"] = {
  * `org-export-insert-image-links`: a description that is nothing but the
  * address of an image becomes that image.
  */
-const insertImageLinks = (tree: ExportNode): void =>
+export const insertImageLinks = (tree: ExportNode): void =>
   flatten(tree)
     .filter((node) => node.type === "link" && node.rawValue.trim() !== "")
     .forEach((node) => {

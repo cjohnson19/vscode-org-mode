@@ -1,0 +1,62 @@
+{
+  "simple macro": {
+    "md": "\n# Table of Contents\n\n\n\nHello, World! and Hello, Org!.\n\n"
+  },
+  "macro arguments": {
+    "md": "\n# Table of Contents\n\n\n\n(a| b|) (a, b| c|) (||) (x | y | z)\n\n"
+  },
+  "macro expanding to markup": {
+    "md": "\n# Table of Contents\n\n\n\nPress <kbd>C-c C-e</kbd> to **export**.\n\n"
+  },
+  "nested macros": {
+    "md": "\n# Table of Contents\n\n\n\n<[x]>\n\n"
+  },
+  "builtin title author email": {
+    "md": "\n# Table of Contents\n\n\n\nThe Title by Jane Doe (jane@example.org).\n\n"
+  },
+  "date macro": {
+    "md": "\n# Table of Contents\n\n\n\nOn <span class=\"timestamp-wrapper\"><span class=\"timestamp\">&lt;2026-03-04 Wed&gt; </span></span> or 2026 or 04 March 2026.\n\n"
+  },
+  "date macro plain text": {
+    "md": "\n# Table of Contents\n\n\n\nOn Some day and Some day.\n\n"
+  },
+  "time macro": {
+    "md": "\n# Table of Contents\n\n\n\nNow 2026-12-28 10:00 and Monday 28 Dec 26.\n\n"
+  },
+  "keyword macro": {
+    "md": "\n# Table of Contents\n\n\n\none two Sub []\n\n"
+  },
+  "property macro": {
+    "md": "\n# Table of Contents\n\n1.  [Heading](#org75b57c1)\n    1.  [Child](#orga8eeb79)\n\n\n<a id=\"org75b57c1\"></a>\n\n# Heading\n\nVersion 1.2 and [].\n\n\n<a id=\"orga8eeb79\"></a>\n\n## Child\n\nNo inheritance: [] but 1.2.\n\n"
+  },
+  "counter macro": {
+    "md": "\n# Table of Contents\n\n\n\n1 2 1 3 2 2 10 11 1 2\n\n"
+  },
+  "macro in heading and table and list": {
+    "md": "\n# Table of Contents\n\n1.  [Version 9.7](#org91b4e38)\n\n\n\n<a id=\"org91b4e38\"></a>\n\n# Version 9.7\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-left\" />\n\n<col  class=\"org-right\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">Org</td>\n<td class=\"org-right\">9.7</td>\n</tr>\n</tbody>\n</table>\n\n-   **item 9.7:** desc 9.7\n\n"
+  },
+  "macro not expanded in code": {
+    "md": "\n# Table of Contents\n\n\n\nIn `{{{v}}}` and `{{{v}}}` and:\n\n    {{{v}}}\n\n    {{{v}}}\n\n"
+  },
+  "macro in title keyword": {
+    "md": "\n# Table of Contents\n\n\n\nOrg 9.7\n\n"
+  },
+  "undefined macro": {
+    "error": "Undefined Org macro: nope; aborting"
+  },
+  "macro keeps trailing space": {
+    "md": "\n# Table of Contents\n\n\n\nword word  end.\n\n"
+  },
+  "first definition wins": {
+    "md": "\n# Table of Contents\n\n\n\nfirst\n\n"
+  },
+  "macro in caption": {
+    "md": "\n# Table of Contents\n\n\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n<caption class=\"t-above\"><span class=\"table-number\">Table 1:</span> Org 9.7</caption>\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">a</td>\n</tr>\n</tbody>\n</table>\n\n"
+  },
+  "macro with newline argument": {
+    "md": "\n# Table of Contents\n\n\n\none and  two\n\n"
+  },
+  "results macro left alone": {
+    "md": "\n# Table of Contents\n\n\n\nA `42` here.\n\n"
+  }
+}

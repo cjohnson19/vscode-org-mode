@@ -1,0 +1,149 @@
+{
+  "emphasis": {
+    "md": "\n# Table of Contents\n\n\n\nSome **bold**, *italic*, <span class=\"underline\">underline</span>, <del>strike</del>, `verbatim` and `code` text.\n\n"
+  },
+  "nested emphasis": {
+    "md": "\n# Table of Contents\n\n\n\nA ***bold italic*** and <span class=\"underline\">**underlined bold**</span> with **bold `code` inside**.\n\n"
+  },
+  "emphasis across lines": {
+    "md": "\n# Table of Contents\n\n\n\nA **bold that\nspans** two lines and *italic\ntoo*.\n\n"
+  },
+  "emphasis that is not": {
+    "md": "\n# Table of Contents\n\n\n\nA \\* b \\* and a/b/c and 2\\*3\\*4 and snake<sub>case</sub><sub>name</sub> and `a` b=.\n\n"
+  },
+  "escaping": {
+    "md": "\n# Table of Contents\n\n\n\nTom & Jerry <tag> \"quoted\" 'single' a > b < c.\n\n"
+  },
+  "verbatim keeps markup": {
+    "md": "\n# Table of Contents\n\n\n\n`<b> & *not bold*` and `a < b`.\n\n"
+  },
+  "special strings": {
+    "md": "\n# Table of Contents\n\n\n\nAn en&#x2013;dash, an em&#x2014;dash, ellipsis&#x2026; and a soft\\&#x00ad;hyphen. Also &#x2013; alone and -&#x2014; four.\n\n"
+  },
+  "entities": {
+    "md": "\n# Table of Contents\n\n\n\n&alpha; &beta;x &rarr; &nbsp; &copy; 2026 &Agrave; &le; &quot; \\unknownthing &pi;r and &alpha;<sub>1</sub>.\n\n"
+  },
+  "subscript and superscript": {
+    "md": "\n# Table of Contents\n\n\n\nH<sub>2O</sub> and x<sup>2</sup> and a<sub>i,j</sub> and e<sup>-x</sup> and x<sub>y</sub><sub>z</sub> and A<sup>\\*</sup> and a<sub>b</sub><sup>c</sup>.\n\n"
+  },
+  "subscript needs a word before": {
+    "md": "\n# Table of Contents\n\n\n\n\\_nothing and ^nothing and a \\_b and (x)<sub>1</sub>.\n\n"
+  },
+  "line breaks": {
+    "md": "\n# Table of Contents\n\n\n\nFirst line  \nsecond line   \nthird line.\n\n"
+  },
+  "line break not at end": {
+    "md": "\n# Table of Contents\n\n\n\nA \\\\\\\\ in the middle.\n\n"
+  },
+  "timestamps": {
+    "md": "\n# Table of Contents\n\n\n\nActive <span class=\"timestamp-wrapper\"><span class=\"timestamp\">&lt;2026-03-04 Wed&gt; </span></span> inactive <span class=\"timestamp-wrapper\"><span class=\"timestamp\">[2026-03-04 Wed 12:30] </span></span> range <span class=\"timestamp-wrapper\"><span class=\"timestamp\">&lt;2026-03-04 Wed&gt;&#x2013;&lt;2026-03-06 Fri&gt; </span></span> time range <span class=\"timestamp-wrapper\"><span class=\"timestamp\">&lt;2026-03-04 Wed 10:00-12:00&gt; </span></span> repeater <span class=\"timestamp-wrapper\"><span class=\"timestamp\">&lt;2026-03-04 Wed +1w&gt;</span></span>.\n\n"
+  },
+  "timestamp alone": {
+    "md": "\n# Table of Contents\n\n\n\n<span class=\"timestamp-wrapper\"><span class=\"timestamp\">&lt;2026-03-04 Wed&gt;</span></span>\n\n"
+  },
+  "timestamps alone on lines": {
+    "md": "\n# Table of Contents\n\n\n\n<span class=\"timestamp-wrapper\"><span class=\"timestamp\">&lt;2026-03-04 Wed&gt;</span></span>\n<span class=\"timestamp-wrapper\"><span class=\"timestamp\">[2026-03-05 Thu]</span></span>\n\n"
+  },
+  "plain links": {
+    "md": "\n# Table of Contents\n\n\n\nSee <https://orgmode.org> and <http://example.com/a?b=c&d=e> or <mailto:someone@example.org> now.\n\n"
+  },
+  "angle links": {
+    "md": "\n# Table of Contents\n\n\n\nSee <https://orgmode.org/manual/> and <mailto:a@b.c>.\n\n"
+  },
+  "bracket links": {
+    "md": "\n# Table of Contents\n\n\n\nA [link **with** markup](https://orgmode.org) and <https://orgmode.org> bare.\n\n"
+  },
+  "link with special characters": {
+    "md": "\n# Table of Contents\n\n\n\n[desc](https://example.com/a b?q=x&y=\"z\") and [u](https://example.com/ü).\n\n"
+  },
+  "file links": {
+    "md": "\n# Table of Contents\n\n\n\n[notes](notes.md) <notes.md> [pdf](file:///abs/path/doc.pdf) <./rel/doc.txt> [other](other.md) <a b.txt>.\n\n"
+  },
+  "image links": {
+    "md": "\n# Table of Contents\n\n\n\n![img](img/cat.png) and ![img](https://example.com/dog.jpg) and ![img](pic.svg).\n\n"
+  },
+  "image link with description": {
+    "md": "\n# Table of Contents\n\n\n\n[a cat](img/cat.png) and [![img](img/cat.png)](https://example.com) and [![img](https://example.com/dog.jpg)](https://example.com).\n\n"
+  },
+  "image alone in paragraph": {
+    "md": "\n# Table of Contents\n\n\n\n![img](img/cat.png)\n\n"
+  },
+  "captioned image": {
+    "md": "\n# Table of Contents\n\n\n\n![img](img/cat.png \"A cat\")\n\nSee [1](#org6a4d9c4).\n\n"
+  },
+  "image attributes": {
+    "md": "\n# Table of Contents\n\n\n\n![img](img/cat.png)\n\n"
+  },
+  "link attributes": {
+    "md": "\n# Table of Contents\n\n\n\nA [first](https://orgmode.org) and [second](https://example.com) link.\n\n"
+  },
+  "targets and fuzzy links": {
+    "md": "\n# Table of Contents\n\n\n\nA <a id=\"orged961ae\"></a> here. Jump to or [there](#orged961ae).\n\n"
+  },
+  "radio targets": {
+    "md": "\n# Table of Contents\n\n\n\nA <a id=\"org82774a6\">radio word</a> defined. Later <a href=\"#org82774a6\">radio word</a> appears and <a href=\"#org82774a6\">Radio Word</a> too.\n\n"
+  },
+  "mailto and other types": {
+    "md": "\n# Table of Contents\n\n\n\n[Mail me](mailto:me@example.org) <news:comp.emacs> <ftp://ftp.example.org/file> https://doi.org/10.1000/182 https://doi.org/10.1000/182.\n\n"
+  },
+  "footnotes": {
+    "md": "\n# Table of Contents\n\n\n\nText with a note<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup> and another<sup><a id=\"fnr.name\" class=\"footref\" href=\"#fn.name\" role=\"doc-backlink\">2</a></sup>.\n\n\n# Footnotes\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> The first note.\n\n<sup><a id=\"fn.2\" href=\"#fnr.2\">2</a></sup> The named note with **bold**.\n"
+  },
+  "footnote referenced twice": {
+    "md": "\n# Table of Contents\n\n\n\nOne<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup> two<sup><a id=\"fnr.1.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup> three<sup><a id=\"fnr.1.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup>.\n\n\n# Footnotes\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> Shared.\n"
+  },
+  "adjacent footnotes": {
+    "md": "\n# Table of Contents\n\n\n\nBoth<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup><sup>, </sup><sup><a id=\"fnr.2\" class=\"footref\" href=\"#fn.2\" role=\"doc-backlink\">2</a></sup> here.\n\n\n# Footnotes\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> One.\n\n<sup><a id=\"fn.2\" href=\"#fnr.2\">2</a></sup> Two.\n"
+  },
+  "inline footnotes": {
+    "md": "\n# Table of Contents\n\n\n\nAn inline<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup> and a labeled<sup><a id=\"fnr.lab\" class=\"footref\" href=\"#fn.lab\" role=\"doc-backlink\">2</a></sup> reused<sup><a id=\"fnr.lab.2\" class=\"footref\" href=\"#fn.lab\" role=\"doc-backlink\">2</a></sup>.\n\n\n# Footnotes\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> anonymous *note*\n\n<sup><a id=\"fn.2\" href=\"#fnr.2\">2</a></sup> labeled note\n"
+  },
+  "nested footnotes": {
+    "md": "\n# Table of Contents\n\n\n\nOuter<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup> and later<sup><a id=\"fnr.3\" class=\"footref\" href=\"#fn.3\" role=\"doc-backlink\">3</a></sup>.\n\n\n# Footnotes\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> Has inner<sup><a id=\"fnr.2\" class=\"footref\" href=\"#fn.2\" role=\"doc-backlink\">2</a></sup> reference.\n\n<sup><a id=\"fn.2\" href=\"#fnr.2\">2</a></sup> Inner.\n\n<sup><a id=\"fn.3\" href=\"#fnr.3\">3</a></sup> Last.\n"
+  },
+  "footnote with several paragraphs": {
+    "md": "\n# Table of Contents\n\n\n\nText<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup>.\n\n\n# Footnotes\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> First paragraph.\n\nSecond paragraph with a list:\n\n-   a\n-   b\n"
+  },
+  "undefined footnote": {
+    "error": "Definition not found for footnote missing"
+  },
+  "export snippets": {
+    "md": "\n# Table of Contents\n\n\n\nText <span class=\"x\">raw</span> and gone and .\n\n"
+  },
+  "inline source": {
+    "md": "\n# Table of Contents\n\n\n\nCall and .\n\n"
+  },
+  "latex fragments": {
+    "md": "\n# Table of Contents\n\n\n\nInline $a < b$ and $c > d$ and display $$e = mc^2$$ and $$x$$ and \\begin{equation}y\\end{equation}.\n\n"
+  },
+  "statistics cookies": {
+    "md": "\n# Table of Contents\n\n\n\nProgress <code>[1/3]</code> and <code>[33%]</code> done.\n\n"
+  },
+  "non-breaking and unicode": {
+    "md": "\n# Table of Contents\n\n\n\nCafé — naïve ☃ 日本語 text.\n\n"
+  },
+  "code with trailing space": {
+    "md": "\n# Table of Contents\n\n\n\nA `code` , `verb`.\n\n"
+  },
+  "link then punctuation": {
+    "md": "\n# Table of Contents\n\n\n\nVisit [Org](https://orgmode.org). And (<https://orgmode.org>) too.\n\n"
+  },
+  "broken fuzzy link": {
+    "error": "Org export aborted.  Unable to resolve link: \"nowhere\"\nSee ‘org-export-with-broken-links’"
+  },
+  "custom id link without heading": {
+    "error": "Org export aborted.  Unable to resolve link: \"missing\"\nSee ‘org-export-with-broken-links’"
+  },
+  "file link to a heading of another file": {
+    "md": "\n# Table of Contents\n\n\n\n[other](other.md)\n\n"
+  },
+  "zero width space escapes": {
+    "md": "\n# Table of Contents\n\n\n\nA `nil`​s and **bold**​text and in​*word*​markup and \\*​not bold\\*.\n\n"
+  },
+  "continuation lines after objects": {
+    "md": "\n# Table of Contents\n\n\n\n-   Edit `local.mk` to change the value of `LANGUAGES`\n    to remove \"sh\" and **include**\n    \"shell\".\n-   plain\n       deeper continuation\n    and back\n\n"
+  },
+  "info links": {
+    "md": "\n# Table of Contents\n\n\n\n[\"Repeating commands\"](info:org#Repeating commands) and <info:elisp#Coding Conventions> and <info:libc> and <info:mymanual#1st node: a/b> and <info:emacs#Top> and <info:>.\n\n"
+  }
+}

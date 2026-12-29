@@ -1,0 +1,275 @@
+{
+  "smart quotes": {
+    "md": "\n# Table of Contents\n\n\n\nHe said &ldquo;hello&rdquo; and it&rsquo;s &rsquo;fine&rsquo;.\n\n"
+  },
+  "citation": {
+    "md": "\n# Table of Contents\n\n\n\nSee (??, ????) for details.\n\n"
+  },
+  "babel call": {
+    "error": "Unknown Babel reference: nothing"
+  },
+  "inline babel call": {
+    "error": "Unknown Babel reference: nothing"
+  },
+  "eval macro": {
+    "md": "\n# Table of Contents\n\n\n\n3\n\n"
+  },
+  "heading with link to itself and code": {
+    "md": "\n# Table of Contents\n\n1.  [Use `org-export` & `verbatim` <now>](#org7016830)\n\n\n<a id=\"org7016830\"></a>\n\n# Use `org-export` & `verbatim` <now>\n\nBody.\n\n"
+  },
+  "item starting with code block": {
+    "md": "\n# Table of Contents\n\n\n\n-   x\n\n"
+  },
+  "list after paragraph without blank": {
+    "md": "\n# Table of Contents\n\n\n\nParagraph\n\n-   item\n\nMore\n\n"
+  },
+  "description list term with link": {
+    "md": "\n# Table of Contents\n\n\n\n-   **[Org](https://orgmode.org):** site\n-   **`code`:** thing\n\n"
+  },
+  "deeply nested mixed lists": {
+    "md": "\n# Table of Contents\n\n\n\n1.  one\n    -   a\n        -   [ ] **x:** y\n    -   b\n2.  two\n\n"
+  },
+  "table inside list": {
+    "md": "\n# Table of Contents\n\n\n\n-   item\n    \n    <table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n    \n    \n    <colgroup>\n    <col  class=\"org-right\" />\n    \n    <col  class=\"org-right\" />\n    </colgroup>\n    <thead>\n    <tr>\n    <th scope=\"col\" class=\"org-right\">a</th>\n    <th scope=\"col\" class=\"org-right\">b</th>\n    </tr>\n    </thead>\n    <tbody>\n    <tr>\n    <td class=\"org-right\">1</td>\n    <td class=\"org-right\">2</td>\n    </tr>\n    </tbody>\n    </table>\n\n"
+  },
+  "paragraph ending with link break": {
+    "md": "\n# Table of Contents\n\n\n\nText <https://orgmode.org>\nnext line.\n\n"
+  },
+  "two tables with captions": {
+    "md": "\n# Table of Contents\n\n\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n<caption class=\"t-above\"><span class=\"table-number\">Table 1:</span> First</caption>\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">a</td>\n</tr>\n</tbody>\n</table>\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n<caption class=\"t-above\"><span class=\"table-number\">Table 2:</span> Second</caption>\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">b</td>\n</tr>\n</tbody>\n</table>\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">c</td>\n</tr>\n</tbody>\n</table>\n\n"
+  },
+  "short caption": {
+    "md": "\n# Table of Contents\n\n\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n<caption class=\"t-above\"><span class=\"table-number\">Table 1:</span> Long caption</caption>\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">a</td>\n</tr>\n</tbody>\n</table>\n\n"
+  },
+  "multiple caption lines": {
+    "md": "\n# Table of Contents\n\n\n\n![img](a.png \"Part one part two\")\n\n"
+  },
+  "verse with indentation and blank lines": {
+    "md": "\n# Table of Contents\n\n\n\n<p class=\"verse\">\nFirst<br />\n&#xa0;&#xa0;Second<br />\n<br />\nThird<br />\nFourth<br />\n</p>\n\n"
+  },
+  "quote with nested list and src": {
+    "md": "\n# Table of Contents\n\n\n\n> -   a\n> -   b\n> \n>     ls\n\n"
+  },
+  "nested blocks": {
+    "md": "\n# Table of Contents\n\n\n\n<div class=\"org-center\">\n<blockquote>\n<p>\nInner\n</p>\n</blockquote>\n</div>\n\n"
+  },
+  "footnote in heading and table": {
+    "md": "\n# Table of Contents\n\n1.  [Head](#org959ef2d)\n\n\n<a id=\"org959ef2d\"></a>\n\n# Head<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup>\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">cell<sup><a id=\"fnr.2\" class=\"footref\" href=\"#fn.2\" role=\"doc-backlink\">2</a></sup></td>\n</tr>\n</tbody>\n</table>\n\n\n# Footnotes\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> One.\n\n<sup><a id=\"fn.2\" href=\"#fnr.2\">2</a></sup> Two.\n"
+  },
+  "footnote definition with block": {
+    "md": "\n# Table of Contents\n\n\n\nText<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup>.\n\n\n# Footnotes\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> Intro\n\n    ls\n"
+  },
+  "anonymous footnotes numbering": {
+    "md": "\n# Table of Contents\n\n\n\nA<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup> B<sup><a id=\"fnr.2\" class=\"footref\" href=\"#fn.2\" role=\"doc-backlink\">2</a></sup> C<sup><a id=\"fnr.x\" class=\"footref\" href=\"#fn.x\" role=\"doc-backlink\">3</a></sup> D<sup><a id=\"fnr.x.3\" class=\"footref\" href=\"#fn.x\" role=\"doc-backlink\">3</a></sup>.\n\n\n# Footnotes\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> first\n\n<sup><a id=\"fn.2\" href=\"#fnr.2\">2</a></sup> second\n\n<sup><a id=\"fn.3\" href=\"#fnr.3\">3</a></sup> third\n"
+  },
+  "link to heading with todo and tags": {
+    "error": "Org export aborted.  Unable to resolve link: \"*TODO Target heading\"\nSee ‘org-export-with-broken-links’"
+  },
+  "radio target with markup": {
+    "md": "\n# Table of Contents\n\n\n\n<a id=\"org666d717\">**bold** radio</a> and later <a href=\"#org666d717\">**bold** radio</a>.\n\n"
+  },
+  "plain link edge characters": {
+    "md": "\n# Table of Contents\n\n\n\n(see <https://example.com/a_(b)>) and <https://example.com/x>, then <https://a.b/c d>.\n\n"
+  },
+  "unknown link type": {
+    "error": "Org export aborted.  Unable to resolve link: \"foo:bar\"\nSee ‘org-export-with-broken-links’"
+  },
+  "link abbreviation": {
+    "md": "\n# Table of Contents\n\n\n\n[repo](https://github.com/org/repo) and <https://github.com/x>.\n\n"
+  },
+  "relative file links": {
+    "md": "\n# Table of Contents\n\n\n\n[up](../up.md) and [sub](sub/a.md).\n\n"
+  },
+  "attach and shell links": {
+    "md": "\n# Table of Contents\n\n\n\n[run](shell:ls) [eval](elisp:(message \"x\")) [help](help:org-mode).\n\n"
+  },
+  "entity forms": {
+    "md": "\n# Table of Contents\n\n\n\n&Alpha;&beta; &nbsp;&nbsp; &alpha;- \\alphabet &ensp;\\\\{ \\\\% \\&#x00ad; &there4;.\n\n"
+  },
+  "subscript after entity and braces": {
+    "md": "\n# Table of Contents\n\n\n\n&alpha;<sub>i</sub> x<sub>a b</sub> y<sup>(n)</sup> z<sub>\\*</sub> w<sup>\\*</sup> v<sub>-1</sub> u<sub>1.5</sub> t<sub>a,b</sub>.\n\n"
+  },
+  "emphasis boundaries": {
+    "md": "\n# Table of Contents\n\n\n\n**a**. (**b**) \"**c**\" '**d**' **e\\*f g\\*h** -**i**- {**j**} **k\nl** **m n**\n\n"
+  },
+  "nested emphasis and verbatim markers": {
+    "md": "\n# Table of Contents\n\n\n\n*italic with **bold** and `verb` and `code` inside* and <span class=\"underline\"><del>both</del></span>.\n\n"
+  },
+  "code spanning lines": {
+    "md": "\n# Table of Contents\n\n\n\nA `code that\nspans` lines and `verb\ntoo`.\n\n"
+  },
+  "empty document": {
+    "md": "\n# Table of Contents\n\n\n\n\n"
+  },
+  "only keywords": {
+    "md": "\n# Table of Contents\n\n\n\n\n\n"
+  },
+  "blank lines only": {
+    "md": "\n# Table of Contents\n\n\n\n\n"
+  },
+  "heading only": {
+    "md": "\n# Table of Contents\n\n1.  [Heading](#org1956425)\n\n\n<a id=\"org1956425\"></a>\n\n# Heading\n\n"
+  },
+  "trailing blank lines": {
+    "md": "\n# Table of Contents\n\n\n\nText.\n\n"
+  },
+  "windows style content": {
+    "md": "\n# Table of Contents\n\n\n\nLine one   \nline two with trailing spaces   \n\n"
+  },
+  "tabs": {
+    "md": "\n# Table of Contents\n\n\n\nTabbed paragraph\n\n-   item\twith tab\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-left\" />\n\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">a\tb</td>\n<td class=\"org-left\">c</td>\n</tr>\n</tbody>\n</table>\n\n"
+  },
+  "long ordered list alphabetical": {
+    "md": "\n# Table of Contents\n\n\n\na. one\nb. two\n\n"
+  },
+  "ordered list parens": {
+    "md": "\n# Table of Contents\n\n\n\n1.  one\n2.  two\n    1.  nested\n\n"
+  },
+  "fixed width then example": {
+    "md": "\n# Table of Contents\n\n\n\n    one\n\n    two\n\n    three\n\n"
+  },
+  "latex with special characters": {
+    "md": "\n# Table of Contents\n\n\n\n$a<b$ & $x>y$ and $1 and $2.\n\n"
+  },
+  "src with html special chars and tabs": {
+    "md": "\n# Table of Contents\n\n\n\n    <div class=\"a\">\t&amp;</div>\n\n"
+  },
+  "example with trailing blank lines": {
+    "md": "\n# Table of Contents\n\n\n\n    one\n\n"
+  },
+  "src block blank lines numbering": {
+    "md": "\n# Table of Contents\n\n\n\n    1  a\n    2  \n    3  b\n\n"
+  },
+  "headline with only tags": {
+    "md": "\n# Table of Contents\n\n1.  [](#orgb53388e):tag:\n2.  [](#orgccc1e69)\n\n\n<a id=\"orgb53388e\"></a>\n\n#      :tag:\n\n\n<a id=\"orgccc1e69\"></a>\n\n# TODO \n\n"
+  },
+  "inlinetask like deep heading": {
+    "md": "\n# Table of Contents\n\n1.  [Deep](#org50d0608)\n\n\n<a id=\"org50d0608\"></a>\n\n# Deep\n\nText.\n\n"
+  },
+  "timestamp with time range and repeater": {
+    "md": "\n# Table of Contents\n\n\n\n<span class=\"timestamp-wrapper\"><span class=\"timestamp\">&lt;2026-03-04 Wed 10:00-11:00 +1w&gt; </span></span> and <span class=\"timestamp-wrapper\"><span class=\"timestamp\">&lt;2026-03-04 Wed 10:00&gt;&#x2013;&lt;2026-03-04 Wed 11:00&gt;</span></span>.\n\n"
+  },
+  "planning without options": {
+    "md": "\n# Table of Contents\n\n1.  [Task](#orgfc1d8ad)\n\n\n<a id=\"orgfc1d8ad\"></a>\n\n# Task\n\nBody.\n\n"
+  },
+  "property drawer hidden by default": {
+    "md": "\n# Table of Contents\n\n1.  [Task](#org239926e)\n\n\n<a id=\"org239926e\"></a>\n\n# Task\n\nBody.\n\n"
+  },
+  "document property drawer": {
+    "md": "\n# Table of Contents\n\n\n\n    A: 1\n\nText.\n\n"
+  },
+  "html head not in body": {
+    "md": "\n# Table of Contents\n\n\n\n<b>raw</b>\n\n<i>lower</i>\n\n"
+  },
+  "toc keyword tables and listings": {
+    "md": "\n# Table of Contents\n\n\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n<caption class=\"t-above\"><span class=\"table-number\">Table 1:</span> T</caption>\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">a</td>\n</tr>\n</tbody>\n</table>\n\n"
+  },
+  "center and quote in list item": {
+    "md": "\n# Table of Contents\n\n\n\n-   item\n    \n    <div class=\"org-center\">\n    <p>\n    c\n    </p>\n    </div>\n\n"
+  },
+  "keyword macros in options": {
+    "md": "A & B\n\n"
+  },
+  "select tags keyword": {
+    "md": "\n# Table of Contents\n\n1.  [A](#org62d20c4):keep:\n\n\n<a id=\"org62d20c4\"></a>\n\n# A     :keep:\n\n"
+  },
+  "exclude wins over select": {
+    "md": "\n# Table of Contents\n\n1.  [B](#org69b3eab):export:\n\n\n<a id=\"org69b3eab\"></a>\n\n# B     :export:\n\n"
+  },
+  "tag inheritance for select": {
+    "md": "\n# Table of Contents\n\n1.  [A](#org11267fd)\n\n\n<a id=\"org11267fd\"></a>\n\n# A\n\n"
+  },
+  "noexport child of selected": {
+    "md": "\n# Table of Contents\n\n1.  [A](#orgf2bf1da):export:\n    1.  [C](#org2571fc9)\n\n\n<a id=\"orgf2bf1da\"></a>\n\n# A     :export:\n\n\n<a id=\"org2571fc9\"></a>\n\n## C\n\n"
+  },
+  "todo keyword with fast key and done class": {
+    "md": "\n# Table of Contents\n\n1.  [Item](#orgd9b5103)\n2.  [Item](#org59ddf94)\n\n\n\n<a id=\"orgd9b5103\"></a>\n\n# OPEN Item\n\n\n<a id=\"org59ddf94\"></a>\n\n# CLOSED Item\n\n"
+  },
+  "priority off by default": {
+    "md": "\n# Table of Contents\n\n1.  [Heading](#org228bb7a)\n\n\n<a id=\"org228bb7a\"></a>\n\n# Heading\n\n"
+  },
+  "entities in headings and toc": {
+    "md": "\n# Table of Contents\n\n1.  [&alpha; & &beta;s](#org862084f)\n\n\n<a id=\"org862084f\"></a>\n\n# &alpha; & &beta;s\n\n"
+  },
+  "star not at heading": {
+    "md": "\n# Table of Contents\n\n\n\n-   not a heading\n\n\\*not either\n\n"
+  },
+  "line break at paragraph end": {
+    "md": "\n# Table of Contents\n\n\n\nText  \n\n"
+  },
+  "footnote reference at start": {
+    "md": "\n# Table of Contents\n\n\n\n\n\n"
+  },
+  "footnote only definitions": {
+    "md": "\n# Table of Contents\n\n\n\nText.\n\n"
+  },
+  "description item with double colons": {
+    "md": "\n# Table of Contents\n\n\n\n-   **a :: b:** c\n-   ::\n\n"
+  },
+  "literal examples in items": {
+    "md": "\n# Table of Contents\n\n\n\n-   one\n    \n        fixed\n-   two\n\n"
+  },
+  "strike and underline nesting": {
+    "md": "\n# Table of Contents\n\n\n\n<del>struck <span class=\"underline\">under</span> **bold**</del> plain.\n\n"
+  },
+  "url with ampersand in text and description": {
+    "md": "\n# Table of Contents\n\n\n\n[A & B](https://example.com/?a=1&b=2) <https://example.com/?a=1&b=2>\n\n"
+  },
+  "image with link description image": {
+    "md": "\n# Table of Contents\n\n\n\n[![img](thumb.png)](big.png)\n\n"
+  },
+  "svg and attributes": {
+    "md": "\n# Table of Contents\n\n\n\n![img](pic.svg)\n\n"
+  },
+  "image link in heading": {
+    "md": "\n# Table of Contents\n\n1.  [Head file:a.png](#org7a7cb90)\n\n\n<a id=\"org7a7cb90\"></a>\n\n# Head ![img](a.png)\n\n"
+  },
+  "mixed attr lines": {
+    "md": "\n# Table of Contents\n\n\n\n![img](a.png)\n\n"
+  },
+  "table header only": {
+    "md": "\n# Table of Contents\n\n\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-left\" />\n\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">a</td>\n<td class=\"org-left\">b</td>\n</tr>\n</tbody>\n</table>\n\n"
+  },
+  "table with only rules": {
+    "md": "\n# Table of Contents\n\n\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n</table>\n\n"
+  },
+  "table uneven rows": {
+    "md": "\n# Table of Contents\n\n\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-left\" />\n\n<col  class=\"org-left\" />\n\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">a</td>\n<td class=\"org-left\">b</td>\n<td class=\"org-left\">c</td>\n</tr>\n\n<tr>\n<td class=\"org-left\">d</td>\n</tr>\n</tbody>\n</table>\n\n"
+  },
+  "table column group alignment mix": {
+    "md": "\n# Table of Contents\n\n\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-right\" />\n</colgroup>\n\n<colgroup>\n<col  class=\"org-left\" />\n\n<col  class=\"org-right\" />\n</colgroup>\n<thead>\n<tr>\n<th scope=\"col\" class=\"org-right\">N</th>\n<th scope=\"col\" class=\"org-left\">Name</th>\n<th scope=\"col\" class=\"org-right\">Val</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class=\"org-right\">1</td>\n<td class=\"org-left\">x</td>\n<td class=\"org-right\">2.5</td>\n</tr>\n</tbody>\n</table>\n\n"
+  },
+  "table formula line": {
+    "md": "\n# Table of Contents\n\n\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-right\" />\n\n<col  class=\"org-right\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-right\">1</td>\n<td class=\"org-right\">2</td>\n</tr>\n</tbody>\n</table>\n\n"
+  },
+  "subtree at first heading": {
+    "md": "\n# Table of Contents\n\n1.  [Child](#org03d63fc)\n\nBody.\n\n\n<a id=\"org03d63fc\"></a>\n\n# Child\n\n"
+  },
+  "subtree with tags and select": {
+    "md": "\n# Table of Contents\n\n\n\nText.\n\n"
+  },
+  "subtree export_file_name ignored": {
+    "md": "\n# Table of Contents\n\n\n\nText.\n\n"
+  },
+  "smart quotes nested": {
+    "md": "\n# Table of Contents\n\n\n\nShe said &ldquo;it&rsquo;s a &lsquo;nested&rsquo; quote&rdquo; and &rsquo;not nested&rsquo; here. &ldquo;Don&rsquo;t &lsquo;stop&rsquo;.&rdquo;\n\n"
+  },
+  "smart quotes across markup": {
+    "md": "\n# Table of Contents\n\n\n\nA &ldquo;quote with **bold** inside&rdquo; and &ldquo;&lsquo;*italic*&rsquo; start&rdquo; and &ldquo;end `code`&rsquo;s&rdquo; and &ldquo;a &lsquo;b&rsquo;&rdquo;.\n\n"
+  },
+  "smart quotes unbalanced": {
+    "md": "\n# Table of Contents\n\n\n\nAn \"unbalanced quote with &rsquo;inner&rsquo; text.\n\nBalanced &ldquo;one&rdquo; then \"open &rsquo;x y.\n\n"
+  },
+  "smart quotes french": {
+    "md": "\n# Table des matières\n\n\n\nIl dit &laquo;&nbsp;bonjour &ldquo;toi&rdquo;&nbsp;&raquo; et l&rsquo;ami.\n\n"
+  },
+  "smart quotes unknown language": {
+    "md": "\n# Table of Contents\n\n\n\nA \"quote\" and it's.\n\n"
+  },
+  "smart quotes in heading and list": {
+    "md": "\n# Table of Contents\n\n1.  [A &ldquo;quoted&rdquo; heading](#org0453264)\n\n\n\n<a id=\"org0453264\"></a>\n\n# A &ldquo;quoted&rdquo; heading\n\n-   **item &ldquo;one&rdquo;:** desc &rsquo;two&rsquo;\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">&ldquo;cell&rdquo;</td>\n</tr>\n</tbody>\n</table>\n\n"
+  },
+  "smart quotes with special characters": {
+    "md": "\n# Table of Contents\n\n\n\n&ldquo;<tag> & &lsquo;x&rsquo;&rdquo; and 5&rsquo; 6&ldquo; tall and &rdquo;a&ldquo;-&rdquo;b&ldquo; (&rdquo;c&ldquo;) &rsquo;tis &rdquo;&rsquo;tis\".\n\n"
+  }
+}

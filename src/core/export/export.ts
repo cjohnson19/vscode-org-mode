@@ -14,6 +14,7 @@ import { collectNumbering, headlineOffset } from "./headlines";
 import { expandMacros } from "./macros";
 import {
   CORE_OPTIONS,
+  Lisp,
   Options,
   OptionSpec,
   defaultOptions,
@@ -32,8 +33,13 @@ export interface ExportSettings {
   subtreeAt?: number | null;
   /** Lines that are folded away, to leave out as VISIBLE-ONLY does: `[from, to)`. */
   hiddenLines?: Array<{ from: number; to: number }>;
-  /** Editor settings: `exportAuthor`, `exportEmail` and `exportOptions`. */
+  /**
+   * Editor settings: `exportAuthor`, `exportEmail`, `exportOptions` and the
+   * ones the options of the back-end name.
+   */
   config?: Config;
+  /** Options above the settings and below the document's own, as EXT-PLIST. */
+  options?: Options;
   now?: LocalDateTime;
   file?: { name: string; modified: LocalDateTime | null } | null;
   /** Reads the files `#+SETUPFILE:` lines name; without it the lines do nothing. */
@@ -104,6 +110,13 @@ const subtreeText = (src: Source, headline: Headline): string => {
 const configuredOptions = (config: Config, specs: OptionSpec[]): Options => {
   const author = config.get("exportAuthor", "");
   return {
+    ...specs.reduce<Options>((acc, spec) => {
+      const value =
+        spec.setting === undefined
+          ? undefined
+          : config.get<Lisp | null | undefined>(spec.setting, undefined);
+      return value === undefined ? acc : { ...acc, [spec.property]: value };
+    }, {}),
     ...(author === "" ? {} : { author }),
     email: config.get("exportEmail", ""),
     ...parseOptionLine(config.get("exportOptions", ""), specs),
@@ -191,6 +204,7 @@ export function exportAs(
   const options: Options = {
     ...defaultOptions(specs),
     ...configuredOptions(config, specs),
+    ...settings.options,
     ...inBufferOptions(fileWide.keywords, specs),
     ...(subtree ? subtreeOptions(upperKeys(subtree), subtree.rawValue, specs) : {}),
   };
@@ -234,7 +248,9 @@ export function exportAs(
 
   const body = normalizeString(exportData(tree, info));
   const inner = backend.innerTemplate ? backend.innerTemplate(body, info) : body;
-  return info.bodyOnly || !backend.template ? inner : backend.template(inner, info);
+  const output =
+    info.bodyOnly || !backend.template ? inner : backend.template(inner, info);
+  return backend.finalOutput ? backend.finalOutput(output, info) : output;
 }
 
 /**

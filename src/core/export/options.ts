@@ -17,6 +17,8 @@ export interface OptionSpec {
   keyword?: string;
   /** The `#+OPTIONS:` item that sets it. */
   item?: string;
+  /** The `org.*` editor setting that sets it, where Org has a variable. */
+  setting?: string;
   fallback: Lisp | null;
   behavior?: Behavior;
 }
@@ -36,6 +38,13 @@ export const keyword = (
   fallback: Lisp | null,
   behavior: Behavior = "first",
 ): OptionSpec => ({ property, keyword: name, fallback, behavior });
+
+/** An option no line of a document sets: Org keeps it in a variable. */
+export const variable = (
+  property: string,
+  fallback: Lisp | null,
+  setting?: string,
+): OptionSpec => ({ property, fallback, ...(setting === undefined ? {} : { setting }) });
 
 export const CORE_OPTIONS: OptionSpec[] = [
   keyword("author", "AUTHOR", null, "parse"),

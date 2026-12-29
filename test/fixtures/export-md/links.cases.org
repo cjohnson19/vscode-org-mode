@@ -1,0 +1,63 @@
+=== web links
+#+OPTIONS: toc:nil
+[[https://orgmode.org]] and [[https://orgmode.org][Org *mode*]] and https://plain.example.org and <https://angle.example.org>.
+=== file links
+#+OPTIONS: toc:nil
+[[file:notes.org]] [[file:notes.org][notes]] [[file:dir/Other.ORG::*Heading][other]] [[file:/abs/path.org]] [[./rel.txt][rel]] [[file:archive.org.gpg]] [[file:paper.pdf]].
+=== images
+#+OPTIONS: toc:nil
+[[file:img/pic.png]] and [[https://example.org/a.jpg]] and [[file:/abs/pic.svg]].
+
+#+CAPTION: A *caption*
+[[file:fig.png]]
+
+[[file:fig.png][described image]] and [[https://orgmode.org][file:logo.png]].
+=== mail and other types
+#+OPTIONS: toc:nil
+[[mailto:me@example.org][Mail]] [[news:comp.emacs]] [[doi:10.1000/182]] [[doi:10.1000/182][a paper]] [[info:org#Top][Info]] [[info:emacs]] [[shell:ls][run]] [[elisp:(message "hi")]].
+=== links to named elements
+#+OPTIONS: toc:nil
+#+NAME: first
+Paragraph one.
+
+#+NAME: code
+#+begin_src sh
+echo
+#+end_src
+
+#+NAME: second
+Paragraph two.
+
+See [[first]], [[second]], [[code]] and [[code][the code]] and <<here>> [[here]] and [[here][there]].
+=== links to headlines
+#+OPTIONS: toc:nil
+* First
+:PROPERTIES:
+:CUSTOM_ID: one
+:END:
+* Second
+** Sub
+See [[*First]], [[#one]], [[*Sub]], [[*Sub][the sub]] and [[Second]].
+=== links to unnumbered headlines
+#+OPTIONS: toc:nil num:nil
+* First *bold*
+* Second
+See [[*First *bold*]] and [[*Second][2nd]].
+=== radio links
+#+OPTIONS: toc:nil
+A <<<radio>>> target and a radio link.
+=== link abbreviations
+#+OPTIONS: toc:nil
+#+LINK: gh https://github.com/%s
+[[gh:org/mode][repo]] and [[gh:x]].
+=== broken link marked
+#+OPTIONS: toc:nil broken-links:mark
+See [[nowhere]] and [[#missing][x]].
+=== broken link dropped
+#+OPTIONS: toc:nil broken-links:t
+See [[nowhere]] and [[#missing][x]] end.
+=== link with an empty description
+#+OPTIONS: toc:nil
+[[https://orgmode.org][@@html:x@@]].
+=== angle and plain links in a title
+* See https://orgmode.org and [[https://gnu.org][GNU]]

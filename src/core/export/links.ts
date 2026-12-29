@@ -113,7 +113,8 @@ export const fileUri = (name: string): string => {
   return name.startsWith("/") ? `file://${name}` : name;
 };
 
-const itemNumber = (item: ExportNode): number => {
+/** The number of a list item among its siblings, counters included. */
+export const itemNumber = (item: ExportNode): number => {
   const all = item.parent?.children ?? [item];
   const before = all.slice(0, all.indexOf(item) + 1).reverse();
   const counted = before.findIndex((other) => other.counter !== null);

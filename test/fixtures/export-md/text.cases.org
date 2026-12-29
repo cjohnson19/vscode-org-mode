@@ -1,0 +1,150 @@
+=== emphasis
+*bold* /italic/ _underline_ +strike+ =verbatim= ~code~ and *bold /nested/*.
+=== characters Markdown gives a meaning
+A * star, an _ underscore, a ` backquote and a \ backslash. 2*3*4 and snake_case.
+=== hash at the start of a paragraph
+#hashtag starts here
+#and here
+ # and indented
+=== hash after a line break inside emphasis
+Some *bold
+#not a heading* text.
+=== exclamation mark before a bracket
+Wow![1] and ![not an image] and [[https://orgmode.org][link]]!
+=== backquotes in code
+=a`b= and =`start= and =end`= and ~``two``~ and =plain=.
+=== inline source
+#+OPTIONS: toc:nil
+Text src_python[:exports code]{x = `1`} here.
+=== line breaks
+#+OPTIONS: toc:nil
+First line\\
+second line \\
+third.
+=== preserved breaks
+#+OPTIONS: toc:nil \n:t
+First line  
+second line
+third.
+=== special strings
+#+OPTIONS: toc:nil
+Dashes -- and --- and dots... and a soft\-hyphen.
+=== special strings off
+#+OPTIONS: toc:nil -:nil
+Dashes -- and --- and dots...
+=== smart quotes
+#+OPTIONS: toc:nil ':t
+"Double" and 'single' quotes, it's "nested 'inner' here".
+=== smart quotes in german
+#+OPTIONS: toc:nil ':t
+#+LANGUAGE: de
+"Zitat" und 'einfach'.
+=== entities
+#+OPTIONS: toc:nil
+\alpha, \rarr, \nbsp{}x, \copy and \Agrave{}.
+=== sub and superscripts
+#+OPTIONS: toc:nil
+H_2O and E=mc^2 and a_{sub script} and x^{super}.
+=== latex fragments
+#+OPTIONS: toc:nil
+Inline \(a+b\) and $c$ and display \[x^2\] and $$y$$ and \alpha\beta.
+=== latex environment
+#+OPTIONS: toc:nil
+#+NAME: eq
+\begin{equation}
+  x = 1
+\end{equation}
+
+  \begin{align}
+    a &= b
+  \end{align}
+=== latex off
+#+OPTIONS: toc:nil tex:nil
+Inline \(a+b\) here.
+
+\begin{equation}
+x
+\end{equation}
+=== latex verbatim
+#+OPTIONS: toc:nil tex:verbatim
+Inline \(a_b\) here.
+=== export snippets
+#+OPTIONS: toc:nil
+A @@md:**md**@@ b @@html:<b>html</b>@@ c @@latex:\LaTeX@@ d @@markdown:x@@.
+=== export blocks and keywords
+#+OPTIONS: toc:nil
+#+MD: <!-- md keyword -->
+#+MARKDOWN: <!-- markdown keyword -->
+#+HTML: <hr class="html"/>
+#+LATEX: \newpage
+
+#+begin_export md
+  - raw *md*
+    nested
+#+end_export
+
+#+begin_export markdown
+raw markdown
+#+end_export
+
+#+begin_export html
+<div>html</div>
+#+end_export
+
+#+begin_export latex
+\latex
+#+end_export
+=== timestamps
+#+OPTIONS: toc:nil
+On <2026-03-04 Wed> and [2026-03-04 Wed 10:00]--[2026-03-05 Thu 11:00].
+=== statistics cookie and targets
+#+OPTIONS: toc:nil
+Progress [2/3] <<anchor>> and a <<<radio target>>> then radio target again.
+=== footnotes
+#+OPTIONS: toc:nil
+First[fn:a] and inline[fn:: An *inline* note.] and named inline[fn:b: Named.] and again[fn:a].
+
+[fn:a] A definition
+with two lines.
+
+And a second paragraph.
+=== footnote in a footnote
+#+OPTIONS: toc:nil
+Text[fn:1].
+
+[fn:1] Outer[fn:2].
+
+[fn:2] Inner.
+=== footnote formats | org-md-footnote-format="[%s]" | org-md-footnotes-section="%s<div>%s</div>"
+#+OPTIONS: toc:nil
+Text[fn:1].
+
+[fn:1] Note.
+=== paragraph with removed objects
+#+OPTIONS: toc:nil stat:nil
+One
+[1/2]
+two.
+=== horizontal rule and comments
+#+OPTIONS: toc:nil
+Above.
+-----
+# A comment
+Below.
+
+#+begin_comment
+Hidden.
+#+end_comment
+End.
+=== planning clock and properties
+#+OPTIONS: toc:nil p:t c:t prop:t d:t
+* Task
+DEADLINE: <2026-03-04 Wed> SCHEDULED: <2026-03-01 Sun>
+:PROPERTIES:
+:CUSTOM_ID: task
+:Effort: 1:00
+:END:
+:LOGBOOK:
+CLOCK: [2026-03-01 Sun 10:00]--[2026-03-01 Sun 11:30] =>  1:30
+:END:
+Body.

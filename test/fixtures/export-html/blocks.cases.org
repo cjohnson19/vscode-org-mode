@@ -328,7 +328,7 @@ two
 === diary sexp and babel call
 %%(diary-anniversary 1 1 2000)
 Text.
-=== table.el table | differs
+=== table.el table | differs | md:differs
 +---+---+
 | a | b |
 +---+---+

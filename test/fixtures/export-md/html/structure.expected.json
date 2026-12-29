@@ -1,0 +1,128 @@
+{
+  "headings": {
+    "md": "\n# Table of Contents\n\n1.  [First](#org9d0e70d)\n    1.  [Child](#org8f4af1d)\n        1.  [Grandchild](#orgfb7fdfc)\n2.  [Second](#org089d222)\n\nPreamble text.\n\n\n<a id=\"org9d0e70d\"></a>\n\n# First\n\nBody one.\n\n\n<a id=\"org8f4af1d\"></a>\n\n## Child\n\nChild body.\n\n\n<a id=\"orgfb7fdfc\"></a>\n\n### Grandchild\n\nDeep.\n\n\n<a id=\"org089d222\"></a>\n\n# Second\n\n"
+  },
+  "headings beyond the limit": {
+    "md": "\n# Table of Contents\n\n1.  [One](#org6c43525)\n    1.  [Two](#org79e89b4)\n        1.  [Three](#org24c3b29)\n        2.  [Three again](#org6c55d65)\n\n\n<a id=\"org6c43525\"></a>\n\n# One\n\n\n<a id=\"org79e89b4\"></a>\n\n## Two\n\n\n<a id=\"org24c3b29\"></a>\n\n### Three\n\n1.  Four\n\n    Text four.\n\n2.  Four again\n\n    1.  Five\n    \n        Text five.\n\n\n<a id=\"org6c55d65\"></a>\n\n### Three again\n\n"
+  },
+  "heading levels start at two": {
+    "md": "\n# Table of Contents\n\n    1.  [Starts at two](#orgacf0a61)\n        1.  [Three](#org5476dd3)\n1.  [Then one](#org8fc2a50)\n\n\n<a id=\"orgacf0a61\"></a>\n\n## Starts at two\n\nText.\n\n\n<a id=\"org5476dd3\"></a>\n\n### Three\n\n\n<a id=\"org8fc2a50\"></a>\n\n# Then one\n\n"
+  },
+  "skipped levels": {
+    "md": "\n# Table of Contents\n\n1.  [One](#orgc8bb894)\n        1.  [Three](#org143fe5a)\n    1.  [Two](#org6263004)\n\n\n<a id=\"orgc8bb894\"></a>\n\n# One\n\n\n<a id=\"org143fe5a\"></a>\n\n### Three\n\n\n<a id=\"org6263004\"></a>\n\n## Two\n\n"
+  },
+  "todo priority and tags": {
+    "md": "\n# Table of Contents\n\n1.  [Task one](#orgd40c443):work:urgent:\n2.  [Finished](#org5541805):home:\n3.  [Only priority](#orgce28a32)\n4.  [Plain **bold** heading with `code`](#orge00cc95)\n\n\n<a id=\"orgd40c443\"></a>\n\n# TODO Task one     :work:urgent:\n\n\n<a id=\"org5541805\"></a>\n\n# DONE Finished     :home:\n\n\n<a id=\"orgce28a32\"></a>\n\n# Only priority\n\n\n<a id=\"orge00cc95\"></a>\n\n# Plain **bold** heading with `code`\n\n"
+  },
+  "todo priority and tags off": {
+    "md": "\n# Table of Contents\n\n1.  [Task one](#orgbac0946)\n2.  [Finished](#org4347fc8)\n\n\n\n<a id=\"orgbac0946\"></a>\n\n# [#A] Task one\n\n\n<a id=\"org4347fc8\"></a>\n\n# Finished\n\n"
+  },
+  "tags not in toc": {
+    "md": "\n# Table of Contents\n\n1.  [Tagged](#orge86fbca)\n\n\n\n<a id=\"orge86fbca\"></a>\n\n# TODO [#B] Tagged     :a_b:c@d:\n\n"
+  },
+  "custom todo keywords": {
+    "md": "\n# Table of Contents\n\n1.  [Go](#org14a9efd)\n2.  [Hold on](#orga0bbc3b)\n3.  [Stop](#org9111845)\n4.  [TODO Not a keyword](#org2e4326b)\n\n\n\n<a id=\"org14a9efd\"></a>\n\n# NEXT Go\n\n\n<a id=\"orga0bbc3b\"></a>\n\n# WAIT Hold on\n\n\n<a id=\"org9111845\"></a>\n\n# CANCELLED Stop\n\n\n<a id=\"org2e4326b\"></a>\n\n# TODO Not a keyword\n\n"
+  },
+  "custom ids and links": {
+    "md": "\n# Table of Contents\n\n1.  [Alpha](#alpha)\n2.  [Beta](#beta)\n3.  [Gamma delta](#org8b914a0)\n\n\n<a id=\"alpha\"></a>\n\n# Alpha\n\nSee [2](#beta) and [Beta section](#beta) and [3](#org8b914a0) and [3](#org8b914a0).\n\n\n<a id=\"beta\"></a>\n\n# Beta\n\nBack to [1](#alpha).\n\n\n<a id=\"org8b914a0\"></a>\n\n# Gamma delta\n\nBy id [3](#org8b914a0) and [named](#org8b914a0).\n\n"
+  },
+  "links to headings without numbers": {
+    "md": "\n# Table of Contents\n\n-   [Alpha](#org7bd84b4)\n-   [Beta](#orgfc37a2f)\n\n\n\n<a id=\"org7bd84b4\"></a>\n\n# Alpha\n\nSee [Beta](#orgfc37a2f) and [text](#orgfc37a2f).\n\n\n<a id=\"orgfc37a2f\"></a>\n\n# Beta\n\n"
+  },
+  "heading link with cookie and case": {
+    "md": "\n# Table of Contents\n\n1.  [Tasks <code>[1/2]</code> done](#orgfe7ed1d)\n\n\n<a id=\"orgfe7ed1d\"></a>\n\n# Tasks <code>[1/2]</code> done\n\nLink [1](#orgfe7ed1d) and [[\\*Tasks <code>[1/2]</code> done]].\n\n"
+  },
+  "duplicate headings": {
+    "md": "\n# Table of Contents\n\n1.  [Same](#org2f31472)\n2.  [Same](#orgedd1e22)\n\n\n<a id=\"org2f31472\"></a>\n\n# Same\n\nFirst.\n\n\n<a id=\"orgedd1e22\"></a>\n\n# Same\n\nSecond. [2](#orgedd1e22)\n\n"
+  },
+  "target in heading and item": {
+    "md": "\n# Table of Contents\n\n1.  [Section](#org5589331)\n\n\n<a id=\"org5589331\"></a>\n\n# Section\n\n-   item one\n-   item <a id=\"orgf12deaa\"></a> two\n    1.  nested <a id=\"orgef13ce0\"></a> thing\n\nText <a id=\"orgebe0127\"></a> here.\n\nRefs: [2](#orgf12deaa), [2.1](#orgef13ce0), [1](#orgebe0127).\n\n"
+  },
+  "unnumbered": {
+    "md": "\n# Table of Contents\n\n1.  [Numbered](#org2dd1239)\n-   [Not numbered](#orgc97ea84)\n    -   [Child of unnumbered](#org798c330)\n2.  [Numbered again](#org3207767)\n\n\n<a id=\"org2dd1239\"></a>\n\n# Numbered\n\n\n<a id=\"orgc97ea84\"></a>\n\n# Not numbered\n\n\n<a id=\"org798c330\"></a>\n\n## Child of unnumbered\n\n\n# Not in toc\n\n\n<a id=\"org3207767\"></a>\n\n# Numbered again\n\n"
+  },
+  "num limit": {
+    "md": "\n# Table of Contents\n\n1.  [One](#org7821aff)\n    -   [Two](#org6eb109a)\n        -   [Three](#org48141ac)\n\n\n\n<a id=\"org7821aff\"></a>\n\n# One\n\n\n<a id=\"org6eb109a\"></a>\n\n## Two\n\n\n<a id=\"org48141ac\"></a>\n\n### Three\n\n"
+  },
+  "toc depth": {
+    "md": "\n# Table of Contents\n\n1.  [One](#orgb06d7cb)\n2.  [Another](#org18ba6a3)\n\n\n\n<a id=\"orgb06d7cb\"></a>\n\n# One\n\n\n## Two\n\n\n<a id=\"org18ba6a3\"></a>\n\n# Another\n\n"
+  },
+  "no toc": {
+    "md": "\n\n# One\n\n\n## Two\n\n"
+  },
+  "toc keyword": {
+    "md": "\n\n# One\n\n\n# Table of Contents\n\n1.  [One](#org8e2fdaa)\n2.  [Another](#org7cf72ee)\n\n\n## Two\n\n1.  [Three](#orga7f374e)\n\n\n<a id=\"orga7f374e\"></a>\n\n### Three\n\n\n## Two bis\n\n\n# Another\n\n"
+  },
+  "toc with markup and footnote": {
+    "md": "\n# Table of Contents\n\n1.  [A *title* with a link and note and ](#orgf7a4cce)\n2.  [Other https://example.com](#org2e0274c)\n\n\n<a id=\"orgf7a4cce\"></a>\n\n# A *title* with [a link](https://orgmode.org) and note<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup> and <a id=\"org8f5feba\"></a>\n\n\n<a id=\"org2e0274c\"></a>\n\n# Other <https://example.com>\n\n\n# Footnotes\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> Note.\n"
+  },
+  "alt title": {
+    "md": "\n# Table of Contents\n\n1.  [Short](#org8d195b7)\n\n\n<a id=\"org8d195b7\"></a>\n\n# A very long title\n\n"
+  },
+  "noexport": {
+    "md": "\n# Table of Contents\n\n1.  [Kept](#org11836bf)\n2.  [Kept too](#orgb30df62)\n\n\n<a id=\"org11836bf\"></a>\n\n# Kept\n\n\n<a id=\"orgb30df62\"></a>\n\n# Kept too\n\n"
+  },
+  "select tags": {
+    "md": "\n# Table of Contents\n\n1.  [Not selected](#orge798883)\n    1.  [Selected child](#orge9a2e89):export:\n        1.  [Its child](#orgc2525ee)\n\n\n<a id=\"orge798883\"></a>\n\n# Not selected\n\n\n<a id=\"orge9a2e89\"></a>\n\n## Selected child     :export:\n\nKept.\n\n\n<a id=\"orgc2525ee\"></a>\n\n### Its child\n\n"
+  },
+  "exclude tags keyword": {
+    "md": "\n# Table of Contents\n\n1.  [Public](#org154f320)\n2.  [Noexport is fine now](#org5bad4a4):noexport:\n\n\n\n<a id=\"org154f320\"></a>\n\n# Public\n\n\n<a id=\"org5bad4a4\"></a>\n\n# Noexport is fine now     :noexport:\n\n"
+  },
+  "comment trees": {
+    "md": "\n# Table of Contents\n\n1.  [Shown](#org7f9f195)\n2.  [Shown too](#org9d560ad)\n\n\n<a id=\"org7f9f195\"></a>\n\n# Shown\n\n\n<a id=\"org9d560ad\"></a>\n\n# Shown too\n\n"
+  },
+  "archived": {
+    "md": "\n# Table of Contents\n\n1.  [Normal](#org29a0eb2)\n2.  [Archived](#orga393510):ARCHIVE:\n\n\n<a id=\"org29a0eb2\"></a>\n\n# Normal\n\n\n<a id=\"orga393510\"></a>\n\n# Archived     :ARCHIVE:\n\n"
+  },
+  "archived fully": {
+    "md": "\n# Table of Contents\n\n1.  [Archived](#orgd552293):ARCHIVE:\n\n\n\n<a id=\"orgd552293\"></a>\n\n# Archived     :ARCHIVE:\n\nShown body.\n\n"
+  },
+  "archived off": {
+    "md": "\n# Table of Contents\n\n1.  [Normal](#orga2e9568)\n\n\n\n<a id=\"orga2e9568\"></a>\n\n# Normal\n\n"
+  },
+  "tasks options": {
+    "md": "\n# Table of Contents\n\n1.  [Plain](#orga29451d)\n\n\n\n<a id=\"orga29451d\"></a>\n\n# Plain\n\n"
+  },
+  "tasks done only": {
+    "md": "\n# Table of Contents\n\n1.  [Done](#org691bd0c)\n2.  [Plain](#org66740d3)\n\n\n\n<a id=\"org691bd0c\"></a>\n\n# DONE Done\n\n\n<a id=\"org66740d3\"></a>\n\n# Plain\n\n"
+  },
+  "tasks by keyword": {
+    "md": "\n# Table of Contents\n\n1.  [Task](#org997398a)\n\n\n\n<a id=\"org997398a\"></a>\n\n# TODO Task\n\n"
+  },
+  "footnote section heading": {
+    "md": "\n# Table of Contents\n\n1.  [Section](#orgd721c39)\n\nText<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup>.\n\n\n<a id=\"orgd721c39\"></a>\n\n# Section\n\nMore<sup><a id=\"fnr.2\" class=\"footref\" href=\"#fn.2\" role=\"doc-backlink\">2</a></sup>.\n\n\n# Footnotes\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> One.\n\n<sup><a id=\"fn.2\" href=\"#fnr.2\">2</a></sup> Two.\n"
+  },
+  "footnote under noexport": {
+    "md": "\n# Table of Contents\n\n\n\nText<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup>.\n\n\n# Footnotes\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> Defined in a hidden place.\n"
+  },
+  "container properties": {
+    "md": "\n# Table of Contents\n\n1.  [Styled](#org909aa6c)\n\n\n<a id=\"org909aa6c\"></a>\n\n# Styled\n\nText.\n\n"
+  },
+  "html container keyword": {
+    "md": "\n# Table of Contents\n\n1.  [One](#orgfc6a5c5)\n    1.  [Two](#orge5169e9)\n\n\n\n<a id=\"orgfc6a5c5\"></a>\n\n# One\n\n\n<a id=\"orge5169e9\"></a>\n\n## Two\n\n"
+  },
+  "heading without section but children": {
+    "md": "\n# Table of Contents\n\n1.  [Parent](#orga2136b4)\n    1.  [Child](#org19e16a2)\n\n\n<a id=\"orga2136b4\"></a>\n\n# Parent\n\n\n<a id=\"org19e16a2\"></a>\n\n## Child\n\nText.\n\n"
+  },
+  "empty headings": {
+    "md": "\n# Table of Contents\n\n1.  [One](#orga96921f)\n2.  [Two](#org9f4c782)\n3.  [Three](#org8f08bbe)\n\n\n<a id=\"orga96921f\"></a>\n\n# One\n\n\n<a id=\"org9f4c782\"></a>\n\n# Two\n\n\n<a id=\"org8f08bbe\"></a>\n\n# Three\n\n"
+  },
+  "inherited noexport tag": {
+    "md": "\n# Table of Contents\n\n\n\n\n\n"
+  },
+  "heading with planning and properties": {
+    "md": "\n# Table of Contents\n\n1.  [Task](#task)\n\n\n\n<a id=\"task\"></a>\n\n# TODO Task\n\n<p><span class=\"timestamp-wrapper\"><span class=\"timestamp-kwd\">SCHEDULED:</span> <span class=\"timestamp\">&lt;2026-03-04 Wed&gt;</span></span></p>\n\n    Effort: 1:00\n    \n    CUSTOM_ID: task\n\nBody.\n\n"
+  },
+  "properties selected": {
+    "md": "\n# Table of Contents\n\n1.  [Task](#orgb1f5c23)\n\n\n\n<a id=\"orgb1f5c23\"></a>\n\n# Task\n\n    Effort: 1:00\n\n"
+  },
+  "statistics cookies in headings": {
+    "md": "\n# Table of Contents\n\n1.  [Tasks ](#orgfb6121a)\n\n\n\n<a id=\"orgfb6121a\"></a>\n\n# Tasks \n\n-   [X] a\n-   [ ] b\n\n"
+  },
+  "low level headings with content": {
+    "md": "\n# Table of Contents\n\n-   [One](#orgaa5561e)\n\n\n\n<a id=\"orgaa5561e\"></a>\n\n# One\n\n-   Two\n\n    Text.\n    \n    -   Three\n\n-   Two again\n\n"
+  },
+  "low level numbered with todo": {
+    "md": "\n# Table of Contents\n\n1.  [One](#orgd2e329e)\n\n\n\n<a id=\"orgd2e329e\"></a>\n\n# One\n\n1.  TODO Two     :tag:\n\n    Body.\n\n2.  Other\n\n"
+  }
+}
