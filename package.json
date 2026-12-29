@@ -2327,6 +2327,7 @@
         "generate-oracle": "node scripts/org-element-oracle.js generate",
         "diff-oracle": "npm run compile && node scripts/org-element-oracle.js diff",
         "fuzz-oracle": "npm run compile && node scripts/org-element-oracle.js fuzz",
+        "generate-cases": "node scripts/generate-cases.js",
         "record-commands": "node scripts/org-command-oracle.js",
         "record-agenda": "node scripts/org-agenda-oracle.js"
     },

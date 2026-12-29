@@ -3,7 +3,8 @@
 //   node scripts/org-command-oracle.js [AREA...]
 //     For each test/fixtures/commands/AREA.cases.json (all of them without
 //     arguments), runs every case in Emacs and writes AREA.expected.json
-//     beside it. Run after adding or editing a case.
+//     beside it. Run after adding or editing a case. Most case files are
+//     written by scripts/generate-cases.js: edit the generator, not the file.
 //
 // Needs `emacs` on PATH. Set ORG_LISP_DIR to the lisp/ directory of an Org
 // checkout to use that Org instead of the one bundled with Emacs. The case
