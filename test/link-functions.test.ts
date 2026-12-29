@@ -422,8 +422,15 @@ suite("following links without brackets", () => {
     writeFile(dir, "target.org", "* One\n* Two\n");
     const file = writeFile(dir, "source.org", content);
     await openFile(file, content.indexOf(needle) + 1);
+    const opened = new Promise<vscode.TextEditor>((resolve) => {
+      const subscription = vscode.window.onDidChangeTextEditorSelection(({ textEditor }) => {
+        if (!textEditor.document.fileName.endsWith("target.org")) return;
+        subscription.dispose();
+        resolve(textEditor);
+      });
+    });
     await vscode.commands.executeCommand("org.openLink");
-    const editor = vscode.window.activeTextEditor!;
+    const editor = await opened;
     removeDir(dir);
     return [path.basename(editor.document.fileName), editor.selection.active.line];
   };

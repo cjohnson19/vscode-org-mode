@@ -13,11 +13,12 @@ suite("the folds that show a sparse tree", () => {
     assert.deepStrictEqual(hiddenRuns([]), []);
   });
 
-  test("ranges that start with a run or cross one give way to it", () =>
+  test("ranges that meet a run or cross it give way to it", () =>
     assert.deepStrictEqual(
       rangesWithRuns(
         [
           { start: 0, end: 9 },
+          { start: 1, end: 2 },
           { start: 2, end: 5 },
           { start: 3, end: 4 },
           { start: 4, end: 7 },

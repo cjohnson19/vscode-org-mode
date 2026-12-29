@@ -16,15 +16,15 @@ export const hiddenRuns = (hidden: boolean[]): FoldRange[] =>
   });
 
 const compatible = (range: FoldRange, run: FoldRange): boolean =>
-  range.end <= run.start ||
+  range.end < run.start ||
   range.start > run.end ||
   (range.start < run.start && range.end >= run.end) ||
   (range.start > run.start && range.end <= run.end);
 
 /**
  * The folding ranges of a sparse tree. The editor takes one range per line
- * and no two that cross, so where an element's range is in the way of a
- * hidden run the run has precedence.
+ * and no two that cross or meet on a line, so where an element's range is in
+ * the way of a hidden run the run has precedence.
  */
 export const rangesWithRuns = (ranges: FoldRange[], runs: FoldRange[]): FoldRange[] =>
   [...ranges.filter((range) => runs.every((run) => compatible(range, run))), ...runs].sort(
