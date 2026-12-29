@@ -174,7 +174,7 @@ export const inItem = (ctx: CommandContext): boolean => {
 export const onItemLine = (ctx: CommandContext): boolean =>
   isItemLine(ctx, cursorLine(ctx));
 
-interface ListView {
+export interface ListView {
   /** Offsets of the part of the text the structure's positions are relative to. */
   start: number;
   end: number;
@@ -228,7 +228,7 @@ type ListCommand = (buffer: TextBuffer, view: ListView) => TextBuffer;
  * Runs `edit` on the list and reports a move Org refuses as a message. With a
  * selection it runs again to carry the other end along, as Emacs' mark is.
  */
-const editList = (
+export const editList = (
   ctx: CommandContext,
   view: ListView,
   edit: ListCommand,
@@ -401,7 +401,7 @@ export const insertCheckboxItem: CoreCommand = withLineFeeds(
 );
 
 /** The list around the cursor's line when that line starts an item. */
-const listAtCursorLine = (
+export const listAtCursorLine = (
   ctx: CommandContext,
   offset = ctx.cursor,
 ): { view: ListView; item: number } | undefined => {

@@ -1,0 +1,709 @@
+{
+  "mark: ‸* A⏎body⏎* B⏎": {
+    "output": "‸* A\nbody\n* B\n",
+    "value": "9"
+  },
+  "mark: * A⏎bo‸dy⏎* B⏎": {
+    "output": "‸* A\nbody\n* B\n",
+    "value": "9"
+  },
+  "mark: * A⏎** B‸⏎text⏎*** C⏎** D⏎* E⏎": {
+    "output": "* A\n‸** B\ntext\n*** C\n** D\n* E\n",
+    "value": "20"
+  },
+  "mark: * A⏎** B⏎** D‸⏎⏎⏎* E⏎": {
+    "output": "* A\n** B\n‸** D\n\n\n* E\n",
+    "value": "16"
+  },
+  "mark: * A⏎* B‸": {
+    "output": "* A\n‸* B",
+    "value": "7"
+  },
+  "mark: * A⏎⏎- item‸⏎⏎* B⏎": {
+    "output": "‸* A\n\n- item\n\n* B\n",
+    "value": "13"
+  },
+  "mark: * A⏎** B⏎‸": {
+    "output": "* A\n‸** B\n",
+    "value": "9"
+  },
+  "mark: * A⏎body⏎‸* B⏎** C⏎": {
+    "output": "* A\nbody\n‸* B\n** C\n",
+    "value": "18"
+  },
+  "mark: ⏎⏎* A‸⏎⏎": {
+    "output": "\n\n‸* A\n\n",
+    "value": "7"
+  },
+  "mark: text‸⏎* A⏎": {
+    "output": "text‸\n* A\n",
+    "error": "Not in a subtree"
+  },
+  "mark: ‸⏎": {
+    "output": "‸\n",
+    "error": "Not in a subtree"
+  },
+  "mark one up: ‸* A⏎body⏎* B⏎": {
+    "output": "‸* A\nbody\n* B\n",
+    "value": "9"
+  },
+  "mark one up: * A⏎bo‸dy⏎* B⏎": {
+    "output": "‸* A\nbody\n* B\n",
+    "value": "9"
+  },
+  "mark one up: * A⏎** B‸⏎text⏎*** C⏎** D⏎* E⏎": {
+    "output": "‸* A\n** B\ntext\n*** C\n** D\n* E\n",
+    "value": "25"
+  },
+  "mark one up: * A⏎** B⏎** D‸⏎⏎⏎* E⏎": {
+    "output": "‸* A\n** B\n** D\n\n\n* E\n",
+    "value": "16"
+  },
+  "mark one up: * A⏎* B‸": {
+    "output": "* A\n‸* B",
+    "value": "7"
+  },
+  "mark one up: * A⏎⏎- item‸⏎⏎* B⏎": {
+    "output": "‸* A\n\n- item\n\n* B\n",
+    "value": "13"
+  },
+  "mark one up: * A⏎** B⏎‸": {
+    "output": "‸* A\n** B\n",
+    "value": "9"
+  },
+  "mark one up: * A⏎body⏎‸* B⏎** C⏎": {
+    "output": "* A\nbody\n‸* B\n** C\n",
+    "value": "18"
+  },
+  "mark one up: ⏎⏎* A‸⏎⏎": {
+    "output": "\n\n‸* A\n\n",
+    "value": "7"
+  },
+  "mark one up: text‸⏎* A⏎": {
+    "output": "text‸\n* A\n",
+    "error": "Not in a subtree"
+  },
+  "mark one up: ‸⏎": {
+    "output": "‸\n",
+    "error": "Not in a subtree"
+  },
+  "mark five up: * A⏎** B⏎*** C‸⏎* D⏎": {
+    "output": "‸* A\n** B\n*** C\n* D\n",
+    "value": "15"
+  },
+  "copy: ‸* A⏎body⏎* B⏎": {
+    "output": "‸* A\nbody\n* B\n",
+    "message": "Copied: Subtree(s) with 9 characters",
+    "value": "* A\nbody\n"
+  },
+  "copy: * A⏎bo‸dy⏎* B⏎": {
+    "output": "* A\nbo‸dy\n* B\n",
+    "message": "Copied: Subtree(s) with 9 characters",
+    "value": "* A\nbody\n"
+  },
+  "copy: * A⏎** B‸⏎text⏎*** C⏎** D⏎* E⏎": {
+    "output": "* A\n** B‸\ntext\n*** C\n** D\n* E\n",
+    "message": "Copied: Subtree(s) with 16 characters",
+    "value": "** B\ntext\n*** C\n"
+  },
+  "copy: * A⏎** B⏎** D‸⏎⏎⏎* E⏎": {
+    "output": "* A\n** B\n** D‸\n\n\n* E\n",
+    "message": "Copied: Subtree(s) with 7 characters",
+    "value": "** D\n\n\n"
+  },
+  "copy: * A⏎* B‸": {
+    "output": "* A\n* B‸",
+    "message": "Copied: Subtree(s) with 3 characters",
+    "value": "* B"
+  },
+  "copy: * A⏎⏎- item‸⏎⏎* B⏎": {
+    "output": "* A\n\n- item‸\n\n* B\n",
+    "message": "Copied: Subtree(s) with 13 characters",
+    "value": "* A\n\n- item\n\n"
+  },
+  "copy: * A⏎** B⏎‸": {
+    "output": "* A\n** B\n‸",
+    "message": "Copied: Subtree(s) with 5 characters",
+    "value": "** B\n"
+  },
+  "copy: * A⏎body⏎‸* B⏎** C⏎": {
+    "output": "* A\nbody\n‸* B\n** C\n",
+    "message": "Copied: Subtree(s) with 9 characters",
+    "value": "* B\n** C\n"
+  },
+  "copy: ⏎⏎* A‸⏎⏎": {
+    "output": "\n\n* A‸\n\n",
+    "message": "Copied: Subtree(s) with 5 characters",
+    "value": "* A\n\n"
+  },
+  "copy: ‸text⏎* A⏎": {
+    "output": "‸text\n* A\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "copy: ‸⏎": {
+    "output": "‸\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "cut: ‸* A⏎body⏎* B⏎": {
+    "output": "‸* B\n",
+    "message": "Cut: Subtree(s) with 9 characters",
+    "value": "* A\nbody\n"
+  },
+  "cut: * A⏎bo‸dy⏎* B⏎": {
+    "output": "‸* B\n",
+    "message": "Cut: Subtree(s) with 9 characters",
+    "value": "* A\nbody\n"
+  },
+  "cut: * A⏎** B‸⏎text⏎*** C⏎** D⏎* E⏎": {
+    "output": "* A\n‸** D\n* E\n",
+    "message": "Cut: Subtree(s) with 16 characters",
+    "value": "** B\ntext\n*** C\n"
+  },
+  "cut: * A⏎** B⏎** D‸⏎⏎⏎* E⏎": {
+    "output": "* A\n** B\n‸* E\n",
+    "message": "Cut: Subtree(s) with 7 characters",
+    "value": "** D\n\n\n"
+  },
+  "cut: * A⏎* B‸": {
+    "output": "* A\n‸",
+    "message": "Cut: Subtree(s) with 3 characters",
+    "value": "* B"
+  },
+  "cut: * A⏎⏎- item‸⏎⏎* B⏎": {
+    "output": "‸* B\n",
+    "message": "Cut: Subtree(s) with 13 characters",
+    "value": "* A\n\n- item\n\n"
+  },
+  "cut: * A⏎** B⏎‸": {
+    "output": "* A\n‸",
+    "message": "Cut: Subtree(s) with 5 characters",
+    "value": "** B\n"
+  },
+  "cut: * A⏎body⏎‸* B⏎** C⏎": {
+    "output": "* A\nbody\n‸",
+    "message": "Cut: Subtree(s) with 9 characters",
+    "value": "* B\n** C\n"
+  },
+  "cut: ⏎⏎* A‸⏎⏎": {
+    "output": "\n\n‸",
+    "message": "Cut: Subtree(s) with 5 characters",
+    "value": "* A\n\n"
+  },
+  "cut: ‸text⏎* A⏎": {
+    "output": "‸text\n* A\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "cut: ‸⏎": {
+    "output": "‸\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "copy 2: * P⏎** A‸⏎** B⏎body⏎** C⏎* Q⏎": {
+    "output": "* P\n** A‸\n** B\nbody\n** C\n* Q\n",
+    "message": "Copied: Subtree(s) with 15 characters",
+    "value": "** A\n** B\nbody\n"
+  },
+  "copy 2: * A‸⏎** A1⏎* B⏎⏎* C⏎": {
+    "output": "* A‸\n** A1\n* B\n\n* C\n",
+    "message": "Copied: Subtree(s) with 15 characters",
+    "value": "* A\n** A1\n* B\n\n"
+  },
+  "copy 2: * P⏎*** A‸⏎** B⏎** C⏎": {
+    "output": "* P\n*** A‸\n** B\n** C\n",
+    "message": "Copied: Subtree(s) with 6 characters",
+    "value": "*** A\n"
+  },
+  "copy 2: * P⏎** A‸⏎*** A1⏎** B": {
+    "output": "* P\n** A‸\n*** A1\n** B",
+    "message": "Copied: Subtree(s) with 16 characters",
+    "value": "** A\n*** A1\n** B"
+  },
+  "cut 2: * P⏎** A‸⏎** B⏎body⏎** C⏎* Q⏎": {
+    "output": "* P\n‸** C\n* Q\n",
+    "message": "Cut: Subtree(s) with 15 characters",
+    "value": "** A\n** B\nbody\n"
+  },
+  "cut 2: * A‸⏎** A1⏎* B⏎⏎* C⏎": {
+    "output": "‸* C\n",
+    "message": "Cut: Subtree(s) with 15 characters",
+    "value": "* A\n** A1\n* B\n\n"
+  },
+  "cut 2: * P⏎*** A‸⏎** B⏎** C⏎": {
+    "output": "* P\n‸** B\n** C\n",
+    "message": "Cut: Subtree(s) with 6 characters",
+    "value": "*** A\n"
+  },
+  "cut 2: * P⏎** A‸⏎*** A1⏎** B": {
+    "output": "* P\n‸",
+    "message": "Cut: Subtree(s) with 16 characters",
+    "value": "** A\n*** A1\n** B"
+  },
+  "copy 3: * P⏎** A‸⏎** B⏎body⏎** C⏎* Q⏎": {
+    "output": "* P\n** A‸\n** B\nbody\n** C\n* Q\n",
+    "message": "Copied: Subtree(s) with 20 characters",
+    "value": "** A\n** B\nbody\n** C\n"
+  },
+  "copy 3: * A‸⏎** A1⏎* B⏎⏎* C⏎": {
+    "output": "* A‸\n** A1\n* B\n\n* C\n",
+    "message": "Copied: Subtree(s) with 19 characters",
+    "value": "* A\n** A1\n* B\n\n* C\n"
+  },
+  "copy 3: * P⏎*** A‸⏎** B⏎** C⏎": {
+    "output": "* P\n*** A‸\n** B\n** C\n",
+    "message": "Copied: Subtree(s) with 6 characters",
+    "value": "*** A\n"
+  },
+  "copy 3: * P⏎** A‸⏎*** A1⏎** B": {
+    "output": "* P\n** A‸\n*** A1\n** B",
+    "message": "Copied: Subtree(s) with 16 characters",
+    "value": "** A\n*** A1\n** B"
+  },
+  "cut 3: * P⏎** A‸⏎** B⏎body⏎** C⏎* Q⏎": {
+    "output": "* P\n‸* Q\n",
+    "message": "Cut: Subtree(s) with 20 characters",
+    "value": "** A\n** B\nbody\n** C\n"
+  },
+  "cut 3: * A‸⏎** A1⏎* B⏎⏎* C⏎": {
+    "output": "‸",
+    "message": "Cut: Subtree(s) with 19 characters",
+    "value": "* A\n** A1\n* B\n\n* C\n"
+  },
+  "cut 3: * P⏎*** A‸⏎** B⏎** C⏎": {
+    "output": "* P\n‸** B\n** C\n",
+    "message": "Cut: Subtree(s) with 6 characters",
+    "value": "*** A\n"
+  },
+  "cut 3: * P⏎** A‸⏎*** A1⏎** B": {
+    "output": "* P\n‸",
+    "message": "Cut: Subtree(s) with 16 characters",
+    "value": "** A\n*** A1\n** B"
+  },
+  "copy 9: * P⏎** A‸⏎** B⏎body⏎** C⏎* Q⏎": {
+    "output": "* P\n** A‸\n** B\nbody\n** C\n* Q\n",
+    "message": "Copied: Subtree(s) with 20 characters",
+    "value": "** A\n** B\nbody\n** C\n"
+  },
+  "copy 9: * A‸⏎** A1⏎* B⏎⏎* C⏎": {
+    "output": "* A‸\n** A1\n* B\n\n* C\n",
+    "message": "Copied: Subtree(s) with 19 characters",
+    "value": "* A\n** A1\n* B\n\n* C\n"
+  },
+  "copy 9: * P⏎*** A‸⏎** B⏎** C⏎": {
+    "output": "* P\n*** A‸\n** B\n** C\n",
+    "message": "Copied: Subtree(s) with 6 characters",
+    "value": "*** A\n"
+  },
+  "copy 9: * P⏎** A‸⏎*** A1⏎** B": {
+    "output": "* P\n** A‸\n*** A1\n** B",
+    "message": "Copied: Subtree(s) with 16 characters",
+    "value": "** A\n*** A1\n** B"
+  },
+  "cut 9: * P⏎** A‸⏎** B⏎body⏎** C⏎* Q⏎": {
+    "output": "* P\n‸* Q\n",
+    "message": "Cut: Subtree(s) with 20 characters",
+    "value": "** A\n** B\nbody\n** C\n"
+  },
+  "cut 9: * A‸⏎** A1⏎* B⏎⏎* C⏎": {
+    "output": "‸",
+    "message": "Cut: Subtree(s) with 19 characters",
+    "value": "* A\n** A1\n* B\n\n* C\n"
+  },
+  "cut 9: * P⏎*** A‸⏎** B⏎** C⏎": {
+    "output": "* P\n‸** B\n** C\n",
+    "message": "Cut: Subtree(s) with 6 characters",
+    "value": "*** A\n"
+  },
+  "cut 9: * P⏎** A‸⏎*** A1⏎** B": {
+    "output": "* P\n‸",
+    "message": "Cut: Subtree(s) with 16 characters",
+    "value": "** A\n*** A1\n** B"
+  },
+  "paste plain: ‸": {
+    "output": "‸* X\n"
+  },
+  "paste plain: ‸* A⏎* B⏎": {
+    "output": "‸* X\n* A\n* B\n"
+  },
+  "paste plain: * A‸⏎body⏎* B⏎": {
+    "output": "* A\nbody\n‸* X\n* B\n"
+  },
+  "paste plain: * A⏎bo‸dy⏎* B⏎": {
+    "output": "* A\nbody\n‸* X\n* B\n"
+  },
+  "paste plain: * A⏎body⏎‸* B⏎": {
+    "output": "* A\nbody\n‸* X\n* B\n"
+  },
+  "paste plain: * A⏎body⏎‸⏎* B⏎": {
+    "output": "* A\nbody\n\n‸* X\n* B\n"
+  },
+  "paste plain: * A⏎body‸": {
+    "output": "* A\nbody\n‸* X\n"
+  },
+  "paste plain: * A⏎body⏎‸": {
+    "output": "* A\nbody\n‸* X\n"
+  },
+  "paste plain: * A⏎** B⏎text‸⏎* C⏎": {
+    "output": "* A\n** B\ntext\n‸** X\n* C\n"
+  },
+  "paste plain: * A⏎text‸⏎*** B⏎* C⏎": {
+    "output": "* A\ntext\n‸*** X\n*** B\n* C\n"
+  },
+  "paste plain: * A⏎** B⏎*** C⏎‸⏎** D⏎": {
+    "output": "* A\n** B\n*** C\n\n‸*** X\n** D\n"
+  },
+  "paste plain: intro‸⏎** A⏎": {
+    "output": "intro\n‸** X\n** A\n"
+  },
+  "paste plain: no headings‸⏎": {
+    "output": "no headings\n‸* X\n"
+  },
+  "paste plain: * A⏎***‸⏎* B⏎": {
+    "output": "* A\n‸* X\n* B\n"
+  },
+  "paste plain: * A⏎*** ‸⏎body⏎* B⏎": {
+    "output": "* A\nbody\n‸*** X\n* B\n"
+  },
+  "paste plain: * A⏎*‸**⏎* B⏎": {
+    "output": "* A\n***\n‸* X\n* B\n"
+  },
+  "paste plain: * A⏎‸*** ⏎* B⏎": {
+    "output": "* A\n‸*** X\n*** \n* B\n"
+  },
+  "paste plain: * A⏎** B⏎**** ‸": {
+    "output": "* A\n** B\n‸**** X\n"
+  },
+  "paste plain: * A⏎⏎⏎** B‸⏎⏎⏎* C⏎": {
+    "output": "* A\n\n\n** B\n\n\n‸** X\n* C\n"
+  },
+  "paste plain: ** A⏎‸** B⏎*** C⏎": {
+    "output": "** A\n‸** X\n** B\n*** C\n"
+  },
+  "paste no newline: ‸": {
+    "output": "‸* X\n"
+  },
+  "paste no newline: ‸* A⏎* B⏎": {
+    "output": "‸* X\n* A\n* B\n"
+  },
+  "paste no newline: * A‸⏎body⏎* B⏎": {
+    "output": "* A\nbody\n‸* X\n* B\n"
+  },
+  "paste no newline: * A⏎bo‸dy⏎* B⏎": {
+    "output": "* A\nbody\n‸* X\n* B\n"
+  },
+  "paste no newline: * A⏎body⏎‸* B⏎": {
+    "output": "* A\nbody\n‸* X\n* B\n"
+  },
+  "paste no newline: * A⏎body⏎‸⏎* B⏎": {
+    "output": "* A\nbody\n\n‸* X\n* B\n"
+  },
+  "paste no newline: * A⏎body‸": {
+    "output": "* A\nbody\n‸* X\n"
+  },
+  "paste no newline: * A⏎body⏎‸": {
+    "output": "* A\nbody\n‸* X\n"
+  },
+  "paste no newline: * A⏎** B⏎text‸⏎* C⏎": {
+    "output": "* A\n** B\ntext\n‸** X\n* C\n"
+  },
+  "paste no newline: * A⏎text‸⏎*** B⏎* C⏎": {
+    "output": "* A\ntext\n‸*** X\n*** B\n* C\n"
+  },
+  "paste no newline: * A⏎** B⏎*** C⏎‸⏎** D⏎": {
+    "output": "* A\n** B\n*** C\n\n‸*** X\n** D\n"
+  },
+  "paste no newline: intro‸⏎** A⏎": {
+    "output": "intro\n‸** X\n** A\n"
+  },
+  "paste no newline: no headings‸⏎": {
+    "output": "no headings\n‸* X\n"
+  },
+  "paste no newline: * A⏎***‸⏎* B⏎": {
+    "output": "* A\n‸* X\n* B\n"
+  },
+  "paste no newline: * A⏎*** ‸⏎body⏎* B⏎": {
+    "output": "* A\nbody\n‸*** X\n* B\n"
+  },
+  "paste no newline: * A⏎*‸**⏎* B⏎": {
+    "output": "* A\n***\n‸* X\n* B\n"
+  },
+  "paste no newline: * A⏎‸*** ⏎* B⏎": {
+    "output": "* A\n‸*** X\n*** \n* B\n"
+  },
+  "paste no newline: * A⏎** B⏎**** ‸": {
+    "output": "* A\n** B\n‸**** X\n"
+  },
+  "paste no newline: * A⏎⏎⏎** B‸⏎⏎⏎* C⏎": {
+    "output": "* A\n\n\n** B\n\n\n‸** X\n* C\n"
+  },
+  "paste no newline: ** A⏎‸** B⏎*** C⏎": {
+    "output": "** A\n‸** X\n** B\n*** C\n"
+  },
+  "paste nested: ‸": {
+    "output": "‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n"
+  },
+  "paste nested: ‸* A⏎* B⏎": {
+    "output": "‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n* A\n* B\n"
+  },
+  "paste nested: * A‸⏎body⏎* B⏎": {
+    "output": "* A\nbody\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n* B\n"
+  },
+  "paste nested: * A⏎bo‸dy⏎* B⏎": {
+    "output": "* A\nbody\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n* B\n"
+  },
+  "paste nested: * A⏎body⏎‸* B⏎": {
+    "output": "* A\nbody\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n* B\n"
+  },
+  "paste nested: * A⏎body⏎‸⏎* B⏎": {
+    "output": "* A\nbody\n\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n* B\n"
+  },
+  "paste nested: * A⏎body‸": {
+    "output": "* A\nbody\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n"
+  },
+  "paste nested: * A⏎body⏎‸": {
+    "output": "* A\nbody\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n"
+  },
+  "paste nested: * A⏎** B⏎text‸⏎* C⏎": {
+    "output": "* A\n** B\ntext\n‸** X                                                                    :tag:\ntext\n*** Y                                                                    :t2:\n** Z\n* C\n"
+  },
+  "paste nested: * A⏎text‸⏎*** B⏎* C⏎": {
+    "output": "* A\ntext\n‸*** X :tag:\ntext\n**** Y                                                               :t2:\n*** Z\n*** B\n* C\n"
+  },
+  "paste nested: * A⏎** B⏎*** C⏎‸⏎** D⏎": {
+    "output": "* A\n** B\n*** C\n\n‸*** X :tag:\ntext\n**** Y                                                               :t2:\n*** Z\n** D\n"
+  },
+  "paste nested: intro‸⏎** A⏎": {
+    "output": "intro\n‸** X                                                                    :tag:\ntext\n*** Y                                                                    :t2:\n** Z\n** A\n"
+  },
+  "paste nested: no headings‸⏎": {
+    "output": "no headings\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n"
+  },
+  "paste nested: * A⏎***‸⏎* B⏎": {
+    "output": "* A\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n* B\n"
+  },
+  "paste nested: * A⏎*** ‸⏎body⏎* B⏎": {
+    "output": "* A\nbody\n‸*** X :tag:\ntext\n**** Y                                                               :t2:\n*** Z\n* B\n"
+  },
+  "paste nested: * A⏎*‸**⏎* B⏎": {
+    "output": "* A\n***\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n* B\n"
+  },
+  "paste nested: * A⏎‸*** ⏎* B⏎": {
+    "output": "* A\n‸*** X :tag:\ntext\n**** Y                                                               :t2:\n*** Z\n*** \n* B\n"
+  },
+  "paste nested: * A⏎** B⏎**** ‸": {
+    "output": "* A\n** B\n‸**** X                                                                  :tag:\ntext\n***** Y                                                                  :t2:\n**** Z\n"
+  },
+  "paste nested: * A⏎⏎⏎** B‸⏎⏎⏎* C⏎": {
+    "output": "* A\n\n\n** B\n\n\n‸** X                                                                    :tag:\ntext\n*** Y                                                                    :t2:\n** Z\n* C\n"
+  },
+  "paste nested: ** A⏎‸** B⏎*** C⏎": {
+    "output": "** A\n‸** X                                                                    :tag:\ntext\n*** Y                                                                    :t2:\n** Z\n** B\n*** C\n"
+  },
+  "paste leading blanks: ‸": {
+    "output": "\n\n‸* X\nbody\n"
+  },
+  "paste leading blanks: ‸* A⏎* B⏎": {
+    "output": "\n\n‸* X\nbody\n* A\n* B\n"
+  },
+  "paste leading blanks: * A‸⏎body⏎* B⏎": {
+    "output": "* A\nbody\n\n\n‸* X\nbody\n* B\n"
+  },
+  "paste leading blanks: * A⏎bo‸dy⏎* B⏎": {
+    "output": "* A\nbody\n\n\n‸* X\nbody\n* B\n"
+  },
+  "paste leading blanks: * A⏎body⏎‸* B⏎": {
+    "output": "* A\nbody\n\n\n‸* X\nbody\n* B\n"
+  },
+  "paste leading blanks: * A⏎body⏎‸⏎* B⏎": {
+    "output": "* A\nbody\n\n\n\n‸* X\nbody\n* B\n"
+  },
+  "paste leading blanks: * A⏎body‸": {
+    "output": "* A\nbody\n\n\n‸* X\nbody\n"
+  },
+  "paste leading blanks: * A⏎body⏎‸": {
+    "output": "* A\nbody\n\n\n‸* X\nbody\n"
+  },
+  "paste leading blanks: * A⏎** B⏎text‸⏎* C⏎": {
+    "output": "* A\n** B\ntext\n\n\n‸** X\nbody\n* C\n"
+  },
+  "paste leading blanks: * A⏎text‸⏎*** B⏎* C⏎": {
+    "output": "* A\ntext\n\n\n‸*** X\nbody\n*** B\n* C\n"
+  },
+  "paste leading blanks: * A⏎** B⏎*** C⏎‸⏎** D⏎": {
+    "output": "* A\n** B\n*** C\n\n\n\n‸*** X\nbody\n** D\n"
+  },
+  "paste leading blanks: intro‸⏎** A⏎": {
+    "output": "intro\n\n\n‸** X\nbody\n** A\n"
+  },
+  "paste leading blanks: no headings‸⏎": {
+    "output": "no headings\n\n\n‸* X\nbody\n"
+  },
+  "paste leading blanks: * A⏎***‸⏎* B⏎": {
+    "output": "* A\n\n\n‸* X\nbody\n* B\n"
+  },
+  "paste leading blanks: * A⏎*** ‸⏎body⏎* B⏎": {
+    "output": "* A\nbody\n\n\n‸*** X\nbody\n* B\n"
+  },
+  "paste leading blanks: * A⏎*‸**⏎* B⏎": {
+    "output": "* A\n***\n\n\n‸* X\nbody\n* B\n"
+  },
+  "paste leading blanks: * A⏎‸*** ⏎* B⏎": {
+    "output": "* A\n\n\n‸*** X\nbody\n*** \n* B\n"
+  },
+  "paste leading blanks: * A⏎** B⏎**** ‸": {
+    "output": "* A\n** B\n\n\n‸**** X\nbody\n"
+  },
+  "paste leading blanks: * A⏎⏎⏎** B‸⏎⏎⏎* C⏎": {
+    "output": "* A\n\n\n** B\n\n\n\n\n‸** X\nbody\n* C\n"
+  },
+  "paste leading blanks: ** A⏎‸** B⏎*** C⏎": {
+    "output": "** A\n\n\n‸** X\nbody\n** B\n*** C\n"
+  },
+  "paste trailing blanks: ‸": {
+    "output": "‸* X\nbody\n\n\n"
+  },
+  "paste trailing blanks: ‸* A⏎* B⏎": {
+    "output": "‸* X\nbody\n\n\n* A\n* B\n"
+  },
+  "paste trailing blanks: * A‸⏎body⏎* B⏎": {
+    "output": "* A\nbody\n‸* X\nbody\n\n\n* B\n"
+  },
+  "paste trailing blanks: * A⏎bo‸dy⏎* B⏎": {
+    "output": "* A\nbody\n‸* X\nbody\n\n\n* B\n"
+  },
+  "paste trailing blanks: * A⏎body⏎‸* B⏎": {
+    "output": "* A\nbody\n‸* X\nbody\n\n\n* B\n"
+  },
+  "paste trailing blanks: * A⏎body⏎‸⏎* B⏎": {
+    "output": "* A\nbody\n\n‸* X\nbody\n\n\n* B\n"
+  },
+  "paste trailing blanks: * A⏎body‸": {
+    "output": "* A\nbody\n‸* X\nbody\n\n\n"
+  },
+  "paste trailing blanks: * A⏎body⏎‸": {
+    "output": "* A\nbody\n‸* X\nbody\n\n\n"
+  },
+  "paste trailing blanks: * A⏎** B⏎text‸⏎* C⏎": {
+    "output": "* A\n** B\ntext\n‸** X\nbody\n\n\n* C\n"
+  },
+  "paste trailing blanks: * A⏎text‸⏎*** B⏎* C⏎": {
+    "output": "* A\ntext\n‸*** X\nbody\n\n\n*** B\n* C\n"
+  },
+  "paste trailing blanks: * A⏎** B⏎*** C⏎‸⏎** D⏎": {
+    "output": "* A\n** B\n*** C\n\n‸*** X\nbody\n\n\n** D\n"
+  },
+  "paste trailing blanks: intro‸⏎** A⏎": {
+    "output": "intro\n‸** X\nbody\n\n\n** A\n"
+  },
+  "paste trailing blanks: no headings‸⏎": {
+    "output": "no headings\n‸* X\nbody\n\n\n"
+  },
+  "paste trailing blanks: * A⏎***‸⏎* B⏎": {
+    "output": "* A\n‸* X\nbody\n\n\n* B\n"
+  },
+  "paste trailing blanks: * A⏎*** ‸⏎body⏎* B⏎": {
+    "output": "* A\nbody\n‸*** X\nbody\n\n\n* B\n"
+  },
+  "paste trailing blanks: * A⏎*‸**⏎* B⏎": {
+    "output": "* A\n***\n‸* X\nbody\n\n\n* B\n"
+  },
+  "paste trailing blanks: * A⏎‸*** ⏎* B⏎": {
+    "output": "* A\n‸*** X\nbody\n\n\n*** \n* B\n"
+  },
+  "paste trailing blanks: * A⏎** B⏎**** ‸": {
+    "output": "* A\n** B\n‸**** X\nbody\n\n\n"
+  },
+  "paste trailing blanks: * A⏎⏎⏎** B‸⏎⏎⏎* C⏎": {
+    "output": "* A\n\n\n** B\n\n\n‸** X\nbody\n\n\n* C\n"
+  },
+  "paste trailing blanks: ** A⏎‸** B⏎*** C⏎": {
+    "output": "** A\n‸** X\nbody\n\n\n** B\n*** C\n"
+  },
+  "paste with C-u: * A⏎** B‸⏎body⏎*** C⏎* D⏎": {
+    "output": "* A\n** B\nbody\n*** C\n‸** X                                                                    :tag:\ntext\n*** Y                                                                    :t2:\n** Z\n* D\n"
+  },
+  "paste with C-u: ‸** B⏎body⏎* D⏎": {
+    "output": "** B\nbody\n‸** X                                                                    :tag:\ntext\n*** Y                                                                    :t2:\n** Z\n* D\n"
+  },
+  "paste with C-u: * A⏎bo‸dy⏎⏎* D⏎": {
+    "output": "* A\nbody\n\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n* D\n"
+  },
+  "paste with C-u: * A⏎** B⏎** ‸⏎* D⏎": {
+    "output": "* A\n** B\n* D\n‸** X                                                                    :tag:\ntext\n*** Y                                                                    :t2:\n** Z\n"
+  },
+  "paste with C-u: text‸⏎* A⏎": {
+    "output": "text\n* A\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n",
+    "error": "Cannot promote to level 0.  UNDO to recover if necessary"
+  },
+  "paste with C-u: * A⏎** B⏎‸": {
+    "output": "* A\n** B\n‸** X                                                                    :tag:\ntext\n*** Y                                                                    :t2:\n** Z\n"
+  },
+  "paste with C-u C-u: * A⏎** B‸⏎body⏎*** C⏎* D⏎": {
+    "output": "* A\n** B\nbody\n‸*** X :tag:\ntext\n**** Y                                                               :t2:\n*** Z\n*** C\n* D\n"
+  },
+  "paste with C-u C-u: ‸** B⏎body⏎* D⏎": {
+    "output": "** B\nbody\n‸*** X :tag:\ntext\n**** Y                                                               :t2:\n*** Z\n* D\n"
+  },
+  "paste with C-u C-u: * A⏎bo‸dy⏎⏎* D⏎": {
+    "output": "* A\nbody\n\n‸** X                                                                    :tag:\ntext\n*** Y                                                                    :t2:\n** Z\n* D\n"
+  },
+  "paste with C-u C-u: * A⏎** B⏎** ‸⏎* D⏎": {
+    "output": "* A\n** B\n* D\n‸** X                                                                    :tag:\ntext\n*** Y                                                                    :t2:\n** Z\n"
+  },
+  "paste with C-u C-u: text‸⏎* A⏎": {
+    "output": "text\n‸** X                                                                    :tag:\ntext\n*** Y                                                                    :t2:\n** Z\n* A\n"
+  },
+  "paste with C-u C-u: * A⏎** B⏎‸": {
+    "output": "* A\n** B\n‸*** X :tag:\ntext\n**** Y                                                               :t2:\n*** Z\n"
+  },
+  "paste with 3: * A⏎** B‸⏎body⏎*** C⏎* D⏎": {
+    "output": "* A\n** B\nbody\n‸*** X :tag:\ntext\n**** Y                                                               :t2:\n*** Z\n*** C\n* D\n"
+  },
+  "paste with 3: ‸** B⏎body⏎* D⏎": {
+    "output": "‸*** X :tag:\ntext\n**** Y                                                               :t2:\n*** Z\n** B\nbody\n* D\n"
+  },
+  "paste with 3: * A⏎bo‸dy⏎⏎* D⏎": {
+    "output": "* A\nbody\n\n‸*** X :tag:\ntext\n**** Y                                                               :t2:\n*** Z\n* D\n"
+  },
+  "paste with 3: * A⏎** B⏎** ‸⏎* D⏎": {
+    "output": "* A\n** B\n** \n‸*** X :tag:\ntext\n**** Y                                                               :t2:\n*** Z\n* D\n"
+  },
+  "paste with 3: text‸⏎* A⏎": {
+    "output": "text\n‸*** X :tag:\ntext\n**** Y                                                               :t2:\n*** Z\n* A\n"
+  },
+  "paste with 3: * A⏎** B⏎‸": {
+    "output": "* A\n** B\n‸*** X :tag:\ntext\n**** Y                                                               :t2:\n*** Z\n"
+  },
+  "paste with 1: * A⏎** B‸⏎body⏎*** C⏎* D⏎": {
+    "output": "* A\n** B\nbody\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n*** C\n* D\n"
+  },
+  "paste with 1: ‸** B⏎body⏎* D⏎": {
+    "output": "‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n** B\nbody\n* D\n"
+  },
+  "paste with 1: * A⏎bo‸dy⏎⏎* D⏎": {
+    "output": "* A\nbody\n\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n* D\n"
+  },
+  "paste with 1: * A⏎** B⏎** ‸⏎* D⏎": {
+    "output": "* A\n** B\n** \n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n* D\n"
+  },
+  "paste with 1: text‸⏎* A⏎": {
+    "output": "text\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n* A\n"
+  },
+  "paste with 1: * A⏎** B⏎‸": {
+    "output": "* A\n** B\n‸* X                                                                     :tag:\ntext\n** Y                                                                     :t2:\n* Z\n"
+  },
+  "paste refuses text: * A‸⏎": {
+    "output": "* A‸\n",
+    "error": "The kill is not a (set of) tree(s).  Use ‘C-y’ to yank anyway"
+  },
+  "paste refuses higher level later: * A‸⏎": {
+    "output": "* A‸\n",
+    "error": "The kill is not a (set of) tree(s).  Use ‘C-y’ to yank anyway"
+  },
+  "paste refuses empty: * A‸⏎": {
+    "output": "* A‸\n",
+    "error": "The kill is not a (set of) tree(s).  Use ‘C-y’ to yank anyway"
+  },
+  "paste refuses text first: * A‸⏎": {
+    "output": "* A‸\n",
+    "error": "The kill is not a (set of) tree(s).  Use ‘C-y’ to yank anyway"
+  }
+}

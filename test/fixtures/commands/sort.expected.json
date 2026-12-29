@@ -1,0 +1,970 @@
+{
+  "entries a: (org-sort-entries nil ?a nil nil nil): * P⏎⏎‸** b⏎⏎text⏎⏎** a⏎⏎⏎* Q⏎": {
+    "output": "* P\n\n‸** b\n\ntext\n\n** a\n\n\n* Q\n",
+    "error": "Nothing to sort"
+  },
+  "entries a: (org-sort-entries nil ?a nil nil nil): * P⏎** b⏎‸** a⏎": {
+    "output": "* P\n** b\n‸** a\n",
+    "error": "Nothing to sort"
+  },
+  "entries a: (org-sort-entries nil ?a nil nil nil): ‸* P⏎text⏎* a⏎": {
+    "output": "‸* P\ntext\n* a\n",
+    "error": "Nothing to sort"
+  },
+  "entries a: (org-sort-entries nil ?a nil nil nil): text⏎‸": {
+    "output": "text\n‸",
+    "error": "Nothing to sort"
+  },
+  "entries a: (org-sort-entries nil ?a nil nil nil): * P⏎‸** b⏎** a⏎* Q⁁⏎": {
+    "output": "* P\n‸** b\n** a\n* Q\n",
+    "error": "Region to sort contains a level above the first entry"
+  },
+  "entries a: (org-sort-entries nil ?a nil nil nil): * P⏎‸*** b⏎** a⏎*** 0⁁⏎": {
+    "output": "* P\n‸*** b\n** a\n*** 0\n",
+    "error": "Region to sort contains a level above the first entry"
+  },
+  "entries a: (org-sort-entries nil ?a nil nil nil): ‸intro⏎* b⏎text b⏎** z⏎** y⏎* a⏎* C⏎": {
+    "output": "intro\n‸* a\n* b\ntext b\n** z\n** y\n* C\n",
+    "message": "Sorting entries...done"
+  },
+  "entries a: (org-sort-entries nil ?a nil nil nil): ‸⏎* b⏎* a": {
+    "output": "\n‸* a\n* b\n",
+    "message": "Sorting entries...done"
+  },
+  "entries a: (org-sort-entries nil ?a nil nil nil): * P‸⏎** b⏎** a⏎*** z⏎*** y⏎* O⏎** d⏎** c⏎": {
+    "output": "‸* P\n** a\n*** z\n*** y\n** b\n* O\n** d\n** c\n",
+    "message": "Sorting entries...done"
+  },
+  "entries a: (org-sort-entries nil ?a nil nil nil): * P⏎bo‸dy⏎⏎** b⏎** a": {
+    "output": "‸* P\nbody\n\n** a\n** b\n",
+    "message": "Sorting entries...done"
+  },
+  "entries a: (org-sort-entries nil ?a nil nil nil): * P⏎** b‸⏎*** y⏎*** x⏎⏎⏎* Q⏎": {
+    "output": "* P\n‸** b\n*** x\n\n*** y\n\n* Q\n",
+    "message": "Sorting entries...done"
+  },
+  "entries a: (org-sort-entries nil ?a nil nil nil): ‸": {
+    "output": "‸",
+    "error": "Nothing to sort"
+  },
+  "entries a: (org-sort-entries nil ?a nil nil nil): ⁁* c⏎** z⏎** y⏎* b⏎* a‸⏎* 0⏎": {
+    "output": "‸* a\n* b\n* c\n** z\n** y\n* 0\n",
+    "message": "Sorting entries...done"
+  },
+  "entries a: (org-sort-entries nil ?a nil nil nil): * c⏎⁁text⏎* b⏎more⏎* a⏎in‸side⏎** last⏎* 0⏎": {
+    "output": "* c\ntext\n‸* a\ninside\n** last\n* b\nmore\n* 0\n",
+    "message": "Sorting entries...done"
+  },
+  "entries a: (org-sort-entries nil ?a nil nil nil): * P⏎⁁** b⏎** a‸⏎* Q⏎** c⏎": {
+    "output": "* P\n‸** a\n** b\n* Q\n** c\n",
+    "message": "Sorting entries...done"
+  },
+  "entries a: (org-sort-entries nil ?a nil nil nil): * P⏎⁁*** b⏎* a‸⏎": {
+    "output": "* P\n‸*** b\n* a\n",
+    "message": "Sorting entries...done"
+  },
+  "entries a: (org-sort-entries nil ?a nil nil nil): * a⏎te⁁xt‸": {
+    "output": "* a\ntext‸",
+    "error": "Nothing to sort"
+  },
+  "entries a: (org-sort-entries nil ?a nil nil nil): ‸⏎* b⏎* A⏎* B⏎* a⏎": {
+    "output": "\n‸* A\n* a\n* b\n* B\n",
+    "message": "Sorting entries...done"
+  },
+  "entries a: (org-sort-entries nil ?a nil nil nil): * P‸⏎** TODO [#A] zeta⏎** DONE alpha :tag:⏎** COMMENT mid⏎** Beta⏎": {
+    "output": "‸* P\n** DONE alpha :tag:\n** Beta\n** COMMENT mid\n** TODO [#A] zeta\n",
+    "message": "Sorting entries...done"
+  },
+  "entries a: (org-sort-entries nil ?a nil nil nil): ‸⏎* *zz*⏎* /yy/ a⏎* =xx=⏎* ~ww~ b⏎* [[https://a.org][vv]]⏎* [[https://uu.org]]⏎* _tt_⏎* +ss+⏎* https://q.org⏎* plain⏎": {
+    "output": "\n‸* https://q.org\n* [[https://uu.org]]\n* plain\n* +ss+\n* _tt_\n* [[https://a.org][vv]]\n* ~ww~ b\n* =xx=\n* /yy/ a\n* *zz*\n",
+    "message": "Sorting entries...done"
+  },
+  "entries a: (org-sort-entries nil ?a nil nil nil): ‸⏎* é⏎* f⏎* e⏎* Z⏎* _b⏎* 10⏎* 9⏎* a b⏎* ab⏎* -x⏎* a-c⏎": {
+    "output": "\n‸* -x\n* 10\n* 9\n* _b\n* a b\n* a-c\n* ab\n* e\n* f\n* Z\n* é\n",
+    "message": "Sorting entries...done"
+  },
+  "entries a: (org-sort-entries nil ?a nil nil nil): ‸⏎* ⏎* b⏎*  a⏎** ⏎* TODO⏎": {
+    "output": "\n‸* \n* TODO\n*  a\n** \n* b\n",
+    "message": "Sorting entries...done"
+  },
+  "entries a: (org-sort-entries nil ?a nil nil nil): ‸⏎* *a /b/* c⏎* a \\alpha b⏎* [[x][*k*]] z⏎": {
+    "output": "\n‸* a \\alpha b\n* *a /b/* c\n* [[x][*k*]] z\n",
+    "message": "Sorting entries...done"
+  },
+  "entries A: (org-sort-entries nil ?A nil nil nil): * P⏎⏎‸** b⏎⏎text⏎⏎** a⏎⏎⏎* Q⏎": {
+    "output": "* P\n\n‸** b\n\ntext\n\n** a\n\n\n* Q\n",
+    "error": "Nothing to sort"
+  },
+  "entries A: (org-sort-entries nil ?A nil nil nil): * P⏎** b⏎‸** a⏎": {
+    "output": "* P\n** b\n‸** a\n",
+    "error": "Nothing to sort"
+  },
+  "entries A: (org-sort-entries nil ?A nil nil nil): ‸* P⏎text⏎* a⏎": {
+    "output": "‸* P\ntext\n* a\n",
+    "error": "Nothing to sort"
+  },
+  "entries A: (org-sort-entries nil ?A nil nil nil): text⏎‸": {
+    "output": "text\n‸",
+    "error": "Nothing to sort"
+  },
+  "entries A: (org-sort-entries nil ?A nil nil nil): * P⏎‸** b⏎** a⏎* Q⁁⏎": {
+    "output": "* P\n‸** b\n** a\n* Q\n",
+    "error": "Region to sort contains a level above the first entry"
+  },
+  "entries A: (org-sort-entries nil ?A nil nil nil): * P⏎‸*** b⏎** a⏎*** 0⁁⏎": {
+    "output": "* P\n‸*** b\n** a\n*** 0\n",
+    "error": "Region to sort contains a level above the first entry"
+  },
+  "entries A: (org-sort-entries nil ?A nil nil nil): ‸intro⏎* b⏎text b⏎** z⏎** y⏎* a⏎* C⏎": {
+    "output": "intro\n‸* C\n* b\ntext b\n** z\n** y\n* a\n",
+    "message": "Sorting entries...done"
+  },
+  "entries A: (org-sort-entries nil ?A nil nil nil): ‸⏎* b⏎* a": {
+    "output": "\n‸* b\n* a\n",
+    "message": "Sorting entries...done"
+  },
+  "entries A: (org-sort-entries nil ?A nil nil nil): * P‸⏎** b⏎** a⏎*** z⏎*** y⏎* O⏎** d⏎** c⏎": {
+    "output": "‸* P\n** b\n** a\n*** z\n*** y\n* O\n** d\n** c\n",
+    "message": "Sorting entries...done"
+  },
+  "entries A: (org-sort-entries nil ?A nil nil nil): * P⏎bo‸dy⏎⏎** b⏎** a": {
+    "output": "‸* P\nbody\n\n** b\n** a\n",
+    "message": "Sorting entries...done"
+  },
+  "entries A: (org-sort-entries nil ?A nil nil nil): * P⏎** b‸⏎*** y⏎*** x⏎⏎⏎* Q⏎": {
+    "output": "* P\n‸** b\n*** y\n*** x\n\n\n* Q\n",
+    "message": "Sorting entries...done"
+  },
+  "entries A: (org-sort-entries nil ?A nil nil nil): ‸": {
+    "output": "‸",
+    "error": "Nothing to sort"
+  },
+  "entries A: (org-sort-entries nil ?A nil nil nil): ⁁* c⏎** z⏎** y⏎* b⏎* a‸⏎* 0⏎": {
+    "output": "‸* c\n** z\n** y\n* b\n* a\n* 0\n",
+    "message": "Sorting entries...done"
+  },
+  "entries A: (org-sort-entries nil ?A nil nil nil): * c⏎⁁text⏎* b⏎more⏎* a⏎in‸side⏎** last⏎* 0⏎": {
+    "output": "* c\ntext\n‸* b\nmore\n* a\ninside\n** last\n* 0\n",
+    "message": "Sorting entries...done"
+  },
+  "entries A: (org-sort-entries nil ?A nil nil nil): * P⏎⁁** b⏎** a‸⏎* Q⏎** c⏎": {
+    "output": "* P\n‸** b\n** a\n* Q\n** c\n",
+    "message": "Sorting entries...done"
+  },
+  "entries A: (org-sort-entries nil ?A nil nil nil): * P⏎⁁*** b⏎* a‸⏎": {
+    "output": "* P\n‸*** b\n* a\n",
+    "message": "Sorting entries...done"
+  },
+  "entries A: (org-sort-entries nil ?A nil nil nil): * a⏎te⁁xt‸": {
+    "output": "* a\ntext‸",
+    "error": "Nothing to sort"
+  },
+  "entries A: (org-sort-entries nil ?A nil nil nil): ‸⏎* b⏎* A⏎* B⏎* a⏎": {
+    "output": "\n‸* b\n* B\n* A\n* a\n",
+    "message": "Sorting entries...done"
+  },
+  "entries A: (org-sort-entries nil ?A nil nil nil): * P‸⏎** TODO [#A] zeta⏎** DONE alpha :tag:⏎** COMMENT mid⏎** Beta⏎": {
+    "output": "‸* P\n** TODO [#A] zeta\n** COMMENT mid\n** Beta\n** DONE alpha :tag:\n",
+    "message": "Sorting entries...done"
+  },
+  "entries A: (org-sort-entries nil ?A nil nil nil): ‸⏎* *zz*⏎* /yy/ a⏎* =xx=⏎* ~ww~ b⏎* [[https://a.org][vv]]⏎* [[https://uu.org]]⏎* _tt_⏎* +ss+⏎* https://q.org⏎* plain⏎": {
+    "output": "\n‸* *zz*\n* /yy/ a\n* =xx=\n* ~ww~ b\n* [[https://a.org][vv]]\n* _tt_\n* +ss+\n* plain\n* [[https://uu.org]]\n* https://q.org\n",
+    "message": "Sorting entries...done"
+  },
+  "entries A: (org-sort-entries nil ?A nil nil nil): ‸⏎* é⏎* f⏎* e⏎* Z⏎* _b⏎* 10⏎* 9⏎* a b⏎* ab⏎* -x⏎* a-c⏎": {
+    "output": "\n‸* é\n* Z\n* f\n* e\n* ab\n* a-c\n* a b\n* _b\n* 9\n* 10\n* -x\n",
+    "message": "Sorting entries...done"
+  },
+  "entries A: (org-sort-entries nil ?A nil nil nil): ‸⏎* ⏎* b⏎*  a⏎** ⏎* TODO⏎": {
+    "output": "\n‸* b\n*  a\n** \n* \n* TODO\n",
+    "message": "Sorting entries...done"
+  },
+  "entries A: (org-sort-entries nil ?A nil nil nil): ‸⏎* *a /b/* c⏎* a \\alpha b⏎* [[x][*k*]] z⏎": {
+    "output": "\n‸* [[x][*k*]] z\n* *a /b/* c\n* a \\alpha b\n",
+    "message": "Sorting entries...done"
+  },
+  "entries a: (org-sort-entries t ?a nil nil nil): ‸⏎* b⏎* A⏎* B⏎* a⏎": {
+    "output": "\n‸* A\n* B\n* a\n* b\n",
+    "message": "Sorting entries...done"
+  },
+  "entries a: (org-sort-entries t ?a nil nil nil): * P‸⏎** TODO [#A] zeta⏎** DONE alpha :tag:⏎** COMMENT mid⏎** Beta⏎": {
+    "output": "‸* P\n** Beta\n** DONE alpha :tag:\n** COMMENT mid\n** TODO [#A] zeta\n",
+    "message": "Sorting entries...done"
+  },
+  "entries a: (org-sort-entries t ?a nil nil nil): ‸⏎* *zz*⏎* /yy/ a⏎* =xx=⏎* ~ww~ b⏎* [[https://a.org][vv]]⏎* [[https://uu.org]]⏎* _tt_⏎* +ss+⏎* https://q.org⏎* plain⏎": {
+    "output": "\n‸* https://q.org\n* [[https://uu.org]]\n* plain\n* +ss+\n* _tt_\n* [[https://a.org][vv]]\n* ~ww~ b\n* =xx=\n* /yy/ a\n* *zz*\n",
+    "message": "Sorting entries...done"
+  },
+  "entries a: (org-sort-entries t ?a nil nil nil): ‸⏎* é⏎* f⏎* e⏎* Z⏎* _b⏎* 10⏎* 9⏎* a b⏎* ab⏎* -x⏎* a-c⏎": {
+    "output": "\n‸* -x\n* 10\n* 9\n* Z\n* _b\n* a b\n* a-c\n* ab\n* e\n* f\n* é\n",
+    "message": "Sorting entries...done"
+  },
+  "entries a: (org-sort-entries t ?a nil nil nil): ‸⏎* ⏎* b⏎*  a⏎** ⏎* TODO⏎": {
+    "output": "\n‸* \n* TODO\n*  a\n** \n* b\n",
+    "message": "Sorting entries...done"
+  },
+  "entries a: (org-sort-entries t ?a nil nil nil): ‸⏎* *a /b/* c⏎* a \\alpha b⏎* [[x][*k*]] z⏎": {
+    "output": "\n‸* a \\alpha b\n* *a /b/* c\n* [[x][*k*]] z\n",
+    "message": "Sorting entries...done"
+  },
+  "entries A: (org-sort-entries t ?A nil nil nil): ‸⏎* b⏎* A⏎* B⏎* a⏎": {
+    "output": "\n‸* b\n* a\n* B\n* A\n",
+    "message": "Sorting entries...done"
+  },
+  "entries A: (org-sort-entries t ?A nil nil nil): * P‸⏎** TODO [#A] zeta⏎** DONE alpha :tag:⏎** COMMENT mid⏎** Beta⏎": {
+    "output": "‸* P\n** TODO [#A] zeta\n** COMMENT mid\n** DONE alpha :tag:\n** Beta\n",
+    "message": "Sorting entries...done"
+  },
+  "entries A: (org-sort-entries t ?A nil nil nil): ‸⏎* *zz*⏎* /yy/ a⏎* =xx=⏎* ~ww~ b⏎* [[https://a.org][vv]]⏎* [[https://uu.org]]⏎* _tt_⏎* +ss+⏎* https://q.org⏎* plain⏎": {
+    "output": "\n‸* *zz*\n* /yy/ a\n* =xx=\n* ~ww~ b\n* [[https://a.org][vv]]\n* _tt_\n* +ss+\n* plain\n* [[https://uu.org]]\n* https://q.org\n",
+    "message": "Sorting entries...done"
+  },
+  "entries A: (org-sort-entries t ?A nil nil nil): ‸⏎* é⏎* f⏎* e⏎* Z⏎* _b⏎* 10⏎* 9⏎* a b⏎* ab⏎* -x⏎* a-c⏎": {
+    "output": "\n‸* é\n* f\n* e\n* ab\n* a-c\n* a b\n* _b\n* Z\n* 9\n* 10\n* -x\n",
+    "message": "Sorting entries...done"
+  },
+  "entries A: (org-sort-entries t ?A nil nil nil): ‸⏎* ⏎* b⏎*  a⏎** ⏎* TODO⏎": {
+    "output": "\n‸* b\n*  a\n** \n* \n* TODO\n",
+    "message": "Sorting entries...done"
+  },
+  "entries A: (org-sort-entries t ?A nil nil nil): ‸⏎* *a /b/* c⏎* a \\alpha b⏎* [[x][*k*]] z⏎": {
+    "output": "\n‸* [[x][*k*]] z\n* *a /b/* c\n* a \\alpha b\n",
+    "message": "Sorting entries...done"
+  },
+  "entries n: (org-sort-entries nil ?n nil nil nil): ‸⏎* 10 a⏎* 9 b⏎* x⏎* -2⏎* 1.5⏎* *3* b⏎* 1e2⏎* +4⏎* .5⏎* 007⏎": {
+    "output": "\n‸* -2\n* x\n* .5\n* 1.5\n* *3* b\n* +4\n* 007\n* 9 b\n* 10 a\n* 1e2\n",
+    "message": "Sorting entries...done"
+  },
+  "entries N: (org-sort-entries nil ?N nil nil nil): ‸⏎* 10 a⏎* 9 b⏎* x⏎* -2⏎* 1.5⏎* *3* b⏎* 1e2⏎* +4⏎* .5⏎* 007⏎": {
+    "output": "\n‸* 1e2\n* 10 a\n* 9 b\n* 007\n* +4\n* *3* b\n* 1.5\n* .5\n* x\n* -2\n",
+    "message": "Sorting entries...done"
+  },
+  "entries t: (org-sort-entries nil ?t nil nil nil): ‸⏎* late <2024-05-01 Wed>⏎* early⏎<2024-01-01 Mon 10:00>⏎* none⏎* inactive [2024-02-01 Thu]⏎* both [2020-01-01 Wed] <2024-04-01 Mon>⏎* same day <2024-01-01 Mon 09:59>⏎": {
+    "output": "\n‸* same day <2024-01-01 Mon 09:59>\n* early\n<2024-01-01 Mon 10:00>\n* inactive [2024-02-01 Thu]\n* none\n* both [2020-01-01 Wed] <2024-04-01 Mon>\n* late <2024-05-01 Wed>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries t: (org-sort-entries nil ?t nil nil nil): ‸⏎* a⏎SCHEDULED: <2024-05-01 Wed> DEADLINE: <2024-01-02 Tue>⏎* b⏎DEADLINE: <2024-06-01 Sat>⏎* c⏎SCHEDULED: <2024-02-01 Thu +1w>⏎* d⏎* e⏎text SCHEDULED: <2023-01-01 Sun>⏎": {
+    "output": "\n‸* e\ntext SCHEDULED: <2023-01-01 Sun>\n* c\nSCHEDULED: <2024-02-01 Thu +1w>\n* d\n* a\nSCHEDULED: <2024-05-01 Wed> DEADLINE: <2024-01-02 Tue>\n* b\nDEADLINE: <2024-06-01 Sat>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries t: (org-sort-entries nil ?t nil nil nil): ‸⏎* a⏎[2024-02-02 Fri]⏎* b⏎  [2024-01-02 Tue 11:00]⏎* c⏎text [2020-01-01 Wed]⏎* d⏎** sub⏎[2019-01-01 Tue]⏎* e⏎:LOGBOOK:⏎[2024-01-01 Mon]⏎:END:⏎": {
+    "output": "\n‸* c\ntext [2020-01-01 Wed]\n* e\n:LOGBOOK:\n[2024-01-01 Mon]\n:END:\n* b\n  [2024-01-02 Tue 11:00]\n* a\n[2024-02-02 Fri]\n* d\n** sub\n[2019-01-01 Tue]\n",
+    "message": "Sorting entries...done"
+  },
+  "entries t: (org-sort-entries nil ?t nil nil nil): ‸⏎* a <2024-01-10 Wed>--<2024-01-12 Fri>⏎* b <2024-01-11 Thu>⏎* c <%%(diary-float t 4 2)>⏎* d <2024-03-15 Fri 10:00>⏎* e⏎* f <2024-03-15 Fri 10:01>⏎": {
+    "output": "\n‸* a <2024-01-10 Wed>--<2024-01-12 Fri>\n* b <2024-01-11 Thu>\n* c <%%(diary-float t 4 2)>\n* d <2024-03-15 Fri 10:00>\n* e\n* f <2024-03-15 Fri 10:01>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries T: (org-sort-entries nil ?T nil nil nil): ‸⏎* late <2024-05-01 Wed>⏎* early⏎<2024-01-01 Mon 10:00>⏎* none⏎* inactive [2024-02-01 Thu]⏎* both [2020-01-01 Wed] <2024-04-01 Mon>⏎* same day <2024-01-01 Mon 09:59>⏎": {
+    "output": "\n‸* late <2024-05-01 Wed>\n* both [2020-01-01 Wed] <2024-04-01 Mon>\n* none\n* inactive [2024-02-01 Thu]\n* early\n<2024-01-01 Mon 10:00>\n* same day <2024-01-01 Mon 09:59>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries T: (org-sort-entries nil ?T nil nil nil): ‸⏎* a⏎SCHEDULED: <2024-05-01 Wed> DEADLINE: <2024-01-02 Tue>⏎* b⏎DEADLINE: <2024-06-01 Sat>⏎* c⏎SCHEDULED: <2024-02-01 Thu +1w>⏎* d⏎* e⏎text SCHEDULED: <2023-01-01 Sun>⏎": {
+    "output": "\n‸* b\nDEADLINE: <2024-06-01 Sat>\n* a\nSCHEDULED: <2024-05-01 Wed> DEADLINE: <2024-01-02 Tue>\n* d\n* c\nSCHEDULED: <2024-02-01 Thu +1w>\n* e\ntext SCHEDULED: <2023-01-01 Sun>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries T: (org-sort-entries nil ?T nil nil nil): ‸⏎* a⏎[2024-02-02 Fri]⏎* b⏎  [2024-01-02 Tue 11:00]⏎* c⏎text [2020-01-01 Wed]⏎* d⏎** sub⏎[2019-01-01 Tue]⏎* e⏎:LOGBOOK:⏎[2024-01-01 Mon]⏎:END:⏎": {
+    "output": "\n‸* d\n** sub\n[2019-01-01 Tue]\n* a\n[2024-02-02 Fri]\n* b\n  [2024-01-02 Tue 11:00]\n* e\n:LOGBOOK:\n[2024-01-01 Mon]\n:END:\n* c\ntext [2020-01-01 Wed]\n",
+    "message": "Sorting entries...done"
+  },
+  "entries T: (org-sort-entries nil ?T nil nil nil): ‸⏎* a <2024-01-10 Wed>--<2024-01-12 Fri>⏎* b <2024-01-11 Thu>⏎* c <%%(diary-float t 4 2)>⏎* d <2024-03-15 Fri 10:00>⏎* e⏎* f <2024-03-15 Fri 10:01>⏎": {
+    "output": "\n‸* f <2024-03-15 Fri 10:01>\n* c <%%(diary-float t 4 2)>\n* d <2024-03-15 Fri 10:00>\n* e\n* b <2024-01-11 Thu>\n* a <2024-01-10 Wed>--<2024-01-12 Fri>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries s: (org-sort-entries nil ?s nil nil nil): ‸⏎* late <2024-05-01 Wed>⏎* early⏎<2024-01-01 Mon 10:00>⏎* none⏎* inactive [2024-02-01 Thu]⏎* both [2020-01-01 Wed] <2024-04-01 Mon>⏎* same day <2024-01-01 Mon 09:59>⏎": {
+    "output": "\n‸* late <2024-05-01 Wed>\n* early\n<2024-01-01 Mon 10:00>\n* none\n* inactive [2024-02-01 Thu]\n* both [2020-01-01 Wed] <2024-04-01 Mon>\n* same day <2024-01-01 Mon 09:59>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries s: (org-sort-entries nil ?s nil nil nil): ‸⏎* a⏎SCHEDULED: <2024-05-01 Wed> DEADLINE: <2024-01-02 Tue>⏎* b⏎DEADLINE: <2024-06-01 Sat>⏎* c⏎SCHEDULED: <2024-02-01 Thu +1w>⏎* d⏎* e⏎text SCHEDULED: <2023-01-01 Sun>⏎": {
+    "output": "\n‸* e\ntext SCHEDULED: <2023-01-01 Sun>\n* c\nSCHEDULED: <2024-02-01 Thu +1w>\n* b\nDEADLINE: <2024-06-01 Sat>\n* d\n* a\nSCHEDULED: <2024-05-01 Wed> DEADLINE: <2024-01-02 Tue>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries s: (org-sort-entries nil ?s nil nil nil): ‸⏎* a⏎[2024-02-02 Fri]⏎* b⏎  [2024-01-02 Tue 11:00]⏎* c⏎text [2020-01-01 Wed]⏎* d⏎** sub⏎[2019-01-01 Tue]⏎* e⏎:LOGBOOK:⏎[2024-01-01 Mon]⏎:END:⏎": {
+    "output": "\n‸* a\n[2024-02-02 Fri]\n* b\n  [2024-01-02 Tue 11:00]\n* c\ntext [2020-01-01 Wed]\n* d\n** sub\n[2019-01-01 Tue]\n* e\n:LOGBOOK:\n[2024-01-01 Mon]\n:END:\n",
+    "message": "Sorting entries...done"
+  },
+  "entries s: (org-sort-entries nil ?s nil nil nil): ‸⏎* a <2024-01-10 Wed>--<2024-01-12 Fri>⏎* b <2024-01-11 Thu>⏎* c <%%(diary-float t 4 2)>⏎* d <2024-03-15 Fri 10:00>⏎* e⏎* f <2024-03-15 Fri 10:01>⏎": {
+    "output": "\n‸* a <2024-01-10 Wed>--<2024-01-12 Fri>\n* b <2024-01-11 Thu>\n* c <%%(diary-float t 4 2)>\n* d <2024-03-15 Fri 10:00>\n* e\n* f <2024-03-15 Fri 10:01>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries S: (org-sort-entries nil ?S nil nil nil): ‸⏎* late <2024-05-01 Wed>⏎* early⏎<2024-01-01 Mon 10:00>⏎* none⏎* inactive [2024-02-01 Thu]⏎* both [2020-01-01 Wed] <2024-04-01 Mon>⏎* same day <2024-01-01 Mon 09:59>⏎": {
+    "output": "\n‸* late <2024-05-01 Wed>\n* early\n<2024-01-01 Mon 10:00>\n* none\n* inactive [2024-02-01 Thu]\n* both [2020-01-01 Wed] <2024-04-01 Mon>\n* same day <2024-01-01 Mon 09:59>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries S: (org-sort-entries nil ?S nil nil nil): ‸⏎* a⏎SCHEDULED: <2024-05-01 Wed> DEADLINE: <2024-01-02 Tue>⏎* b⏎DEADLINE: <2024-06-01 Sat>⏎* c⏎SCHEDULED: <2024-02-01 Thu +1w>⏎* d⏎* e⏎text SCHEDULED: <2023-01-01 Sun>⏎": {
+    "output": "\n‸* a\nSCHEDULED: <2024-05-01 Wed> DEADLINE: <2024-01-02 Tue>\n* b\nDEADLINE: <2024-06-01 Sat>\n* d\n* c\nSCHEDULED: <2024-02-01 Thu +1w>\n* e\ntext SCHEDULED: <2023-01-01 Sun>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries S: (org-sort-entries nil ?S nil nil nil): ‸⏎* a⏎[2024-02-02 Fri]⏎* b⏎  [2024-01-02 Tue 11:00]⏎* c⏎text [2020-01-01 Wed]⏎* d⏎** sub⏎[2019-01-01 Tue]⏎* e⏎:LOGBOOK:⏎[2024-01-01 Mon]⏎:END:⏎": {
+    "output": "\n‸* a\n[2024-02-02 Fri]\n* b\n  [2024-01-02 Tue 11:00]\n* c\ntext [2020-01-01 Wed]\n* d\n** sub\n[2019-01-01 Tue]\n* e\n:LOGBOOK:\n[2024-01-01 Mon]\n:END:\n",
+    "message": "Sorting entries...done"
+  },
+  "entries S: (org-sort-entries nil ?S nil nil nil): ‸⏎* a <2024-01-10 Wed>--<2024-01-12 Fri>⏎* b <2024-01-11 Thu>⏎* c <%%(diary-float t 4 2)>⏎* d <2024-03-15 Fri 10:00>⏎* e⏎* f <2024-03-15 Fri 10:01>⏎": {
+    "output": "\n‸* a <2024-01-10 Wed>--<2024-01-12 Fri>\n* b <2024-01-11 Thu>\n* c <%%(diary-float t 4 2)>\n* d <2024-03-15 Fri 10:00>\n* e\n* f <2024-03-15 Fri 10:01>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries d: (org-sort-entries nil ?d nil nil nil): ‸⏎* late <2024-05-01 Wed>⏎* early⏎<2024-01-01 Mon 10:00>⏎* none⏎* inactive [2024-02-01 Thu]⏎* both [2020-01-01 Wed] <2024-04-01 Mon>⏎* same day <2024-01-01 Mon 09:59>⏎": {
+    "output": "\n‸* late <2024-05-01 Wed>\n* early\n<2024-01-01 Mon 10:00>\n* none\n* inactive [2024-02-01 Thu]\n* both [2020-01-01 Wed] <2024-04-01 Mon>\n* same day <2024-01-01 Mon 09:59>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries d: (org-sort-entries nil ?d nil nil nil): ‸⏎* a⏎SCHEDULED: <2024-05-01 Wed> DEADLINE: <2024-01-02 Tue>⏎* b⏎DEADLINE: <2024-06-01 Sat>⏎* c⏎SCHEDULED: <2024-02-01 Thu +1w>⏎* d⏎* e⏎text SCHEDULED: <2023-01-01 Sun>⏎": {
+    "output": "\n‸* a\nSCHEDULED: <2024-05-01 Wed> DEADLINE: <2024-01-02 Tue>\n* c\nSCHEDULED: <2024-02-01 Thu +1w>\n* d\n* e\ntext SCHEDULED: <2023-01-01 Sun>\n* b\nDEADLINE: <2024-06-01 Sat>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries d: (org-sort-entries nil ?d nil nil nil): ‸⏎* a⏎[2024-02-02 Fri]⏎* b⏎  [2024-01-02 Tue 11:00]⏎* c⏎text [2020-01-01 Wed]⏎* d⏎** sub⏎[2019-01-01 Tue]⏎* e⏎:LOGBOOK:⏎[2024-01-01 Mon]⏎:END:⏎": {
+    "output": "\n‸* a\n[2024-02-02 Fri]\n* b\n  [2024-01-02 Tue 11:00]\n* c\ntext [2020-01-01 Wed]\n* d\n** sub\n[2019-01-01 Tue]\n* e\n:LOGBOOK:\n[2024-01-01 Mon]\n:END:\n",
+    "message": "Sorting entries...done"
+  },
+  "entries d: (org-sort-entries nil ?d nil nil nil): ‸⏎* a <2024-01-10 Wed>--<2024-01-12 Fri>⏎* b <2024-01-11 Thu>⏎* c <%%(diary-float t 4 2)>⏎* d <2024-03-15 Fri 10:00>⏎* e⏎* f <2024-03-15 Fri 10:01>⏎": {
+    "output": "\n‸* a <2024-01-10 Wed>--<2024-01-12 Fri>\n* b <2024-01-11 Thu>\n* c <%%(diary-float t 4 2)>\n* d <2024-03-15 Fri 10:00>\n* e\n* f <2024-03-15 Fri 10:01>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries D: (org-sort-entries nil ?D nil nil nil): ‸⏎* late <2024-05-01 Wed>⏎* early⏎<2024-01-01 Mon 10:00>⏎* none⏎* inactive [2024-02-01 Thu]⏎* both [2020-01-01 Wed] <2024-04-01 Mon>⏎* same day <2024-01-01 Mon 09:59>⏎": {
+    "output": "\n‸* late <2024-05-01 Wed>\n* early\n<2024-01-01 Mon 10:00>\n* none\n* inactive [2024-02-01 Thu]\n* both [2020-01-01 Wed] <2024-04-01 Mon>\n* same day <2024-01-01 Mon 09:59>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries D: (org-sort-entries nil ?D nil nil nil): ‸⏎* a⏎SCHEDULED: <2024-05-01 Wed> DEADLINE: <2024-01-02 Tue>⏎* b⏎DEADLINE: <2024-06-01 Sat>⏎* c⏎SCHEDULED: <2024-02-01 Thu +1w>⏎* d⏎* e⏎text SCHEDULED: <2023-01-01 Sun>⏎": {
+    "output": "\n‸* b\nDEADLINE: <2024-06-01 Sat>\n* c\nSCHEDULED: <2024-02-01 Thu +1w>\n* d\n* e\ntext SCHEDULED: <2023-01-01 Sun>\n* a\nSCHEDULED: <2024-05-01 Wed> DEADLINE: <2024-01-02 Tue>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries D: (org-sort-entries nil ?D nil nil nil): ‸⏎* a⏎[2024-02-02 Fri]⏎* b⏎  [2024-01-02 Tue 11:00]⏎* c⏎text [2020-01-01 Wed]⏎* d⏎** sub⏎[2019-01-01 Tue]⏎* e⏎:LOGBOOK:⏎[2024-01-01 Mon]⏎:END:⏎": {
+    "output": "\n‸* a\n[2024-02-02 Fri]\n* b\n  [2024-01-02 Tue 11:00]\n* c\ntext [2020-01-01 Wed]\n* d\n** sub\n[2019-01-01 Tue]\n* e\n:LOGBOOK:\n[2024-01-01 Mon]\n:END:\n",
+    "message": "Sorting entries...done"
+  },
+  "entries D: (org-sort-entries nil ?D nil nil nil): ‸⏎* a <2024-01-10 Wed>--<2024-01-12 Fri>⏎* b <2024-01-11 Thu>⏎* c <%%(diary-float t 4 2)>⏎* d <2024-03-15 Fri 10:00>⏎* e⏎* f <2024-03-15 Fri 10:01>⏎": {
+    "output": "\n‸* a <2024-01-10 Wed>--<2024-01-12 Fri>\n* b <2024-01-11 Thu>\n* c <%%(diary-float t 4 2)>\n* d <2024-03-15 Fri 10:00>\n* e\n* f <2024-03-15 Fri 10:01>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries c: (org-sort-entries nil ?c nil nil nil): ‸⏎* late <2024-05-01 Wed>⏎* early⏎<2024-01-01 Mon 10:00>⏎* none⏎* inactive [2024-02-01 Thu]⏎* both [2020-01-01 Wed] <2024-04-01 Mon>⏎* same day <2024-01-01 Mon 09:59>⏎": {
+    "output": "\n‸* late <2024-05-01 Wed>\n* early\n<2024-01-01 Mon 10:00>\n* none\n* inactive [2024-02-01 Thu]\n* both [2020-01-01 Wed] <2024-04-01 Mon>\n* same day <2024-01-01 Mon 09:59>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries c: (org-sort-entries nil ?c nil nil nil): ‸⏎* a⏎SCHEDULED: <2024-05-01 Wed> DEADLINE: <2024-01-02 Tue>⏎* b⏎DEADLINE: <2024-06-01 Sat>⏎* c⏎SCHEDULED: <2024-02-01 Thu +1w>⏎* d⏎* e⏎text SCHEDULED: <2023-01-01 Sun>⏎": {
+    "output": "\n‸* a\nSCHEDULED: <2024-05-01 Wed> DEADLINE: <2024-01-02 Tue>\n* b\nDEADLINE: <2024-06-01 Sat>\n* c\nSCHEDULED: <2024-02-01 Thu +1w>\n* d\n* e\ntext SCHEDULED: <2023-01-01 Sun>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries c: (org-sort-entries nil ?c nil nil nil): ‸⏎* a⏎[2024-02-02 Fri]⏎* b⏎  [2024-01-02 Tue 11:00]⏎* c⏎text [2020-01-01 Wed]⏎* d⏎** sub⏎[2019-01-01 Tue]⏎* e⏎:LOGBOOK:⏎[2024-01-01 Mon]⏎:END:⏎": {
+    "output": "\n‸* e\n:LOGBOOK:\n[2024-01-01 Mon]\n:END:\n* b\n  [2024-01-02 Tue 11:00]\n* a\n[2024-02-02 Fri]\n* c\ntext [2020-01-01 Wed]\n* d\n** sub\n[2019-01-01 Tue]\n",
+    "message": "Sorting entries...done"
+  },
+  "entries c: (org-sort-entries nil ?c nil nil nil): ‸⏎* a <2024-01-10 Wed>--<2024-01-12 Fri>⏎* b <2024-01-11 Thu>⏎* c <%%(diary-float t 4 2)>⏎* d <2024-03-15 Fri 10:00>⏎* e⏎* f <2024-03-15 Fri 10:01>⏎": {
+    "output": "\n‸* a <2024-01-10 Wed>--<2024-01-12 Fri>\n* b <2024-01-11 Thu>\n* c <%%(diary-float t 4 2)>\n* d <2024-03-15 Fri 10:00>\n* e\n* f <2024-03-15 Fri 10:01>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries C: (org-sort-entries nil ?C nil nil nil): ‸⏎* late <2024-05-01 Wed>⏎* early⏎<2024-01-01 Mon 10:00>⏎* none⏎* inactive [2024-02-01 Thu]⏎* both [2020-01-01 Wed] <2024-04-01 Mon>⏎* same day <2024-01-01 Mon 09:59>⏎": {
+    "output": "\n‸* late <2024-05-01 Wed>\n* early\n<2024-01-01 Mon 10:00>\n* none\n* inactive [2024-02-01 Thu]\n* both [2020-01-01 Wed] <2024-04-01 Mon>\n* same day <2024-01-01 Mon 09:59>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries C: (org-sort-entries nil ?C nil nil nil): ‸⏎* a⏎SCHEDULED: <2024-05-01 Wed> DEADLINE: <2024-01-02 Tue>⏎* b⏎DEADLINE: <2024-06-01 Sat>⏎* c⏎SCHEDULED: <2024-02-01 Thu +1w>⏎* d⏎* e⏎text SCHEDULED: <2023-01-01 Sun>⏎": {
+    "output": "\n‸* a\nSCHEDULED: <2024-05-01 Wed> DEADLINE: <2024-01-02 Tue>\n* b\nDEADLINE: <2024-06-01 Sat>\n* c\nSCHEDULED: <2024-02-01 Thu +1w>\n* d\n* e\ntext SCHEDULED: <2023-01-01 Sun>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries C: (org-sort-entries nil ?C nil nil nil): ‸⏎* a⏎[2024-02-02 Fri]⏎* b⏎  [2024-01-02 Tue 11:00]⏎* c⏎text [2020-01-01 Wed]⏎* d⏎** sub⏎[2019-01-01 Tue]⏎* e⏎:LOGBOOK:⏎[2024-01-01 Mon]⏎:END:⏎": {
+    "output": "\n‸* c\ntext [2020-01-01 Wed]\n* d\n** sub\n[2019-01-01 Tue]\n* a\n[2024-02-02 Fri]\n* b\n  [2024-01-02 Tue 11:00]\n* e\n:LOGBOOK:\n[2024-01-01 Mon]\n:END:\n",
+    "message": "Sorting entries...done"
+  },
+  "entries C: (org-sort-entries nil ?C nil nil nil): ‸⏎* a <2024-01-10 Wed>--<2024-01-12 Fri>⏎* b <2024-01-11 Thu>⏎* c <%%(diary-float t 4 2)>⏎* d <2024-03-15 Fri 10:00>⏎* e⏎* f <2024-03-15 Fri 10:01>⏎": {
+    "output": "\n‸* a <2024-01-10 Wed>--<2024-01-12 Fri>\n* b <2024-01-11 Thu>\n* c <%%(diary-float t 4 2)>\n* d <2024-03-15 Fri 10:00>\n* e\n* f <2024-03-15 Fri 10:01>\n",
+    "message": "Sorting entries...done"
+  },
+  "entries p: (org-sort-entries nil ?p nil nil nil): ‸⏎* [#C] c⏎* none⏎* TODO [#A] a⏎* late [#A] cookie⏎* [#B] b⏎": {
+    "output": "\n‸* TODO [#A] a\n* late [#A] cookie\n* none\n* [#B] b\n* [#C] c\n",
+    "message": "Sorting entries...done"
+  },
+  "entries p: (org-sort-entries nil ?p nil nil nil): ‸#+PRIORITIES: 1 9 5⏎* [#9] c⏎* none⏎* [#1] a⏎": {
+    "output": "#+PRIORITIES: 1 9 5\n‸* none\n* [#1] a\n* [#9] c\n",
+    "message": "Sorting entries...done"
+  },
+  "entries P: (org-sort-entries nil ?P nil nil nil): ‸⏎* [#C] c⏎* none⏎* TODO [#A] a⏎* late [#A] cookie⏎* [#B] b⏎": {
+    "output": "\n‸* [#C] c\n* none\n* [#B] b\n* TODO [#A] a\n* late [#A] cookie\n",
+    "message": "Sorting entries...done"
+  },
+  "entries P: (org-sort-entries nil ?P nil nil nil): ‸#+PRIORITIES: 1 9 5⏎* [#9] c⏎* none⏎* [#1] a⏎": {
+    "output": "#+PRIORITIES: 1 9 5\n‸* [#9] c\n* [#1] a\n* none\n",
+    "message": "Sorting entries...done"
+  },
+  "entries p: (org-sort-entries nil ?p nil nil nil): ‸⏎* [#C] c⏎* none⏎* [#A] a⏎": {
+    "output": "\n‸* [#A] a\n* [#C] c\n* none\n",
+    "message": "Sorting entries...done"
+  },
+  "entries P: (org-sort-entries nil ?P nil nil nil): ‸⏎* [#C] c⏎* none⏎* [#A] a⏎": {
+    "output": "\n‸* none\n* [#C] c\n* [#A] a\n",
+    "message": "Sorting entries...done"
+  },
+  "entries o: (org-sort-entries nil ?o nil nil nil): ‸⏎* DONE a⏎* TODO b⏎* c⏎* TODO d⏎": {
+    "output": "\n‸* TODO b\n* TODO d\n* c\n* DONE a\n",
+    "message": "Sorting entries...done"
+  },
+  "entries o: (org-sort-entries nil ?o nil nil nil): ‸#+TODO: ONE TWO | THREE FOUR⏎#+TODO: FIVE | SIX⏎* FOUR⏎* SIX a⏎* TWO a⏎* FIVE a⏎* none⏎* THREE a⏎* ONE a⏎": {
+    "output": "#+TODO: ONE TWO | THREE FOUR\n#+TODO: FIVE | SIX\n‸* ONE a\n* TWO a\n* FIVE a\n* none\n* SIX a\n* FOUR\n* THREE a\n",
+    "message": "Sorting entries...done"
+  },
+  "entries O: (org-sort-entries nil ?O nil nil nil): ‸⏎* DONE a⏎* TODO b⏎* c⏎* TODO d⏎": {
+    "output": "\n‸* DONE a\n* c\n* TODO b\n* TODO d\n",
+    "message": "Sorting entries...done"
+  },
+  "entries O: (org-sort-entries nil ?O nil nil nil): ‸#+TODO: ONE TWO | THREE FOUR⏎#+TODO: FIVE | SIX⏎* FOUR⏎* SIX a⏎* TWO a⏎* FIVE a⏎* none⏎* THREE a⏎* ONE a⏎": {
+    "output": "#+TODO: ONE TWO | THREE FOUR\n#+TODO: FIVE | SIX\n‸* THREE a\n* FOUR\n* SIX a\n* none\n* FIVE a\n* TWO a\n* ONE a\n",
+    "message": "Sorting entries...done"
+  },
+  "entries r: (org-sort-entries nil ?r nil nil \"P\"): ‸⏎* a⏎:PROPERTIES:⏎:P: 10⏎:END:⏎* b⏎:PROPERTIES:⏎:P: 9⏎:END:⏎* c⏎* d⏎:PROPERTIES:⏎:P: Z⏎:END:⏎* e⏎:PROPERTIES:⏎:p: a⏎:END:⏎": {
+    "output": "\n‸* c\n* a\n:PROPERTIES:\n:P: 10\n:END:\n* b\n:PROPERTIES:\n:P: 9\n:END:\n* d\n:PROPERTIES:\n:P: Z\n:END:\n* e\n:PROPERTIES:\n:p: a\n:END:\n",
+    "message": "Sorting entries...done"
+  },
+  "entries R: (org-sort-entries nil ?R nil nil \"P\"): ‸⏎* a⏎:PROPERTIES:⏎:P: 10⏎:END:⏎* b⏎:PROPERTIES:⏎:P: 9⏎:END:⏎* c⏎* d⏎:PROPERTIES:⏎:P: Z⏎:END:⏎* e⏎:PROPERTIES:⏎:p: a⏎:END:⏎": {
+    "output": "\n‸* e\n:PROPERTIES:\n:p: a\n:END:\n* d\n:PROPERTIES:\n:P: Z\n:END:\n* b\n:PROPERTIES:\n:P: 9\n:END:\n* a\n:PROPERTIES:\n:P: 10\n:END:\n* c\n",
+    "message": "Sorting entries...done"
+  },
+  "entries k: (org-sort-entries nil ?k nil nil nil): ‸⏎* a⏎CLOCK: [2024-01-01 Mon 10:00]--[2024-01-01 Mon 11:00] =>  1:00⏎* b⏎CLOCK: [2024-01-01 Mon 10:00]--[2024-01-01 Mon 10:30] =>  0:30⏎** c⏎CLOCK: => 2:15⏎* d⏎* e⏎:LOGBOOK:⏎CLOCK: [2024-01-02 Tue 09:00]--[2024-01-02 Tue 09:45] =>  0:45⏎:END:⏎": {
+    "output": "\n‸* d\n* e\n:LOGBOOK:\nCLOCK: [2024-01-02 Tue 09:00]--[2024-01-02 Tue 09:45] =>  0:45\n:END:\n* a\nCLOCK: [2024-01-01 Mon 10:00]--[2024-01-01 Mon 11:00] =>  1:00\n* b\nCLOCK: [2024-01-01 Mon 10:00]--[2024-01-01 Mon 10:30] =>  0:30\n** c\nCLOCK: => 2:15\n",
+    "message": "Sorting entries...done"
+  },
+  "entries K: (org-sort-entries nil ?K nil nil nil): ‸⏎* a⏎CLOCK: [2024-01-01 Mon 10:00]--[2024-01-01 Mon 11:00] =>  1:00⏎* b⏎CLOCK: [2024-01-01 Mon 10:00]--[2024-01-01 Mon 10:30] =>  0:30⏎** c⏎CLOCK: => 2:15⏎* d⏎* e⏎:LOGBOOK:⏎CLOCK: [2024-01-02 Tue 09:00]--[2024-01-02 Tue 09:45] =>  0:45⏎:END:⏎": {
+    "output": "\n‸* b\nCLOCK: [2024-01-01 Mon 10:00]--[2024-01-01 Mon 10:30] =>  0:30\n** c\nCLOCK: => 2:15\n* a\nCLOCK: [2024-01-01 Mon 10:00]--[2024-01-01 Mon 11:00] =>  1:00\n* e\n:LOGBOOK:\nCLOCK: [2024-01-02 Tue 09:00]--[2024-01-02 Tue 09:45] =>  0:45\n:END:\n* d\n",
+    "message": "Sorting entries...done"
+  },
+  "list a: (progn (require 'org-timer) (org-sort-list nil ?a)): - b‸⏎- a⏎- C⏎": {
+    "output": "‸- a\n- b\n- C\n",
+    "message": "Sorting items...done"
+  },
+  "list a: (progn (require 'org-timer) (org-sort-list nil ?a)): - b⏎- a‸⏎- C⏎": {
+    "output": "‸- a\n- b\n- C\n",
+    "message": "Sorting items...done"
+  },
+  "list a: (progn (require 'org-timer) (org-sort-list nil ?a)): text⏎- b⏎⏎  more b⏎⏎- a‸⏎  - z⏎  - y⏎⏎- c⏎⏎after⏎": {
+    "output": "text\n‸- a\n  - z\n  - y\n\n- b\n\n  more b\n\n- c\n\nafter\n",
+    "message": "Sorting items...done"
+  },
+  "list a: (progn (require 'org-timer) (org-sort-list nil ?a)): - b⏎  - z‸⏎  - y⏎    body⏎- a⏎": {
+    "output": "- b\n‸  - y\n    body\n  - z\n- a\n",
+    "message": "Sorting items...done"
+  },
+  "list a: (progn (require 'org-timer) (org-sort-list nil ?a)): 1. b‸⏎2. a⏎3. c⏎": {
+    "output": "1. ‸a\n2. b\n3. c\n",
+    "message": "Sorting items...done"
+  },
+  "list a: (progn (require 'org-timer) (org-sort-list nil ?a)): 3) b‸⏎4) [@7] a⏎5) c⏎": {
+    "output": "7) ‸[@7] a\n8) b\n9) c\n",
+    "message": "Sorting items...done"
+  },
+  "list a: (progn (require 'org-timer) (org-sort-list nil ?a)): - [X] b‸⏎- [ ] a⏎- [-] c⏎- d⏎": {
+    "output": "‸- [ ] a\n- [X] b\n- [-] c\n- d\n",
+    "message": "Sorting items...done"
+  },
+  "list a: (progn (require 'org-timer) (org-sort-list nil ?a)): - 10 ten‸⏎- 9 nine⏎- x⏎- -3⏎- 1.5 z⏎- 1e1 e⏎- .5⏎": {
+    "output": "‸- -3\n- .5\n- 1.5 z\n- 10 ten\n- 1e1 e\n- 9 nine\n- x\n",
+    "message": "Sorting items...done"
+  },
+  "list a: (progn (require 'org-timer) (org-sort-list nil ?a)): - b <2024-05-01 Wed>‸⏎- a [2024-01-01 Mon]⏎- c⏎- d [2020-01-01 Wed] <2024-04-01 Mon>⏎": {
+    "output": "‸- a [2024-01-01 Mon]\n- b <2024-05-01 Wed>\n- c\n- d [2020-01-01 Wed] <2024-04-01 Mon>\n",
+    "message": "Sorting items...done"
+  },
+  "list a: (progn (require 'org-timer) (org-sort-list nil ?a)): - 1:00:05 :: b‸⏎- 0:59:00 :: a⏎- 0:59:00 :: c⏎": {
+    "output": "‸- 0:59:00 :: a\n- 0:59:00 :: c\n- 1:00:05 :: b\n",
+    "message": "Sorting items...done"
+  },
+  "list a: (progn (require 'org-timer) (org-sort-list nil ?a)): - tag b :: x‸⏎- a :: y⏎": {
+    "output": "‸- a :: y\n- tag b :: x\n",
+    "message": "Sorting items...done"
+  },
+  "list a: (progn (require 'org-timer) (org-sort-list nil ?a)): - *b*‸⏎- [[x][a]]⏎- ~0~⏎": {
+    "output": "‸- ~0~\n- [[x][a]]\n- *b*\n",
+    "message": "Sorting items...done"
+  },
+  "list a: (progn (require 'org-timer) (org-sort-list nil ?a)):   + b‸⏎    text⏎  + a⏎": {
+    "output": "‸  + a\n  + b\n    text\n",
+    "message": "Sorting items...done"
+  },
+  "list a: (progn (require 'org-timer) (org-sort-list nil ?a)): #+begin_quote⏎- b‸⏎- a⏎#+end_quote⏎": {
+    "output": "#+begin_quote\n‸- a\n- b\n#+end_quote\n",
+    "message": "Sorting items...done"
+  },
+  "list a: (progn (require 'org-timer) (org-sort-list nil ?a)): - b‸⏎- a⏎⏎⏎- z⏎": {
+    "output": "‸- a\n- b\n\n\n- z\n",
+    "message": "Sorting items...done"
+  },
+  "list a: (progn (require 'org-timer) (org-sort-list nil ?a)): - b‸⏎-⏎- a": {
+    "output": "‸- b\n-\n- a",
+    "error": "Wrong type argument: stringp, (5 . 6)",
+    "message": "Sorting items..."
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list nil ?A)): - b‸⏎- a⏎- C⏎": {
+    "output": "‸- C\n- b\n- a\n",
+    "message": "Sorting items...done"
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list nil ?A)): - b⏎- a‸⏎- C⏎": {
+    "output": "‸- C\n- b\n- a\n",
+    "message": "Sorting items...done"
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list nil ?A)): text⏎- b⏎⏎  more b⏎⏎- a‸⏎  - z⏎  - y⏎⏎- c⏎⏎after⏎": {
+    "output": "text\n‸- c\n\n- b\n\n  more b\n\n- a\n  - z\n  - y\n\nafter\n",
+    "message": "Sorting items...done"
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list nil ?A)): - b⏎  - z‸⏎  - y⏎    body⏎- a⏎": {
+    "output": "- b\n‸  - z\n  - y\n    body\n- a\n",
+    "message": "Sorting items...done"
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list nil ?A)): 1. b‸⏎2. a⏎3. c⏎": {
+    "output": "1. ‸c\n2. b\n3. a\n",
+    "message": "Sorting items...done"
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list nil ?A)): 3) b‸⏎4) [@7] a⏎5) c⏎": {
+    "output": "1) ‸c\n2) b\n7) [@7] a\n",
+    "message": "Sorting items...done"
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list nil ?A)): - [X] b‸⏎- [ ] a⏎- [-] c⏎- d⏎": {
+    "output": "‸- d\n- [-] c\n- [X] b\n- [ ] a\n",
+    "message": "Sorting items...done"
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list nil ?A)): - 10 ten‸⏎- 9 nine⏎- x⏎- -3⏎- 1.5 z⏎- 1e1 e⏎- .5⏎": {
+    "output": "‸- x\n- 9 nine\n- 1e1 e\n- 10 ten\n- 1.5 z\n- .5\n- -3\n",
+    "message": "Sorting items...done"
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list nil ?A)): - b <2024-05-01 Wed>‸⏎- a [2024-01-01 Mon]⏎- c⏎- d [2020-01-01 Wed] <2024-04-01 Mon>⏎": {
+    "output": "‸- d [2020-01-01 Wed] <2024-04-01 Mon>\n- c\n- b <2024-05-01 Wed>\n- a [2024-01-01 Mon]\n",
+    "message": "Sorting items...done"
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list nil ?A)): - 1:00:05 :: b‸⏎- 0:59:00 :: a⏎- 0:59:00 :: c⏎": {
+    "output": "‸- 1:00:05 :: b\n- 0:59:00 :: c\n- 0:59:00 :: a\n",
+    "message": "Sorting items...done"
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list nil ?A)): - tag b :: x‸⏎- a :: y⏎": {
+    "output": "‸- tag b :: x\n- a :: y\n",
+    "message": "Sorting items...done"
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list nil ?A)): - *b*‸⏎- [[x][a]]⏎- ~0~⏎": {
+    "output": "‸- *b*\n- [[x][a]]\n- ~0~\n",
+    "message": "Sorting items...done"
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list nil ?A)):   + b‸⏎    text⏎  + a⏎": {
+    "output": "‸  + b\n    text\n  + a\n",
+    "message": "Sorting items...done"
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list nil ?A)): #+begin_quote⏎- b‸⏎- a⏎#+end_quote⏎": {
+    "output": "#+begin_quote\n‸- b\n- a\n#+end_quote\n",
+    "message": "Sorting items...done"
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list nil ?A)): - b‸⏎- a⏎⏎⏎- z⏎": {
+    "output": "‸- b\n- a\n\n\n- z\n",
+    "message": "Sorting items...done"
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list nil ?A)): - b‸⏎-⏎- a": {
+    "output": "‸- b\n-\n- a",
+    "error": "Wrong type argument: stringp, (5 . 6)",
+    "message": "Sorting items..."
+  },
+  "list n: (progn (require 'org-timer) (org-sort-list nil ?n)): - b‸⏎- a⏎- C⏎": {
+    "output": "‸- b\n- a\n- C\n",
+    "message": "Sorting items...done"
+  },
+  "list n: (progn (require 'org-timer) (org-sort-list nil ?n)): - b⏎- a‸⏎- C⏎": {
+    "output": "‸- b\n- a\n- C\n",
+    "message": "Sorting items...done"
+  },
+  "list n: (progn (require 'org-timer) (org-sort-list nil ?n)): text⏎- b⏎⏎  more b⏎⏎- a‸⏎  - z⏎  - y⏎⏎- c⏎⏎after⏎": {
+    "output": "text\n‸- b\n\n  more b\n\n- a\n  - z\n  - y\n\n- c\n\nafter\n",
+    "message": "Sorting items...done"
+  },
+  "list n: (progn (require 'org-timer) (org-sort-list nil ?n)): - b⏎  - z‸⏎  - y⏎    body⏎- a⏎": {
+    "output": "- b\n‸  - z\n  - y\n    body\n- a\n",
+    "message": "Sorting items...done"
+  },
+  "list n: (progn (require 'org-timer) (org-sort-list nil ?n)): 1. b‸⏎2. a⏎3. c⏎": {
+    "output": "‸1. b\n2. a\n3. c\n",
+    "message": "Sorting items...done"
+  },
+  "list n: (progn (require 'org-timer) (org-sort-list nil ?n)): 3) b‸⏎4) [@7] a⏎5) c⏎": {
+    "output": "1) ‸b\n7) [@7] a\n8) c\n",
+    "message": "Sorting items...done"
+  },
+  "list n: (progn (require 'org-timer) (org-sort-list nil ?n)): - [X] b‸⏎- [ ] a⏎- [-] c⏎- d⏎": {
+    "output": "‸- [X] b\n- [ ] a\n- [-] c\n- d\n",
+    "message": "Sorting items...done"
+  },
+  "list n: (progn (require 'org-timer) (org-sort-list nil ?n)): - 10 ten‸⏎- 9 nine⏎- x⏎- -3⏎- 1.5 z⏎- 1e1 e⏎- .5⏎": {
+    "output": "‸- -3\n- x\n- .5\n- 1.5 z\n- 9 nine\n- 10 ten\n- 1e1 e\n",
+    "message": "Sorting items...done"
+  },
+  "list n: (progn (require 'org-timer) (org-sort-list nil ?n)): - b <2024-05-01 Wed>‸⏎- a [2024-01-01 Mon]⏎- c⏎- d [2020-01-01 Wed] <2024-04-01 Mon>⏎": {
+    "output": "‸- b <2024-05-01 Wed>\n- a [2024-01-01 Mon]\n- c\n- d [2020-01-01 Wed] <2024-04-01 Mon>\n",
+    "message": "Sorting items...done"
+  },
+  "list n: (progn (require 'org-timer) (org-sort-list nil ?n)): - 1:00:05 :: b‸⏎- 0:59:00 :: a⏎- 0:59:00 :: c⏎": {
+    "output": "‸- 0:59:00 :: a\n- 0:59:00 :: c\n- 1:00:05 :: b\n",
+    "message": "Sorting items...done"
+  },
+  "list n: (progn (require 'org-timer) (org-sort-list nil ?n)): - tag b :: x‸⏎- a :: y⏎": {
+    "output": "‸- tag b :: x\n- a :: y\n",
+    "message": "Sorting items...done"
+  },
+  "list n: (progn (require 'org-timer) (org-sort-list nil ?n)): - *b*‸⏎- [[x][a]]⏎- ~0~⏎": {
+    "output": "‸- *b*\n- [[x][a]]\n- ~0~\n",
+    "message": "Sorting items...done"
+  },
+  "list n: (progn (require 'org-timer) (org-sort-list nil ?n)):   + b‸⏎    text⏎  + a⏎": {
+    "output": "‸  + b\n    text\n  + a\n",
+    "message": "Sorting items...done"
+  },
+  "list n: (progn (require 'org-timer) (org-sort-list nil ?n)): #+begin_quote⏎- b‸⏎- a⏎#+end_quote⏎": {
+    "output": "#+begin_quote\n‸- b\n- a\n#+end_quote\n",
+    "message": "Sorting items...done"
+  },
+  "list n: (progn (require 'org-timer) (org-sort-list nil ?n)): - b‸⏎- a⏎⏎⏎- z⏎": {
+    "output": "‸- b\n- a\n\n\n- z\n",
+    "message": "Sorting items...done"
+  },
+  "list n: (progn (require 'org-timer) (org-sort-list nil ?n)): - b‸⏎-⏎- a": {
+    "output": "‸- b\n-\n- a",
+    "error": "Wrong type argument: number-or-marker-p, (5 . 6)",
+    "message": "Sorting items..."
+  },
+  "list N: (progn (require 'org-timer) (org-sort-list nil ?N)): - b‸⏎- a⏎- C⏎": {
+    "output": "‸- b\n- a\n- C\n",
+    "message": "Sorting items...done"
+  },
+  "list N: (progn (require 'org-timer) (org-sort-list nil ?N)): - b⏎- a‸⏎- C⏎": {
+    "output": "‸- b\n- a\n- C\n",
+    "message": "Sorting items...done"
+  },
+  "list N: (progn (require 'org-timer) (org-sort-list nil ?N)): text⏎- b⏎⏎  more b⏎⏎- a‸⏎  - z⏎  - y⏎⏎- c⏎⏎after⏎": {
+    "output": "text\n‸- b\n\n  more b\n\n- a\n  - z\n  - y\n\n- c\n\nafter\n",
+    "message": "Sorting items...done"
+  },
+  "list N: (progn (require 'org-timer) (org-sort-list nil ?N)): - b⏎  - z‸⏎  - y⏎    body⏎- a⏎": {
+    "output": "- b\n‸  - z\n  - y\n    body\n- a\n",
+    "message": "Sorting items...done"
+  },
+  "list N: (progn (require 'org-timer) (org-sort-list nil ?N)): 1. b‸⏎2. a⏎3. c⏎": {
+    "output": "‸1. b\n2. a\n3. c\n",
+    "message": "Sorting items...done"
+  },
+  "list N: (progn (require 'org-timer) (org-sort-list nil ?N)): 3) b‸⏎4) [@7] a⏎5) c⏎": {
+    "output": "1) ‸b\n7) [@7] a\n8) c\n",
+    "message": "Sorting items...done"
+  },
+  "list N: (progn (require 'org-timer) (org-sort-list nil ?N)): - [X] b‸⏎- [ ] a⏎- [-] c⏎- d⏎": {
+    "output": "‸- [X] b\n- [ ] a\n- [-] c\n- d\n",
+    "message": "Sorting items...done"
+  },
+  "list N: (progn (require 'org-timer) (org-sort-list nil ?N)): - 10 ten‸⏎- 9 nine⏎- x⏎- -3⏎- 1.5 z⏎- 1e1 e⏎- .5⏎": {
+    "output": "‸- 10 ten\n- 1e1 e\n- 9 nine\n- 1.5 z\n- .5\n- x\n- -3\n",
+    "message": "Sorting items...done"
+  },
+  "list N: (progn (require 'org-timer) (org-sort-list nil ?N)): - b <2024-05-01 Wed>‸⏎- a [2024-01-01 Mon]⏎- c⏎- d [2020-01-01 Wed] <2024-04-01 Mon>⏎": {
+    "output": "‸- b <2024-05-01 Wed>\n- a [2024-01-01 Mon]\n- c\n- d [2020-01-01 Wed] <2024-04-01 Mon>\n",
+    "message": "Sorting items...done"
+  },
+  "list N: (progn (require 'org-timer) (org-sort-list nil ?N)): - 1:00:05 :: b‸⏎- 0:59:00 :: a⏎- 0:59:00 :: c⏎": {
+    "output": "‸- 1:00:05 :: b\n- 0:59:00 :: a\n- 0:59:00 :: c\n",
+    "message": "Sorting items...done"
+  },
+  "list N: (progn (require 'org-timer) (org-sort-list nil ?N)): - tag b :: x‸⏎- a :: y⏎": {
+    "output": "‸- tag b :: x\n- a :: y\n",
+    "message": "Sorting items...done"
+  },
+  "list N: (progn (require 'org-timer) (org-sort-list nil ?N)): - *b*‸⏎- [[x][a]]⏎- ~0~⏎": {
+    "output": "‸- *b*\n- [[x][a]]\n- ~0~\n",
+    "message": "Sorting items...done"
+  },
+  "list N: (progn (require 'org-timer) (org-sort-list nil ?N)):   + b‸⏎    text⏎  + a⏎": {
+    "output": "‸  + b\n    text\n  + a\n",
+    "message": "Sorting items...done"
+  },
+  "list N: (progn (require 'org-timer) (org-sort-list nil ?N)): #+begin_quote⏎- b‸⏎- a⏎#+end_quote⏎": {
+    "output": "#+begin_quote\n‸- b\n- a\n#+end_quote\n",
+    "message": "Sorting items...done"
+  },
+  "list N: (progn (require 'org-timer) (org-sort-list nil ?N)): - b‸⏎- a⏎⏎⏎- z⏎": {
+    "output": "‸- b\n- a\n\n\n- z\n",
+    "message": "Sorting items...done"
+  },
+  "list N: (progn (require 'org-timer) (org-sort-list nil ?N)): - b‸⏎-⏎- a": {
+    "output": "‸- b\n-\n- a",
+    "error": "Wrong type argument: number-or-marker-p, (5 . 6)",
+    "message": "Sorting items..."
+  },
+  "list t: (progn (require 'org-timer) (org-sort-list nil ?t)): - b‸⏎- a⏎- C⏎": {
+    "output": "‸- b\n- a\n- C\n",
+    "message": "Sorting items...done"
+  },
+  "list t: (progn (require 'org-timer) (org-sort-list nil ?t)): - b⏎- a‸⏎- C⏎": {
+    "output": "‸- b\n- a\n- C\n",
+    "message": "Sorting items...done"
+  },
+  "list t: (progn (require 'org-timer) (org-sort-list nil ?t)): text⏎- b⏎⏎  more b⏎⏎- a‸⏎  - z⏎  - y⏎⏎- c⏎⏎after⏎": {
+    "output": "text\n‸- b\n\n  more b\n\n- a\n  - z\n  - y\n\n- c\n\nafter\n",
+    "message": "Sorting items...done"
+  },
+  "list t: (progn (require 'org-timer) (org-sort-list nil ?t)): - b⏎  - z‸⏎  - y⏎    body⏎- a⏎": {
+    "output": "- b\n‸  - z\n  - y\n    body\n- a\n",
+    "message": "Sorting items...done"
+  },
+  "list t: (progn (require 'org-timer) (org-sort-list nil ?t)): 1. b‸⏎2. a⏎3. c⏎": {
+    "output": "‸1. b\n2. a\n3. c\n",
+    "message": "Sorting items...done"
+  },
+  "list t: (progn (require 'org-timer) (org-sort-list nil ?t)): 3) b‸⏎4) [@7] a⏎5) c⏎": {
+    "output": "1) ‸b\n7) [@7] a\n8) c\n",
+    "message": "Sorting items...done"
+  },
+  "list t: (progn (require 'org-timer) (org-sort-list nil ?t)): - [X] b‸⏎- [ ] a⏎- [-] c⏎- d⏎": {
+    "output": "‸- [X] b\n- [ ] a\n- [-] c\n- d\n",
+    "message": "Sorting items...done"
+  },
+  "list t: (progn (require 'org-timer) (org-sort-list nil ?t)): - 10 ten‸⏎- 9 nine⏎- x⏎- -3⏎- 1.5 z⏎- 1e1 e⏎- .5⏎": {
+    "output": "‸- 10 ten\n- 9 nine\n- x\n- -3\n- 1.5 z\n- 1e1 e\n- .5\n",
+    "message": "Sorting items...done"
+  },
+  "list t: (progn (require 'org-timer) (org-sort-list nil ?t)): - b <2024-05-01 Wed>‸⏎- a [2024-01-01 Mon]⏎- c⏎- d [2020-01-01 Wed] <2024-04-01 Mon>⏎": {
+    "output": "‸- a [2024-01-01 Mon]\n- c\n- d [2020-01-01 Wed] <2024-04-01 Mon>\n- b <2024-05-01 Wed>\n",
+    "message": "Sorting items...done"
+  },
+  "list t: (progn (require 'org-timer) (org-sort-list nil ?t)): - 1:00:05 :: b‸⏎- 0:59:00 :: a⏎- 0:59:00 :: c⏎": {
+    "output": "‸- 0:59:00 :: a\n- 0:59:00 :: c\n- 1:00:05 :: b\n",
+    "message": "Sorting items...done"
+  },
+  "list t: (progn (require 'org-timer) (org-sort-list nil ?t)): - tag b :: x‸⏎- a :: y⏎": {
+    "output": "‸- tag b :: x\n- a :: y\n",
+    "message": "Sorting items...done"
+  },
+  "list t: (progn (require 'org-timer) (org-sort-list nil ?t)): - *b*‸⏎- [[x][a]]⏎- ~0~⏎": {
+    "output": "‸- *b*\n- [[x][a]]\n- ~0~\n",
+    "message": "Sorting items...done"
+  },
+  "list t: (progn (require 'org-timer) (org-sort-list nil ?t)):   + b‸⏎    text⏎  + a⏎": {
+    "output": "‸  + b\n    text\n  + a\n",
+    "message": "Sorting items...done"
+  },
+  "list t: (progn (require 'org-timer) (org-sort-list nil ?t)): #+begin_quote⏎- b‸⏎- a⏎#+end_quote⏎": {
+    "output": "#+begin_quote\n‸- b\n- a\n#+end_quote\n",
+    "message": "Sorting items...done"
+  },
+  "list t: (progn (require 'org-timer) (org-sort-list nil ?t)): - b‸⏎- a⏎⏎⏎- z⏎": {
+    "output": "‸- b\n- a\n\n\n- z\n",
+    "message": "Sorting items...done"
+  },
+  "list t: (progn (require 'org-timer) (org-sort-list nil ?t)): - b‸⏎-⏎- a": {
+    "output": "‸- b\n-\n- a",
+    "error": "Wrong type argument: number-or-marker-p, (5 . 6)",
+    "message": "Sorting items..."
+  },
+  "list T: (progn (require 'org-timer) (org-sort-list nil ?T)): - b‸⏎- a⏎- C⏎": {
+    "output": "‸- b\n- a\n- C\n",
+    "message": "Sorting items...done"
+  },
+  "list T: (progn (require 'org-timer) (org-sort-list nil ?T)): - b⏎- a‸⏎- C⏎": {
+    "output": "‸- b\n- a\n- C\n",
+    "message": "Sorting items...done"
+  },
+  "list T: (progn (require 'org-timer) (org-sort-list nil ?T)): text⏎- b⏎⏎  more b⏎⏎- a‸⏎  - z⏎  - y⏎⏎- c⏎⏎after⏎": {
+    "output": "text\n‸- b\n\n  more b\n\n- a\n  - z\n  - y\n\n- c\n\nafter\n",
+    "message": "Sorting items...done"
+  },
+  "list T: (progn (require 'org-timer) (org-sort-list nil ?T)): - b⏎  - z‸⏎  - y⏎    body⏎- a⏎": {
+    "output": "- b\n‸  - z\n  - y\n    body\n- a\n",
+    "message": "Sorting items...done"
+  },
+  "list T: (progn (require 'org-timer) (org-sort-list nil ?T)): 1. b‸⏎2. a⏎3. c⏎": {
+    "output": "‸1. b\n2. a\n3. c\n",
+    "message": "Sorting items...done"
+  },
+  "list T: (progn (require 'org-timer) (org-sort-list nil ?T)): 3) b‸⏎4) [@7] a⏎5) c⏎": {
+    "output": "1) ‸b\n7) [@7] a\n8) c\n",
+    "message": "Sorting items...done"
+  },
+  "list T: (progn (require 'org-timer) (org-sort-list nil ?T)): - [X] b‸⏎- [ ] a⏎- [-] c⏎- d⏎": {
+    "output": "‸- [X] b\n- [ ] a\n- [-] c\n- d\n",
+    "message": "Sorting items...done"
+  },
+  "list T: (progn (require 'org-timer) (org-sort-list nil ?T)): - 10 ten‸⏎- 9 nine⏎- x⏎- -3⏎- 1.5 z⏎- 1e1 e⏎- .5⏎": {
+    "output": "‸- 10 ten\n- 9 nine\n- x\n- -3\n- 1.5 z\n- 1e1 e\n- .5\n",
+    "message": "Sorting items...done"
+  },
+  "list T: (progn (require 'org-timer) (org-sort-list nil ?T)): - b <2024-05-01 Wed>‸⏎- a [2024-01-01 Mon]⏎- c⏎- d [2020-01-01 Wed] <2024-04-01 Mon>⏎": {
+    "output": "‸- b <2024-05-01 Wed>\n- d [2020-01-01 Wed] <2024-04-01 Mon>\n- c\n- a [2024-01-01 Mon]\n",
+    "message": "Sorting items...done"
+  },
+  "list T: (progn (require 'org-timer) (org-sort-list nil ?T)): - 1:00:05 :: b‸⏎- 0:59:00 :: a⏎- 0:59:00 :: c⏎": {
+    "output": "‸- 1:00:05 :: b\n- 0:59:00 :: a\n- 0:59:00 :: c\n",
+    "message": "Sorting items...done"
+  },
+  "list T: (progn (require 'org-timer) (org-sort-list nil ?T)): - tag b :: x‸⏎- a :: y⏎": {
+    "output": "‸- tag b :: x\n- a :: y\n",
+    "message": "Sorting items...done"
+  },
+  "list T: (progn (require 'org-timer) (org-sort-list nil ?T)): - *b*‸⏎- [[x][a]]⏎- ~0~⏎": {
+    "output": "‸- *b*\n- [[x][a]]\n- ~0~\n",
+    "message": "Sorting items...done"
+  },
+  "list T: (progn (require 'org-timer) (org-sort-list nil ?T)):   + b‸⏎    text⏎  + a⏎": {
+    "output": "‸  + b\n    text\n  + a\n",
+    "message": "Sorting items...done"
+  },
+  "list T: (progn (require 'org-timer) (org-sort-list nil ?T)): #+begin_quote⏎- b‸⏎- a⏎#+end_quote⏎": {
+    "output": "#+begin_quote\n‸- b\n- a\n#+end_quote\n",
+    "message": "Sorting items...done"
+  },
+  "list T: (progn (require 'org-timer) (org-sort-list nil ?T)): - b‸⏎- a⏎⏎⏎- z⏎": {
+    "output": "‸- b\n- a\n\n\n- z\n",
+    "message": "Sorting items...done"
+  },
+  "list T: (progn (require 'org-timer) (org-sort-list nil ?T)): - b‸⏎-⏎- a": {
+    "output": "‸- b\n-\n- a",
+    "error": "Wrong type argument: number-or-marker-p, (5 . 6)",
+    "message": "Sorting items..."
+  },
+  "list x: (progn (require 'org-timer) (org-sort-list nil ?x)): - b‸⏎- a⏎- C⏎": {
+    "output": "‸- b\n- a\n- C\n",
+    "message": "Sorting items...done"
+  },
+  "list x: (progn (require 'org-timer) (org-sort-list nil ?x)): - b⏎- a‸⏎- C⏎": {
+    "output": "‸- b\n- a\n- C\n",
+    "message": "Sorting items...done"
+  },
+  "list x: (progn (require 'org-timer) (org-sort-list nil ?x)): text⏎- b⏎⏎  more b⏎⏎- a‸⏎  - z⏎  - y⏎⏎- c⏎⏎after⏎": {
+    "output": "text\n‸- b\n\n  more b\n\n- a\n  - z\n  - y\n\n- c\n\nafter\n",
+    "message": "Sorting items...done"
+  },
+  "list x: (progn (require 'org-timer) (org-sort-list nil ?x)): - b⏎  - z‸⏎  - y⏎    body⏎- a⏎": {
+    "output": "- b\n‸  - z\n  - y\n    body\n- a\n",
+    "message": "Sorting items...done"
+  },
+  "list x: (progn (require 'org-timer) (org-sort-list nil ?x)): 1. b‸⏎2. a⏎3. c⏎": {
+    "output": "‸1. b\n2. a\n3. c\n",
+    "message": "Sorting items...done"
+  },
+  "list x: (progn (require 'org-timer) (org-sort-list nil ?x)): 3) b‸⏎4) [@7] a⏎5) c⏎": {
+    "output": "1) ‸b\n7) [@7] a\n8) c\n",
+    "message": "Sorting items...done"
+  },
+  "list x: (progn (require 'org-timer) (org-sort-list nil ?x)): - [X] b‸⏎- [ ] a⏎- [-] c⏎- d⏎": {
+    "output": "‸- d\n- [ ] a\n- [-] c\n- [X] b\n",
+    "message": "Sorting items...done"
+  },
+  "list x: (progn (require 'org-timer) (org-sort-list nil ?x)): - 10 ten‸⏎- 9 nine⏎- x⏎- -3⏎- 1.5 z⏎- 1e1 e⏎- .5⏎": {
+    "output": "‸- 10 ten\n- 9 nine\n- x\n- -3\n- 1.5 z\n- 1e1 e\n- .5\n",
+    "message": "Sorting items...done"
+  },
+  "list x: (progn (require 'org-timer) (org-sort-list nil ?x)): - b <2024-05-01 Wed>‸⏎- a [2024-01-01 Mon]⏎- c⏎- d [2020-01-01 Wed] <2024-04-01 Mon>⏎": {
+    "output": "‸- b <2024-05-01 Wed>\n- a [2024-01-01 Mon]\n- c\n- d [2020-01-01 Wed] <2024-04-01 Mon>\n",
+    "message": "Sorting items...done"
+  },
+  "list x: (progn (require 'org-timer) (org-sort-list nil ?x)): - 1:00:05 :: b‸⏎- 0:59:00 :: a⏎- 0:59:00 :: c⏎": {
+    "output": "‸- 1:00:05 :: b\n- 0:59:00 :: a\n- 0:59:00 :: c\n",
+    "message": "Sorting items...done"
+  },
+  "list x: (progn (require 'org-timer) (org-sort-list nil ?x)): - tag b :: x‸⏎- a :: y⏎": {
+    "output": "‸- tag b :: x\n- a :: y\n",
+    "message": "Sorting items...done"
+  },
+  "list x: (progn (require 'org-timer) (org-sort-list nil ?x)): - *b*‸⏎- [[x][a]]⏎- ~0~⏎": {
+    "output": "‸- *b*\n- [[x][a]]\n- ~0~\n",
+    "message": "Sorting items...done"
+  },
+  "list x: (progn (require 'org-timer) (org-sort-list nil ?x)):   + b‸⏎    text⏎  + a⏎": {
+    "output": "‸  + b\n    text\n  + a\n",
+    "message": "Sorting items...done"
+  },
+  "list x: (progn (require 'org-timer) (org-sort-list nil ?x)): #+begin_quote⏎- b‸⏎- a⏎#+end_quote⏎": {
+    "output": "#+begin_quote\n‸- b\n- a\n#+end_quote\n",
+    "message": "Sorting items...done"
+  },
+  "list x: (progn (require 'org-timer) (org-sort-list nil ?x)): - b‸⏎- a⏎⏎⏎- z⏎": {
+    "output": "‸- b\n- a\n\n\n- z\n",
+    "message": "Sorting items...done"
+  },
+  "list x: (progn (require 'org-timer) (org-sort-list nil ?x)): - b‸⏎-⏎- a": {
+    "output": "‸- b\n-\n- a",
+    "error": "Wrong type argument: stringp, (5 . 6)",
+    "message": "Sorting items..."
+  },
+  "list X: (progn (require 'org-timer) (org-sort-list nil ?X)): - b‸⏎- a⏎- C⏎": {
+    "output": "‸- b\n- a\n- C\n",
+    "message": "Sorting items...done"
+  },
+  "list X: (progn (require 'org-timer) (org-sort-list nil ?X)): - b⏎- a‸⏎- C⏎": {
+    "output": "‸- b\n- a\n- C\n",
+    "message": "Sorting items...done"
+  },
+  "list X: (progn (require 'org-timer) (org-sort-list nil ?X)): text⏎- b⏎⏎  more b⏎⏎- a‸⏎  - z⏎  - y⏎⏎- c⏎⏎after⏎": {
+    "output": "text\n‸- b\n\n  more b\n\n- a\n  - z\n  - y\n\n- c\n\nafter\n",
+    "message": "Sorting items...done"
+  },
+  "list X: (progn (require 'org-timer) (org-sort-list nil ?X)): - b⏎  - z‸⏎  - y⏎    body⏎- a⏎": {
+    "output": "- b\n‸  - z\n  - y\n    body\n- a\n",
+    "message": "Sorting items...done"
+  },
+  "list X: (progn (require 'org-timer) (org-sort-list nil ?X)): 1. b‸⏎2. a⏎3. c⏎": {
+    "output": "‸1. b\n2. a\n3. c\n",
+    "message": "Sorting items...done"
+  },
+  "list X: (progn (require 'org-timer) (org-sort-list nil ?X)): 3) b‸⏎4) [@7] a⏎5) c⏎": {
+    "output": "1) ‸b\n7) [@7] a\n8) c\n",
+    "message": "Sorting items...done"
+  },
+  "list X: (progn (require 'org-timer) (org-sort-list nil ?X)): - [X] b‸⏎- [ ] a⏎- [-] c⏎- d⏎": {
+    "output": "‸- [X] b\n- [-] c\n- [ ] a\n- d\n",
+    "message": "Sorting items...done"
+  },
+  "list X: (progn (require 'org-timer) (org-sort-list nil ?X)): - 10 ten‸⏎- 9 nine⏎- x⏎- -3⏎- 1.5 z⏎- 1e1 e⏎- .5⏎": {
+    "output": "‸- 10 ten\n- 9 nine\n- x\n- -3\n- 1.5 z\n- 1e1 e\n- .5\n",
+    "message": "Sorting items...done"
+  },
+  "list X: (progn (require 'org-timer) (org-sort-list nil ?X)): - b <2024-05-01 Wed>‸⏎- a [2024-01-01 Mon]⏎- c⏎- d [2020-01-01 Wed] <2024-04-01 Mon>⏎": {
+    "output": "‸- b <2024-05-01 Wed>\n- a [2024-01-01 Mon]\n- c\n- d [2020-01-01 Wed] <2024-04-01 Mon>\n",
+    "message": "Sorting items...done"
+  },
+  "list X: (progn (require 'org-timer) (org-sort-list nil ?X)): - 1:00:05 :: b‸⏎- 0:59:00 :: a⏎- 0:59:00 :: c⏎": {
+    "output": "‸- 1:00:05 :: b\n- 0:59:00 :: a\n- 0:59:00 :: c\n",
+    "message": "Sorting items...done"
+  },
+  "list X: (progn (require 'org-timer) (org-sort-list nil ?X)): - tag b :: x‸⏎- a :: y⏎": {
+    "output": "‸- tag b :: x\n- a :: y\n",
+    "message": "Sorting items...done"
+  },
+  "list X: (progn (require 'org-timer) (org-sort-list nil ?X)): - *b*‸⏎- [[x][a]]⏎- ~0~⏎": {
+    "output": "‸- *b*\n- [[x][a]]\n- ~0~\n",
+    "message": "Sorting items...done"
+  },
+  "list X: (progn (require 'org-timer) (org-sort-list nil ?X)):   + b‸⏎    text⏎  + a⏎": {
+    "output": "‸  + b\n    text\n  + a\n",
+    "message": "Sorting items...done"
+  },
+  "list X: (progn (require 'org-timer) (org-sort-list nil ?X)): #+begin_quote⏎- b‸⏎- a⏎#+end_quote⏎": {
+    "output": "#+begin_quote\n‸- b\n- a\n#+end_quote\n",
+    "message": "Sorting items...done"
+  },
+  "list X: (progn (require 'org-timer) (org-sort-list nil ?X)): - b‸⏎- a⏎⏎⏎- z⏎": {
+    "output": "‸- b\n- a\n\n\n- z\n",
+    "message": "Sorting items...done"
+  },
+  "list X: (progn (require 'org-timer) (org-sort-list nil ?X)): - b‸⏎-⏎- a": {
+    "output": "‸- b\n-\n- a",
+    "error": "Wrong type argument: stringp, (5 . 6)",
+    "message": "Sorting items..."
+  },
+  "list a: (progn (require 'org-timer) (org-sort-list t ?a)): - b‸⏎- a⏎- C⏎": {
+    "output": "‸- C\n- a\n- b\n",
+    "message": "Sorting items...done"
+  },
+  "list a: (progn (require 'org-timer) (org-sort-list t ?a)): - b⏎- a‸⏎- C⏎": {
+    "output": "‸- C\n- a\n- b\n",
+    "message": "Sorting items...done"
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list t ?A)): - b‸⏎- a⏎- C⏎": {
+    "output": "‸- b\n- a\n- C\n",
+    "message": "Sorting items...done"
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list t ?A)): - b⏎- a‸⏎- C⏎": {
+    "output": "‸- b\n- a\n- C\n",
+    "message": "Sorting items...done"
+  },
+  "list x: (progn (require 'org-timer) (org-sort-list nil ?x)): - [X]b‸⏎- [ ] a⏎- [-] c⏎- d⏎-  [ ] e⏎- [X] f⏎": {
+    "output": "‸- [X]b\n- d\n- [ ] e\n- [ ] a\n- [-] c\n- [X] f\n",
+    "message": "Sorting items...done"
+  },
+  "list X: (progn (require 'org-timer) (org-sort-list nil ?X)): - [X]b‸⏎- [ ] a⏎- [-] c⏎- d⏎-  [ ] e⏎- [X] f⏎": {
+    "output": "‸- [X] f\n- [-] c\n- [ ] a\n- [ ] e\n- [X]b\n- d\n",
+    "message": "Sorting items...done"
+  }
+}
