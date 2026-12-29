@@ -221,6 +221,18 @@
   "S-LEFT: timestamp, shift select always": {
     "output": "[2025-12-3‸1 Wed]\n"
   },
+  "S-LEFT: item bullet": {
+    "output": "‸1) a\n2) b\n"
+  },
+  "S-LEFT: indented item bullet": {
+    "output": "text\n  ‸- a\n"
+  },
+  "S-LEFT: item, shift select off": {
+    "output": "1) a\n2) b‸\n"
+  },
+  "S-LEFT: item body, shift select off": {
+    "output": "1) <2026-12-28 Mon> a‸\n"
+  },
   "S-RIGHT: timestamp": {
     "output": "<2027-01-0‸1 Fri>\n"
   },
@@ -250,6 +262,24 @@
   "S-RIGHT: heading, shift select on": {
     "output": "* DONE A‸\n",
     "message": "TODO state changed to DONE"
+  },
+  "S-RIGHT: item bullet": {
+    "output": "1‸) a\n2) b\n"
+  },
+  "S-RIGHT: item, shift select off": {
+    "output": "+ a\n+ b‸\n"
+  },
+  "C-c -: table": {
+    "output": "| a‸ | b |\n|---+---|\n"
+  },
+  "C-c -: table in an item": {
+    "output": "- a\n  | x‸ | y |\n  |---+---|\n"
+  },
+  "C-c -: item": {
+    "output": "+ a‸\n+ b\n"
+  },
+  "C-c -: numbered item": {
+    "output": "1) a\n2) b‸\n"
   },
   "C-c C-c: unchecked box": {
     "output": "- [X] a‸\n"

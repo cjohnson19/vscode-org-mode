@@ -103,6 +103,10 @@ GROUPS = [
         ("done heading", "* DONE A‸\n"),
         ("plain heading", "* A‸\n"),
         ("timestamp, shift select always", "[2026-01-0‸1 Thu]\n", ALWAYS),
+        ("item bullet", "‸- a\n- b\n", T),
+        ("indented item bullet", "text\n  ‸+ a\n", T),
+        ("item, shift select off", "- a\n- b‸\n", NIL),
+        ("item body, shift select off", "- <2026-12-28 Mon> a‸\n", NIL),
     ]),
     ("S-RIGHT", "shiftRight", "(org-shiftright)", [
         ("timestamp", "<2026-12-3‸1 Thu>\n"),
@@ -113,6 +117,14 @@ GROUPS = [
         ("heading with tags", "* A‸                                                                     :x:\n"),
         ("heading under a counting parent", "* P [0/1]\n** TODO A‸\n"),
         ("heading, shift select on", "* TODO A‸\n", T),
+        ("item bullet", "1‸. a\n2. b\n", T),
+        ("item, shift select off", "- a\n- b‸\n", NIL),
+    ]),
+    ("C-c -", "ctrlCMinus", "(org-ctrl-c-minus)", [
+        ("table", "| a‸ | b |\n"),
+        ("table in an item", "- a\n  | x‸ | y |\n"),
+        ("item", "- a‸\n- b\n"),
+        ("numbered item", "1. a\n2. b‸\n"),
     ]),
     ("C-c C-c", "ctrlCCtrlC", "(org-ctrl-c-ctrl-c)", [
         ("unchecked box", "- [ ] a‸\n"),

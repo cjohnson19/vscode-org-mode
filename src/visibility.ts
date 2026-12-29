@@ -12,6 +12,7 @@ import {
 } from "./core/visibility";
 import { foldingRanges } from "./core/folding";
 import { editorConfig, parsedDocument } from "./org-document";
+import { releaseSparseRuns } from "./sparse-view";
 
 type CycleState = "folded" | "children" | "subtree" | "overview" | "contents" | "all";
 
@@ -37,7 +38,8 @@ const remember = (editor: vscode.TextEditor, scope: string, state: CycleState, m
 const previousState = (editor: vscode.TextEditor, scope: string): CycleState | undefined =>
   lastCycle?.at === place(editor, scope) ? lastCycle.state : undefined;
 
-const fold = async (lines: number[]): Promise<void> => {
+/** Closes the folds that start at `lines`. */
+export const fold = async (lines: number[]): Promise<void> => {
   if (lines.length > 0) {
     await vscode.commands.executeCommand("editor.fold", { selectionLines: lines, levels: 1 });
   }
@@ -86,9 +88,11 @@ async function cycleSubtree(editor: vscode.TextEditor, line: number): Promise<bo
   const target = subtreeCycle(src, tree, line);
   if (target === null) return false;
   const scope = `subtree:${line}`;
+  const folded = !target.empty && (await isFolded(editor, line));
+  await releaseSparseRuns(editor.document, line, lastLineOf(editor, line));
   if (target.empty) {
     vscode.window.setStatusBarMessage("EMPTY ENTRY", 2000);
-  } else if (await isFolded(editor, line)) {
+  } else if (folded) {
     await unfold([line]);
     await fold([...target.children, ...target.entryDrawers]);
     remember(
@@ -125,6 +129,7 @@ export async function cycle(editor: vscode.TextEditor): Promise<boolean> {
 export async function globalCycle(editor: vscode.TextEditor): Promise<void> {
   const { src, tree } = parsedDocument(editor.document);
   const previous = previousState(editor, "global");
+  await releaseSparseRuns(editor.document);
   if (previous === "overview") {
     await vscode.commands.executeCommand("editor.unfoldAll");
     await fold(contentsFolds(src, tree));
@@ -178,6 +183,7 @@ export async function setStartupVisibility(editor: vscode.TextEditor): Promise<v
     "showeverything",
   );
   const { view, hideBlocks, hideDrawers } = startupVisibility(settings.startup, fallback);
+  await releaseSparseRuns(editor.document);
   if (view === "showeverything") return;
   if (view === "overview") {
     await vscode.commands.executeCommand("editor.foldAll");

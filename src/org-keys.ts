@@ -151,6 +151,11 @@ const KEY_COMMANDS: KeyCommand[] = [
     fallback: { command: "cursorRightSelect" },
   },
   {
+    id: "org.ctrlCMinus",
+    handlers: [core(keys.ctrlCMinus)],
+    nothing: "C-c - can do nothing useful here",
+  },
+  {
     id: "org.ctrlCCtrlC",
     handlers: [
       (editor) => firstHandled(editor, ctrlCCtrlCHandlers),

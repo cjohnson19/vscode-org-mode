@@ -1,6 +1,8 @@
 import { toggleCheckboxAtItem } from "./checkboxes";
 import { CommandContext, CoreCommand, andThen, firstOf } from "./edit";
 import {
+  cycleBulletBackward,
+  cycleBulletForward,
   indentItem,
   indentItemTree,
   insertCheckboxItem,
@@ -8,6 +10,7 @@ import {
   moveItemDown,
   moveItemUp,
   nextItem,
+  onItemBullet,
   onItemLine,
   outdentItem,
   outdentItemTree,
@@ -35,6 +38,7 @@ import {
   deleteTableColumn,
   insertTableColumn,
   insertTableRow,
+  insertTableRule,
   killTableRow,
   moveTableColumnLeft,
   moveTableColumnRight,
@@ -169,17 +173,32 @@ export const shiftDown: CoreCommand = shiftVertical(
   nextItem,
 );
 
+/**
+ * Cycles bullets where the shifted arrows do so: anywhere on an item's line
+ * when they never select, and only on its bullet when they usually do.
+ */
+const atBullet = (command: CoreCommand): CoreCommand =>
+  unlessShiftSelect("always", (ctx) => {
+    const selects = ctx.config.get<ShiftSelect>("supportShiftSelect", true);
+    return (selects ? onItemBullet(ctx) : onItemLine(ctx)) ? command(ctx) : undefined;
+  });
+
 /** S-LEFT. */
 export const shiftLeft: CoreCommand = firstOf(
   (ctx) => timestampDownDay(ctx),
   unlessShiftSelect("always", todoLeft),
+  atBullet(cycleBulletBackward),
 );
 
 /** S-RIGHT. */
 export const shiftRight: CoreCommand = firstOf(
   (ctx) => timestampUpDay(ctx),
   unlessShiftSelect("always", todoRight),
+  atBullet(cycleBulletForward),
 );
+
+/** C-c -. */
+export const ctrlCMinus: CoreCommand = firstOf(insertTableRule, cycleBulletForward);
 
 /** C-c C-c on a timestamp, a statistics cookie or a table. */
 export const ctrlCCtrlCInText: CoreCommand = firstOf(

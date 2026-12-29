@@ -8,6 +8,7 @@ const FLAGS: CursorFlag[] = [
   "tableFormula",
   "item",
   "itemLine",
+  "itemBullet",
   "checkbox",
   "timestamp",
   "block",

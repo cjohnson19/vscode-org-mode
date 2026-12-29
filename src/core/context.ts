@@ -3,6 +3,7 @@ import { BLOCK_TYPES, ElementType, OrgData, OrgElement } from "./element-types";
 import { elementPathAt } from "./entry";
 import { foldingRanges } from "./folding";
 import { matchAll } from "./iterate";
+import { onItemBullet } from "./list-commands";
 import { BRACKET_LINK, ITEM_PREFIX, TABLE, TBLFM } from "./patterns";
 import { lineAt } from "./source";
 import { timestampAround } from "./timestamp";
@@ -18,6 +19,7 @@ export type CursorFlag =
   | "tableFormula"
   | "item"
   | "itemLine"
+  | "itemBullet"
   | "checkbox"
   | "timestamp"
   | "block"
@@ -79,6 +81,7 @@ export function cursorFlags(ctx: CommandContext): CursorFlag[] {
     table && TBLFM.test(text) && "tableFormula",
     item && !blank && "item",
     item && onFirstLine(item) && "itemLine",
+    item && onFirstLine(item) && onItemBullet(ctx) && "itemBullet",
     item && onFirstLine(item) && ITEM_PREFIX.exec(text)?.[3] !== undefined && "checkbox",
     timestampAround(text, column) !== null && "timestamp",
     block && !blank && "block",
