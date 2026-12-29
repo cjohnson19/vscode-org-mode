@@ -16,6 +16,7 @@ import {
   isWholeNumber,
   justifyElement,
   lowLevelRank,
+  removeBlankLines,
   sizeOf,
   translated,
   trimText,
@@ -40,7 +41,6 @@ import { footnoteNumber } from "./footnotes";
 import { getOrdinal, itemNumber } from "./links";
 import { OptionSpec, isOn, keyword, textOf, variable } from "./options";
 import { activateSmartQuotes } from "./smart-quotes";
-import { removeBlankLines } from "./strings";
 import { headlinesToc } from "./toc";
 import { ExportNode, ancestors } from "./tree";
 import { UTF8_SMART_QUOTES } from "./utf8-quotes";
@@ -119,7 +119,7 @@ const headline: Transcoder = (node, contents, info) => {
   const rank = lowLevelRank(node, info);
   const width = currentTextWidth(node, info);
   const title = buildTitle(node, info, width, { underline: rank === null });
-  const blanks = "\n".repeat(headingSpacing(info)?.[0] ?? 0);
+  const blanks = "\n".repeat(headingSpacing(info)?.[0] ?? node.preBlank);
   const links = isOn(info.options.asciiLinksToNotes)
     ? describeLinks(uniqueLinks(node, info), width, info)
     : "";
@@ -292,7 +292,7 @@ const transcoders: Backend["transcoders"] = {
     isOn(info.options.withLatex) ? node.value : null,
   "line-break": () => HARD_NEWLINE,
   link,
-  "node-property": (node) => `${node.key}:${node.value === "" ? "" : ` ${node.value}`}`,
+  "node-property": (node) => `${node.key}: ${node.value}`,
   paragraph,
   "plain-list": plainList,
   planning,

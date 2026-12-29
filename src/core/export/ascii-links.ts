@@ -13,18 +13,18 @@ const DOI_SERVER = "https://doi.org/";
 const hasCaption = (node: ExportNode): boolean => node.caption.length > 0;
 
 /**
- * `node` and the links under it, those of titles and captions too, without
+ * `node` and the links under it, those of item tags and captions too, without
  * going into a headline: what `org-ascii--unique-links` maps over.
  */
 const linksUnder = (node: ExportNode, info: Info): ExportNode[] =>
-  info.ignored.has(node)
+  info.ignored.has(node) || node.type === "headline"
     ? []
     : [
         ...(node.type === "link" ? [node] : []),
         ...[
           ...node.secondary,
           ...(isObject(node) ? [] : node.caption.flat()),
-          ...(node.type === "headline" ? [] : node.children),
+          ...node.children,
         ].flatMap((child) => linksUnder(child, info)),
       ];
 

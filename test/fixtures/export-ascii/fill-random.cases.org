@@ -1,0 +1,1869 @@
+Paragraphs drawn at random to exercise filling: words of all lengths, sentence
+ends, blanks, line breaks, prefixes and wide characters, in the places a
+paragraph can stand. Written once by a script; add cases by hand.
+=== ascii 1 plain | org-ascii-text-width=79
+x, short?) filling   a.m. and paragraph?)
+> > of
+plain
+  ! line short!' plain
+Emacs column." Emacs plain   it 
+it 
+of
+=== odd 2 as a footnote
+Text[fn:1].
+
+[fn:1] long?)
+text  long
+=== ascii 3 in a numbered item
+10. it\\
+    of
+       it
+=== odd 4 centered | org-ascii-text-width=40
+#+begin_center
+— width
+of
+word	width breaks   😀  and café margin —  Emacs long
+  export   “quoted”
+; text
+plain.) text x  sentence." 
+width  is
+#+end_center
+=== odd 5 centered | org-ascii-text-width=15
+#+begin_center
+export ·
+paragraph.
+text
+   paragraph   long,	of	*bold*  →  x 
+naïve export 
+column plain
+column.»
+  ! to paragraph
+#+end_center
+=== ascii 6 in an item | org-ascii-text-width=81
+- to!'
+  to  and text\\
+  long.”
+    to
+     vs.\\
+  line and a\\
+  plain	and long Emacs\\
+  paragraph text 
+  width
+  Dr. breaks:
+  - to!'
+    to  and text\\
+    long.”
+      to
+       vs.\\
+    line and a\\
+    plain	and long Emacs\\
+    paragraph text 
+    width
+    Dr. breaks:
+=== cjk 7 in a description | org-ascii-text-width=16
+- term :: ！中文	「引用」
+  I  （括弧）！
+     漢字ｶﾀｶﾅ
+  文字。中文filling? 「引用」	sentence	of;
+  is ー？한국어
+    です。
+  ー漢字ｶﾀｶﾅー paragraphsentence word.
+  the
+  ー 
+  ! 「引用」漢字
+  文字。です。「引用」
+=== cjk 8 with breaks kept
+#+OPTIONS: \n:t
+！
+です。 中文「引用」 中文日本語「引用」text
+column
+   ？
+ー
+of plainshort margin中文中文	to！文字。 （括弧）ー漢字 中文です。
+ｶﾀｶﾅ  テキスト中文 テキストｶﾀｶﾅline
+  これは、
+한국어
+textwidth?
+text
+  、（括弧）テキスト文字。long  plain 「引用」日本語
+これはこれは
+  > > text（括弧）漢字
+？？
+「引用」   short
+the?
+=== ascii 9 centered
+#+begin_center
+column
+breaks
+text! word… Emacs   I.
+etc.	vs. plain."
+width 
+x
+it xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx 
+etc.   Dr. plain   Emacs   and; long a
+   of
+line line of; short.» the
+export
+   filling  x 
+Emacs? a	of
+   – a.m.
+>> short
+plain
+long	plain.” 
+column  line  Emacs
+#+end_center
+=== ascii 10 as a footnote
+Text[fn:1].
+
+[fn:1] x
+   is  column  paragraph.”   plain
+=== ascii 11 in a numbered item
+10. and to   the
+=== ascii 12 centered | org-ascii-text-width=16
+#+begin_center
+% etc. 
+and   filling
+   vs. 
+short long
+  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx sentence?
+  text
+export… 
+it column word
+the."
+word
+and long margin   plain	short xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+the
+   the short   breaks   long
+export sentence margin I
+#+end_center
+=== ascii 13 in a quote
+#+begin_quote
+is 
+· e.g. 
+  of.
+   filling: a?
+width 
+it. paragraph U.S. and	long   word  and 
+x short short i.e.  column
+#+end_quote
+=== ascii 14 centered | org-ascii-text-width=20
+#+begin_center
+column
+the
+short
+margin:  the word	is
+a a!   to?)   paragraph text." https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all column
+   export
+#+end_center
+=== cjk 15 in an item
+- it.)
+  漢字
+  漢字ｶﾀｶﾅ 「引用」한국어
+  （括弧）한국어
+  - it.)
+    漢字
+    漢字ｶﾀｶﾅ 「引用」한국어
+    （括弧）한국어
+=== cjk 16 to the right
+#+BEGIN_JUSTIFYRIGHT
+「引用」word   longｶﾀｶﾅ\\
+、中文日本語 long
+です。です。（括弧）\\
+中文です。 
+これは한국어？  文字。（括弧）to
+#+END_JUSTIFYRIGHT
+=== ascii 17 in a numbered item
+10. margin  long...
+      a.m.   margin is, and supercalifragilisticexpialidocious
+    the
+    the,  and 
+    short, long  supercalifragilisticexpialidocious sentence!'   filling   column column a 
+    https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all
+    the long 
+    sentence line   x column
+    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx  of.” long I breaks.
+    >> Emacs:   paragraph I sentence
+=== ascii 18 centered
+#+begin_center
+filling
+https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all
+I	supercalifragilisticexpialidocious
+vs.
+  it line	export the it
+export column i.e. filling
+  margin etc. column export
+x sentence margin long?) it   sentence text
+text!'
+  short
+#+end_center
+=== ascii 19 under a heading | org-ascii-text-width=92
+* Heading
+*bold* and Dr. of breaks paragraph
+  word
+   > > x!'
+=== ascii 20 in a description
+- term :: U.S. column
+  width Emacs U.S.  Emacs
+    plain
+  a sentence 
+  line.»	and;   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx a!  I
+    pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more 
+  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more
+     I
+  word.
+  it
+  – is pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more x	etc. to."
+  I?)	etc.
+  a... of…  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx 
+  and x export
+=== ascii 21 in a description
+- term :: supercalifragilisticexpialidocious x
+  and  I text of
+    export width
+=== odd 22 in a description
+- term :: naïve 
+      a
+  width line
+  sentence	Emacs line	café line é
+  I	breaks the	width	word
+    /italic/ 
+  is	–  a b  line a
+=== ascii 23 plain
+plain." i.e.	filling
+  width. paragraph  to?) a paragraph
+   paragraph 
+breaks long the the
+  paragraph?)
+  width the sentence!   I
+   to margin	line; and word
+column it the I:
+  · text.) long   word filling	column to: filling, I line 
+breaks
+=== cjk 24 as a footnote
+Text[fn:1].
+
+[fn:1] 한국어文字。sentence	（括弧）漢字
+word.»
+isexport.)
+=== ascii 25 in a description
+- term :: breaks  text of. column
+  width
+    word   text column 
+  i.e.
+  of. to the	Emacs it  Emacs… 
+  is. text	column short
+  export  text text margin
+    · export
+=== ascii 26 in an item
+- > a.m.   plain	plain it…
+    – text	short  of! export word
+  width	I the	Emacs…
+     Dr. 
+  % Emacs Dr.	I  margin   plain 
+  it   I
+     paragraph	vs.
+    line export to   supercalifragilisticexpialidocious
+    long
+     and.»
+  - > a.m.   plain	plain it…
+      – text	short  of! export word
+    width	I the	Emacs…
+       Dr. 
+    % Emacs Dr.	I  margin   plain 
+    it   I
+       paragraph	vs.
+      line export to   supercalifragilisticexpialidocious
+      long
+       and.»
+=== odd 27 in an item | org-ascii-text-width=36
+- margin
+  é
+  short
+  — /italic/ 
+  text
+  >> export to
+  *bold* ‘x’ *bold*\\
+  “quoted”
+    >> Emacs\\
+  width a b	plain
+     café a\\
+  /italic/  x – long =code= 
+  paragraph. é sentence?   export –	sentence	it word   the?) the
+  a b =code= plain —
+     word." line
+  sentence
+  - margin
+    é
+    short
+    — /italic/ 
+    text
+    >> export to
+    *bold* ‘x’ *bold*\\
+    “quoted”
+      >> Emacs\\
+    width a b	plain
+       café a\\
+    /italic/  x – long =code= 
+    paragraph. é sentence?   export –	sentence	it word   the?) the
+    a b =code= plain —
+       word." line
+    sentence
+=== ascii 28 centered
+#+begin_center
+; of
+it pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more   export plain column a…
+  of... xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+#+end_center
+=== ascii 29 in a description
+- term :: – margin the short
+       pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more is of!'
+    plain
+  word plain and it
+    sentence long.	I a.m.  it etc.
+  breaks the
+     and:
+=== cjk 30 centered
+#+begin_center
+it
+   > 、文字。한국어한국어 plain 文字。 です。 breaks. （括弧）テキスト中文中文line! Emacs?) 文字。中文	（括弧）
+shortand 
+it「引用」（括弧）これはこれは日本語	これはー sentence ？  です。 
+これはｶﾀｶﾅ한국어of
+line
+「引用」
+I 、（括弧）	漢字テキスト 
+漢字中文 ！文字。
+#+end_center
+=== cjk 31 in an item | org-ascii-text-width=50
+- word
+  한국어？ 漢字！ margin!
+  Emacs long 中文
+  中文、 
+  （括弧）
+     *bold* 「引用」 word	it.
+     ; ｶﾀｶﾅ
+  width 「引用」日本語
+  ？「引用」 
+  テキスト 、、
+  한국어！ ｶﾀｶﾅ한국어
+  paragraph
+  （括弧）文字。  、漢字width
+  ？  漢字「引用」plain？
+  文字。
+  line;
+  - word
+    한국어？ 漢字！ margin!
+    Emacs long 中文
+    中文、 
+    （括弧）
+       *bold* 「引用」 word	it.
+       ; ｶﾀｶﾅ
+    width 「引用」日本語
+    ？「引用」 
+    テキスト 、、
+    한국어！ ｶﾀｶﾅ한국어
+    paragraph
+    （括弧）文字。  、漢字width
+    ？  漢字「引用」plain？
+    文字。
+    line;
+=== odd 32 with breaks kept
+#+OPTIONS: \n:t
+– plain ‘x’	width naïve I Emacs short sentence
+   café   text
+=== odd 33 in an item
+- x	—
+  margin." and?	export a b
+  > ‘x’ x	it
+     is   “quoted”	– a
+  · and naïve ‘x’
+    text
+  ·
+  of
+    word
+    a b
+    and
+  - x	—
+    margin." and?	export a b
+    > ‘x’ x	it
+       is   “quoted”	– a
+    · and naïve ‘x’
+      text
+    ·
+    of
+      word
+      a b
+      and
+=== odd 34 to the right | org-ascii-text-width=19
+#+BEGIN_JUSTIFYRIGHT
+a
+  export
+=code= ·
+    to café
+“quoted”
+  ·
+export column   é
+   and	Emacs
+#+END_JUSTIFYRIGHT
+=== cjk 35 to the right | org-ascii-text-width=92
+#+BEGIN_JUSTIFYRIGHT
+width;breaks
+column
+a
+shortテキストテキスト
+column   Emacs ！ 中文これは 中文ー（括弧） 「引用」ーこれは
+  ！テキスト
+、です。 
+テキストテキストです。ー
+（括弧）「引用」 columnー？   ー？テキストa
+   「引用」漢字
+#+END_JUSTIFYRIGHT
+=== odd 36 in a description | org-ascii-text-width=24
+- term :: margin
+  paragraph 
+  é x  text. the to 
+  it and
+  of  is naïve café Emacs   I
+  Emacs
+  café   long
+     é
+  *bold* paragraph;	export →  paragraph filling a
+  width
+=== ascii 37 to the right
+#+BEGIN_JUSTIFYRIGHT
+text 
+% plain text breaks
+  a
+  of export pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more I?) margin.  it Emacs  is
+and etc.   sentence I	paragraph...
+   column. e.g.  width paragraph.” to the	word  short."
+   to… paragraph!' margin U.S. plain   to
+#+END_JUSTIFYRIGHT
+=== cjk 38 in a numbered item | org-ascii-text-width=71
+10. long.
+    long
+       export
+    文字。한국어the 
+    ｶﾀｶﾅ日本語
+    ？ 中文？ the漢字テキスト
+    、한국어？、 Emacs
+    한국어ｶﾀｶﾅ、 「引用」文字。 it  中文ー これは 漢字  日本語
+      • ！漢字ｶﾀｶﾅ
+    、？中文 margin
+    paragraph   「引用」한국어is
+    is 
+    漢字
+=== cjk 39 plain | org-ascii-text-width=62
+· 「引用」、
+Emacs?width 文字。中文！to
+日本語、   日本語ー	文字。日本語？（括弧）漢字margin
+  I
+（括弧）
+です。日本語   です。日本語ｶﾀｶﾅ（括弧）！한국어？   a.)is（括弧）ー  ！文字。「引用」	I.”
+！한국어
+   日本語文字。thex filling 
+、？	漢字です。（括弧）iswidth ！  （括弧）です。「引用」これは、
+=== ascii 40 centered
+#+begin_center
+! short	text   line e.g. I! column   plain	supercalifragilisticexpialidocious 
+sentence  short. 
+to.
+#+end_center
+=== ascii 41 in an item | org-ascii-text-width=92
+- line   text
+     a line I
+    word 
+  is Emacs
+  margin…
+  a Dr.	Dr. to etc. 
+  of." 
+  https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all
+     · plain	breaks
+  sentence is.”   breaks	text filling	word
+  export
+  word 
+  filling
+     filling  plain	sentence long...
+    sentence x
+  is supercalifragilisticexpialidocious  I the filling
+  plain
+  - line   text
+       a line I
+      word 
+    is Emacs
+    margin…
+    a Dr.	Dr. to etc. 
+    of." 
+    https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all
+       · plain	breaks
+    sentence is.”   breaks	text filling	word
+    export
+    word 
+    filling
+       filling  plain	sentence long...
+      sentence x
+    is supercalifragilisticexpialidocious  I the filling
+    plain
+=== cjk 42 plain
+– ー한국어breaks…
+日本語ー！ 日本語テキスト 中文日本語 テキスト「引用」text
+漢字ｶﾀｶﾅ文字。 、、  text,
+=== ascii 43 as a footnote
+Text[fn:1].
+
+[fn:1] Dr.
+  sentence
+  line
+  x sentence 
+it   and pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more
+  Emacs I."
+– breaks.» width
+    is
+– paragraph of
+  long xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+  to  plain word
+of
+of… word I; a! filling e.g. margin
+  vs.  margin width?)
+  it width of I   a pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more
+=== ascii 44 in an item
+- export word,   margin
+  line:  Dr. text
+    column the
+  - export word,   margin
+    line:  Dr. text
+      column the
+=== cjk 45 plain
+文字。！ 
+ｶﾀｶﾅこれはtext
+the
+; 「引用」漢字
+  漢字  and ー   、中文  한국어ｶﾀｶﾅ
+   日本語ｶﾀｶﾅ これは한국어日本語日本語
+plain
+、「引用」漢字
+（括弧）「引用」 ？文字。   （括弧）ｶﾀｶﾅです。
+=== ascii 46 with breaks kept | org-ascii-text-width=23
+#+OPTIONS: \n:t
+sentence
+   export...	supercalifragilisticexpialidocious
+   text\\
+text of
+   margin
+  ; x  I plain short I  word a
+   long Emacs, to,	x:   text Emacs\\
+filling	Emacs
+  plain
+column…\\
+is
+  margin?) text filling   paragraph
+margin I I   long sentence
+=== odd 47 centered
+#+begin_center
+naïve and  to, → short a?  export 
+· 
+filling sentence! –
+paragraph text 
+a b of
+a." —
+#+end_center
+=== odd 48 in a quote
+#+begin_quote
+margin is	breaks “quoted”   naïve
+   a breaks	/italic/  · to.”  line café
+   😀
+#+end_quote
+=== odd 49 plain | org-ascii-text-width=36
+I Emacs\\
+to 
+plain I\\
+line
+  export long   paragraph naïve\\
+word sentence	and   a b filling
+sentence
+   export  ·
+  😀 —   of
+  word
+  a b of a b word “quoted” is  text\\
+Emacs it café
+column breaks." /italic/
+=== ascii 50 with breaks kept
+#+OPTIONS: \n:t
+% paragraph
+I!'
+  plain, 
+is
+=== ascii 51 in an item
+- > filling	the sentence breaks!'
+  - > filling	the sentence breaks!'
+=== cjk 52 with breaks kept
+#+OPTIONS: \n:t
+· ー（括弧）long	paragraph.”sentence	漢字（括弧）
+word to漢字   漢字文字。これは、ー it これはｶﾀｶﾅ
+テキストです。한국어
+  · it
+  plain
+  です。日本語한국어？   ｶﾀｶﾅ「引用」 テキスト한국어한국어
+！（括弧）   これは 
+漢字
+、！
+ーテキスト of.» text
+  漢字
+    中文日本語これは ｶﾀｶﾅ  한국어「引用」 これは	sentencelong.)export... ー（括弧）これは ーー line
+日本語中文
+=== ascii 53 in a description
+- term :: plain 
+  etc. width vs. 
+  it.” breaks
+  it 
+  text?)  it line   width
+=== ascii 54 to the right | org-ascii-text-width=49
+#+BEGIN_JUSTIFYRIGHT
+the is!'  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more  and column	to e.g. 
+filling 
+I is
+> > paragraph: the the
+supercalifragilisticexpialidocious text.”
+line 
+and  to:
+and to: 
+a a
+U.S. margin line
+  short is of
+#+END_JUSTIFYRIGHT
+=== cjk 55 plain
+x （括弧）漢字
+sentence; 「引用」
+width「引用」テキスト한국어漢字
+  of;Emacs. 「引用」 text
+  （括弧）한국어？、 ーです。（括弧）「引用」 （括弧）（括弧）ーlong margin:
+=== ascii 56 to the right
+#+BEGIN_JUSTIFYRIGHT
+the breaks
+a	of line	of
+   vs. plain export 
+is is text	is
+breaks.) Emacs word the
+#+END_JUSTIFYRIGHT
+=== cjk 57 under a heading | org-ascii-text-width=21
+* Heading
+한국어文字。文字。これは\\
+plain
+これはー（括弧） 
+日本語 margin （括弧）中文
+です。it?)ｶﾀｶﾅです。 
+% テキスト「引用」한국어
+a\\
+文字。、
+、文字。 文字。plain word!   ｶﾀｶﾅ日本語文字。breaks テキスト\\
+？、「引用」文字。？filling
+  plain、テキスト
+ｶﾀｶﾅ！ー中文 column and
+=== ascii 58 with breaks kept | org-ascii-text-width=34
+#+OPTIONS: \n:t
+short: 
+plain.» filling 
+https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all long the is…
+       export;
+is." is!' 
+column	filling text  filling   is line column.  e.g. filling sentence
+   word
+breaks. U.S. is
+  paragraph export.» long line?)
+=== ascii 59 plain
+the  column U.S. width.” line.) a of   paragraph
+   line  filling 
+x." of
+   a! filling sentence x	to!   and
+   of 
+word and
+  sentence short the	it   filling.
+U.S.  a to  e.g. of Emacs	pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more  long
+   to margin?) Dr.
+=== cjk 60 with breaks kept | org-ascii-text-width=81
+#+OPTIONS: \n:t
+これはｶﾀｶﾅ
+  日本語です。文字。です。 （括弧）テキスト
+line
+   ｶﾀｶﾅテキスト（括弧）中文！ ！\\
+日本語（括弧）sentencesentence 
+breaks Emacs sentence text
+！文字。？ｶﾀｶﾅ   breaks ｶﾀｶﾅ（括弧） and:
+=== ascii 61 in a description
+- term :: >> e.g.
+     I   sentence?) x word
+  > word 
+  breaks.»   export...
+  ! sentence x.»	plain!'
+  the
+    breaks
+     a   long
+  long 
+  of sentence   to
+    column
+     supercalifragilisticexpialidocious
+=== ascii 62 in an item | org-ascii-text-width=18
+- >> to
+  the
+  plain x column long
+     is, vs.
+  filling
+     it
+    >> e.g. is and.)
+     short filling
+     supercalifragilisticexpialidocious a.m.  text." width long?) I 
+  line
+    https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all
+  filling 
+  paragraph!   x a   Dr. of margin breaks,
+  a 
+  filling
+      text. text	of?) a.m.
+     x 
+  https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all
+  - >> to
+    the
+    plain x column long
+       is, vs.
+    filling
+       it
+      >> e.g. is and.)
+       short filling
+       supercalifragilisticexpialidocious a.m.  text." width long?) I 
+    line
+      https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all
+    filling 
+    paragraph!   x a   Dr. of margin breaks,
+    a 
+    filling
+        text. text	of?) a.m.
+       x 
+    https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all
+=== ascii 63 plain
+i.e. is…
+margin
+it…
+margin short sentence  plain.   short
+  U.S.  long breaks
+i.e.
+   long
+x?) 
+a   sentence filling xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plain	xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx x to
+% column https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all
+  to." 
+i.e. x	Emacs.	I 
+long... column a...
+  to.)   of
+  to 
+plain
+=== ascii 64 in an item
+- column.”
+     paragraph!'
+  the 
+  and."
+  x
+  – short!' word  to.”	sentence.» 
+  breaks is   long\\
+  sentence?) it is   a! 
+  Emacs filling line\\
+  paragraph of!' https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all	the\\
+  is   line?)
+  the xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+    text
+  text short	x	short filling:
+  - column.”
+       paragraph!'
+    the 
+    and."
+    x
+    – short!' word  to.”	sentence.» 
+    breaks is   long\\
+    sentence?) it is   a! 
+    Emacs filling line\\
+    paragraph of!' https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all	the\\
+    is   line?)
+    the xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+      text
+    text short	x	short filling:
+=== cjk 65 with breaks kept | org-ascii-text-width=52
+#+OPTIONS: \n:t
+  です。「引用」한국어 margin
+toー（括弧）margin!'   paragraph.”
+テキストー 
+I.”
+ｶﾀｶﾅ漢字한국어
+？ーbreaks
+  中文漢字
+中文です。 of
+   です。 column
+  % ！テキスト
+漢字中文ー？文字。 「引用」テキスト漢字
+sentence? です。
+  ｶﾀｶﾅテキストー
+  Emacs…
+and 文字。   文字。 column
+=== cjk 66 with breaks kept
+#+OPTIONS: \n:t
+    Emacs
+  テキスト한국어
+テキスト！column中文です。short
+   日本語日本語日本語
+  文字。、
+=== ascii 67 in an item | org-ascii-text-width=71
+- short  text  long?	text   line
+    and 
+    short
+     > text!	breaks it;
+  the
+  the
+  the width Emacs x line column it plain	etc. i.e. long
+  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx i.e. 
+  I!'
+  - short  text  long?	text   line
+      and 
+      short
+       > text!	breaks it;
+    the
+    the
+    the width Emacs x line column it plain	etc. i.e. long
+    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx i.e. 
+    I!'
+=== ascii 68 plain | org-ascii-text-width=74
+is supercalifragilisticexpialidocious I
+   is
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx  x
+paragraph
+margin
+is  Emacs column?)
+the
+   ! a.m. column! it x text
+   of
+   is!	text   x 
+is line!
+I 
+• width Emacs x	x 
+margin of. Emacs…
+=== ascii 69 in an item
+-     to  sentence 
+  width long   long width
+  margin
+    long	line
+     is! etc.   column.» is... 
+  – to   to	of,
+  i.e. line.” of   long word 
+  breaks.   column	it is. line 
+  I text filling etc.
+    long paragraph filling.” filling."
+  -     to  sentence 
+    width long   long width
+    margin
+      long	line
+       is! etc.   column.» is... 
+    – to   to	of,
+    i.e. line.” of   long word 
+    breaks.   column	it is. line 
+    I text filling etc.
+      long paragraph filling.” filling."
+=== odd 70 to the right
+#+BEGIN_JUSTIFYRIGHT
+– is   Emacs
+  line paragraph Emacs a b   it sentence margin	filling  a word
+#+END_JUSTIFYRIGHT
+=== odd 71 with breaks kept
+#+OPTIONS: \n:t
+column filling plain\\
+breaks the 
+long
+   paragraph   plain 😀 short
+paragraph? to
+sentence  short to.
+sentence line
+I.   😀 export
+a
+–
+=== ascii 72 in a quote | org-ascii-text-width=30
+#+begin_quote
+filling  filling? column!' I I;\\
+word is
+  text
+  to; 
+breaks
+       the to x export.” the   sentence sentence…
+column paragraph a  the;  Emacs the   filling.» 
+line.»
+filling
+  *bold* is  Emacs? I
+   a.m. 
+supercalifragilisticexpialidocious
+   of\\
+it...  short
+  text;
+   export
+#+end_quote
+=== odd 73 under a heading
+* Heading
+*bold* is of
+*bold* 
+    line 
+/italic/   export
+and
+=== ascii 74 plain | org-ascii-text-width=26
+filling the 
+I https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all line   filling line long.
+   *bold* it
+x   text long it export is  Emacs.)  paragraph.”   paragraph sentence." width
+  a.m.
+i.e.   margin
+• text  I?) 
+text… 
+plain. a.m. sentence  Emacs 
+of
+paragraph!'
+margin   column,
+export
+and	short?) paragraph?) sentence
+=== cjk 75 in a quote
+#+begin_quote
+、
+of...long
+これは漢字 
+？ｶﾀｶﾅ
+sentence paragraph「引用」これは
+  · 中文テキスト
+  日本語paragraphsentence.” 漢字「引用」です。is?
+です。日本語です。漢字これは
+  中文
+これは
+  漢字中文	of a!   ー文字。
+한국어breaks
+#+end_quote
+=== cjk 76 with breaks kept
+#+OPTIONS: \n:t
+Emacs 日本語
+です。中文
+文字。中文
+the
+？ 한국어！ a	日本語中文 中文中文a… 
+、
+  これは 「引用」テキスト 한국어テキストfilling?)
+   *bold* 日本語ー it,
+fillingwidth! ！？
+です。 文字。「引用」（括弧）
+text
+文字。
+fillingof!
+  a.theit
+   export of、ー   、（括弧）it.) word（括弧）！
+=== cjk 77 to the right
+#+BEGIN_JUSTIFYRIGHT
+日本語！ 한국어日本語
+column.
+  column 文字。、
+テキスト한국어	（括弧）Emacs	！文字。	「引用」これは
+（括弧）   textです。 
+ー
+です。ｶﾀｶﾅ한국어日本語	です。です。
+#+END_JUSTIFYRIGHT
+=== ascii 78 in a numbered item | org-ascii-text-width=30
+10. short etc. a plain
+    breaks  is!
+    filling short  filling
+        margin
+      plain; is.
+      paragraph…
+    I  width to and x   long
+    Emacs breaks
+=== ascii 79 in a numbered item
+10. x it it	I is  width.)  and column sentence
+      x
+    is a.m.
+    text  filling?)
+=== odd 80 in a description
+- term :: →	*bold* width
+    export column  é
+  column
+  the of.   to
+=== cjk 81 under a heading | org-ascii-text-width=44
+* Heading
+    word   paragraph.» です。 is shortです。ー
+  ー中文	！
+  中文？？これは漢字 한국어、Iー x; 「引用」漢字 plain!	한국어line、です。 I です。 한국어ー   これは文字。toです。ーx:
+「引用」ー 中文
+of!'width   これは文字。
+=== ascii 82 in a numbered item
+10. ; supercalifragilisticexpialidocious a
+    short   short
+      to…
+    short 
+    word 
+    paragraph
+    vs.   Emacs
+    • plain 
+    a.m. a  breaks! 
+    supercalifragilisticexpialidocious is   vs. 
+    is!' a!'
+    sentence
+    is plain
+=== ascii 83 in an item | org-ascii-text-width=37
+- to?)  a.m.   long? margin text...	of!'
+    and Emacs	and column
+  breaks  text  width.» etc.
+  breaks
+  is
+    export
+    line: the	supercalifragilisticexpialidocious short and and
+    – column word
+  export 
+  it." export.»
+     filling column	Dr.
+     column   e.g.
+  - to?)  a.m.   long? margin text...	of!'
+      and Emacs	and column
+    breaks  text  width.» etc.
+    breaks
+    is
+      export
+      line: the	supercalifragilisticexpialidocious short and and
+      – column word
+    export 
+    it." export.»
+       filling column	Dr.
+       column   e.g.
+=== odd 84 under a heading | org-ascii-text-width=25
+* Heading
+— filling
+I
+é ·
+   and!' I
+breaks x column… 
+filling	· café
+long
+=== ascii 85 under a heading
+* Heading
+! paragraph
+and!'	to…
+of? column
+   vs.\\
+width\\
+x and?) breaks  breaks\\
+margin a, short
+  filling 
+text
+breaks width.)
+=== ascii 86 in a numbered item | org-ascii-text-width=14
+10. ; https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all a	is to
+    is	and margin column
+      the and plain word?)
+      margin  paragraph text   of margin U.S. width
+       short   line margin column breaks
+       text, 
+    column column x plain the of.
+=== odd 87 in a quote
+#+begin_quote
+width
+é 
+> margin;
+plain 😀 sentence
+   word
+   and paragraph!  x
+   long
+“quoted”
+   width a b 
+is filling."   “quoted”
+  paragraph export a b is.»
+  sentence… line
+  breaks... naïve   “quoted”
+short	it paragraph column  café I
+filling
+   ! a b  width
+  margin café breaks
+#+end_quote
+=== odd 88 with breaks kept
+#+OPTIONS: \n:t
+it paragraph   “quoted”
+   “quoted”
+/italic/
+  *bold*   sentence  filling
+   →
+  > > paragraph
+café text!  I margin export
+·
+and margin	margin column plain
+   a b   “quoted” Emacs
+  width  😀 
+filling ‘x’ paragraph plain.” export.»
+=== ascii 89 in a description
+- term :: short   vs.
+    filling text
+  of plain
+  I the Emacs
+    the
+     a.m.  word vs.	the is   https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all
+  supercalifragilisticexpialidocious line?) line long?
+     % a.m.
+    the
+     width
+     plain to   plain
+  x   is
+=== odd 90 plain
+— long...	breaks column
+   to it
+   the
+; paragraph.) a
+   is breaks
+é  text 
+the breaks line is  of? the
+café
+    é 
+and
+=== odd 91 in a description
+- term :: ; *bold*	Emacs 
+  café
+    of… é word to paragraph é paragraph
+  “quoted”
+  *bold* a.» a b export it column
+  ‘x’ 
+  é it  ·
+    is   —   x and word /italic/
+=== ascii 92 in a description
+- term :: is the Dr.   breaks
+     column xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx the x line a	plain text short of,   export...  width
+     short	width pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more x x
+=== ascii 93 plain
+– filling pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more U.S. a!' word breaks
+  sentence
+  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more the	breaks  filling the sentence to x
+  breaks,   it; Emacs	margin
+=== odd 94 under a heading
+* Heading
+I
+  • x it   is the
+short... 
+naïve =code=   export
+   ; sentence it
+  paragraph line =code=  I. filling! export  column =code=
+   long.” paragraph
+is café   line
+   →   breaks 
+line?
+   — is	text I x
+   of x
+=== ascii 95 centered | org-ascii-text-width=95
+#+begin_center
+plain
+   long of	paragraph to column
+margin a
+short export
+Emacs
+#+end_center
+=== ascii 96 centered
+#+begin_center
+  short and.» long
+sentence	text
+Emacs…
+#+end_center
+=== ascii 97 in a description | org-ascii-text-width=23
+- term :: ; Emacs 
+  word;
+  breaks
+    ! filling sentence vs. I I the  etc. I
+  it and.»\\
+  it
+     I I.”	sentence.
+     plain?)	to   the
+     short it width\\
+  short
+=== ascii 98 as a footnote | org-ascii-text-width=92
+Text[fn:1].
+
+[fn:1] • long…
+   column: 
+line to 
+plain." 
+sentence!'
+sentence
+paragraph
+sentence and! long  line?) breaks,
+of column	width   plain
+of a.m. it.) I   vs. to
+  line
+  sentence
+a?)
+export
+=== ascii 99 centered
+#+begin_center
+export
+and
+is short 
+> > margin.»	column  sentence etc. margin
+line  I x!'	text long 
+supercalifragilisticexpialidocious breaks short  filling
+breaks	short?) of Dr. word…  x?   column is Emacs export
+  plain
+of of
+  line 
+long width  it...
+#+end_center
+=== cjk 100 in a numbered item
+10. ！ｶﾀｶﾅｶﾀｶﾅテキストテキスト margin!'
+      ！「引用」
+    filling！これはテキストテキスト中文中文 the...
+    ｶﾀｶﾅ	？	width.”
+    short:   I 、「引用」
+=== ascii 101 with breaks kept
+#+OPTIONS: \n:t
+x   paragraph and	and
+column  width  x.”
+=== ascii 102 plain | org-ascii-text-width=13
+e.g. filling
+  line   column a;  margin.»
+  supercalifragilisticexpialidocious   to   Emacs 
+plain?) margin
+a etc. to.”
+  filling
+plain   column width	sentence
+  breaks long
+plain short line  is  I
+I  and.” https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all  of! filling?) x plain
+=== ascii 103 plain
+Emacs
+and   margin
+column word   a
+   supercalifragilisticexpialidocious
+vs. long
+filling.) xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx   margin paragraph 
+the export
+  export the.»
+=== ascii 104 in a description
+- term :: long margin	column plain...
+  is is."
+  *bold* word." x
+     line long!' filling
+=== ascii 105 in a quote
+#+begin_quote
+column filling… x   a.m. the
+of? width   and export?) vs. Dr. it. to 
+text?)
+#+end_quote
+=== ascii 106 to the right
+#+BEGIN_JUSTIFYRIGHT
+– width to text x column!'   to export... Emacs. a.m. 
+filling
+   column
+  breaks
+– Emacs   U.S. plain	a to
+sentence 
+• width it, to
+#+END_JUSTIFYRIGHT
+=== ascii 107 in an item
+- https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all 
+  breaks to 
+  export
+  breaks.” 
+  sentence…
+     U.S.
+  paragraph export.” to.”
+  it paragraph
+  Emacs  I is!
+  plain to:
+    the   Emacs
+    line
+  export  export
+    a
+  - https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all 
+    breaks to 
+    export
+    breaks.” 
+    sentence…
+       U.S.
+    paragraph export.” to.”
+    it paragraph
+    Emacs  I is!
+    plain to:
+      the   Emacs
+      line
+    export  export
+      a
+=== odd 108 as a footnote | org-ascii-text-width=65
+Text[fn:1].
+
+[fn:1] 😀   of margin?   I /italic/
+  the long.» margin sentence	café   is   /italic/ café
+  paragraph
+  width	— é café
+   long
+=== cjk 109 plain
+ー文字。ｶﾀｶﾅx 「引用」文字。 漢字	sentence... filling 「引用」漢字
+   （括弧）漢字	「引用」（括弧）	中文
+  a to!' ー漢字 これは
+、「引用」 日本語  한국어（括弧）
+a 한국어！
+=== cjk 110 centered
+#+begin_center
+  「引用」「引用」 
+ｶﾀｶﾅ
+and
+  中文 ー テキスト
+？、
+これは漢字 
+漢字	です。？「引用」 
+中文！ー （括弧）ｶﾀｶﾅ	、中文文字。
+です。ー 
+漢字漢字
+#+end_center
+=== ascii 111 in a numbered item
+10. word\\
+    line
+    U.S.\\
+    and
+    supercalifragilisticexpialidocious
+       ; Emacs	i.e. I?	text 
+    sentence paragraph
+       margin to it is." 
+    · paragraph!' xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx U.S. to 
+    the
+    text  text   Emacs?) 
+    breaks!
+      Emacs 
+    ; xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+      to
+    is
+      Emacs   export export	is width!'
+    margin
+    to breaks
+=== ascii 112 in a numbered item
+10. margin
+    export\\
+    filling! a
+      long the
+      it filling Emacs the:
+       a
+=== ascii 113 with breaks kept | org-ascii-text-width=39
+#+OPTIONS: \n:t
+  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more the   short.”
+   long
+   sentence	xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx line   and export.) line 
+sentence	breaks.»  https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all the I paragraph long the
+the short to
+=== ascii 114 centered
+#+begin_center
+supercalifragilisticexpialidocious text of paragraph text   a   pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more text
+text	it
+  a!  export	a: plain	text
+#+end_center
+=== ascii 115 plain
+I the   x   text
+   to supercalifragilisticexpialidocious vs.
+   margin... filling.)
+   > supercalifragilisticexpialidocious   the
+Emacs   is
+   e.g.	supercalifragilisticexpialidocious plain  the
+  x  long! to x
+plain!
+      of breaks…
+line	paragraph.»
+  line." text.	margin
+etc.
+e.g. word.”   filling paragraph
+  breaks text
+text
+x margin:
+=== cjk 116 to the right | org-ascii-text-width=17
+#+BEGIN_JUSTIFYRIGHT
+paragraph（括弧）ー  paragraph
+   これは？ 、文字。です。これは
+  （括弧） ｶﾀｶﾅー
+   「引用」テキストです。
+paragraph column！、
+漢字ー漢字これは！Iit.”sentence.	、、これは中文です。漢字日本語
+paragraph   x export.”
+#+END_JUSTIFYRIGHT
+=== ascii 117 in a numbered item
+10. filling 
+    plain long.
+       export
+    export
+    column.) a  Emacs? to
+=== ascii 118 in a numbered item
+10. and.”	and and;
+    sentence 
+    is 
+    long!
+       >> margin
+=== odd 119 in an item
+- /italic/ 
+  margin text of long 
+  Emacs  long.”   Emacs it!' margin margin
+  plain a column and 
+  →   column width a b to  is	a sentence.»
+  - /italic/ 
+    margin text of long 
+    Emacs  long.”   Emacs it!' margin margin
+    plain a column and 
+    →   column width a b to  is	a sentence.»
+=== ascii 120 in a description
+- term :: long supercalifragilisticexpialidocious
+     short  it	https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all
+     text line!
+    export?   text 
+  text  a... short!'  text
+  to... plain
+  the 
+  to
+    of
+    word 
+  and
+     word  is to word,	a.
+=== ascii 121 in a quote
+#+begin_quote
+• pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more   to 
+sentence to
+paragraph\\
+word to 
+• xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+word
+   >> a\\
+breaks	margin word to…
+   to   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx column
+   Emacs\\
+word
+  Dr. is.)
+is: I\\
+I word,  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more text margin
+   and, and: and   line? text
+#+end_quote
+=== ascii 122 under a heading
+* Heading
+to	margin
+of is.”
+Emacs...	pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more is;
+   to sentence xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx	it 
+the
+> plain the
+Emacs column?) xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+   it is column  paragraph breaks
+  I long   is  to!'
+  I
+line.”
+• sentence  margin   of
+=== ascii 123 under a heading
+* Heading
+· of?
+   Emacs to
+it
+   margin\\
+column
+  word,\\
+is x
+  margin
+   sentence. a I\\
+of of
+etc. filling filling 
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+=== ascii 124 under a heading
+* Heading
+long." short 
+it and breaks long margin	x   column
+  to?  filling." short paragraph 
+sentence
+Dr.	and a 
+filling
+breaks, column  a the
+supercalifragilisticexpialidocious x. I
+  and."
+  ; width!
+   text   short	https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all   a?
+sentence column vs. of...  text
+=== ascii 125 plain
+x	export	filling! pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more and sentence
+  a and 
+a!
+   column… short
+   it
+a
+paragraph!
+  it width
+plain…	a.m.
+paragraph 
+I export."
+   of
+  the 
+paragraph
+  breaks   word  is Emacs
+   the, margin supercalifragilisticexpialidocious i.e.
+=== odd 126 plain
+export... width width paragraph
+—
+  >> sentence —
+Emacs
+text   text: of is I — /italic/ “quoted”
+  “quoted”  a  and and text.)
+   · word   ‘x’   😀
+word
+   *bold*
+   is short
+> a b Emacs 
+a
+breaks  a… 
+😀 ‘x’	a b  column
+=== ascii 127 to the right
+#+BEGIN_JUSTIFYRIGHT
+text
+I pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more
+   column 
+text   margin	Emacs is Emacs.» the: https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all	x	Emacs.)  paragraph
+the  https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all it
+long
+   filling  a.m.
+  U.S.
+margin 
+margin.» it
+  plain column
+   short https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all	paragraph
+   e.g. 
+  plain
+   vs.
+to to,
+#+END_JUSTIFYRIGHT
+=== cjk 128 in a description
+- term :: ｶﾀｶﾅ（括弧）it is...
+    漢字「引用」文字。
+  text
+  漢字テキスト日本語
+  「引用」width   width
+  한국어これは ！（括弧）   ！ｶﾀｶﾅ、日本語 
+  longlong; 
+  sentence
+    I...ーこれは한국어です。文字。 ？中文
+  a文字。（括弧）한국어
+  ！
+  한국어日本語  to wordtextEmacs テキスト日本語word	I...
+     中文 、
+     「引用」（括弧） これは「引用」and
+  中文文字。
+=== ascii 129 centered
+#+begin_center
+word
+  is  a.m. export?)
+U.S. https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all width.” is;	breaks 
+U.S. export
+#+end_center
+=== cjk 130 in a quote | org-ascii-text-width=69
+#+begin_quote
+texttext 文字。（括弧）！文字。
+   、漢字 、テキスト（括弧）
+sentence
+  Emacs?)
+「引用」「引用」！ 漢字
+！한국어
+  漢字文字。andwidth	、中文
+  is ｶﾀｶﾅ文字。 ！ー
+です。中文
+！文字。
+#+end_quote
+=== cjk 131 under a heading
+* Heading
+文字。ｶﾀｶﾅ filling
+한국어日本語日本語 これはparagraph「引用」テキスト
+中文 ｶﾀｶﾅ日本語   x! 日本語ー中文 itit	a.) 日本語
+=== ascii 132 in a numbered item | org-ascii-text-width=62
+10. export
+        filling pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more
+    margin
+      i.e. breaks sentence; column 
+    breaks plain   export.»
+       plain a
+      line
+=== ascii 133 centered
+#+begin_center
+Emacs export 
+filling column
+*bold* line vs. pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more column
+#+end_center
+=== ascii 134 with breaks kept
+#+OPTIONS: \n:t
+vs. a.m.
+  breaks plain
+it   margin.”
+  ; breaks
+it  column 
+is	is	margin
+is:
+to  breaks it filling	Emacs column column
+  supercalifragilisticexpialidocious
+text paragraph export x margin
+  sentence breaks x to
+   sentence the	the.» 
+width?
+=== cjk 135 in a description | org-ascii-text-width=14
+- term :: I!
+  word（括弧）Emacs	toこれは
+     line？？ 
+  （括弧）한국어한국어
+  です。
+=== ascii 136 under a heading | org-ascii-text-width=25
+* Heading
+sentence export the width; x pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more breaks…
+  and long a column
+  filling
+export 
+plain   Emacs	is
+  margin.) filling   word: https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all
+   word!' I  a.m. 
+export
+it line
+it…	the  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx is!
+of
+   > export,	a,
+=== ascii 137 under a heading | org-ascii-text-width=35
+* Heading
+plain 
+is sentence
+=== ascii 138 to the right
+#+BEGIN_JUSTIFYRIGHT
+column?) is	to filling 
+and 
+column	pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more	and;
+#+END_JUSTIFYRIGHT
+=== ascii 139 in a numbered item
+10.     it short width
+       I paragraph x!'
+      a
+    filling
+    paragraph 
+    line sentence?) to breaks
+      plain.” x plain?) long!' short.) line 
+    export." paragraph.» column
+      short
+       e.g. long it text
+    export
+    paragraph   the margin  plain I	export…
+    column
+    paragraph
+=== ascii 140 in a numbered item | org-ascii-text-width=20
+10. I   word	it
+    Emacs   paragraph
+    plain
+       long long  filling filling   I https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all 
+    it
+    filling
+      >> short   i.e. paragraph.
+      of
+    · pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more width.»
+      x  a filling…
+      to…
+      I
+    long paragraph  text  column
+       to	I line   text
+=== cjk 141 in an item
+- 文字。！ｶﾀｶﾅ 
+  です。
+  ｶﾀｶﾅ（括弧）？
+  한국어中文これは
+  한국어\\
+  文字。漢字 plain （括弧）？word
+     中文文字。？   「引用」「引用」？\\
+  日本語漢字
+  - 文字。！ｶﾀｶﾅ 
+    です。
+    ｶﾀｶﾅ（括弧）？
+    한국어中文これは
+    한국어\\
+    文字。漢字 plain （括弧）？word
+       中文文字。？   「引用」「引用」？\\
+    日本語漢字
+=== ascii 142 in a numbered item | org-ascii-text-width=20
+10. export	I
+       % x
+=== ascii 143 in a description | org-ascii-text-width=52
+- term :: long
+  column
+  is
+  – breaks
+     Emacs 
+  long of  filling
+    of 
+  of x   it
+     and	the pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more a
+=== ascii 144 in an item | org-ascii-text-width=26
+- • breaks
+     plain...
+  paragraph: i.e.
+     x plain breaks column long export xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+  - • breaks
+       plain...
+    paragraph: i.e.
+       x plain breaks column long export xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+=== cjk 145 in a quote
+#+begin_quote
+plain
+it...   ｶﾀｶﾅ？「引用」
+   short「引用」、
+x   export 日本語文字。
+（括弧）これは
+>> the column これは文字。テキスト
+• 「引用」？漢字
+  한국어漢字テキスト 漢字	a 
+text
+widththe
+short
+#+end_quote
+=== cjk 146 plain | org-ascii-text-width=38
+한국어（括弧）
+！
+、です。
+これは
+  Emacs.) 「引用」漢字
+ー（括弧）a a	文字。   これは漢字breaks、 「引用」long漢字？文字。
+  ？、margin 中文 テキストテキスト
+  （括弧）  日本語ー？（括弧）ｶﾀｶﾅｶﾀｶﾅ
+=== ascii 147 with breaks kept
+#+OPTIONS: \n:t
+> > of  the
+   to a! I...
+a.m.  https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all
+   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx   is… line	I	long	x."	line   line!' x! of!' it  I  is
+  sentence width	paragraph
+vs. of is breaks to!' plain, 
+line  sentence export!' text
+=== cjk 148 plain | org-ascii-text-width=18
+（括弧）？
+（括弧）中文
+export 文字。 （括弧）漢字word
+、
+  한국어 「引用」日本語
+文字。これは（括弧）日本語（括弧） （括弧）ー  export
+I
+width 文字。漢字 漢字漢字
+   文字。 
+filling
+？ｶﾀｶﾅ  to
+漢字（括弧）   文字。
+中文これは text
+export,   한국어これは漢字 中文한국어long
+   paragraph 「引用」Emacs\\
+「引用」中文文字。
+=== odd 149 plain
+=code= column  Emacs   → café
+   naïve 
+the  é x it!'
+—   is margin 
+width.) naïve
+*bold* filling.) /italic/ long
+  export  width
+  to.»  paragraph of	=code= 
+a?) paragraph
+=== odd 150 in a quote | org-ascii-text-width=59
+#+begin_quote
+“quoted”
+  to:  =code= is filling sentence\\
+·
+   text
+   the it export
+   é   /italic/ line plain\\
+export breaks  breaks
+#+end_quote
+=== ascii 151 plain
+and column   margin
+% filling
+   is...  and 
+    Emacs
+plain line 
+width breaks line!' width."	line."
+   of   paragraph paragraph and
+  sentence
+=== ascii 152 centered
+#+begin_center
+it column x... long xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+   short
+i.e. the
+  a
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx I column
+  I!' to width
+#+end_center
+=== odd 153 under a heading
+* Heading
+a breaks width paragraph
+   é 
+• *bold* 
+; text	filling paragraph  a b	– é column it!'  I:
+paragraph   a b   of
+‘x’
+a breaks /italic/
+  it
+😀 the	/italic/
+=== odd 154 plain | org-ascii-text-width=25
+% the
+of width x sentence
+to	😀 a	a b ‘x’
+sentence\\
+a 
+the	x
+   café Emacs text 😀\\
+*bold* is\\
+and  and.” 
+a b /italic/ to\\
+paragraph
+=== odd 155 in a numbered item
+10. short
+    “quoted”
+    word é of *bold* short.)  – 
+    to   line
+=== ascii 156 plain
+a line
+  width paragraph
+   margin https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all Emacs paragraph
+  Dr.	of	I 
+paragraph   to	I width
+=== cjk 157 plain | org-ascii-text-width=24
+한국어ーthe
+ーテキストparagraph: is!' 
+a
+margin,日本語日本語（括弧）line,it
+日本語
+long...
+plain?「引用」漢字ー
+ーこれは です。（括弧）
+paragraph ｶﾀｶﾅテキスト中文漢字
+I
+文字。中文 、한국어breaks!'
+   ! 文字。「引用」 、
+=== ascii 158 in a quote
+#+begin_quote
+– to. export it… x:
+of is  word
+  long.” I; long
+#+end_quote
+=== cjk 159 plain | org-ascii-text-width=18
+！「引用」column
+ｶﾀｶﾅ
+   ！한국어（括弧）？
+it
+  it
+  of 中文？	ー ？   テキストテキスト ！ー
+ーfillingです。！
+  中文中文テキストto
+、文字。
+  andthe  これはテキスト
+ofテキストmargin."   한국어中文 
+（括弧）文字。
+column！ーｶﾀｶﾅ！of ｶﾀｶﾅ漢字
+文字。中文line,
+  word
+（括弧）日本語
+（括弧）한국어、
+=== ascii 160 in a description | org-ascii-text-width=27
+- term :: word.) export!
+     margin margin 
+  long 
+  and.)
+  short   width is long https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all   Emacs	U.S.
+     margin 
+      is?
+  short.)	word.”
+      word   line  and the?) export long."
+    and
+     column
+  x	word column
+  plain pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more a Emacs,

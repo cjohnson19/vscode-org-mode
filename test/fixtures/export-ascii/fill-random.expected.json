@@ -1,0 +1,802 @@
+{
+  "ascii 1 plain": {
+    "ascii": "x, short?) filling a.m. and paragraph?)  > > of plain ! line short!' plain\nEmacs column.\" Emacs plain it it of\n",
+    "latin1": "x, short?) filling a.m. and paragraph?)  > > of plain ! line short!' plain\nEmacs column.\" Emacs plain it it of\n",
+    "utf-8": "x, short?) filling a.m. and paragraph?)  > > of plain ! line short!' plain\nEmacs column.\" Emacs plain it it of\n"
+  },
+  "odd 2 as a footnote": {
+    "ascii": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] long?)  text long\n",
+    "latin1": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] long?)  text long\n",
+    "utf-8": "Text[1].\n\n\n\nFootnotes\n─────────\n\n[1] long?)  text long\n"
+  },
+  "ascii 3 in a numbered item": {
+    "ascii": "1. it\n   of it\n",
+    "latin1": "1. it\n   of it\n",
+    "utf-8": "1. it\n   of it\n"
+  },
+  "odd 4 centered": {
+    "ascii": "— width of word width breaks 😀 and café\n margin — Emacs long export “quoted” ;\ntext plain.) text x sentence.\"  width is\n",
+    "latin1": "— width of word width breaks 😀 and café\n margin — Emacs long export “quoted” ;\ntext plain.) text x sentence.\"  width is\n",
+    "utf-8": "— width of word width breaks 😀 and café\n margin — Emacs long export “quoted” ;\ntext plain.) text x sentence.\"  width is\n"
+  },
+  "odd 5 centered": {
+    "ascii": "   export ·\n  paragraph.\ntext paragraph\nlong, of *bold*\n   → x naïve\n export column\nplain column.»\n! to paragraph\n",
+    "latin1": "   export ·\n  paragraph.\ntext paragraph\nlong, of *bold*\n   → x naïve\n export column\nplain column.»\n! to paragraph\n",
+    "utf-8": "   export ·\n  paragraph.\ntext paragraph\nlong, of *bold*\n   → x naïve\n export column\nplain column.»\n! to paragraph\n"
+  },
+  "ascii 6 in an item": {
+    "ascii": "- to!'  to and text\n  long.”  to vs.\n  line and a\n  plain and long Emacs\n  paragraph text width Dr. breaks:\n  - to!'  to and text\n    long.”  to vs.\n    line and a\n    plain and long Emacs\n    paragraph text width Dr. breaks:\n",
+    "latin1": "- to!'  to and text\n  long.”  to vs.\n  line and a\n  plain and long Emacs\n  paragraph text width Dr. breaks:\n  - to!'  to and text\n    long.”  to vs.\n    line and a\n    plain and long Emacs\n    paragraph text width Dr. breaks:\n",
+    "utf-8": "• to!'  to and text\n  long.”  to vs.\n  line and a\n  plain and long Emacs\n  paragraph text width Dr. breaks:\n  • to!'  to and text\n    long.”  to vs.\n    line and a\n    plain and long Emacs\n    paragraph text width Dr. breaks:\n"
+  },
+  "cjk 7 in a description": {
+    "ascii": "term\n      ！中文\n      「引用」I\n      （括弧）！\n      漢字ｶﾀｶﾅ文\n      字。中文\n      filling?\n      「引用」\n      sentence\n      of; is ー？\n      한국어で\n      す。ー漢字\n      ｶﾀｶﾅー\n      paragraphsentence\n      word.  theー\n      ! 「引用」\n      漢字文字。\n      です。「引\n      用」\n",
+    "latin1": "term\n      ！中文\n      「引用」I\n      （括弧）！\n      漢字ｶﾀｶﾅ文\n      字。中文\n      filling?\n      「引用」\n      sentence\n      of; is ー？\n      한국어で\n      す。ー漢字\n      ｶﾀｶﾅー\n      paragraphsentence\n      word.  theー\n      ! 「引用」\n      漢字文字。\n      です。「引\n      用」\n",
+    "utf-8": "term\n      ！中文\n      「引用」I\n      （括弧）！\n      漢字ｶﾀｶﾅ文\n      字。中文\n      filling?\n      「引用」\n      sentence\n      of; is ー？\n      한국어で\n      す。ー漢字\n      ｶﾀｶﾅー\n      paragraphsentence\n      word.  theー\n      ! 「引用」\n      漢字文字。\n      です。「引\n      用」\n"
+  },
+  "cjk 8 with breaks kept": {
+    "ascii": "！\nです。 中文「引用」 中文日本語「引用」text\ncolumn\n   ？\nー\nof plainshort margin中文中文 to！文字。 （括弧）ー漢字 中文です。\nｶﾀｶﾅ テキスト中文 テキストｶﾀｶﾅline\n  これは、\n한국어\ntextwidth?\ntext\n  、（括弧）テキスト文字。long plain 「引用」日本語\nこれはこれは\n  > > text（括弧）漢字\n？？\n「引用」 short\nthe?\n",
+    "latin1": "！\nです。 中文「引用」 中文日本語「引用」text\ncolumn\n   ？\nー\nof plainshort margin中文中文 to！文字。 （括弧）ー漢字 中文です。\nｶﾀｶﾅ テキスト中文 テキストｶﾀｶﾅline\n  これは、\n한국어\ntextwidth?\ntext\n  、（括弧）テキスト文字。long plain 「引用」日本語\nこれはこれは\n  > > text（括弧）漢字\n？？\n「引用」 short\nthe?\n",
+    "utf-8": "！\nです。 中文「引用」 中文日本語「引用」text\ncolumn\n   ？\nー\nof plainshort margin中文中文 to！文字。 （括弧）ー漢字 中文です。\nｶﾀｶﾅ テキスト中文 テキストｶﾀｶﾅline\n  これは、\n한국어\ntextwidth?\ntext\n  、（括弧）テキスト文字。long plain 「引用」日本語\nこれはこれは\n  > > text（括弧）漢字\n？？\n「引用」 short\nthe?\n"
+  },
+  "ascii 9 centered": {
+    "ascii": "    column breaks text! word… Emacs I.  etc. vs. plain.\"  width x it\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx etc.  Dr. plain Emacs and; long a of line\nline of; short.» the export filling x Emacs? a of – a.m.  >> short plain\n                    long plain.”  column line Emacs\n",
+    "latin1": "    column breaks text! word… Emacs I.  etc. vs. plain.\"  width x it\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx etc.  Dr. plain Emacs and; long a of line\nline of; short.» the export filling x Emacs? a of – a.m.  >> short plain\n                    long plain.”  column line Emacs\n",
+    "utf-8": "    column breaks text! word… Emacs I.  etc. vs. plain.\"  width x it\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx etc.  Dr. plain Emacs and; long a of line\nline of; short.» the export filling x Emacs? a of – a.m.  >> short plain\n                    long plain.”  column line Emacs\n"
+  },
+  "ascii 10 as a footnote": {
+    "ascii": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] x is column paragraph.”  plain\n",
+    "latin1": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] x is column paragraph.”  plain\n",
+    "utf-8": "Text[1].\n\n\n\nFootnotes\n─────────\n\n[1] x is column paragraph.”  plain\n"
+  },
+  "ascii 11 in a numbered item": {
+    "ascii": "1. and to the\n",
+    "latin1": "1. and to the\n",
+    "utf-8": "1. and to the\n"
+  },
+  "ascii 12 centered": {
+    "ascii": "%  etc.  and\n  filling vs.\n   short long\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nsentence?  text\n  export…  it\n  column word\nthe.\"  word and\n  long margin\n  plain short\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n the the short\n  breaks long\nexport sentence\n    margin I\n",
+    "latin1": "%  etc.  and\n  filling vs.\n   short long\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nsentence?  text\n  export…  it\n  column word\nthe.\"  word and\n  long margin\n  plain short\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n the the short\n  breaks long\nexport sentence\n    margin I\n",
+    "utf-8": "%  etc.  and\n  filling vs.\n   short long\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nsentence?  text\n  export…  it\n  column word\nthe.\"  word and\n  long margin\n  plain short\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n the the short\n  breaks long\nexport sentence\n    margin I\n"
+  },
+  "ascii 13 in a quote": {
+    "ascii": "      is · e.g.  of.  filling: a?  width it. paragraph U.S. and\n      long word and x short short i.e.  column\n",
+    "latin1": "      is · e.g.  of.  filling: a?  width it. paragraph U.S. and\n      long word and x short short i.e.  column\n",
+    "utf-8": "      is · e.g.  of.  filling: a?  width it. paragraph U.S. and\n      long word and x short short i.e.  column\n"
+  },
+  "ascii 14 centered": {
+    "ascii": "  column the short\nmargin: the word is\n     a a!  to?)\n  paragraph text.\"\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n   column export\n",
+    "latin1": "  column the short\nmargin: the word is\n     a a!  to?)\n  paragraph text.\"\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n   column export\n",
+    "utf-8": "  column the short\nmargin: the word is\n     a a!  to?)\n  paragraph text.\"\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n   column export\n"
+  },
+  "cjk 15 in an item": {
+    "ascii": "- it.) 漢字漢字ｶﾀｶﾅ 「引用」한국어（括弧）한국어\n  - it.) 漢字漢字ｶﾀｶﾅ 「引用」한국어（括弧）한국어\n",
+    "latin1": "- it.) 漢字漢字ｶﾀｶﾅ 「引用」한국어（括弧）한국어\n  - it.) 漢字漢字ｶﾀｶﾅ 「引用」한국어（括弧）한국어\n",
+    "utf-8": "• it.) 漢字漢字ｶﾀｶﾅ 「引用」한국어（括弧）한국어\n  • it.) 漢字漢字ｶﾀｶﾅ 「引用」한국어（括弧）한국어\n"
+  },
+  "cjk 16 to the right": {
+    "ascii": "                                                   「引用」word longｶﾀｶﾅ\n                                   、中文日本語 longです。です。（括弧）\n                             中文です。 これは한국어？  文字。（括弧）to\n",
+    "latin1": "                                                   「引用」word longｶﾀｶﾅ\n                                   、中文日本語 longです。です。（括弧）\n                             中文です。 これは한국어？  文字。（括弧）to\n",
+    "utf-8": "                                                   「引用」word longｶﾀｶﾅ\n                                   、中文日本語 longです。です。（括弧）\n                             中文です。 これは한국어？  文字。（括弧）to\n"
+  },
+  "ascii 17 in a numbered item": {
+    "ascii": "1. margin long...  a.m.  margin is, and\n     supercalifragilisticexpialidocious the the, and short, long\n     supercalifragilisticexpialidocious sentence!'  filling column\n     column a\n     <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n     the long sentence line x column xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n     of.” long I breaks.  >> Emacs: paragraph I sentence\n",
+    "latin1": "1. margin long...  a.m.  margin is, and\n     supercalifragilisticexpialidocious the the, and short, long\n     supercalifragilisticexpialidocious sentence!'  filling column\n     column a\n     <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n     the long sentence line x column xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n     of.” long I breaks.  >> Emacs: paragraph I sentence\n",
+    "utf-8": "1. margin long…  a.m.  margin is, and\n     supercalifragilisticexpialidocious the the, and short, long\n     supercalifragilisticexpialidocious sentence!'  filling column\n     column a\n     <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n     the long sentence line x column xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n     of.” long I breaks.  >> Emacs: paragraph I sentence\n"
+  },
+  "ascii 18 centered": {
+    "ascii": "                                filling\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n I supercalifragilisticexpialidocious vs.  it line export the it export\n column i.e. filling margin etc. column export x sentence margin long?)\n                     it sentence text text!'  short\n",
+    "latin1": "                                filling\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n I supercalifragilisticexpialidocious vs.  it line export the it export\n column i.e. filling margin etc. column export x sentence margin long?)\n                     it sentence text text!'  short\n",
+    "utf-8": "                                filling\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n I supercalifragilisticexpialidocious vs.  it line export the it export\n column i.e. filling margin etc. column export x sentence margin long?)\n                     it sentence text text!'  short\n"
+  },
+  "ascii 19 under a heading": {
+    "ascii": "1 Heading\n=========\n\n  *bold* and Dr. of breaks paragraph word > > x!'\n",
+    "latin1": "1 Heading\n=========\n\n  *bold* and Dr. of breaks paragraph word > > x!'\n",
+    "utf-8": "1 Heading\n═════════\n\n  *bold* and Dr. of breaks paragraph word > > x!'\n"
+  },
+  "ascii 20 in a description": {
+    "ascii": "term\n      U.S. column width Emacs U.S.  Emacs plain a sentence line.» and;\n      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx a!  I\n      pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n      pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more I\n      word.  it – is\n      pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more x\n      etc. to.\"  I?) etc.  a... of…  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx and\n      x export\n",
+    "latin1": "term\n      U.S. column width Emacs U.S.  Emacs plain a sentence line.» and;\n      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx a!  I\n      pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n      pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more I\n      word.  it – is\n      pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more x\n      etc. to.\"  I?) etc.  a... of…  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx and\n      x export\n",
+    "utf-8": "term\n      U.S. column width Emacs U.S.  Emacs plain a sentence line.» and;\n      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx a!  I\n      pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n      pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more I\n      word.  it – is\n      pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more x\n      etc. to.\"  I?) etc.  a… of…  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx and x\n      export\n"
+  },
+  "ascii 21 in a description": {
+    "ascii": "term\n      supercalifragilisticexpialidocious x and I text of export width\n",
+    "latin1": "term\n      supercalifragilisticexpialidocious x and I text of export width\n",
+    "utf-8": "term\n      supercalifragilisticexpialidocious x and I text of export width\n"
+  },
+  "odd 22 in a description": {
+    "ascii": "term\n      naïve a width line sentence Emacs line café line é I breaks the\n          width word /italic/ is – a b line a\n",
+    "latin1": "term\n      naïve a width line sentence Emacs line café line é I breaks the\n          width word /italic/ is – a b line a\n",
+    "utf-8": "term\n      naïve a width line sentence Emacs line café line é I breaks the\n          width word /italic/ is – a b line a\n"
+  },
+  "ascii 23 plain": {
+    "ascii": "plain.\" i.e. filling width. paragraph to?) a paragraph paragraph breaks\n  long the the paragraph?)  width the sentence!  I to margin line; and\n  word column it the I: · text.) long word filling column to: filling, I\n  line breaks\n",
+    "latin1": "plain.\" i.e. filling width. paragraph to?) a paragraph paragraph breaks\n  long the the paragraph?)  width the sentence!  I to margin line; and\n  word column it the I: · text.) long word filling column to: filling, I\n  line breaks\n",
+    "utf-8": "plain.\" i.e. filling width. paragraph to?) a paragraph paragraph breaks\n  long the the paragraph?)  width the sentence!  I to margin line; and\n  word column it the I: · text.) long word filling column to: filling, I\n  line breaks\n"
+  },
+  "cjk 24 as a footnote": {
+    "ascii": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] 한국어文字。sentence （括弧）漢字word.»  isexport.)\n",
+    "latin1": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] 한국어文字。sentence （括弧）漢字word.»  isexport.)\n",
+    "utf-8": "Text[1].\n\n\n\nFootnotes\n─────────\n\n[1] 한국어文字。sentence （括弧）漢字word.»  isexport.)\n"
+  },
+  "ascii 25 in a description": {
+    "ascii": "term\n      breaks text of. column width word text column i.e.  of. to the\n      Emacs it Emacs…  is. text column short export text text margin ·\n      export\n",
+    "latin1": "term\n      breaks text of. column width word text column i.e.  of. to the\n      Emacs it Emacs…  is. text column short export text text margin ·\n      export\n",
+    "utf-8": "term\n      breaks text of. column width word text column i.e.  of. to the\n      Emacs it Emacs…  is. text column short export text text margin ·\n      export\n"
+  },
+  "ascii 26 in an item": {
+    "ascii": "- > a.m.  plain plain it…  – text short of! export word width I the\n  Emacs…  Dr.  % Emacs Dr. I margin plain it I paragraph vs.  line\n  export to supercalifragilisticexpialidocious long and.»\n  - > a.m.  plain plain it…  – text short of! export word width I the\n    Emacs…  Dr.  % Emacs Dr. I margin plain it I paragraph vs.  line\n    export to supercalifragilisticexpialidocious long and.»\n",
+    "latin1": "- > a.m.  plain plain it…  – text short of! export word width I the\n  Emacs…  Dr.  % Emacs Dr. I margin plain it I paragraph vs.  line\n  export to supercalifragilisticexpialidocious long and.»\n  - > a.m.  plain plain it…  – text short of! export word width I the\n    Emacs…  Dr.  % Emacs Dr. I margin plain it I paragraph vs.  line\n    export to supercalifragilisticexpialidocious long and.»\n",
+    "utf-8": "• > a.m.  plain plain it…  – text short of! export word width I the\n  Emacs…  Dr.  % Emacs Dr. I margin plain it I paragraph vs.  line\n  export to supercalifragilisticexpialidocious long and.»\n  • > a.m.  plain plain it…  – text short of! export word width I the\n    Emacs…  Dr.  % Emacs Dr. I margin plain it I paragraph vs.  line\n    export to supercalifragilisticexpialidocious long and.»\n"
+  },
+  "odd 27 in an item": {
+    "ascii": "- margin é short — /italic/ text >>\n  export to *bold* ‘x’ *bold*\n  “quoted” >> Emacs\n  width a b plain café a\n  /italic/ x – long `code'\n  paragraph. é sentence?  export –\n  sentence it word the?) the a b\n  `code' plain — word.\" line\n  sentence\n  - margin é short — /italic/ text\n    >> export to *bold* ‘x’ *bold*\n    “quoted” >> Emacs\n    width a b plain café a\n    /italic/ x – long `code'\n    paragraph. é sentence?  export –\n    sentence it word the?) the a b\n    `code' plain — word.\" line\n    sentence\n",
+    "latin1": "- margin é short — /italic/ text >>\n  export to *bold* ‘x’ *bold*\n  “quoted” >> Emacs\n  width a b plain café a\n  /italic/ x – long `code'\n  paragraph. é sentence?  export –\n  sentence it word the?) the a b\n  `code' plain — word.\" line\n  sentence\n  - margin é short — /italic/ text\n    >> export to *bold* ‘x’ *bold*\n    “quoted” >> Emacs\n    width a b plain café a\n    /italic/ x – long `code'\n    paragraph. é sentence?  export –\n    sentence it word the?) the a b\n    `code' plain — word.\" line\n    sentence\n",
+    "utf-8": "• margin é short — /italic/ text >>\n  export to *bold* ‘x’ *bold*\n  “quoted” >> Emacs\n  width a b plain café a\n  /italic/ x – long `code'\n  paragraph. é sentence?  export –\n  sentence it word the?) the a b\n  `code' plain — word.\" line\n  sentence\n  • margin é short — /italic/ text\n    >> export to *bold* ‘x’ *bold*\n    “quoted” >> Emacs\n    width a b plain café a\n    /italic/ x – long `code'\n    paragraph. é sentence?  export –\n    sentence it word the?) the a b\n    `code' plain — word.\" line\n    sentence\n"
+  },
+  "ascii 28 centered": {
+    "ascii": "; of it pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n      export plain column a…  of... xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n",
+    "latin1": "; of it pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n      export plain column a…  of... xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n",
+    "utf-8": "; of it pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n       export plain column a…  of… xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n"
+  },
+  "ascii 29 in a description": {
+    "ascii": "term\n      – margin the short\n           pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n           is of!'  plain word plain and it sentence long. I a.m.  it\n           etc.  breaks the and:\n",
+    "latin1": "term\n      – margin the short\n           pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n           is of!'  plain word plain and it sentence long. I a.m.  it\n           etc.  breaks the and:\n",
+    "utf-8": "term\n      – margin the short\n           pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n           is of!'  plain word plain and it sentence long. I a.m.  it\n           etc.  breaks the and:\n"
+  },
+  "cjk 30 centered": {
+    "ascii": "it > 、文字。한국어한국어 plain 文字。 です。 breaks. （括弧）テキスト中\n文中文line! Emacs?) 文字。中文 （括弧）shortand it「引用」（括弧）これは\nこれは日本語 これはー sentence ？  です。 これはｶﾀｶﾅ한국어of line「引用」\n              I 、（括弧） 漢字テキスト 漢字中文 ！文字。\n",
+    "latin1": "it > 、文字。한국어한국어 plain 文字。 です。 breaks. （括弧）テキスト中\n文中文line! Emacs?) 文字。中文 （括弧）shortand it「引用」（括弧）これは\nこれは日本語 これはー sentence ？  です。 これはｶﾀｶﾅ한국어of line「引用」\n              I 、（括弧） 漢字テキスト 漢字中文 ！文字。\n",
+    "utf-8": "it > 、文字。한국어한국어 plain 文字。 です。 breaks. （括弧）テキスト中\n文中文line! Emacs?) 文字。中文 （括弧）shortand it「引用」（括弧）これは\nこれは日本語 これはー sentence ？  です。 これはｶﾀｶﾅ한국어of line「引用」\n              I 、（括弧） 漢字テキスト 漢字中文 ！文字。\n"
+  },
+  "cjk 31 in an item": {
+    "ascii": "- word 한국어？ 漢字！ margin!  Emacs long 中文中\n  文、 （括弧）*bold* 「引用」 word it.  ; ｶﾀｶﾅ\n  width 「引用」日本語？「引用」 テキスト 、、\n  한국어！ ｶﾀｶﾅ한국어 paragraph（括弧）文字。  、\n  漢字width？  漢字「引用」plain？文字。line;\n  - word 한국어？ 漢字！ margin!  Emacs long 中文\n    中文、 （括弧）*bold* 「引用」 word it.  ; ｶﾀｶ\n    ﾅwidth 「引用」日本語？「引用」 テキスト 、、\n    한국어！ ｶﾀｶﾅ한국어 paragraph（括弧）文字。\n    、漢字width？  漢字「引用」plain？文字。line;\n",
+    "latin1": "- word 한국어？ 漢字！ margin!  Emacs long 中文中\n  文、 （括弧）*bold* 「引用」 word it.  ; ｶﾀｶﾅ\n  width 「引用」日本語？「引用」 テキスト 、、\n  한국어！ ｶﾀｶﾅ한국어 paragraph（括弧）文字。  、\n  漢字width？  漢字「引用」plain？文字。line;\n  - word 한국어？ 漢字！ margin!  Emacs long 中文\n    中文、 （括弧）*bold* 「引用」 word it.  ; ｶﾀｶ\n    ﾅwidth 「引用」日本語？「引用」 テキスト 、、\n    한국어！ ｶﾀｶﾅ한국어 paragraph（括弧）文字。\n    、漢字width？  漢字「引用」plain？文字。line;\n",
+    "utf-8": "• word 한국어？ 漢字！ margin!  Emacs long 中文中\n  文、 （括弧）*bold* 「引用」 word it.  ; ｶﾀｶﾅ\n  width 「引用」日本語？「引用」 テキスト 、、\n  한국어！ ｶﾀｶﾅ한국어 paragraph（括弧）文字。  、\n  漢字width？  漢字「引用」plain？文字。line;\n  • word 한국어？ 漢字！ margin!  Emacs long 中文\n    中文、 （括弧）*bold* 「引用」 word it.  ; ｶﾀｶ\n    ﾅwidth 「引用」日本語？「引用」 テキスト 、、\n    한국어！ ｶﾀｶﾅ한국어 paragraph（括弧）文字。\n    、漢字width？  漢字「引用」plain？文字。line;\n"
+  },
+  "odd 32 with breaks kept": {
+    "ascii": "– plain ‘x’ width naïve I Emacs short sentence\n   café text\n",
+    "latin1": "– plain ‘x’ width naïve I Emacs short sentence\n   café text\n",
+    "utf-8": "– plain ‘x’ width naïve I Emacs short sentence\n   café text\n"
+  },
+  "odd 33 in an item": {
+    "ascii": "- x — margin.\" and? export a b > ‘x’ x it is “quoted” – a · and naïve\n  ‘x’ text · of word a b and\n  - x — margin.\" and? export a b > ‘x’ x it is “quoted” – a · and naïve\n    ‘x’ text · of word a b and\n",
+    "latin1": "- x — margin.\" and? export a b > ‘x’ x it is “quoted” – a · and naïve\n  ‘x’ text · of word a b and\n  - x — margin.\" and? export a b > ‘x’ x it is “quoted” – a · and naïve\n    ‘x’ text · of word a b and\n",
+    "utf-8": "• x — margin.\" and? export a b > ‘x’ x it is “quoted” – a · and naïve\n  ‘x’ text · of word a b and\n  • x — margin.\" and? export a b > ‘x’ x it is “quoted” – a · and naïve\n    ‘x’ text · of word a b and\n"
+  },
+  "odd 34 to the right": {
+    "ascii": "  a export `code' ·\n   to café “quoted”\n  ·   export column\n        é and Emacs\n",
+    "latin1": "  a export `code' ·\n   to café “quoted”\n  ·   export column\n        é and Emacs\n",
+    "utf-8": "  a export `code' ·\n   to café “quoted”\n  ·   export column\n        é and Emacs\n"
+  },
+  "cjk 35 to the right": {
+    "ascii": "width;breaks column a shortテキストテキストcolumn Emacs ！ 中文これは 中文ー（括弧） 「引用」ー\n これは！テキスト、です。 テキストテキストです。ー（括弧）「引用」 columnー？  ー？テキストa\n                                                                                「引用」漢字\n",
+    "latin1": "width;breaks column a shortテキストテキストcolumn Emacs ！ 中文これは 中文ー（括弧） 「引用」ー\n これは！テキスト、です。 テキストテキストです。ー（括弧）「引用」 columnー？  ー？テキストa\n                                                                                「引用」漢字\n",
+    "utf-8": "width;breaks column a shortテキストテキストcolumn Emacs ！ 中文これは 中文ー（括弧） 「引用」ー\n これは！テキスト、です。 テキストテキストです。ー（括弧）「引用」 columnー？  ー？テキストa\n                                                                                「引用」漢字\n"
+  },
+  "odd 36 in a description": {
+    "ascii": "term\n      margin paragraph\n      é x text. the to\n      it and of is naïve\n      café Emacs I Emacs\n      café long é *bold*\n      paragraph; export\n      → paragraph\n      filling a width\n",
+    "latin1": "term\n      margin paragraph\n      é x text. the to\n      it and of is naïve\n      café Emacs I Emacs\n      café long é *bold*\n      paragraph; export\n      → paragraph\n      filling a width\n",
+    "utf-8": "term\n      margin paragraph\n      é x text. the to\n      it and of is naïve\n      café Emacs I Emacs\n      café long é *bold*\n      paragraph; export\n      → paragraph\n      filling a width\n"
+  },
+  "ascii 37 to the right": {
+    "ascii": "                                    text % plain text breaks a of export\n    pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more I?)\n    margin.  it Emacs is and etc.  sentence I paragraph...  column. e.g.\nwidth paragraph.” to the word short.\"  to… paragraph!' margin U.S. plain\n                                                                      to\n",
+    "latin1": "                                    text % plain text breaks a of export\n    pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more I?)\n    margin.  it Emacs is and etc.  sentence I paragraph...  column. e.g.\nwidth paragraph.” to the word short.\"  to… paragraph!' margin U.S. plain\n                                                                      to\n",
+    "utf-8": "                                    text % plain text breaks a of export\n    pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more I?)\n      margin.  it Emacs is and etc.  sentence I paragraph…  column. e.g.\nwidth paragraph.” to the word short.\"  to… paragraph!' margin U.S. plain\n                                                                      to\n"
+  },
+  "cjk 38 in a numbered item": {
+    "ascii": "1. long.  long export文字。한국어the ｶﾀｶﾅ日本語？ 中文？ the漢字テキス\n   ト、한국어？、 Emacs 한국어ｶﾀｶﾅ、 「引用」文字。 it 中文ー これは\n   漢字 日本語• ！漢字ｶﾀｶﾅ、？中文 margin paragraph 「引用」한국어is\n   is 漢字\n",
+    "latin1": "1. long.  long export文字。한국어the ｶﾀｶﾅ日本語？ 中文？ the漢字テキス\n   ト、한국어？、 Emacs 한국어ｶﾀｶﾅ、 「引用」文字。 it 中文ー これは\n   漢字 日本語• ！漢字ｶﾀｶﾅ、？中文 margin paragraph 「引用」한국어is\n   is 漢字\n",
+    "utf-8": "1. long.  long export文字。한국어the ｶﾀｶﾅ日本語？ 中文？ the漢字テキス\n   ト、한국어？、 Emacs 한국어ｶﾀｶﾅ、 「引用」文字。 it 中文ー これは\n   漢字 日本語• ！漢字ｶﾀｶﾅ、？中文 margin paragraph 「引用」한국어is\n   is 漢字\n"
+  },
+  "cjk 39 plain": {
+    "ascii": "· 「引用」、Emacs?width 文字。中文！to日本語、 日本語ー 文字。\n日本語？（括弧）漢字margin I（括弧）です。日本語 です。日本語ｶ\nﾀｶﾅ（括弧）！한국어？  a.)is（括弧）ー ！文字。「引用」 I.” ！\n한국어日本語文字。thex filling 、？ 漢字です。（括弧）iswidth\n！  （括弧）です。「引用」これは、\n",
+    "latin1": "· 「引用」、Emacs?width 文字。中文！to日本語、 日本語ー 文字。\n日本語？（括弧）漢字margin I（括弧）です。日本語 です。日本語ｶ\nﾀｶﾅ（括弧）！한국어？  a.)is（括弧）ー ！文字。「引用」 I.” ！\n한국어日本語文字。thex filling 、？ 漢字です。（括弧）iswidth\n！  （括弧）です。「引用」これは、\n",
+    "utf-8": "· 「引用」、Emacs?width 文字。中文！to日本語、 日本語ー 文字。\n日本語？（括弧）漢字margin I（括弧）です。日本語 です。日本語ｶ\nﾀｶﾅ（括弧）！한국어？  a.)is（括弧）ー ！文字。「引用」 I.” ！\n한국어日本語文字。thex filling 、？ 漢字です。（括弧）iswidth\n！  （括弧）です。「引用」これは、\n"
+  },
+  "ascii 40 centered": {
+    "ascii": "!                 short text line e.g. I! column plain\n        supercalifragilisticexpialidocious sentence short.  to.\n",
+    "latin1": "!                 short text line e.g. I! column plain\n        supercalifragilisticexpialidocious sentence short.  to.\n",
+    "utf-8": "!                 short text line e.g. I! column plain\n        supercalifragilisticexpialidocious sentence short.  to.\n"
+  },
+  "ascii 41 in an item": {
+    "ascii": "- line text a line I word is Emacs margin…  a Dr. Dr. to etc.  of.\"\n     <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all> · plain\n     breaks sentence is.”  breaks text filling word export word filling filling plain\n     sentence long...  sentence x is supercalifragilisticexpialidocious I the filling plain\n  - line text a line I word is Emacs margin…  a Dr. Dr. to etc.  of.\"\n       <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all> · plain\n       breaks sentence is.”  breaks text filling word export word filling filling plain\n       sentence long...  sentence x is supercalifragilisticexpialidocious I the filling\n       plain\n",
+    "latin1": "- line text a line I word is Emacs margin…  a Dr. Dr. to etc.  of.\"\n     <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all> · plain\n     breaks sentence is.”  breaks text filling word export word filling filling plain\n     sentence long...  sentence x is supercalifragilisticexpialidocious I the filling plain\n  - line text a line I word is Emacs margin…  a Dr. Dr. to etc.  of.\"\n       <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all> · plain\n       breaks sentence is.”  breaks text filling word export word filling filling plain\n       sentence long...  sentence x is supercalifragilisticexpialidocious I the filling\n       plain\n",
+    "utf-8": "• line text a line I word is Emacs margin…  a Dr. Dr. to etc.  of.\"\n     <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all> · plain\n     breaks sentence is.”  breaks text filling word export word filling filling plain\n     sentence long…  sentence x is supercalifragilisticexpialidocious I the filling plain\n  • line text a line I word is Emacs margin…  a Dr. Dr. to etc.  of.\"\n       <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all> · plain\n       breaks sentence is.”  breaks text filling word export word filling filling plain\n       sentence long…  sentence x is supercalifragilisticexpialidocious I the filling plain\n"
+  },
+  "cjk 42 plain": {
+    "ascii": "– ー한국어breaks… 日本語ー！ 日本語テキスト 中文日本語 テキスト「引用」\ntext漢字ｶﾀｶﾅ文字。 、、 text,\n",
+    "latin1": "– ー한국어breaks… 日本語ー！ 日本語テキスト 中文日本語 テキスト「引用」\ntext漢字ｶﾀｶﾅ文字。 、、 text,\n",
+    "utf-8": "– ー한국어breaks… 日本語ー！ 日本語テキスト 中文日本語 テキスト「引用」\ntext漢字ｶﾀｶﾅ文字。 、、 text,\n"
+  },
+  "ascii 43 as a footnote": {
+    "ascii": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] Dr.  sentence line x sentence it and\n  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more Emacs\n  I.\"  – breaks.» width is – paragraph of long\n  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx to plain word of of… word I; a! filling\n  e.g. margin vs.  margin width?)  it width of I a\n  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n",
+    "latin1": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] Dr.  sentence line x sentence it and\n  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more Emacs\n  I.\"  – breaks.» width is – paragraph of long\n  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx to plain word of of… word I; a! filling\n  e.g. margin vs.  margin width?)  it width of I a\n  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n",
+    "utf-8": "Text[1].\n\n\n\nFootnotes\n─────────\n\n[1] Dr.  sentence line x sentence it and\n  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more Emacs\n  I.\"  – breaks.» width is – paragraph of long\n  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx to plain word of of… word I; a! filling\n  e.g. margin vs.  margin width?)  it width of I a\n  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n"
+  },
+  "ascii 44 in an item": {
+    "ascii": "- export word, margin line: Dr. text column the\n  - export word, margin line: Dr. text column the\n",
+    "latin1": "- export word, margin line: Dr. text column the\n  - export word, margin line: Dr. text column the\n",
+    "utf-8": "• export word, margin line: Dr. text column the\n  • export word, margin line: Dr. text column the\n"
+  },
+  "cjk 45 plain": {
+    "ascii": "文字。！ ｶﾀｶﾅこれはtext the ; 「引用」漢字漢字 and ー 、中文 한국어ｶﾀｶﾅ\n日本語ｶﾀｶﾅ これは한국어日本語日本語plain、「引用」漢字（括弧）「引用」\n？文字。  （括弧）ｶﾀｶﾅです。\n",
+    "latin1": "文字。！ ｶﾀｶﾅこれはtext the ; 「引用」漢字漢字 and ー 、中文 한국어ｶﾀｶﾅ\n日本語ｶﾀｶﾅ これは한국어日本語日本語plain、「引用」漢字（括弧）「引用」\n？文字。  （括弧）ｶﾀｶﾅです。\n",
+    "utf-8": "文字。！ ｶﾀｶﾅこれはtext the ; 「引用」漢字漢字 and ー 、中文 한국어ｶﾀｶﾅ\n日本語ｶﾀｶﾅ これは한국어日本語日本語plain、「引用」漢字（括弧）「引用」\n？文字。  （括弧）ｶﾀｶﾅです。\n"
+  },
+  "ascii 46 with breaks kept": {
+    "ascii": "sentence\n   export... supercalifragilisticexpialidocious\n   text\ntext of\n   margin\n  ; x I plain short I\n    word a\n   long Emacs, to, x:\n   text Emacs\nfilling Emacs\n  plain\ncolumn…\nis\n  margin?) text filling\n  paragraph\nmargin I I long\nsentence\n",
+    "latin1": "sentence\n   export... supercalifragilisticexpialidocious\n   text\ntext of\n   margin\n  ; x I plain short I\n    word a\n   long Emacs, to, x:\n   text Emacs\nfilling Emacs\n  plain\ncolumn…\nis\n  margin?) text filling\n  paragraph\nmargin I I long\nsentence\n",
+    "utf-8": "sentence\n   export…\n   supercalifragilisticexpialidocious\n   text\ntext of\n   margin\n  ; x I plain short I\n    word a\n   long Emacs, to, x:\n   text Emacs\nfilling Emacs\n  plain\ncolumn…\nis\n  margin?) text filling\n  paragraph\nmargin I I long\nsentence\n"
+  },
+  "odd 47 centered": {
+    "ascii": " naïve and to, → short a?  export · filling sentence! – paragraph text\n                              a b of a.\" —\n",
+    "latin1": " naïve and to, → short a?  export · filling sentence! – paragraph text\n                              a b of a.\" —\n",
+    "utf-8": " naïve and to, → short a?  export · filling sentence! – paragraph text\n                              a b of a.\" —\n"
+  },
+  "odd 48 in a quote": {
+    "ascii": "      margin is breaks “quoted” naïve a breaks /italic/ · to.”\n         line café 😀\n",
+    "latin1": "      margin is breaks “quoted” naïve a breaks /italic/ · to.”\n         line café 😀\n",
+    "utf-8": "      margin is breaks “quoted” naïve a breaks /italic/ · to.”\n         line café 😀\n"
+  },
+  "odd 49 plain": {
+    "ascii": "I Emacs\nto plain I\nline export long paragraph naïve\nword sentence and a b filling\nsentence export · 😀 — of word a b\nof a b word “quoted” is text\nEmacs it café column breaks.\"\n/italic/\n",
+    "latin1": "I Emacs\nto plain I\nline export long paragraph naïve\nword sentence and a b filling\nsentence export · 😀 — of word a b\nof a b word “quoted” is text\nEmacs it café column breaks.\"\n/italic/\n",
+    "utf-8": "I Emacs\nto plain I\nline export long paragraph naïve\nword sentence and a b filling\nsentence export · 😀 — of word a b\nof a b word “quoted” is text\nEmacs it café column breaks.\"\n/italic/\n"
+  },
+  "ascii 50 with breaks kept": {
+    "ascii": "% paragraph\nI!'\n  plain,\nis\n",
+    "latin1": "% paragraph\nI!'\n  plain,\nis\n",
+    "utf-8": "% paragraph\nI!'\n  plain,\nis\n"
+  },
+  "ascii 51 in an item": {
+    "ascii": "- > filling the sentence breaks!'\n  - > filling the sentence breaks!'\n",
+    "latin1": "- > filling the sentence breaks!'\n  - > filling the sentence breaks!'\n",
+    "utf-8": "• > filling the sentence breaks!'\n  • > filling the sentence breaks!'\n"
+  },
+  "cjk 52 with breaks kept": {
+    "ascii": "· ー（括弧）long paragraph.”sentence 漢字（括弧）\nword to漢字 漢字文字。これは、ー it これはｶﾀｶﾅ\nテキストです。한국어\n  · it\n  plain\n  です。日本語한국어？  ｶﾀｶﾅ「引用」 テキスト한국어한국어\n！（括弧） これは\n漢字\n、！\nーテキスト of.» text\n  漢字\n    中文日本語これは ｶﾀｶﾅ 한국어「引用」 これは\n    sentencelong.)export... ー（括弧）これは ーー line\n日本語中文\n",
+    "latin1": "· ー（括弧）long paragraph.”sentence 漢字（括弧）\nword to漢字 漢字文字。これは、ー it これはｶﾀｶﾅ\nテキストです。한국어\n  · it\n  plain\n  です。日本語한국어？  ｶﾀｶﾅ「引用」 テキスト한국어한국어\n！（括弧） これは\n漢字\n、！\nーテキスト of.» text\n  漢字\n    中文日本語これは ｶﾀｶﾅ 한국어「引用」 これは\n    sentencelong.)export... ー（括弧）これは ーー line\n日本語中文\n",
+    "utf-8": "· ー（括弧）long paragraph.”sentence 漢字（括弧）\nword to漢字 漢字文字。これは、ー it これはｶﾀｶﾅ\nテキストです。한국어\n  · it\n  plain\n  です。日本語한국어？  ｶﾀｶﾅ「引用」 テキスト한국어한국어\n！（括弧） これは\n漢字\n、！\nーテキスト of.» text\n  漢字\n    中文日本語これは ｶﾀｶﾅ 한국어「引用」 これは sentencelong.)export… ー\n    （括弧）これは ーー line\n日本語中文\n"
+  },
+  "ascii 53 in a description": {
+    "ascii": "term\n      plain etc. width vs.  it.” breaks it text?)  it line width\n",
+    "latin1": "term\n      plain etc. width vs.  it.” breaks it text?)  it line width\n",
+    "utf-8": "term\n      plain etc. width vs.  it.” breaks it text?)  it line width\n"
+  },
+  "ascii 54 to the right": {
+    "ascii": "                                         the is!'\npneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n  and column to e.g.  filling I is > > paragraph:\nthe the supercalifragilisticexpialidocious text.”\n  line and to: and to: a a U.S. margin line short\n                                            is of\n",
+    "latin1": "                                         the is!'\npneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n  and column to e.g.  filling I is > > paragraph:\nthe the supercalifragilisticexpialidocious text.”\n  line and to: and to: a a U.S. margin line short\n                                            is of\n",
+    "utf-8": "                                         the is!'\npneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n  and column to e.g.  filling I is > > paragraph:\nthe the supercalifragilisticexpialidocious text.”\n  line and to: and to: a a U.S. margin line short\n                                            is of\n"
+  },
+  "cjk 55 plain": {
+    "ascii": "x （括弧）漢字sentence; 「引用」width「引用」テキスト한국어漢字\nof;Emacs. 「引用」 text（括弧）한국어？、 ーです。（括弧）「引用」 （括\n弧）（括弧）ーlong margin:\n",
+    "latin1": "x （括弧）漢字sentence; 「引用」width「引用」テキスト한국어漢字\nof;Emacs. 「引用」 text（括弧）한국어？、 ーです。（括弧）「引用」 （括\n弧）（括弧）ーlong margin:\n",
+    "utf-8": "x （括弧）漢字sentence; 「引用」width「引用」テキスト한국어漢字\nof;Emacs. 「引用」 text（括弧）한국어？、 ーです。（括弧）「引用」 （括\n弧）（括弧）ーlong margin:\n"
+  },
+  "ascii 56 to the right": {
+    "ascii": "   the breaks a of line of vs. plain export is is text is breaks.) Emacs\n                                                                word the\n",
+    "latin1": "   the breaks a of line of vs. plain export is is text is breaks.) Emacs\n                                                                word the\n",
+    "utf-8": "   the breaks a of line of vs. plain export is is text is breaks.) Emacs\n                                                                word the\n"
+  },
+  "cjk 57 under a heading": {
+    "ascii": "1 Heading\n=========\n\n  한국어文字。文字。\n  これは\n  plainこれはー（括弧）\n  日本語 margin （括\n  弧）中文です。it?)ｶ\n  ﾀｶﾅです。  % テキス\n  ト「引用」한국어 a\n  文字。、、文字。 文\n  字。plain word!  ｶﾀ\n  ｶﾅ日本語文字。\n  breaks テキスト\n  ？、「引用」文字。？\n    filling plain、テ\n    キストｶﾀｶﾅ！ー中\n    文 column and\n",
+    "latin1": "1 Heading\n=========\n\n  한국어文字。文字。\n  これは\n  plainこれはー（括弧）\n  日本語 margin （括\n  弧）中文です。it?)ｶ\n  ﾀｶﾅです。  % テキス\n  ト「引用」한국어 a\n  文字。、、文字。 文\n  字。plain word!  ｶﾀ\n  ｶﾅ日本語文字。\n  breaks テキスト\n  ？、「引用」文字。？\n    filling plain、テ\n    キストｶﾀｶﾅ！ー中\n    文 column and\n",
+    "utf-8": "1 Heading\n═════════\n\n  한국어文字。文字。\n  これは\n  plainこれはー（括弧）\n  日本語 margin （括\n  弧）中文です。it?)ｶ\n  ﾀｶﾅです。  % テキス\n  ト「引用」한국어 a\n  文字。、、文字。 文\n  字。plain word!  ｶﾀ\n  ｶﾅ日本語文字。\n  breaks テキスト\n  ？、「引用」文字。？\n    filling plain、テ\n    キストｶﾀｶﾅ！ー中\n    文 column and\n"
+  },
+  "ascii 58 with breaks kept": {
+    "ascii": "short:\nplain.» filling\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\nlong the is…\n       export;\nis.\" is!'\ncolumn filling text filling is\nline column.  e.g. filling\nsentence\n   word\nbreaks. U.S. is\n  paragraph export.» long line?)\n",
+    "latin1": "short:\nplain.» filling\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\nlong the is…\n       export;\nis.\" is!'\ncolumn filling text filling is\nline column.  e.g. filling\nsentence\n   word\nbreaks. U.S. is\n  paragraph export.» long line?)\n",
+    "utf-8": "short:\nplain.» filling\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\nlong the is…\n       export;\nis.\" is!'\ncolumn filling text filling is\nline column.  e.g. filling\nsentence\n   word\nbreaks. U.S. is\n  paragraph export.» long line?)\n"
+  },
+  "ascii 59 plain": {
+    "ascii": "the column U.S. width.” line.) a of paragraph line filling x.\" of a!\n   filling sentence x to!  and of word and sentence short the it\n   filling.  U.S.  a to e.g. of Emacs\n   pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more long\n   to margin?) Dr.\n",
+    "latin1": "the column U.S. width.” line.) a of paragraph line filling x.\" of a!\n   filling sentence x to!  and of word and sentence short the it\n   filling.  U.S.  a to e.g. of Emacs\n   pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more long\n   to margin?) Dr.\n",
+    "utf-8": "the column U.S. width.” line.) a of paragraph line filling x.\" of a!\n   filling sentence x to!  and of word and sentence short the it\n   filling.  U.S.  a to e.g. of Emacs\n   pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more long\n   to margin?) Dr.\n"
+  },
+  "cjk 60 with breaks kept": {
+    "ascii": "これはｶﾀｶﾅ\n  日本語です。文字。です。 （括弧）テキスト\nline\n   ｶﾀｶﾅテキスト（括弧）中文！ ！\n日本語（括弧）sentencesentence\nbreaks Emacs sentence text\n！文字。？ｶﾀｶﾅ breaks ｶﾀｶﾅ（括弧） and:\n",
+    "latin1": "これはｶﾀｶﾅ\n  日本語です。文字。です。 （括弧）テキスト\nline\n   ｶﾀｶﾅテキスト（括弧）中文！ ！\n日本語（括弧）sentencesentence\nbreaks Emacs sentence text\n！文字。？ｶﾀｶﾅ breaks ｶﾀｶﾅ（括弧） and:\n",
+    "utf-8": "これはｶﾀｶﾅ\n  日本語です。文字。です。 （括弧）テキスト\nline\n   ｶﾀｶﾅテキスト（括弧）中文！ ！\n日本語（括弧）sentencesentence\nbreaks Emacs sentence text\n！文字。？ｶﾀｶﾅ breaks ｶﾀｶﾅ（括弧） and:\n"
+  },
+  "ascii 61 in a description": {
+    "ascii": "term\n      >> e.g.  I sentence?) x word > word breaks.»  export...  !\n         sentence x.» plain!'  the breaks a long long of sentence to\n         column supercalifragilisticexpialidocious\n",
+    "latin1": "term\n      >> e.g.  I sentence?) x word > word breaks.»  export...  !\n         sentence x.» plain!'  the breaks a long long of sentence to\n         column supercalifragilisticexpialidocious\n",
+    "utf-8": "term\n      >> e.g.  I sentence?) x word > word breaks.»  export…  ! sentence\n         x.» plain!'  the breaks a long long of sentence to column\n         supercalifragilisticexpialidocious\n"
+  },
+  "ascii 62 in an item": {
+    "ascii": "- >> to the plain\n  x column long\n  is, vs.  filling\n  it >> e.g. is\n  and.)  short\n  filling\n  supercalifragilisticexpialidocious\n  a.m.  text.\"\n  width long?) I\n  line\n  <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n  filling\n  paragraph!  x a\n  Dr. of margin\n  breaks, a\n  filling\n  text. text of?)\n  a.m.  x\n  <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n  - >> to the\n    plain x column\n    long is, vs.\n    filling it >>\n    e.g. is and.)\n    short filling\n    supercalifragilisticexpialidocious\n    a.m.  text.\"\n    width long?) I\n    line\n    <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n    filling\n    paragraph!  x\n    a Dr. of\n    margin breaks,\n    a filling\n    text. text\n    of?) a.m.  x\n    <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n",
+    "latin1": "- >> to the plain\n  x column long\n  is, vs.  filling\n  it >> e.g. is\n  and.)  short\n  filling\n  supercalifragilisticexpialidocious\n  a.m.  text.\"\n  width long?) I\n  line\n  <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n  filling\n  paragraph!  x a\n  Dr. of margin\n  breaks, a\n  filling\n  text. text of?)\n  a.m.  x\n  <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n  - >> to the\n    plain x column\n    long is, vs.\n    filling it >>\n    e.g. is and.)\n    short filling\n    supercalifragilisticexpialidocious\n    a.m.  text.\"\n    width long?) I\n    line\n    <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n    filling\n    paragraph!  x\n    a Dr. of\n    margin breaks,\n    a filling\n    text. text\n    of?) a.m.  x\n    <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n",
+    "utf-8": "• >> to the plain\n  x column long\n  is, vs.  filling\n  it >> e.g. is\n  and.)  short\n  filling\n  supercalifragilisticexpialidocious\n  a.m.  text.\"\n  width long?) I\n  line\n  <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n  filling\n  paragraph!  x a\n  Dr. of margin\n  breaks, a\n  filling\n  text. text of?)\n  a.m.  x\n  <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n  • >> to the\n    plain x column\n    long is, vs.\n    filling it >>\n    e.g. is and.)\n    short filling\n    supercalifragilisticexpialidocious\n    a.m.  text.\"\n    width long?) I\n    line\n    <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n    filling\n    paragraph!  x\n    a Dr. of\n    margin breaks,\n    a filling\n    text. text\n    of?) a.m.  x\n    <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n"
+  },
+  "ascii 63 plain": {
+    "ascii": "i.e. is…  margin it…  margin short sentence plain.  short U.S.  long\nbreaks i.e.  long x?)  a sentence filling xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nplain xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx x to % column\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\nto.\"  i.e. x Emacs. I long... column a...  to.)  of to plain\n",
+    "latin1": "i.e. is…  margin it…  margin short sentence plain.  short U.S.  long\nbreaks i.e.  long x?)  a sentence filling xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nplain xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx x to % column\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\nto.\"  i.e. x Emacs. I long... column a...  to.)  of to plain\n",
+    "utf-8": "i.e. is…  margin it…  margin short sentence plain.  short U.S.  long\nbreaks i.e.  long x?)  a sentence filling xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nplain xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx x to % column\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\nto.\"  i.e. x Emacs. I long… column a…  to.)  of to plain\n"
+  },
+  "ascii 64 in an item": {
+    "ascii": "- column.”  paragraph!'  the and.\"  x – short!' word to.” sentence.»\n     breaks is long\n  sentence?) it is a!  Emacs filling line\n  paragraph of!'\n  <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n  the\n  is line?)  the xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx text text short x short\n  filling:\n  - column.”  paragraph!'  the and.\"  x – short!' word to.” sentence.»\n       breaks is long\n    sentence?) it is a!  Emacs filling line\n    paragraph of!'\n    <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n    the\n    is line?)  the xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx text text short x\n    short filling:\n",
+    "latin1": "- column.”  paragraph!'  the and.\"  x – short!' word to.” sentence.»\n     breaks is long\n  sentence?) it is a!  Emacs filling line\n  paragraph of!'\n  <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n  the\n  is line?)  the xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx text text short x short\n  filling:\n  - column.”  paragraph!'  the and.\"  x – short!' word to.” sentence.»\n       breaks is long\n    sentence?) it is a!  Emacs filling line\n    paragraph of!'\n    <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n    the\n    is line?)  the xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx text text short x\n    short filling:\n",
+    "utf-8": "• column.”  paragraph!'  the and.\"  x – short!' word to.” sentence.»\n     breaks is long\n  sentence?) it is a!  Emacs filling line\n  paragraph of!'\n  <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n  the\n  is line?)  the xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx text text short x short\n  filling:\n  • column.”  paragraph!'  the and.\"  x – short!' word to.” sentence.»\n       breaks is long\n    sentence?) it is a!  Emacs filling line\n    paragraph of!'\n    <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n    the\n    is line?)  the xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx text text short x\n    short filling:\n"
+  },
+  "cjk 65 with breaks kept": {
+    "ascii": "  です。「引用」한국어 margin\ntoー（括弧）margin!'  paragraph.”\nテキストー\nI.”\nｶﾀｶﾅ漢字한국어\n？ーbreaks\n  中文漢字\n中文です。 of\n   です。 column\n  % ！テキスト\n漢字中文ー？文字。 「引用」テキスト漢字\nsentence? です。\n  ｶﾀｶﾅテキストー\n  Emacs…\nand 文字。  文字。 column\n",
+    "latin1": "  です。「引用」한국어 margin\ntoー（括弧）margin!'  paragraph.”\nテキストー\nI.”\nｶﾀｶﾅ漢字한국어\n？ーbreaks\n  中文漢字\n中文です。 of\n   です。 column\n  % ！テキスト\n漢字中文ー？文字。 「引用」テキスト漢字\nsentence? です。\n  ｶﾀｶﾅテキストー\n  Emacs…\nand 文字。  文字。 column\n",
+    "utf-8": "  です。「引用」한국어 margin\ntoー（括弧）margin!'  paragraph.”\nテキストー\nI.”\nｶﾀｶﾅ漢字한국어\n？ーbreaks\n  中文漢字\n中文です。 of\n   です。 column\n  % ！テキスト\n漢字中文ー？文字。 「引用」テキスト漢字\nsentence? です。\n  ｶﾀｶﾅテキストー\n  Emacs…\nand 文字。  文字。 column\n"
+  },
+  "cjk 66 with breaks kept": {
+    "ascii": "    Emacs\n  テキスト한국어\nテキスト！column中文です。short\n   日本語日本語日本語\n  文字。、\n",
+    "latin1": "    Emacs\n  テキスト한국어\nテキスト！column中文です。short\n   日本語日本語日本語\n  文字。、\n",
+    "utf-8": "    Emacs\n  テキスト한국어\nテキスト！column中文です。short\n   日本語日本語日本語\n  文字。、\n"
+  },
+  "ascii 67 in an item": {
+    "ascii": "- short text long? text line and short > text! breaks it; the the the\n    width Emacs x line column it plain etc. i.e. long\n    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx i.e.  I!'\n  - short text long? text line and short > text! breaks it; the the the\n      width Emacs x line column it plain etc. i.e. long\n      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx i.e.  I!'\n",
+    "latin1": "- short text long? text line and short > text! breaks it; the the the\n    width Emacs x line column it plain etc. i.e. long\n    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx i.e.  I!'\n  - short text long? text line and short > text! breaks it; the the the\n      width Emacs x line column it plain etc. i.e. long\n      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx i.e.  I!'\n",
+    "utf-8": "• short text long? text line and short > text! breaks it; the the the\n    width Emacs x line column it plain etc. i.e. long\n    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx i.e.  I!'\n  • short text long? text line and short > text! breaks it; the the the\n      width Emacs x line column it plain etc. i.e. long\n      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx i.e.  I!'\n"
+  },
+  "ascii 68 plain": {
+    "ascii": "is supercalifragilisticexpialidocious I is xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n   x paragraph margin is Emacs column?)  the ! a.m. column! it x text of\n   is! text x is line!  I • width Emacs x x margin of. Emacs…\n",
+    "latin1": "is supercalifragilisticexpialidocious I is xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n   x paragraph margin is Emacs column?)  the ! a.m. column! it x text of\n   is! text x is line!  I • width Emacs x x margin of. Emacs…\n",
+    "utf-8": "is supercalifragilisticexpialidocious I is xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n   x paragraph margin is Emacs column?)  the ! a.m. column! it x text of\n   is! text x is line!  I • width Emacs x x margin of. Emacs…\n"
+  },
+  "ascii 69 in an item": {
+    "ascii": "- to sentence width long long width margin long line is! etc.\n  column.» is...  – to to of, i.e. line.” of long word breaks.\n  column it is. line I text filling etc.  long paragraph filling.”\n  filling.\"\n  - to sentence width long long width margin long line is! etc.\n    column.» is...  – to to of, i.e. line.” of long word breaks.\n    column it is. line I text filling etc.  long paragraph\n    filling.” filling.\"\n",
+    "latin1": "- to sentence width long long width margin long line is! etc.\n  column.» is...  – to to of, i.e. line.” of long word breaks.\n  column it is. line I text filling etc.  long paragraph filling.”\n  filling.\"\n  - to sentence width long long width margin long line is! etc.\n    column.» is...  – to to of, i.e. line.” of long word breaks.\n    column it is. line I text filling etc.  long paragraph\n    filling.” filling.\"\n",
+    "utf-8": "• to sentence width long long width margin long line is! etc.\n  column.» is…  – to to of, i.e. line.” of long word breaks.  column\n  it is. line I text filling etc.  long paragraph filling.”\n  filling.\"\n  • to sentence width long long width margin long line is! etc.\n    column.» is…  – to to of, i.e. line.” of long word breaks.\n    column it is. line I text filling etc.  long paragraph\n    filling.” filling.\"\n"
+  },
+  "odd 70 to the right": {
+    "ascii": "–    is Emacs line paragraph Emacs a b it sentence margin filling a word\n",
+    "latin1": "–    is Emacs line paragraph Emacs a b it sentence margin filling a word\n",
+    "utf-8": "–    is Emacs line paragraph Emacs a b it sentence margin filling a word\n"
+  },
+  "odd 71 with breaks kept": {
+    "ascii": "column filling plain\nbreaks the\nlong\n   paragraph plain 😀 short\nparagraph? to\nsentence short to.\nsentence line\nI.  😀 export\na\n–\n",
+    "latin1": "column filling plain\nbreaks the\nlong\n   paragraph plain 😀 short\nparagraph? to\nsentence short to.\nsentence line\nI.  😀 export\na\n–\n",
+    "utf-8": "column filling plain\nbreaks the\nlong\n   paragraph plain 😀 short\nparagraph? to\nsentence short to.\nsentence line\nI.  😀 export\na\n–\n"
+  },
+  "ascii 72 in a quote": {
+    "ascii": "      filling filling?\n      column!' I I;\n      word is text to;\n        breaks the to x\n        export.” the\n        sentence\n        sentence…\n        column paragraph\n        a the; Emacs the\n        filling.»\n        line.»  filling\n        *bold* is Emacs?\n        I a.m.\n        supercalifragilisticexpialidocious\n        of\n      it...  short text;\n        export\n",
+    "latin1": "      filling filling?\n      column!' I I;\n      word is text to;\n        breaks the to x\n        export.” the\n        sentence\n        sentence…\n        column paragraph\n        a the; Emacs the\n        filling.»\n        line.»  filling\n        *bold* is Emacs?\n        I a.m.\n        supercalifragilisticexpialidocious\n        of\n      it...  short text;\n        export\n",
+    "utf-8": "      filling filling?\n      column!' I I;\n      word is text to;\n        breaks the to x\n        export.” the\n        sentence\n        sentence…\n        column paragraph\n        a the; Emacs the\n        filling.»\n        line.»  filling\n        *bold* is Emacs?\n        I a.m.\n        supercalifragilisticexpialidocious\n        of\n      it…  short text;\n        export\n"
+  },
+  "odd 73 under a heading": {
+    "ascii": "1 Heading\n=========\n\n  *bold* is of bold* line /italic/ export and\n",
+    "latin1": "1 Heading\n=========\n\n  *bold* is of bold* line /italic/ export and\n",
+    "utf-8": "1 Heading\n═════════\n\n  *bold* is of bold* line /italic/ export and\n"
+  },
+  "ascii 74 plain": {
+    "ascii": "filling the I\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\nline filling line long.\n*bold* it x text long it\nexport is Emacs.)\nparagraph.”  paragraph\nsentence.\" width a.m.\ni.e.  margin • text I?)\ntext…\nplain. a.m. sentence Emacs\nof paragraph!'  margin\ncolumn, export and short?)\nparagraph?) sentence\n",
+    "latin1": "filling the I\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\nline filling line long.\n*bold* it x text long it\nexport is Emacs.)\nparagraph.”  paragraph\nsentence.\" width a.m.\ni.e.  margin • text I?)\ntext…\nplain. a.m. sentence Emacs\nof paragraph!'  margin\ncolumn, export and short?)\nparagraph?) sentence\n",
+    "utf-8": "filling the I\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\nline filling line long.\n*bold* it x text long it\nexport is Emacs.)\nparagraph.”  paragraph\nsentence.\" width a.m.\ni.e.  margin • text I?)\ntext…\nplain. a.m. sentence Emacs\nof paragraph!'  margin\ncolumn, export and short?)\nparagraph?) sentence\n"
+  },
+  "cjk 75 in a quote": {
+    "ascii": "      、of...longこれは漢字 ？ｶﾀｶﾅsentence paragraph「引用」これは·\n      中文テキスト日本語paragraphsentence.” 漢字「引用」です。is?\n      です。日本語です。漢字これは中文これは漢字中文 of a!  ー文字。\n      한국어breaks\n",
+    "latin1": "      、of...longこれは漢字 ？ｶﾀｶﾅsentence paragraph「引用」これは·\n      中文テキスト日本語paragraphsentence.” 漢字「引用」です。is?\n      です。日本語です。漢字これは中文これは漢字中文 of a!  ー文字。\n      한국어breaks\n",
+    "utf-8": "      、of…longこれは漢字 ？ｶﾀｶﾅsentence paragraph「引用」これは·\n      中文テキスト日本語paragraphsentence.” 漢字「引用」です。is?\n      です。日本語です。漢字これは中文これは漢字中文 of a!  ー文字。\n      한국어breaks\n"
+  },
+  "cjk 76 with breaks kept": {
+    "ascii": "Emacs 日本語\nです。中文\n文字。中文\nthe\n？ 한국어！ a 日本語中文 中文中文a…\n、\n  これは 「引用」テキスト 한국어テキストfilling?)\n   *bold* 日本語ー it,\nfillingwidth! ！？\nです。 文字。「引用」（括弧）\ntext\n文字。\nfillingof!\n  a.theit\n   export of、ー 、（括弧）it.) word（括弧）！\n",
+    "latin1": "Emacs 日本語\nです。中文\n文字。中文\nthe\n？ 한국어！ a 日本語中文 中文中文a…\n、\n  これは 「引用」テキスト 한국어テキストfilling?)\n   *bold* 日本語ー it,\nfillingwidth! ！？\nです。 文字。「引用」（括弧）\ntext\n文字。\nfillingof!\n  a.theit\n   export of、ー 、（括弧）it.) word（括弧）！\n",
+    "utf-8": "Emacs 日本語\nです。中文\n文字。中文\nthe\n？ 한국어！ a 日本語中文 中文中文a…\n、\n  これは 「引用」テキスト 한국어テキストfilling?)\n   *bold* 日本語ー it,\nfillingwidth! ！？\nです。 文字。「引用」（括弧）\ntext\n文字。\nfillingof!\n  a.theit\n   export of、ー 、（括弧）it.) word（括弧）！\n"
+  },
+  "cjk 77 to the right": {
+    "ascii": "    日本語！ 한국어日本語column.  column 文字。、テキスト한국어 （括弧）\n Emacs ！文字。 「引用」これは（括弧） textです。 ーです。ｶﾀｶﾅ한국어日本\n                                                         語 です。です。\n",
+    "latin1": "    日本語！ 한국어日本語column.  column 文字。、テキスト한국어 （括弧）\n Emacs ！文字。 「引用」これは（括弧） textです。 ーです。ｶﾀｶﾅ한국어日本\n                                                         語 です。です。\n",
+    "utf-8": "    日本語！ 한국어日本語column.  column 文字。、テキスト한국어 （括弧）\n Emacs ！文字。 「引用」これは（括弧） textです。 ーです。ｶﾀｶﾅ한국어日本\n                                                         語 です。です。\n"
+  },
+  "ascii 78 in a numbered item": {
+    "ascii": "1. short etc. a plain breaks\n   is!  filling short filling\n   margin plain; is.\n   paragraph…  I width to and\n   x long Emacs breaks\n",
+    "latin1": "1. short etc. a plain breaks\n   is!  filling short filling\n   margin plain; is.\n   paragraph…  I width to and\n   x long Emacs breaks\n",
+    "utf-8": "1. short etc. a plain breaks\n   is!  filling short filling\n   margin plain; is.\n   paragraph…  I width to and\n   x long Emacs breaks\n"
+  },
+  "ascii 79 in a numbered item": {
+    "ascii": "1. x it it I is width.)  and column sentence x is a.m.  text filling?)\n",
+    "latin1": "1. x it it I is width.)  and column sentence x is a.m.  text filling?)\n",
+    "utf-8": "1. x it it I is width.)  and column sentence x is a.m.  text filling?)\n"
+  },
+  "odd 80 in a description": {
+    "ascii": "term\n      → *bold* width export column é column the of.  to\n",
+    "latin1": "term\n      → *bold* width export column é column the of.  to\n",
+    "utf-8": "term\n      → *bold* width export column é column the of.  to\n"
+  },
+  "cjk 81 under a heading": {
+    "ascii": "1 Heading\n=========\n\n      word paragraph.» です。 is shortで\n    す。ーー中文 ！中文？？これは漢字 한국어、\n    Iー x; 「引用」漢字 plain! 한국어line、\n    です。 I です。 한국어ー これは文字。to\n    です。ーx:「引用」ー 中文of!'width これ\n    は文字。\n",
+    "latin1": "1 Heading\n=========\n\n      word paragraph.» です。 is shortで\n    す。ーー中文 ！中文？？これは漢字 한국어、\n    Iー x; 「引用」漢字 plain! 한국어line、\n    です。 I です。 한국어ー これは文字。to\n    です。ーx:「引用」ー 中文of!'width これ\n    は文字。\n",
+    "utf-8": "1 Heading\n═════════\n\n      word paragraph.» です。 is shortで\n    す。ーー中文 ！中文？？これは漢字 한국어、\n    Iー x; 「引用」漢字 plain! 한국어line、\n    です。 I です。 한국어ー これは文字。to\n    です。ーx:「引用」ー 中文of!'width これ\n    は文字。\n"
+  },
+  "ascii 82 in a numbered item": {
+    "ascii": "1. ; supercalifragilisticexpialidocious a short short to…  short word\n   paragraph vs.  Emacs • plain a.m. a breaks!\n   supercalifragilisticexpialidocious is vs.  is!' a!'  sentence is\n   plain\n",
+    "latin1": "1. ; supercalifragilisticexpialidocious a short short to…  short word\n   paragraph vs.  Emacs • plain a.m. a breaks!\n   supercalifragilisticexpialidocious is vs.  is!' a!'  sentence is\n   plain\n",
+    "utf-8": "1. ; supercalifragilisticexpialidocious a short short to…  short word\n   paragraph vs.  Emacs • plain a.m. a breaks!\n   supercalifragilisticexpialidocious is vs.  is!' a!'  sentence is\n   plain\n"
+  },
+  "ascii 83 in an item": {
+    "ascii": "- to?)  a.m.  long? margin\n    text... of!'  and Emacs and\n    column breaks text width.» etc.\n    breaks is export line: the\n    supercalifragilisticexpialidocious\n    short and and – column word\n    export it.\" export.»  filling\n    column Dr.  column e.g.\n  - to?)  a.m.  long? margin\n      text... of!'  and Emacs and\n      column breaks text width.» etc.\n      breaks is export line: the\n      supercalifragilisticexpialidocious\n      short and and – column word\n      export it.\" export.»  filling\n      column Dr.  column e.g.\n",
+    "latin1": "- to?)  a.m.  long? margin\n    text... of!'  and Emacs and\n    column breaks text width.» etc.\n    breaks is export line: the\n    supercalifragilisticexpialidocious\n    short and and – column word\n    export it.\" export.»  filling\n    column Dr.  column e.g.\n  - to?)  a.m.  long? margin\n      text... of!'  and Emacs and\n      column breaks text width.» etc.\n      breaks is export line: the\n      supercalifragilisticexpialidocious\n      short and and – column word\n      export it.\" export.»  filling\n      column Dr.  column e.g.\n",
+    "utf-8": "• to?)  a.m.  long? margin text… of!'\n    and Emacs and column breaks text\n    width.» etc.  breaks is export\n    line: the\n    supercalifragilisticexpialidocious\n    short and and – column word\n    export it.\" export.»  filling\n    column Dr.  column e.g.\n  • to?)  a.m.  long? margin text…\n      of!'  and Emacs and column\n      breaks text width.» etc.\n      breaks is export line: the\n      supercalifragilisticexpialidocious\n      short and and – column word\n      export it.\" export.»  filling\n      column Dr.  column e.g.\n"
+  },
+  "odd 84 under a heading": {
+    "ascii": "1 Heading\n=========\n\n  — filling I é · and!' I\n  breaks x column…\n  filling · café long\n",
+    "latin1": "1 Heading\n=========\n\n  — filling I é · and!' I\n  breaks x column…\n  filling · café long\n",
+    "utf-8": "1 Heading\n═════════\n\n  — filling I é · and!' I\n  breaks x column…\n  filling · café long\n"
+  },
+  "ascii 85 under a heading": {
+    "ascii": "1 Heading\n=========\n\n  ! paragraph and!' to…  of? column vs.\n  width\n  x and?) breaks breaks\n  margin a, short filling text breaks width.)\n",
+    "latin1": "1 Heading\n=========\n\n  ! paragraph and!' to…  of? column vs.\n  width\n  x and?) breaks breaks\n  margin a, short filling text breaks width.)\n",
+    "utf-8": "1 Heading\n═════════\n\n  ! paragraph and!' to…  of? column vs.\n  width\n  x and?) breaks breaks\n  margin a, short filling text breaks width.)\n"
+  },
+  "ascii 86 in a numbered item": {
+    "ascii": "1. ;\n   <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n   a is to is\n   and margin\n   column the\n   and plain\n   word?)\n   margin\n   paragraph\n   text of\n   margin\n   U.S. width\n   short line\n   margin\n   column\n   breaks\n   text,\n   column\n   column x\n   plain the\n   of.\n",
+    "latin1": "1. ;\n   <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n   a is to is\n   and margin\n   column the\n   and plain\n   word?)\n   margin\n   paragraph\n   text of\n   margin\n   U.S. width\n   short line\n   margin\n   column\n   breaks\n   text,\n   column\n   column x\n   plain the\n   of.\n",
+    "utf-8": "1. ;\n   <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n   a is to is\n   and margin\n   column the\n   and plain\n   word?)\n   margin\n   paragraph\n   text of\n   margin\n   U.S. width\n   short line\n   margin\n   column\n   breaks\n   text,\n   column\n   column x\n   plain the\n   of.\n"
+  },
+  "odd 87 in a quote": {
+    "ascii": "      width é > margin; plain 😀 sentence word and paragraph!  x\n      long “quoted” width a b is filling.\"  “quoted” paragraph\n      export a b is.»  sentence… line breaks... naïve “quoted”\n      short it paragraph column café I filling ! a b width margin\n      café breaks\n",
+    "latin1": "      width é > margin; plain 😀 sentence word and paragraph!  x\n      long “quoted” width a b is filling.\"  “quoted” paragraph\n      export a b is.»  sentence… line breaks... naïve “quoted”\n      short it paragraph column café I filling ! a b width margin\n      café breaks\n",
+    "utf-8": "      width é > margin; plain 😀 sentence word and paragraph!  x\n      long “quoted” width a b is filling.\"  “quoted” paragraph\n      export a b is.»  sentence… line breaks… naïve “quoted” short\n      it paragraph column café I filling ! a b width margin café\n      breaks\n"
+  },
+  "odd 88 with breaks kept": {
+    "ascii": "it paragraph “quoted”\n   “quoted”\n/italic/\n  *bold* sentence filling\n   →\n  > > paragraph\ncafé text!  I margin export\n·\nand margin margin column plain\n   a b “quoted” Emacs\n  width 😀\nfilling ‘x’ paragraph plain.” export.»\n",
+    "latin1": "it paragraph “quoted”\n   “quoted”\n/italic/\n  *bold* sentence filling\n   →\n  > > paragraph\ncafé text!  I margin export\n·\nand margin margin column plain\n   a b “quoted” Emacs\n  width 😀\nfilling ‘x’ paragraph plain.” export.»\n",
+    "utf-8": "it paragraph “quoted”\n   “quoted”\n/italic/\n  *bold* sentence filling\n   →\n  > > paragraph\ncafé text!  I margin export\n·\nand margin margin column plain\n   a b “quoted” Emacs\n  width 😀\nfilling ‘x’ paragraph plain.” export.»\n"
+  },
+  "ascii 89 in a description": {
+    "ascii": "term\n      short vs.  filling text of plain I the Emacs the a.m.  word\n        vs. the is\n        <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n        supercalifragilisticexpialidocious line?) line long?  % a.m.\n        the width plain to plain x is\n",
+    "latin1": "term\n      short vs.  filling text of plain I the Emacs the a.m.  word\n        vs. the is\n        <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n        supercalifragilisticexpialidocious line?) line long?  % a.m.\n        the width plain to plain x is\n",
+    "utf-8": "term\n      short vs.  filling text of plain I the Emacs the a.m.  word\n        vs. the is\n        <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n        supercalifragilisticexpialidocious line?) line long?  % a.m.\n        the width plain to plain x is\n"
+  },
+  "odd 90 plain": {
+    "ascii": "— long... breaks column to it the ; paragraph.) a is breaks é text the\n   breaks line is of? the café é and\n",
+    "latin1": "— long... breaks column to it the ; paragraph.) a is breaks é text the\n   breaks line is of? the café é and\n",
+    "utf-8": "— long… breaks column to it the ; paragraph.) a is breaks é text the\n   breaks line is of? the café é and\n"
+  },
+  "odd 91 in a description": {
+    "ascii": "term\n      ; *bold* Emacs café of… é word to paragraph é paragraph “quoted”\n      *bold* a.» a b export it column ‘x’ é it · is — x and word\n      /italic/\n",
+    "latin1": "term\n      ; *bold* Emacs café of… é word to paragraph é paragraph “quoted”\n      *bold* a.» a b export it column ‘x’ é it · is — x and word\n      /italic/\n",
+    "utf-8": "term\n      ; *bold* Emacs café of… é word to paragraph é paragraph “quoted”\n      *bold* a.» a b export it column ‘x’ é it · is — x and word\n      /italic/\n"
+  },
+  "ascii 92 in a description": {
+    "ascii": "term\n      is the Dr.  breaks column xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx the x\n      line a plain text short of, export...  width short width\n      pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more x\n      x\n",
+    "latin1": "term\n      is the Dr.  breaks column xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx the x\n      line a plain text short of, export...  width short width\n      pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more x\n      x\n",
+    "utf-8": "term\n      is the Dr.  breaks column xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx the x\n      line a plain text short of, export…  width short width\n      pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more x\n      x\n"
+  },
+  "ascii 93 plain": {
+    "ascii": "– filling\n  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n  U.S. a!' word breaks sentence\n  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more the\n  breaks filling the sentence to x breaks, it; Emacs margin\n",
+    "latin1": "– filling\n  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n  U.S. a!' word breaks sentence\n  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more the\n  breaks filling the sentence to x breaks, it; Emacs margin\n",
+    "utf-8": "– filling\n  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n  U.S. a!' word breaks sentence\n  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more the\n  breaks filling the sentence to x breaks, it; Emacs margin\n"
+  },
+  "odd 94 under a heading": {
+    "ascii": "1 Heading\n=========\n\n  I • x it is the short...  naïve `code' export ; sentence it paragraph\n  line `code' I. filling! export column `code' long.” paragraph is café\n  line → breaks line?  — is text I x of x\n",
+    "latin1": "1 Heading\n=========\n\n  I • x it is the short...  naïve `code' export ; sentence it paragraph\n  line `code' I. filling! export column `code' long.” paragraph is café\n  line → breaks line?  — is text I x of x\n",
+    "utf-8": "1 Heading\n═════════\n\n  I • x it is the short…  naïve `code' export ; sentence it paragraph\n  line `code' I. filling! export column `code' long.” paragraph is café\n  line → breaks line?  — is text I x of x\n"
+  },
+  "ascii 95 centered": {
+    "ascii": "                 plain long of paragraph to column margin a short export Emacs\n",
+    "latin1": "                 plain long of paragraph to column margin a short export Emacs\n",
+    "utf-8": "                 plain long of paragraph to column margin a short export Emacs\n"
+  },
+  "ascii 96 centered": {
+    "ascii": "                 short and.» long sentence text Emacs…\n",
+    "latin1": "                 short and.» long sentence text Emacs…\n",
+    "utf-8": "                 short and.» long sentence text Emacs…\n"
+  },
+  "ascii 97 in a description": {
+    "ascii": "term\n      ; Emacs word;\n      breaks ! filling\n      sentence vs. I I\n      the etc. I it\n      and.»\n      it I I.”\n         sentence.\n         plain?) to the\n         short it width\n      short\n",
+    "latin1": "term\n      ; Emacs word;\n      breaks ! filling\n      sentence vs. I I\n      the etc. I it\n      and.»\n      it I I.”\n         sentence.\n         plain?) to the\n         short it width\n      short\n",
+    "utf-8": "term\n      ; Emacs word;\n      breaks ! filling\n      sentence vs. I I\n      the etc. I it\n      and.»\n      it I I.”\n         sentence.\n         plain?) to the\n         short it width\n      short\n"
+  },
+  "ascii 98 as a footnote": {
+    "ascii": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] • long…  column: line to plain.\"  sentence!'  sentence paragraph sentence and! long\n   line?) breaks, of column width plain of a.m. it.) I vs. to line sentence a?)  export\n",
+    "latin1": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] • long…  column: line to plain.\"  sentence!'  sentence paragraph sentence and! long\n   line?) breaks, of column width plain of a.m. it.) I vs. to line sentence a?)  export\n",
+    "utf-8": "Text[1].\n\n\n\nFootnotes\n─────────\n\n[1] • long…  column: line to plain.\"  sentence!'  sentence paragraph sentence and! long\n   line?) breaks, of column width plain of a.m. it.) I vs. to line sentence a?)  export\n"
+  },
+  "ascii 99 centered": {
+    "ascii": "export and is short > > margin.» column sentence etc. margin line I x!'\ntext long supercalifragilisticexpialidocious breaks short filling breaks\n short?) of Dr. word…  x?  column is Emacs export plain of of line long\n                              width it...\n",
+    "latin1": "export and is short > > margin.» column sentence etc. margin line I x!'\ntext long supercalifragilisticexpialidocious breaks short filling breaks\n short?) of Dr. word…  x?  column is Emacs export plain of of line long\n                              width it...\n",
+    "utf-8": "export and is short > > margin.» column sentence etc. margin line I x!'\ntext long supercalifragilisticexpialidocious breaks short filling breaks\n short?) of Dr. word…  x?  column is Emacs export plain of of line long\n                               width it…\n"
+  },
+  "cjk 100 in a numbered item": {
+    "ascii": "1. ！ｶﾀｶﾅｶﾀｶﾅテキストテキスト margin!' ！「引用」filling！これはテキス\n     トテキスト中文中文 the... ｶﾀｶﾅ ？ width.”  short: I 、「引用」\n",
+    "latin1": "1. ！ｶﾀｶﾅｶﾀｶﾅテキストテキスト margin!' ！「引用」filling！これはテキス\n     トテキスト中文中文 the... ｶﾀｶﾅ ？ width.”  short: I 、「引用」\n",
+    "utf-8": "1. ！ｶﾀｶﾅｶﾀｶﾅテキストテキスト margin!' ！「引用」filling！これはテキス\n     トテキスト中文中文 the… ｶﾀｶﾅ ？ width.”  short: I 、「引用」\n"
+  },
+  "ascii 101 with breaks kept": {
+    "ascii": "x paragraph and and\ncolumn width x.”\n",
+    "latin1": "x paragraph and and\ncolumn width x.”\n",
+    "utf-8": "x paragraph and and\ncolumn width x.”\n"
+  },
+  "ascii 102 plain": {
+    "ascii": "e.g. filling\n  line column\n  a; margin.»\n  supercalifragilisticexpialidocious\n  to Emacs\n  plain?)\n  margin a\n  etc. to.”\n  filling\n  plain\n  column\n  width\n  sentence\n  breaks long\n  plain short\n  line is I I\n  and.”\n  <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n  of!\n  filling?) x\n  plain\n",
+    "latin1": "e.g. filling\n  line column\n  a; margin.»\n  supercalifragilisticexpialidocious\n  to Emacs\n  plain?)\n  margin a\n  etc. to.”\n  filling\n  plain\n  column\n  width\n  sentence\n  breaks long\n  plain short\n  line is I I\n  and.”\n  <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n  of!\n  filling?) x\n  plain\n",
+    "utf-8": "e.g. filling\n  line column\n  a; margin.»\n  supercalifragilisticexpialidocious\n  to Emacs\n  plain?)\n  margin a\n  etc. to.”\n  filling\n  plain\n  column\n  width\n  sentence\n  breaks long\n  plain short\n  line is I I\n  and.”\n  <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n  of!\n  filling?) x\n  plain\n"
+  },
+  "ascii 103 plain": {
+    "ascii": "Emacs and margin column word a supercalifragilisticexpialidocious\nvs. long filling.) xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx margin paragraph the\nexport export the.»\n",
+    "latin1": "Emacs and margin column word a supercalifragilisticexpialidocious\nvs. long filling.) xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx margin paragraph the\nexport export the.»\n",
+    "utf-8": "Emacs and margin column word a supercalifragilisticexpialidocious\nvs. long filling.) xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx margin paragraph the\nexport export the.»\n"
+  },
+  "ascii 104 in a description": {
+    "ascii": "term\n      long margin column plain...  is is.\"  *bold* word.\" x line long!'\n      filling\n",
+    "latin1": "term\n      long margin column plain...  is is.\"  *bold* word.\" x line long!'\n      filling\n",
+    "utf-8": "term\n      long margin column plain…  is is.\"  *bold* word.\" x line long!'\n      filling\n"
+  },
+  "ascii 105 in a quote": {
+    "ascii": "      column filling… x a.m. the of? width and export?)\n      vs. Dr. it. to text?)\n",
+    "latin1": "      column filling… x a.m. the of? width and export?)\n      vs. Dr. it. to text?)\n",
+    "utf-8": "      column filling… x a.m. the of? width and export?)\n      vs. Dr. it. to text?)\n"
+  },
+  "ascii 106 to the right": {
+    "ascii": "–     width to text x column!'  to export... Emacs. a.m.  filling column\n                  breaks – Emacs U.S. plain a to sentence • width it, to\n",
+    "latin1": "–     width to text x column!'  to export... Emacs. a.m.  filling column\n                  breaks – Emacs U.S. plain a to sentence • width it, to\n",
+    "utf-8": "–       width to text x column!'  to export… Emacs. a.m.  filling column\n                  breaks – Emacs U.S. plain a to sentence • width it, to\n"
+  },
+  "ascii 107 in an item": {
+    "ascii": "- <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n  breaks to export breaks.”  sentence…  U.S.  paragraph export.” to.”\n  it paragraph Emacs I is!  plain to: the Emacs line export export a\n  - <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n    breaks to export breaks.”  sentence…  U.S.  paragraph export.” to.”\n    it paragraph Emacs I is!  plain to: the Emacs line export export a\n",
+    "latin1": "- <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n  breaks to export breaks.”  sentence…  U.S.  paragraph export.” to.”\n  it paragraph Emacs I is!  plain to: the Emacs line export export a\n  - <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n    breaks to export breaks.”  sentence…  U.S.  paragraph export.” to.”\n    it paragraph Emacs I is!  plain to: the Emacs line export export a\n",
+    "utf-8": "• <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n  breaks to export breaks.”  sentence…  U.S.  paragraph export.” to.”\n  it paragraph Emacs I is!  plain to: the Emacs line export export a\n  • <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n    breaks to export breaks.”  sentence…  U.S.  paragraph export.” to.”\n    it paragraph Emacs I is!  plain to: the Emacs line export export a\n"
+  },
+  "odd 108 as a footnote": {
+    "ascii": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] 😀 of margin?  I /italic/ the long.» margin sentence café is\n/italic/ café paragraph width — é café long\n",
+    "latin1": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] 😀 of margin?  I /italic/ the long.» margin sentence café is\n/italic/ café paragraph width — é café long\n",
+    "utf-8": "Text[1].\n\n\n\nFootnotes\n─────────\n\n[1] 😀 of margin?  I /italic/ the long.» margin sentence café is\n/italic/ café paragraph width — é café long\n"
+  },
+  "cjk 109 plain": {
+    "ascii": "ー文字。ｶﾀｶﾅx 「引用」文字。 漢字 sentence... filling 「引用」漢字（括弧）\n   漢字 「引用」（括弧） 中文a to!' ー漢字 これは、「引用」 日本語\n   한국어（括弧）a 한국어！\n",
+    "latin1": "ー文字。ｶﾀｶﾅx 「引用」文字。 漢字 sentence... filling 「引用」漢字（括弧）\n   漢字 「引用」（括弧） 中文a to!' ー漢字 これは、「引用」 日本語\n   한국어（括弧）a 한국어！\n",
+    "utf-8": "ー文字。ｶﾀｶﾅx 「引用」文字。 漢字 sentence… filling 「引用」漢字（括弧）\n   漢字 「引用」（括弧） 中文a to!' ー漢字 これは、「引用」 日本語\n   한국어（括弧）a 한국어！\n"
+  },
+  "cjk 110 centered": {
+    "ascii": "「引用」「引用」 ｶﾀｶﾅand中文 ー テキスト？、これは漢字 漢字 です。？「引\n        用」 中文！ー （括弧）ｶﾀｶﾅ 、中文文字。です。ー 漢字漢字\n",
+    "latin1": "「引用」「引用」 ｶﾀｶﾅand中文 ー テキスト？、これは漢字 漢字 です。？「引\n        用」 中文！ー （括弧）ｶﾀｶﾅ 、中文文字。です。ー 漢字漢字\n",
+    "utf-8": "「引用」「引用」 ｶﾀｶﾅand中文 ー テキスト？、これは漢字 漢字 です。？「引\n        用」 中文！ー （括弧）ｶﾀｶﾅ 、中文文字。です。ー 漢字漢字\n"
+  },
+  "ascii 111 in a numbered item": {
+    "ascii": "1. word\n   line U.S.\n   and supercalifragilisticexpialidocious ; Emacs i.e. I? text sentence\n   paragraph margin to it is.\"  · paragraph!'\n   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx U.S. to the text text Emacs?)\n   breaks!  Emacs ; xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx to is Emacs export\n   export is width!'  margin to breaks\n",
+    "latin1": "1. word\n   line U.S.\n   and supercalifragilisticexpialidocious ; Emacs i.e. I? text sentence\n   paragraph margin to it is.\"  · paragraph!'\n   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx U.S. to the text text Emacs?)\n   breaks!  Emacs ; xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx to is Emacs export\n   export is width!'  margin to breaks\n",
+    "utf-8": "1. word\n   line U.S.\n   and supercalifragilisticexpialidocious ; Emacs i.e. I? text sentence\n   paragraph margin to it is.\"  · paragraph!'\n   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx U.S. to the text text Emacs?)\n   breaks!  Emacs ; xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx to is Emacs export\n   export is width!'  margin to breaks\n"
+  },
+  "ascii 112 in a numbered item": {
+    "ascii": "1. margin export\n   filling! a long the it filling Emacs the: a\n",
+    "latin1": "1. margin export\n   filling! a long the it filling Emacs the: a\n",
+    "utf-8": "1. margin export\n   filling! a long the it filling Emacs the: a\n"
+  },
+  "ascii 113 with breaks kept": {
+    "ascii": "  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n  the short.”\n   long\n   sentence\n   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx line\n   and export.) line\nsentence breaks.»\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\nthe I paragraph long the\nthe short to\n",
+    "latin1": "  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n  the short.”\n   long\n   sentence\n   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx line\n   and export.) line\nsentence breaks.»\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\nthe I paragraph long the\nthe short to\n",
+    "utf-8": "  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n  the short.”\n   long\n   sentence\n   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx line\n   and export.) line\nsentence breaks.»\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\nthe I paragraph long the\nthe short to\n"
+  },
+  "ascii 114 centered": {
+    "ascii": "      supercalifragilisticexpialidocious text of paragraph text a\n pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more text\n                    text it a!  export a: plain text\n",
+    "latin1": "      supercalifragilisticexpialidocious text of paragraph text a\n pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more text\n                    text it a!  export a: plain text\n",
+    "utf-8": "      supercalifragilisticexpialidocious text of paragraph text a\n pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more text\n                    text it a!  export a: plain text\n"
+  },
+  "ascii 115 plain": {
+    "ascii": "I the x text to supercalifragilisticexpialidocious vs.\n   margin... filling.)  > supercalifragilisticexpialidocious the Emacs\n   is e.g. supercalifragilisticexpialidocious plain the x long! to x\n   plain!  of breaks…  line paragraph.»  line.\" text. margin etc.\n   e.g. word.”  filling paragraph breaks text text x margin:\n",
+    "latin1": "I the x text to supercalifragilisticexpialidocious vs.\n   margin... filling.)  > supercalifragilisticexpialidocious the Emacs\n   is e.g. supercalifragilisticexpialidocious plain the x long! to x\n   plain!  of breaks…  line paragraph.»  line.\" text. margin etc.\n   e.g. word.”  filling paragraph breaks text text x margin:\n",
+    "utf-8": "I the x text to supercalifragilisticexpialidocious vs.  margin…\n   filling.)  > supercalifragilisticexpialidocious the Emacs is\n   e.g. supercalifragilisticexpialidocious plain the x long! to x plain!\n   of breaks…  line paragraph.»  line.\" text. margin etc.  e.g. word.”\n   filling paragraph breaks text text x margin:\n"
+  },
+  "cjk 116 to the right": {
+    "ascii": "paragraph（括弧）ー\n    paragraphこれ\n    は？ 、文字。\n     です。これは\n   （括弧） ｶﾀｶﾅー\n   「引用」テキス\n         トです。\n        paragraph\n   column！、漢字ー\n     漢字これは！\n   Iit.”sentence. 、\n   、これは中文で\n   す。漢字日本語\n      paragraph x\n         export.”\n",
+    "latin1": "paragraph（括弧）ー\n    paragraphこれ\n    は？ 、文字。\n     です。これは\n   （括弧） ｶﾀｶﾅー\n   「引用」テキス\n         トです。\n        paragraph\n   column！、漢字ー\n     漢字これは！\n   Iit.”sentence. 、\n   、これは中文で\n   す。漢字日本語\n      paragraph x\n         export.”\n",
+    "utf-8": "paragraph（括弧）ー\n    paragraphこれ\n    は？ 、文字。\n     です。これは\n   （括弧） ｶﾀｶﾅー\n   「引用」テキス\n         トです。\n        paragraph\n   column！、漢字ー\n     漢字これは！\n   Iit.”sentence. 、\n   、これは中文で\n   す。漢字日本語\n      paragraph x\n         export.”\n"
+  },
+  "ascii 117 in a numbered item": {
+    "ascii": "1. filling plain long.  export export column.) a Emacs? to\n",
+    "latin1": "1. filling plain long.  export export column.) a Emacs? to\n",
+    "utf-8": "1. filling plain long.  export export column.) a Emacs? to\n"
+  },
+  "ascii 118 in a numbered item": {
+    "ascii": "1. and.” and and; sentence is long!  >> margin\n",
+    "latin1": "1. and.” and and; sentence is long!  >> margin\n",
+    "utf-8": "1. and.” and and; sentence is long!  >> margin\n"
+  },
+  "odd 119 in an item": {
+    "ascii": "- /italic/ margin text of long Emacs long.”  Emacs it!' margin margin\n  plain a column and → column width a b to is a sentence.»\n  - /italic/ margin text of long Emacs long.”  Emacs it!' margin margin\n    plain a column and → column width a b to is a sentence.»\n",
+    "latin1": "- /italic/ margin text of long Emacs long.”  Emacs it!' margin margin\n  plain a column and → column width a b to is a sentence.»\n  - /italic/ margin text of long Emacs long.”  Emacs it!' margin margin\n    plain a column and → column width a b to is a sentence.»\n",
+    "utf-8": "• /italic/ margin text of long Emacs long.”  Emacs it!' margin margin\n  plain a column and → column width a b to is a sentence.»\n  • /italic/ margin text of long Emacs long.”  Emacs it!' margin margin\n    plain a column and → column width a b to is a sentence.»\n"
+  },
+  "ascii 120 in a description": {
+    "ascii": "term\n      long supercalifragilisticexpialidocious short it\n         <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n         text line!  export?  text text a... short!'  text to... plain\n         the to of word and word is to word, a.\n",
+    "latin1": "term\n      long supercalifragilisticexpialidocious short it\n         <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n         text line!  export?  text text a... short!'  text to... plain\n         the to of word and word is to word, a.\n",
+    "utf-8": "term\n      long supercalifragilisticexpialidocious short it\n         <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n         text line!  export?  text text a… short!'  text to… plain the\n         to of word and word is to word, a.\n"
+  },
+  "ascii 121 in a quote": {
+    "ascii": "      •\n      pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n      to sentence to paragraph\n      word to • xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx word >> a\n      breaks margin word to…  to xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n         column Emacs\n      word Dr. is.)  is: I\n      I word,\n         pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n         text margin and, and: and line? text\n",
+    "latin1": "      •\n      pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n      to sentence to paragraph\n      word to • xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx word >> a\n      breaks margin word to…  to xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n         column Emacs\n      word Dr. is.)  is: I\n      I word,\n         pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n         text margin and, and: and line? text\n",
+    "utf-8": "      •\n      pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n      to sentence to paragraph\n      word to • xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx word >> a\n      breaks margin word to…  to xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n         column Emacs\n      word Dr. is.)  is: I\n      I word,\n         pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n         text margin and, and: and line? text\n"
+  },
+  "ascii 122 under a heading": {
+    "ascii": "1 Heading\n=========\n\n  to margin of is.”\n  Emacs... pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n  is; to sentence xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx it the > plain the\n  Emacs column?) xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx it is column paragraph\n  breaks I long is to!'  I line.”  • sentence margin of\n",
+    "latin1": "1 Heading\n=========\n\n  to margin of is.”\n  Emacs... pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n  is; to sentence xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx it the > plain the\n  Emacs column?) xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx it is column paragraph\n  breaks I long is to!'  I line.”  • sentence margin of\n",
+    "utf-8": "1 Heading\n═════════\n\n  to margin of is.”  Emacs…\n  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more is;\n  to sentence xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx it the > plain the Emacs\n  column?) xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx it is column paragraph breaks\n  I long is to!'  I line.”  • sentence margin of\n"
+  },
+  "ascii 123 under a heading": {
+    "ascii": "1 Heading\n=========\n\n  · of?  Emacs to it margin\n  column word,\n  is x margin sentence. a I\n  of of etc. filling filling xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n",
+    "latin1": "1 Heading\n=========\n\n  · of?  Emacs to it margin\n  column word,\n  is x margin sentence. a I\n  of of etc. filling filling xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n",
+    "utf-8": "1 Heading\n═════════\n\n  · of?  Emacs to it margin\n  column word,\n  is x margin sentence. a I\n  of of etc. filling filling xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n"
+  },
+  "ascii 124 under a heading": {
+    "ascii": "1 Heading\n=========\n\n  long.\" short it and breaks long margin x column to?  filling.\" short\n  paragraph sentence Dr. and a filling breaks, column a the\n  supercalifragilisticexpialidocious x. I and.\"  ; width!  text short\n  <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n  a?  sentence column vs. of...  text\n",
+    "latin1": "1 Heading\n=========\n\n  long.\" short it and breaks long margin x column to?  filling.\" short\n  paragraph sentence Dr. and a filling breaks, column a the\n  supercalifragilisticexpialidocious x. I and.\"  ; width!  text short\n  <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n  a?  sentence column vs. of...  text\n",
+    "utf-8": "1 Heading\n═════════\n\n  long.\" short it and breaks long margin x column to?  filling.\" short\n  paragraph sentence Dr. and a filling breaks, column a the\n  supercalifragilisticexpialidocious x. I and.\"  ; width!  text short\n  <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n  a?  sentence column vs. of…  text\n"
+  },
+  "ascii 125 plain": {
+    "ascii": "x export filling!\n  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more and\n  sentence a and a!  column… short it a paragraph!  it width plain… a.m.\n  paragraph I export.\"  of the paragraph breaks word is Emacs the,\n  margin supercalifragilisticexpialidocious i.e.\n",
+    "latin1": "x export filling!\n  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more and\n  sentence a and a!  column… short it a paragraph!  it width plain… a.m.\n  paragraph I export.\"  of the paragraph breaks word is Emacs the,\n  margin supercalifragilisticexpialidocious i.e.\n",
+    "utf-8": "x export filling!\n  pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more and\n  sentence a and a!  column… short it a paragraph!  it width plain… a.m.\n  paragraph I export.\"  of the paragraph breaks word is Emacs the,\n  margin supercalifragilisticexpialidocious i.e.\n"
+  },
+  "odd 126 plain": {
+    "ascii": "export... width width paragraph — >> sentence — Emacs text text: of is I\n— /italic/ “quoted” “quoted” a and and text.)  · word ‘x’ 😀 word *bold*\nis short > a b Emacs a breaks a…  😀 ‘x’ a b column\n",
+    "latin1": "export... width width paragraph — >> sentence — Emacs text text: of is I\n— /italic/ “quoted” “quoted” a and and text.)  · word ‘x’ 😀 word *bold*\nis short > a b Emacs a breaks a…  😀 ‘x’ a b column\n",
+    "utf-8": "export… width width paragraph — >> sentence — Emacs text text: of is I —\n/italic/ “quoted” “quoted” a and and text.)  · word ‘x’ 😀 word *bold*\nis short > a b Emacs a breaks a…  😀 ‘x’ a b column\n"
+  },
+  "ascii 127 to the right": {
+    "ascii": " text I pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n                                column text margin Emacs is Emacs.» the:\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n                                                x Emacs.)  paragraph the\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n       it long filling a.m.  U.S.  margin margin.» it plain column short\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n                                       paragraph e.g.  plain vs.  to to,\n",
+    "latin1": " text I pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n                                column text margin Emacs is Emacs.» the:\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n                                                x Emacs.)  paragraph the\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n       it long filling a.m.  U.S.  margin margin.» it plain column short\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n                                       paragraph e.g.  plain vs.  to to,\n",
+    "utf-8": " text I pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n                                column text margin Emacs is Emacs.» the:\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n                                                x Emacs.)  paragraph the\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n       it long filling a.m.  U.S.  margin margin.» it plain column short\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n                                       paragraph e.g.  plain vs.  to to,\n"
+  },
+  "cjk 128 in a description": {
+    "ascii": "term\n      ｶﾀｶﾅ（括弧）it is... 漢字「引用」文字。text漢字テキスト日本語「引\n        用」width width 한국어これは ！（括弧） ！ｶﾀｶﾅ、日本語 longlong;\n        sentence I...ーこれは한국어です。文字。 ？中文a文字。（括弧）\n        한국어！한국어日本語 to wordtextEmacs テキスト日本語word I... 中\n        文 、「引用」（括弧） これは「引用」and中文文字。\n",
+    "latin1": "term\n      ｶﾀｶﾅ（括弧）it is... 漢字「引用」文字。text漢字テキスト日本語「引\n        用」width width 한국어これは ！（括弧） ！ｶﾀｶﾅ、日本語 longlong;\n        sentence I...ーこれは한국어です。文字。 ？中文a文字。（括弧）\n        한국어！한국어日本語 to wordtextEmacs テキスト日本語word I... 中\n        文 、「引用」（括弧） これは「引用」and中文文字。\n",
+    "utf-8": "term\n      ｶﾀｶﾅ（括弧）it is… 漢字「引用」文字。text漢字テキスト日本語「引用」\n        width width 한국어これは ！（括弧） ！ｶﾀｶﾅ、日本語 longlong;\n        sentence I…ーこれは한국어です。文字。 ？中文a文字。（括弧）\n        한국어！한국어日本語 to wordtextEmacs テキスト日本語word I… 中文\n        、「引用」（括弧） これは「引用」and中文文字。\n"
+  },
+  "ascii 129 centered": {
+    "ascii": "                         word is a.m. export?)\n  U.S. <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n                     width.” is; breaks U.S. export\n",
+    "latin1": "                         word is a.m. export?)\n  U.S. <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n                     width.” is; breaks U.S. export\n",
+    "utf-8": "                         word is a.m. export?)\n  U.S. <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n                     width.” is; breaks U.S. export\n"
+  },
+  "cjk 130 in a quote": {
+    "ascii": "      texttext 文字。（括弧）！文字。、漢字 、テキスト（括弧）\n         sentence Emacs?) 「引用」「引用」！ 漢字！한국어漢字文\n         字。andwidth 、中文is ｶﾀｶﾅ文字。 ！ーです。中文！文字。\n",
+    "latin1": "      texttext 文字。（括弧）！文字。、漢字 、テキスト（括弧）\n         sentence Emacs?) 「引用」「引用」！ 漢字！한국어漢字文\n         字。andwidth 、中文is ｶﾀｶﾅ文字。 ！ーです。中文！文字。\n",
+    "utf-8": "      texttext 文字。（括弧）！文字。、漢字 、テキスト（括弧）\n         sentence Emacs?) 「引用」「引用」！ 漢字！한국어漢字文\n         字。andwidth 、中文is ｶﾀｶﾅ文字。 ！ーです。中文！文字。\n"
+  },
+  "cjk 131 under a heading": {
+    "ascii": "1 Heading\n=========\n\n  文字。ｶﾀｶﾅ filling 한국어日本語日本語 これはparagraph「引用」テキスト\n  中文 ｶﾀｶﾅ日本語 x! 日本語ー中文 itit a.) 日本語\n",
+    "latin1": "1 Heading\n=========\n\n  文字。ｶﾀｶﾅ filling 한국어日本語日本語 これはparagraph「引用」テキスト\n  中文 ｶﾀｶﾅ日本語 x! 日本語ー中文 itit a.) 日本語\n",
+    "utf-8": "1 Heading\n═════════\n\n  文字。ｶﾀｶﾅ filling 한국어日本語日本語 これはparagraph「引用」テキスト\n  中文 ｶﾀｶﾅ日本語 x! 日本語ー中文 itit a.) 日本語\n"
+  },
+  "ascii 132 in a numbered item": {
+    "ascii": "1. export filling\n       pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n       margin i.e. breaks sentence; column breaks plain\n       export.»  plain a line\n",
+    "latin1": "1. export filling\n       pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n       margin i.e. breaks sentence; column breaks plain\n       export.»  plain a line\n",
+    "utf-8": "1. export filling\n       pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n       margin i.e. breaks sentence; column breaks plain\n       export.»  plain a line\n"
+  },
+  "ascii 133 centered": {
+    "ascii": "                Emacs export filling column *bold* line\n  vs. pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n                                 column\n",
+    "latin1": "                Emacs export filling column *bold* line\n  vs. pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n                                 column\n",
+    "utf-8": "                Emacs export filling column *bold* line\n  vs. pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n                                 column\n"
+  },
+  "ascii 134 with breaks kept": {
+    "ascii": "vs. a.m.\n  breaks plain\nit margin.”\n  ; breaks\nit column\nis is margin\nis:\nto breaks it filling Emacs column column\n  supercalifragilisticexpialidocious\ntext paragraph export x margin\n  sentence breaks x to\n   sentence the the.»\nwidth?\n",
+    "latin1": "vs. a.m.\n  breaks plain\nit margin.”\n  ; breaks\nit column\nis is margin\nis:\nto breaks it filling Emacs column column\n  supercalifragilisticexpialidocious\ntext paragraph export x margin\n  sentence breaks x to\n   sentence the the.»\nwidth?\n",
+    "utf-8": "vs. a.m.\n  breaks plain\nit margin.”\n  ; breaks\nit column\nis is margin\nis:\nto breaks it filling Emacs column column\n  supercalifragilisticexpialidocious\ntext paragraph export x margin\n  sentence breaks x to\n   sentence the the.»\nwidth?\n"
+  },
+  "cjk 135 in a description": {
+    "ascii": "term\n      I!  word\n      （括弧）\n      Emacs to\n      これは\n      line？？\n      （括弧）\n      한국어한국어\n      です。\n",
+    "latin1": "term\n      I!  word\n      （括弧）\n      Emacs to\n      これは\n      line？？\n      （括弧）\n      한국어한국어\n      です。\n",
+    "utf-8": "term\n      I!  word\n      （括弧）\n      Emacs to\n      これは\n      line？？\n      （括弧）\n      한국어한국어\n      です。\n"
+  },
+  "ascii 136 under a heading": {
+    "ascii": "1 Heading\n=========\n\n  sentence export the\n    width; x\n    pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n    breaks…  and long a\n    column filling export\n    plain Emacs is\n    margin.) filling\n    word:\n    <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n    word!' I a.m.  export\n    it line it… the\n    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n    is!  of > export, a,\n",
+    "latin1": "1 Heading\n=========\n\n  sentence export the\n    width; x\n    pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n    breaks…  and long a\n    column filling export\n    plain Emacs is\n    margin.) filling\n    word:\n    <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n    word!' I a.m.  export\n    it line it… the\n    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n    is!  of > export, a,\n",
+    "utf-8": "1 Heading\n═════════\n\n  sentence export the\n    width; x\n    pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n    breaks…  and long a\n    column filling export\n    plain Emacs is\n    margin.) filling\n    word:\n    <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n    word!' I a.m.  export\n    it line it… the\n    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n    is!  of > export, a,\n"
+  },
+  "ascii 137 under a heading": {
+    "ascii": "1 Heading\n=========\n\n  plain is sentence\n",
+    "latin1": "1 Heading\n=========\n\n  plain is sentence\n",
+    "utf-8": "1 Heading\n═════════\n\n  plain is sentence\n"
+  },
+  "ascii 138 to the right": {
+    "ascii": "                                       column?) is to filling and column\n   pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more and;\n",
+    "latin1": "                                       column?) is to filling and column\n   pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more and;\n",
+    "utf-8": "                                       column?) is to filling and column\n   pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more and;\n"
+  },
+  "ascii 139 in a numbered item": {
+    "ascii": "1. it short width I paragraph x!'  a filling paragraph line\n      sentence?) to breaks plain.” x plain?) long!' short.) line\n      export.\" paragraph.» column short e.g. long it text export\n      paragraph the margin plain I export…  column paragraph\n",
+    "latin1": "1. it short width I paragraph x!'  a filling paragraph line\n      sentence?) to breaks plain.” x plain?) long!' short.) line\n      export.\" paragraph.» column short e.g. long it text export\n      paragraph the margin plain I export…  column paragraph\n",
+    "utf-8": "1. it short width I paragraph x!'  a filling paragraph line\n      sentence?) to breaks plain.” x plain?) long!' short.) line\n      export.\" paragraph.» column short e.g. long it text export\n      paragraph the margin plain I export…  column paragraph\n"
+  },
+  "ascii 140 in a numbered item": {
+    "ascii": "1. I word it Emacs\n   paragraph plain\n   long long\n   filling filling\n   I\n   <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n   it filling >>\n   short\n   i.e. paragraph.\n   of ·\n   pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n   width.»  x a\n   filling…  to…  I\n   long paragraph\n   text column to I\n   line text\n",
+    "latin1": "1. I word it Emacs\n   paragraph plain\n   long long\n   filling filling\n   I\n   <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n   it filling >>\n   short\n   i.e. paragraph.\n   of ·\n   pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n   width.»  x a\n   filling…  to…  I\n   long paragraph\n   text column to I\n   line text\n",
+    "utf-8": "1. I word it Emacs\n   paragraph plain\n   long long\n   filling filling\n   I\n   <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n   it filling >>\n   short\n   i.e. paragraph.\n   of ·\n   pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n   width.»  x a\n   filling…  to…  I\n   long paragraph\n   text column to I\n   line text\n"
+  },
+  "cjk 141 in an item": {
+    "ascii": "- 文字。！ｶﾀｶﾅ です。ｶﾀｶﾅ（括弧）？한국어中文これは한국어\n  文字。漢字 plain （括弧）？word中文文字。？  「引用」「引用」？\n  日本語漢字\n  - 文字。！ｶﾀｶﾅ です。ｶﾀｶﾅ（括弧）？한국어中文これは한국어\n    文字。漢字 plain （括弧）？word中文文字。？  「引用」「引用」？\n    日本語漢字\n",
+    "latin1": "- 文字。！ｶﾀｶﾅ です。ｶﾀｶﾅ（括弧）？한국어中文これは한국어\n  文字。漢字 plain （括弧）？word中文文字。？  「引用」「引用」？\n  日本語漢字\n  - 文字。！ｶﾀｶﾅ です。ｶﾀｶﾅ（括弧）？한국어中文これは한국어\n    文字。漢字 plain （括弧）？word中文文字。？  「引用」「引用」？\n    日本語漢字\n",
+    "utf-8": "• 文字。！ｶﾀｶﾅ です。ｶﾀｶﾅ（括弧）？한국어中文これは한국어\n  文字。漢字 plain （括弧）？word中文文字。？  「引用」「引用」？\n  日本語漢字\n  • 文字。！ｶﾀｶﾅ です。ｶﾀｶﾅ（括弧）？한국어中文これは한국어\n    文字。漢字 plain （括弧）？word中文文字。？  「引用」「引用」？\n    日本語漢字\n"
+  },
+  "ascii 142 in a numbered item": {
+    "ascii": "1. export I % x\n",
+    "latin1": "1. export I % x\n",
+    "utf-8": "1. export I % x\n"
+  },
+  "ascii 143 in a description": {
+    "ascii": "term\n      long column is – breaks Emacs long of filling\n      of of x it and the\n      pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n      a\n",
+    "latin1": "term\n      long column is – breaks Emacs long of filling\n      of of x it and the\n      pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n      a\n",
+    "utf-8": "term\n      long column is – breaks Emacs long of filling\n      of of x it and the\n      pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n      a\n"
+  },
+  "ascii 144 in an item": {
+    "ascii": "- • breaks plain...\n     paragraph: i.e.  x\n     plain breaks column\n     long export\n     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n  - • breaks plain...\n       paragraph: i.e.  x\n       plain breaks column\n       long export\n       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n",
+    "latin1": "- • breaks plain...\n     paragraph: i.e.  x\n     plain breaks column\n     long export\n     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n  - • breaks plain...\n       paragraph: i.e.  x\n       plain breaks column\n       long export\n       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n",
+    "utf-8": "• • breaks plain…\n     paragraph: i.e.  x\n     plain breaks column\n     long export\n     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n  • • breaks plain…\n       paragraph: i.e.  x\n       plain breaks column\n       long export\n       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n"
+  },
+  "cjk 145 in a quote": {
+    "ascii": "      plain it...  ｶﾀｶﾅ？「引用」short「引用」、x export 日本語文\n      字。（括弧）これは>> the column これは文字。テキスト• 「引\n      用」？漢字한국어漢字テキスト 漢字 a text widththe short\n",
+    "latin1": "      plain it...  ｶﾀｶﾅ？「引用」short「引用」、x export 日本語文\n      字。（括弧）これは>> the column これは文字。テキスト• 「引\n      用」？漢字한국어漢字テキスト 漢字 a text widththe short\n",
+    "utf-8": "      plain it…  ｶﾀｶﾅ？「引用」short「引用」、x export 日本語文字。\n      （括弧）これは>> the column これは文字。テキスト• 「引用」？\n      漢字한국어漢字テキスト 漢字 a text widththe short\n"
+  },
+  "cjk 146 plain": {
+    "ascii": "한국어（括弧）！、です。これはEmacs.)\n「引用」漢字ー（括弧）a a 文字。  これ\nは漢字breaks、 「引用」long漢字？文\n字。？、margin 中文 テキストテキスト\n（括弧） 日本語ー？（括弧）ｶﾀｶﾅｶﾀｶﾅ\n",
+    "latin1": "한국어（括弧）！、です。これはEmacs.)\n「引用」漢字ー（括弧）a a 文字。  これ\nは漢字breaks、 「引用」long漢字？文\n字。？、margin 中文 テキストテキスト\n（括弧） 日本語ー？（括弧）ｶﾀｶﾅｶﾀｶﾅ\n",
+    "utf-8": "한국어（括弧）！、です。これはEmacs.)\n「引用」漢字ー（括弧）a a 文字。  これ\nは漢字breaks、 「引用」long漢字？文\n字。？、margin 中文 テキストテキスト\n（括弧） 日本語ー？（括弧）ｶﾀｶﾅｶﾀｶﾅ\n"
+  },
+  "ascii 147 with breaks kept": {
+    "ascii": "> > of the\n   to a! I...\na.m.\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx is… line I long x.\" line line!' x!\n   of!' it I is\n  sentence width paragraph\nvs. of is breaks to!' plain,\nline sentence export!' text\n",
+    "latin1": "> > of the\n   to a! I...\na.m.\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx is… line I long x.\" line line!' x!\n   of!' it I is\n  sentence width paragraph\nvs. of is breaks to!' plain,\nline sentence export!' text\n",
+    "utf-8": "> > of the\n   to a! I…\na.m.\n<https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx is… line I long x.\" line line!' x!\n   of!' it I is\n  sentence width paragraph\nvs. of is breaks to!' plain,\nline sentence export!' text\n"
+  },
+  "cjk 148 plain": {
+    "ascii": "（括弧）？（括弧）\n中文export 文字。\n（括弧）漢字word、\n한국어 「引用」日\n本語文字。これは\n（括弧）日本語（括\n弧） （括弧）ー\nexport I width 文\n字。漢字 漢字漢字\n文字。  filling？ｶ\nﾀｶﾅ to漢字（括弧）\n文字。中文これは\ntext export,\n한국어これは漢字\n中文한국어long\nparagraph 「引用」\nEmacs\n「引用」中文文字。\n",
+    "latin1": "（括弧）？（括弧）\n中文export 文字。\n（括弧）漢字word、\n한국어 「引用」日\n本語文字。これは\n（括弧）日本語（括\n弧） （括弧）ー\nexport I width 文\n字。漢字 漢字漢字\n文字。  filling？ｶ\nﾀｶﾅ to漢字（括弧）\n文字。中文これは\ntext export,\n한국어これは漢字\n中文한국어long\nparagraph 「引用」\nEmacs\n「引用」中文文字。\n",
+    "utf-8": "（括弧）？（括弧）\n中文export 文字。\n（括弧）漢字word、\n한국어 「引用」日\n本語文字。これは\n（括弧）日本語（括\n弧） （括弧）ー\nexport I width 文\n字。漢字 漢字漢字\n文字。  filling？ｶ\nﾀｶﾅ to漢字（括弧）\n文字。中文これは\ntext export,\n한국어これは漢字\n中文한국어long\nparagraph 「引用」\nEmacs\n「引用」中文文字。\n"
+  },
+  "odd 149 plain": {
+    "ascii": "`code' column Emacs → café naïve the é x it!'  — is margin width.) naïve\n   *bold* filling.) /italic/ long export width to.»  paragraph of `code'\n   a?) paragraph\n",
+    "latin1": "`code' column Emacs → café naïve the é x it!'  — is margin width.) naïve\n   *bold* filling.) /italic/ long export width to.»  paragraph of `code'\n   a?) paragraph\n",
+    "utf-8": "`code' column Emacs → café naïve the é x it!'  — is margin width.) naïve\n   *bold* filling.) /italic/ long export width to.»  paragraph of `code'\n   a?) paragraph\n"
+  },
+  "odd 150 in a quote": {
+    "ascii": "      “quoted” to: `code' is filling sentence\n      · text the it export é /italic/ line plain\n      export breaks breaks\n",
+    "latin1": "      “quoted” to: `code' is filling sentence\n      · text the it export é /italic/ line plain\n      export breaks breaks\n",
+    "utf-8": "      “quoted” to: `code' is filling sentence\n      · text the it export é /italic/ line plain\n      export breaks breaks\n"
+  },
+  "ascii 151 plain": {
+    "ascii": "and column margin % filling is...  and Emacs plain line width breaks\nline!' width.\" line.\"  of paragraph paragraph and sentence\n",
+    "latin1": "and column margin % filling is...  and Emacs plain line width breaks\nline!' width.\" line.\"  of paragraph paragraph and sentence\n",
+    "utf-8": "and column margin % filling is…  and Emacs plain line width breaks\nline!' width.\" line.\"  of paragraph paragraph and sentence\n"
+  },
+  "ascii 152 centered": {
+    "ascii": "  it column x... long xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx short i.e. the a\n          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx I column I!' to width\n",
+    "latin1": "  it column x... long xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx short i.e. the a\n          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx I column I!' to width\n",
+    "utf-8": "   it column x… long xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx short i.e. the a\n          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx I column I!' to width\n"
+  },
+  "odd 153 under a heading": {
+    "ascii": "1 Heading\n=========\n\n  a breaks width paragraph é • *bold* ; text filling paragraph a b – é\n     column it!'  I: paragraph a b of ‘x’ a breaks /italic/ it 😀 the\n     /italic/\n",
+    "latin1": "1 Heading\n=========\n\n  a breaks width paragraph é • *bold* ; text filling paragraph a b – é\n     column it!'  I: paragraph a b of ‘x’ a breaks /italic/ it 😀 the\n     /italic/\n",
+    "utf-8": "1 Heading\n═════════\n\n  a breaks width paragraph é • *bold* ; text filling paragraph a b – é\n     column it!'  I: paragraph a b of ‘x’ a breaks /italic/ it 😀 the\n     /italic/\n"
+  },
+  "odd 154 plain": {
+    "ascii": "% the of width x sentence\nto 😀 a a b ‘x’ sentence\na the x café Emacs text 😀\n*bold* is\nand and.”  a b /italic/\nto\nparagraph\n",
+    "latin1": "% the of width x sentence\nto 😀 a a b ‘x’ sentence\na the x café Emacs text 😀\n*bold* is\nand and.”  a b /italic/\nto\nparagraph\n",
+    "utf-8": "% the of width x sentence\nto 😀 a a b ‘x’ sentence\na the x café Emacs text 😀\n*bold* is\nand and.”  a b /italic/\nto\nparagraph\n"
+  },
+  "odd 155 in a numbered item": {
+    "ascii": "1. short “quoted” word é of *bold* short.)  – to line\n",
+    "latin1": "1. short “quoted” word é of *bold* short.)  – to line\n",
+    "utf-8": "1. short “quoted” word é of *bold* short.)  – to line\n"
+  },
+  "ascii 156 plain": {
+    "ascii": "a line width paragraph margin\n  <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n  Emacs paragraph Dr. of I paragraph to I width\n",
+    "latin1": "a line width paragraph margin\n  <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n  Emacs paragraph Dr. of I paragraph to I width\n",
+    "utf-8": "a line width paragraph margin\n  <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n  Emacs paragraph Dr. of I paragraph to I width\n"
+  },
+  "cjk 157 plain": {
+    "ascii": "한국어ーtheーテキスト\nparagraph: is!'  a\nmargin,日本語日本語（括\n弧）line,it日本語long...\nplain?「引用」漢字ーーこ\nれは です。（括弧）\nparagraph ｶﾀｶﾅテキスト中\n文漢字I文字。中文 、\n한국어breaks!'  ! 文字。\n「引用」 、\n",
+    "latin1": "한국어ーtheーテキスト\nparagraph: is!'  a\nmargin,日本語日本語（括\n弧）line,it日本語long...\nplain?「引用」漢字ーーこ\nれは です。（括弧）\nparagraph ｶﾀｶﾅテキスト中\n文漢字I文字。中文 、\n한국어breaks!'  ! 文字。\n「引用」 、\n",
+    "utf-8": "한국어ーtheーテキスト\nparagraph: is!'  a\nmargin,日本語日本語（括\n弧）line,it日本語long…\nplain?「引用」漢字ーーこ\nれは です。（括弧）\nparagraph ｶﾀｶﾅテキスト中\n文漢字I文字。中文 、\n한국어breaks!'  ! 文字。\n「引用」 、\n"
+  },
+  "ascii 158 in a quote": {
+    "ascii": "      – to. export it… x: of is word long.” I; long\n",
+    "latin1": "      – to. export it… x: of is word long.” I; long\n",
+    "utf-8": "      – to. export it… x: of is word long.” I; long\n"
+  },
+  "cjk 159 plain": {
+    "ascii": "！「引用」columnｶﾀ\nｶﾅ！한국어（括弧）？\nit it of 中文？ ー\n？  テキストテキス\nト ！ーーfillingで\nす。！中文中文テキ\nストto、文字。\nandthe これはテキ\nストofテキスト\nmargin.\"  한국어中\n文 （括弧）文字。\ncolumn！ーｶﾀｶﾅ！of\nｶﾀｶﾅ漢字文字。中文\nline, word（括弧）\n日本語（括弧）\n한국어、\n",
+    "latin1": "！「引用」columnｶﾀ\nｶﾅ！한국어（括弧）？\nit it of 中文？ ー\n？  テキストテキス\nト ！ーーfillingで\nす。！中文中文テキ\nストto、文字。\nandthe これはテキ\nストofテキスト\nmargin.\"  한국어中\n文 （括弧）文字。\ncolumn！ーｶﾀｶﾅ！of\nｶﾀｶﾅ漢字文字。中文\nline, word（括弧）\n日本語（括弧）\n한국어、\n",
+    "utf-8": "！「引用」columnｶﾀ\nｶﾅ！한국어（括弧）？\nit it of 中文？ ー\n？  テキストテキス\nト ！ーーfillingで\nす。！中文中文テキ\nストto、文字。\nandthe これはテキ\nストofテキスト\nmargin.\"  한국어中\n文 （括弧）文字。\ncolumn！ーｶﾀｶﾅ！of\nｶﾀｶﾅ漢字文字。中文\nline, word（括弧）\n日本語（括弧）\n한국어、\n"
+  },
+  "ascii 160 in a description": {
+    "ascii": "term\n      word.) export!\n         margin margin long\n         and.)  short width\n         is long\n         <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n         Emacs U.S.  margin\n         is?  short.)\n         word.”  word line\n         and the?) export\n         long.\"  and column\n         x word column\n         plain\n         pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n         a Emacs,\n",
+    "latin1": "term\n      word.) export!\n         margin margin long\n         and.)  short width\n         is long\n         <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n         Emacs U.S.  margin\n         is?  short.)\n         word.”  word line\n         and the?) export\n         long.\"  and column\n         x word column\n         plain\n         pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n         a Emacs,\n",
+    "utf-8": "term\n      word.) export!\n         margin margin long\n         and.)  short width\n         is long\n         <https://example.org/a/very/long/url/that/does/not/break/anywhere/at/all>\n         Emacs U.S.  margin\n         is?  short.)\n         word.”  word line\n         and the?) export\n         long.\"  and column\n         x word column\n         plain\n         pneumonoultramicroscopicsilicovolcanoconiosis-and-then-some-more\n         a Emacs,\n"
+  }
+}

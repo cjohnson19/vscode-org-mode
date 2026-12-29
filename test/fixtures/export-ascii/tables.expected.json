@@ -1,0 +1,137 @@
+{
+  "table without rules": {
+    "ascii": " a  b \n c  d \n",
+    "latin1": " a  b \n c  d \n",
+    "utf-8": "━━━━━━\n a  b \n c  d \n━━━━━━\n"
+  },
+  "table with a header": {
+    "ascii": " Name   Value \n--------------\n alpha      1 \n beta      22 \n",
+    "latin1": " Name   Value \n--------------\n alpha      1 \n beta      22 \n",
+    "utf-8": "━━━━━━━━━━━━━━\n Name   Value \n──────────────\n alpha      1 \n beta      22 \n━━━━━━━━━━━━━━\n"
+  },
+  "table with rules all around": {
+    "ascii": "------\n a  b \n------\n c  d \n------\n",
+    "latin1": "------\n a  b \n------\n c  d \n------\n",
+    "utf-8": "━━━━━━\n a  b \n──────\n c  d \n━━━━━━\n"
+  },
+  "table with several groups": {
+    "ascii": " h1  h2 \n--------\n a   b  \n c   d  \n--------\n e   f  \n",
+    "latin1": " h1  h2 \n--------\n a   b  \n c   d  \n--------\n e   f  \n",
+    "utf-8": "━━━━━━━━\n h1  h2 \n────────\n a   b  \n c   d  \n────────\n e   f  \n━━━━━━━━\n"
+  },
+  "column groups": {
+    "ascii": "| a  b  c | d |\n+---------+---+\n| 1  2  3 | 4 |\n",
+    "latin1": "| a  b  c | d |\n+---------+---+\n| 1  2  3 | 4 |\n",
+    "utf-8": "┍━━━━━━━━━┯━━━┑\n│ a  b  c │ d │\n├─────────┼───┤\n│ 1  2  3 │ 4 │\n┕━━━━━━━━━┷━━━┙\n"
+  },
+  "column group on the first and last column": {
+    "ascii": " < | > \n a | b \n---+---\n 1 | 2 \n",
+    "latin1": " < | > \n a | b \n---+---\n 1 | 2 \n",
+    "utf-8": "━━━┯━━━\n < │ > \n a │ b \n───┼───\n 1 │ 2 \n━━━┷━━━\n"
+  },
+  "column groups without rules": {
+    "ascii": "| a  b | c \n",
+    "latin1": "| a  b | c \n",
+    "utf-8": "┍━━━━━━┯━━━\n│ a  b │ c \n┕━━━━━━┷━━━\n"
+  },
+  "alignment": {
+    "ascii": " left           right   center   \n---------------------------------\n a                  b      c     \n long text  long text  long text \n",
+    "latin1": " left           right   center   \n---------------------------------\n a                  b      c     \n long text  long text  long text \n",
+    "utf-8": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n left           right   center   \n─────────────────────────────────\n a                  b      c     \n long text  long text  long text \n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
+  },
+  "numbers align right": {
+    "ascii": " item  count \n-------------\n a         1 \n bb      200 \n ccc      30 \n",
+    "latin1": " item  count \n-------------\n a         1 \n bb      200 \n ccc      30 \n",
+    "utf-8": "━━━━━━━━━━━━━\n item  count \n─────────────\n a         1 \n bb      200 \n ccc      30 \n━━━━━━━━━━━━━\n"
+  },
+  "width cookies widen": {
+    "ascii": " a long cell    b \n short         cc \n",
+    "latin1": " a long cell    b \n short         cc \n",
+    "utf-8": "━━━━━━━━━━━━━━━━━━\n a long cell    b \n short         cc \n━━━━━━━━━━━━━━━━━━\n"
+  },
+  "width cookies narrow": {
+    "ascii": " a lo=>  a=>      c      \n short    cc   centered  \n",
+    "latin1": " a lo=>  a=>      c      \n short    cc   centered  \n",
+    "utf-8": "━━━━━━━━━━━━━━━━━━━━━━━━━\n a lo=>  a=>      c      \n short    cc   centered  \n━━━━━━━━━━━━━━━━━━━━━━━━━\n"
+  },
+  "empty cells": {
+    "ascii": " a     c \n    b    \n",
+    "latin1": " a     c \n    b    \n",
+    "utf-8": "━━━━━━━━━\n a     c \n    b    \n         \n━━━━━━━━━\n"
+  },
+  "rows of different lengths": {
+    "ascii": " a  b  c \n d \n e  f \n",
+    "latin1": " a  b  c \n d \n e  f \n",
+    "utf-8": "━━━━━━━━━\n a  b  c \n d \n e  f \n━━━━━━\n"
+  },
+  "wide characters in a table": {
+    "ascii": " 名前    値 \n------------\n 日本語   1 \n abc     22 \n",
+    "latin1": " 名前    値 \n------------\n 日本語   1 \n abc     22 \n",
+    "utf-8": "━━━━━━━━━━━━\n 名前    値 \n────────────\n 日本語   1 \n abc     22 \n━━━━━━━━━━━━\n"
+  },
+  "markup and links in cells": {
+    "ascii": " *bold*  `code'  [Org] \n a_b     alpha   x^2   \n\n\n[Org] <https://orgmode.org>\n",
+    "latin1": " *bold*  `code'  [Org] \n a_b     alpha   x^2   \n\n\n[Org] <https://orgmode.org>\n",
+    "utf-8": "━━━━━━━━━━━━━━━━━━━━━━━\n *bold*  `code'  [Org] \n a_b     α       x^2   \n━━━━━━━━━━━━━━━━━━━━━━━\n\n\n[Org] <https://orgmode.org>\n"
+  },
+  "caption below": {
+    "ascii": " a  b \nTable 1: The caption of the table\n",
+    "latin1": " a  b \nTable 1: The caption of the table\n",
+    "utf-8": "━━━━━━\n a  b \n━━━━━━\nTable 1: The caption of the table\n"
+  },
+  "caption above": {
+    "ascii": "Table 1: The caption of the table\n a  b \n\nListing 1: The caption of the code\n,----\n| echo\n`----\n",
+    "latin1": "Table 1: The caption of the table\n a  b \n\nListing 1: The caption of the code\n,----\n| echo\n`----\n",
+    "utf-8": "Table 1: The caption of the table\n━━━━━━\n a  b \n━━━━━━\n\nListing 1: The caption of the code\n┌────\n│ echo\n└────\n"
+  },
+  "long caption is filled": {
+    "ascii": " a  b \nTable 1: The caption of this table is long enough to be broken over more\nthan one line of the text.\n",
+    "latin1": " a  b \nTable 1: The caption of this table is long enough to be broken over more\nthan one line of the text.\n",
+    "utf-8": "━━━━━━\n a  b \n━━━━━━\nTable 1: The caption of this table is long enough to be broken over more\nthan one line of the text.\n"
+  },
+  "captions are numbered": {
+    "ascii": " a \nTable 1: First\n\n not counted \n\n b \nTable 2: Second\n\n,----\n| echo\n`----\nListing 1: Code\n",
+    "latin1": " a \nTable 1: First\n\n not counted \n\n b \nTable 2: Second\n\n,----\n| echo\n`----\nListing 1: Code\n",
+    "utf-8": "━━━\n a \n━━━\nTable 1: First\n\n━━━━━━━━━━━━━\n not counted \n━━━━━━━━━━━━━\n\n━━━\n b \n━━━\nTable 2: Second\n\n┌────\n│ echo\n└────\nListing 1: Code\n"
+  },
+  "table in a list and a quote": {
+    "ascii": "- item\n   a  b \n  ------\n   c  d\n       e  f \n",
+    "latin1": "- item\n   a  b \n  ------\n   c  d\n       e  f \n",
+    "utf-8": "• item\n  ━━━━━━\n   a  b \n  ──────\n   c  d \n  ━━━━━━\n      ━━━━━━\n       e  f \n      ━━━━━━\n"
+  },
+  "centered table": {
+    "ascii": "                                  a  b \n                                 ------\n                                  c  d \n",
+    "latin1": "                                  a  b \n                                 ------\n                                  c  d \n",
+    "utf-8": "                                 ━━━━━━\n                                  a  b \n                                 ──────\n                                  c  d \n                                 ━━━━━━\n"
+  },
+  "table to the right": {
+    "ascii": "                                                           a  b \n                                                          Table 1: Right\n",
+    "latin1": "                                                           a  b \n                                                          Table 1: Right\n",
+    "utf-8": "                                                          ━━━━━━\n                                                           a  b \n                                                          ━━━━━━\n                                                          Table 1: Right\n"
+  },
+  "table.el table": {
+    "ascii": "+-----+-----+\n| a   | b   |\n+-----+-----+\n| c   | d   |\n+-----+-----+\n",
+    "latin1": "+-----+-----+\n| a   | b   |\n+-----+-----+\n| c   | d   |\n+-----+-----+\n",
+    "utf-8": "+-----+-----+\n| a   | b   |\n+-----+-----+\n| c   | d   |\n+-----+-----+\n"
+  },
+  "indented table.el table with a caption": {
+    "ascii": "+---+\n| a |\n+---+\nTable 1: Drawn\n",
+    "latin1": "+---+\n| a |\n+---+\nTable 1: Drawn\n",
+    "utf-8": "+---+\n| a |\n+---+\nTable 1: Drawn\n"
+  },
+  "table with a formula line": {
+    "ascii": " 1  2 \n 3  4 \n",
+    "latin1": " 1  2 \n 3  4 \n",
+    "utf-8": "━━━━━━\n 1  2 \n 3  4 \n━━━━━━\n"
+  },
+  "table without vertical lines is not too wide": {
+    "ascii": " aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb \n",
+    "latin1": " aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb \n",
+    "utf-8": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb \n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
+  },
+  "list of tables and listings": {
+    "ascii": "List of Tables\n______________\n\nTable 1: First table\nTable 2: A table whose caption is long enough to be broken over more than\n        one line in the list of tables above.\nList of Listings\n________________\n\nListing 1: First listing\n\n a \nTable 1: First table\n\n b \nTable 2: A table whose caption is long enough to be broken over more\nthan one line in the list of tables above.\n\n,----\n| echo\n`----\nListing 1: First listing\n",
+    "latin1": "List of Tables\n______________\n\nTable 1: First table\nTable 2: A table whose caption is long enough to be broken over more than\n        one line in the list of tables above.\nList of Listings\n________________\n\nListing 1: First listing\n\n a \nTable 1: First table\n\n b \nTable 2: A table whose caption is long enough to be broken over more\nthan one line in the list of tables above.\n\n,----\n| echo\n`----\nListing 1: First listing\n",
+    "utf-8": "List of Tables\n──────────────\n\nTable 1: First table\nTable 2: A table whose caption is long enough to be broken over more than\n        one line in the list of tables above.\nList of Listings\n────────────────\n\nListing 1: First listing\n\n━━━\n a \n━━━\nTable 1: First table\n\n━━━\n b \n━━━\nTable 2: A table whose caption is long enough to be broken over more\nthan one line in the list of tables above.\n\n┌────\n│ echo\n└────\nListing 1: First listing\n"
+  }
+}

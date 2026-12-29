@@ -68,7 +68,10 @@ export interface ExportNode {
   bullet: string;
   checkbox: "on" | "off" | "trans" | null;
   counter: number | null;
-  /** Lines between the first line of an item or footnote definition and its contents. */
+  /**
+   * Lines between the first line of an item or footnote definition and its
+   * contents, or the blank lines after a headline.
+   */
   preBlank: number;
   rowType: "standard" | "rule";
   /** Footnote label; null for an anonymous inline footnote. */
@@ -321,6 +324,7 @@ const elementFields = (build: Build, element: OrgElement): Partial<ExportNode> =
         commented: element.commented,
         footnoteSection: element.rawValue === FOOTNOTE_SECTION,
         properties: headlineProperties(element),
+        preBlank: Math.max(0, preBlank(src, element) - 1),
       };
     case "plain-list":
       return { listType: element.listType };

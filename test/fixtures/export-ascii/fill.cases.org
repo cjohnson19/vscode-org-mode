@@ -1,0 +1,233 @@
+=== short paragraph stays on one line
+A short paragraph.
+=== paragraph is filled to the text width
+This paragraph is long enough that it has to be broken over more than one line of seventy-two columns, and then some more words follow so that a third line is needed as well.
+=== existing line breaks are joined
+One line.
+Another line
+that goes on
+and on, until the paragraph has enough words to be wider than the text width of the export.
+=== line of exactly the text width
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+=== line one column over the text width
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+=== blank exactly at the text width
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa b c
+=== word longer than the text width
+Before aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa after it.
+=== long word first
+https://example.org/a/very/long/address/that/cannot/be/broken/anywhere/at/all/index.html and text.
+=== several long words
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb cc
+=== two blanks after a sentence are kept
+One sentence.  Another sentence.  A third?  Yes!  Done.
+=== one blank after a period is kept
+One sentence. Another sentence. A third? Yes! Done.
+=== many blanks are squeezed
+One    two   three.     Four.   Five  six.
+=== sentence end at a line end gets two blanks
+First sentence.
+Second sentence?
+Third one!
+Fourth "quoted."
+Fifth (in parentheses.)
+Last.
+=== sentence end with trailing blanks
+First sentence.  
+Second sentence. 
+Third.
+=== no break after a period and one blank
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Dr. Smith e.g. this goes on.
+=== break after a period and two blanks
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa end.  Next sentence here.
+=== abbreviations near the line end
+The quick brown fox jumps over the lazy dog, i.e. the dog that was lazy, e.g. Rex vs. Spot etc. and so on.
+=== colons and semicolons
+First: second; third:  fourth;  fifth, sixth.
+=== ellipsis and question marks
+Wait...  What?!  No...
+really?  yes.
+=== tabs between words
+One	two		three.	Four	 five.
+=== indented second line
+First line of the paragraph is here and it is fairly long already so
+  the second line was indented by two blanks in the source, and the filled lines follow it.
+=== indented third line only
+First line.
+Second line.
+    Third line is indented by four and the paragraph goes on long enough to be filled over lines.
+=== indented first line
+   The first line starts with three blanks, and the paragraph goes on long enough to be
+filled over more than one line of text.
+=== all lines indented
+  Every line of this paragraph
+  is indented by two blanks, and the paragraph goes on long enough to be filled over lines.
+=== greater than as a prefix
+> quoted like mail, and long enough to be broken into two lines by the filling of the export.
+=== greater than on every line
+> quoted like mail on the first line and then the quoting goes on
+> on the second line, and on
+> a third.
+=== prefix on the second line only
+First line without any prefix, which goes on for long enough to fill the line
+> second line with a prefix and more words to make it long enough to be filled again.
+=== different prefixes
+> first
+>> second line that goes on for long enough to be broken over more than one line in the end
+=== exclamation mark and percent prefixes
+! warning text that is long enough to be broken into two lines by the filling of the export
+=== emphasis at the start of a paragraph
+*Bold* words start this paragraph, which goes on long enough to be broken into two lines.
+=== bullet characters as text
+• a bullet character starts the paragraph which goes on long enough to be broken into lines
+=== dash at the start
+– an en dash starts the paragraph which goes on long enough to be broken into two lines, yes
+=== hash in the middle of a line start
+Text
+#hashtag starts the second line and the paragraph goes on long enough to be broken into lines
+=== line break
+First line\\
+second line that is long enough to be filled on its own, because the line break ends a paragraph for filling.\\
+third.
+=== line break at the end
+Text with a break at its end\\
+=== line break with blanks
+First   \\
+  second line, indented
+=== two line breaks in a row
+First\\
+\\
+third
+=== preserved breaks
+#+OPTIONS: \n:t
+Short line
+another short line
+a line that is long enough to be broken by the filling of the export although breaks are preserved
+  indented line
+last
+=== preserved breaks with sentence ends
+#+OPTIONS: \n:t
+First.
+Second.  Third.
+=== wide characters
+日本語のテキストは幅が二倍の文字で書かれていますから、行の長さは文字の数ではなく幅で数えられます。これは二つ目の文です。
+=== wide characters with breaks in the source
+日本語のテキストは
+改行されても
+空白なしでつながります。English words follow and
+日本語に戻ります。
+=== wide and narrow characters
+Emacs は日本語の text と English の文章を mix して fill することができます、たとえばこの line のように。
+=== kinsoku keeps punctuation off the line start
+ああああああああああああああああああああああああああああああああああああ、いいいいいいい。
+=== kinsoku keeps brackets off the line end
+ああああああああああああああああああああああああああああああああああ「いいい」ううう。
+=== chinese text
+中文文本使用全角字符书写，因此行的长度是按宽度而不是按字符数计算的。这是第二句话，后面还有更多的文字来填满一行。
+=== korean text
+한국어 텍스트는 단어 사이에 공백이 있으므로 영어처럼 채워집니다. 이것은 두 번째 문장이며 줄을 채울 만큼 깁니다.
+=== fullwidth sentence end
+これは文です。  これは次の文です。
+次の行。
+=== accented and combining characters
+Ünïcödé wörds wíth àccénts and combining é marks: café naïve façade résumé coöperate, long enough to fill a line.
+=== emoji
+Smile 😀 and wave 👋 and a flag 🇫🇷 then enough words to make this paragraph longer than one line of text.
+=== non-breaking space
+A non-breaking space is not a place to break the line, however long the paragraph gets to be.
+=== narrow text width | org-ascii-text-width=30
+This paragraph is filled to thirty columns, which makes for many short lines.  Sentence two.
+=== very narrow text width | org-ascii-text-width=10
+Extraordinarily long words do not fit.  A b c d e f g h i j k l m.
+=== wide text width | org-ascii-text-width=100
+This paragraph is filled to a hundred columns, which makes for long lines, and needs many words to get to a second line at all.
+=== paragraph in a list item
+- This item holds a paragraph that is long enough to be broken over more than one line of the list.
+  It has a second source line.
+- Short.
+=== paragraph in a nested item
+- Outer
+  - Inner item holds a paragraph that is long enough to be broken over more than one line of the list.
+    1. Numbered item, deeper still, holds a paragraph that is long enough to be broken over lines.
+=== second paragraph of an item
+- First paragraph.
+
+  Second paragraph of the item, long enough to be broken over more than one line of the list item.
+=== paragraph in a description
+- term :: The description of the term is long enough to be broken over more than one line, surely.
+- another term :: Short.
+=== paragraph in a quote
+#+begin_quote
+A quotation that is long enough to be broken over more than one line of the quote block, which is narrower.
+#+end_quote
+=== paragraph in a nested quote
+#+begin_quote
+Outer quotation text.
+#+begin_quote
+An inner quotation that is long enough to be broken over more than one line of the inner block.
+#+end_quote
+#+end_quote
+=== paragraph under a heading
+* Heading
+A paragraph under a heading is filled to two columns less, because of the inner margin of sections.
+** Deeper
+A paragraph under a deeper heading is filled to the same width as the one above, not narrower.
+=== paragraph under a low level heading
+#+OPTIONS: H:1
+* Heading
+** Low
+A paragraph under a low level heading is filled to two columns less for each level below the limit.
+*** Lower
+A paragraph under a lower heading is filled to two columns less again, and is long enough to show it.
+=== centered paragraph
+#+begin_center
+Centered text.
+
+A centered paragraph that is long enough to be broken over more than one line, each of which is centered.
+#+end_center
+=== centered paragraph with a prefix character
+#+begin_center
+*Bold* starts a centered line.
+
+> quoted and centered
+#+end_center
+=== right justified paragraph
+#+BEGIN_JUSTIFYRIGHT
+To the right.
+
+A paragraph to the right that is long enough to be broken over more than one line, each flush right.
+#+END_JUSTIFYRIGHT
+=== left justified inside centered
+#+begin_center
+#+BEGIN_JUSTIFYLEFT
+Left again.
+#+END_JUSTIFYLEFT
+Centered.
+#+end_center
+=== centered paragraph in a list
+- Item
+  #+begin_center
+  Centered in an item.
+  #+end_center
+=== centered line as wide as the text
+#+begin_center
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+#+end_center
+=== centered with a line break
+#+begin_center
+First\\
+second line
+#+end_center
+=== paragraph with objects that export to nothing
+Text @@html:<b>@@ with snippets @@html:</b>@@ for another back-end and a
+[fn:1] footnote on a line start.
+
+[fn:1] Note.
+=== footnote definition is filled
+Text[fn:1].
+
+[fn:1] The definition of the footnote is long enough to be broken over more than one line at the end.
+  Its second line is indented.
+=== inline footnote is filled
+Text[fn:: An inline definition that is long enough to be broken over more than one line at the very end.].

@@ -43,6 +43,11 @@ const BLANK_ENDS = new RegExp(`^${BLANK}+|${BLANK}+$`, "g");
 /** `org-trim` on text whose line breaks may still carry their mark. */
 export const trimText = (text: string): string => text.replace(BLANK_ENDS, "");
 
+const BLANK_LINES = new RegExp(`${HARD_MARK}?\\n(?:[ \\t\\r\\f]*${HARD_MARK}?\\n)+`, "g");
+
+/** `org-remove-blank-lines`; the newline left in their place is not a hard one. */
+export const removeBlankLines = (text: string): string => text.replace(BLANK_LINES, "\n");
+
 /** True for text `org-string-nw-p` finds nothing in. */
 export const isBlankText = (text: string | null): boolean =>
   text === null || trim(withoutMarks(text)) === "";

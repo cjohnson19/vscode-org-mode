@@ -1,0 +1,102 @@
+{
+  "emphasis": {
+    "ascii": "*bold* /italic/ _underline_ +strike+ `verbatim' `code' and *bold\n /nested/*.\n",
+    "latin1": "*bold* /italic/ _underline_ +strike+ `verbatim' `code' and *bold\n /nested/*.\n",
+    "utf-8": "*bold* /italic/ _underline_ +strike+ `verbatim' `code' and *bold\n /nested/*.\n"
+  },
+  "verbatim format": {
+    "ascii": "<verbatim> <code> and <a%sb>.\n",
+    "latin1": "<verbatim> <code> and <a%sb>.\n",
+    "utf-8": "<verbatim> <code> and <a%sb>.\n"
+  },
+  "entities": {
+    "ascii": "alpha, ->, x, (c), A, EUR, <<quote>>, ..., --, degree, 1/2 and\n\\unknownentity.\n",
+    "latin1": "alpha, ->,  x, ©, À, EUR, «quote», ..., --, °, ½ and \\unknownentity.\n",
+    "utf-8": "α, →,  x, ©, À, €, «quote», …, —, °, ½ and \\unknownentity.\n"
+  },
+  "special strings": {
+    "ascii": "Dashes -- and --- and dots... and a softhyphen, and ---- four.\n",
+    "latin1": "Dashes -- and --- and dots... and a softhyphen, and ---- four.\n",
+    "utf-8": "Dashes – and — and dots… and a softhyphen, and —- four.\n"
+  },
+  "special strings off": {
+    "ascii": "Dashes -- and --- and dots... and a soft\\-hyphen.\n",
+    "latin1": "Dashes -- and --- and dots... and a soft\\-hyphen.\n",
+    "utf-8": "Dashes -- and --- and dots... and a soft\\-hyphen.\n"
+  },
+  "smart quotes": {
+    "ascii": "\"Double\" and 'single' quotes, it's \"nested 'inner' here\".\n",
+    "latin1": "\"Double\" and 'single' quotes, it's \"nested 'inner' here\".\n",
+    "utf-8": "“Double” and ’single’ quotes, it’s “nested ‘inner’ here”.\n"
+  },
+  "smart quotes in german": {
+    "ascii": "\"Zitat\" und 'einfach'.\n",
+    "latin1": "\"Zitat\" und 'einfach'.\n",
+    "utf-8": "„Zitat“ und ’einfach’.\n"
+  },
+  "smart quotes in french": {
+    "ascii": "\"Citation\" et l'apostrophe.\n",
+    "latin1": "\"Citation\" et l'apostrophe.\n",
+    "utf-8": "« Citation » et l’apostrophe.\n"
+  },
+  "sub and superscripts": {
+    "ascii": "H_2O and E=mc^2 and a_{sub script} and x^{super} and a_b^c.\n",
+    "latin1": "H_2O and E=mc^2 and a_{sub script} and x^{super} and a_b^c.\n",
+    "utf-8": "H_2O and E=mc^2 and a_{sub script} and x^{super} and a_b^c.\n"
+  },
+  "sub and superscripts off": {
+    "ascii": "H_2O and x^2.\n",
+    "latin1": "H_2O and x^2.\n",
+    "utf-8": "H_2O and x^2.\n"
+  },
+  "timestamps": {
+    "ascii": "On <2026-03-04 Wed> and [2026-03-04 Wed 10:00]--[2026-03-05 Thu 11:00]\nand <2026-03-04 Wed 10:00-11:00> and <2026-3-4> end.\n",
+    "latin1": "On <2026-03-04 Wed> and [2026-03-04 Wed 10:00]--[2026-03-05 Thu 11:00]\nand <2026-03-04 Wed 10:00-11:00> and <2026-3-4> end.\n",
+    "utf-8": "On <2026-03-04 Wed> and [2026-03-04 Wed 10:00]–[2026-03-05 Thu 11:00]\nand <2026-03-04 Wed 10:00-11:00> and <2026-3-4> end.\n"
+  },
+  "timestamps off": {
+    "ascii": "On <2026-03-04 Wed> end.\n",
+    "latin1": "On <2026-03-04 Wed> end.\n",
+    "utf-8": "On <2026-03-04 Wed> end.\n"
+  },
+  "statistics cookies and targets": {
+    "ascii": "Progress [2/3] and [50%] and a radio target then radio target again.\n",
+    "latin1": "Progress [2/3] and [50%] and a radio target then radio target again.\n",
+    "utf-8": "Progress [2/3] and [50%] and a radio target then radio target again.\n"
+  },
+  "export snippets": {
+    "ascii": "A raw ascii b c d.\n",
+    "latin1": "A raw ascii b c d.\n",
+    "utf-8": "A raw ascii b c d.\n"
+  },
+  "macros": {
+    "ascii": "Hello World on by .\n",
+    "latin1": "Hello World on by .\n",
+    "utf-8": "Hello World on by .\n"
+  },
+  "line break in a heading and an item": {
+    "ascii": "1 Title \\\\\n==========\n\n  - item\n    next\n  - description\n",
+    "latin1": "1 Title \\\\\n==========\n\n  - item\n    next\n  - description\n",
+    "utf-8": "1 Title \\\\\n══════════\n\n  • item\n    next\n  • description\n"
+  },
+  "non-ascii text in each charset": {
+    "ascii": "Zürich, café, naïve, 日本語, “quotes”, — dash, … dots.\n",
+    "latin1": "Zürich, café, naïve, 日本語, “quotes”, — dash, … dots.\n",
+    "utf-8": "Zürich, café, naïve, 日本語, “quotes”, — dash, … dots.\n"
+  },
+  "german words in each charset": {
+    "ascii": "                                 ______\n\n                                  ÜBER\n                                 ______\n\n\nInhaltsverzeichnis\n__________________\n\n1. Abschnitt\n\n\n1 Abschnitt\n===========\n\n  Fußnote[1] und [Verweis].\n\n   a \n  Tabelle 1 Tabelle\n\n  ,----\n  | echo\n  `----\n  Programmlisting 1 Programm\n\n\n[Verweis] siehe Abschnitt 1\n\n\n\nFußnoten\n________\n\n[1] Notiz.\n",
+    "latin1": "                                 ______\n\n                                  ÜBER\n                                 ______\n\n\nInhaltsverzeichnis\n__________________\n\n1. Abschnitt\n\n\n1 Abschnitt\n===========\n\n  Fußnote[1] und [Verweis].\n\n   a \n  Tabelle 1 Tabelle\n\n  ,----\n  | echo\n  `----\n  Programmlisting 1 Programm\n\n\n[Verweis] siehe Abschnitt 1\n\n\n\nFußnoten\n________\n\n[1] Notiz.\n",
+    "utf-8": "                                 ━━━━━━\n                                  ÜBER\n                                 ━━━━━━\n\n\nInhaltsverzeichnis\n──────────────────\n\n1. Abschnitt\n\n\n1 Abschnitt\n═══════════\n\n  Fußnote[1] und [Verweis].\n\n  ━━━\n   a \n  ━━━\n  Tabelle 1 Tabelle\n\n  ┌────\n  │ echo\n  └────\n  Programmlisting 1 Programm\n\n\n[Verweis] siehe Abschnitt 1\n\n\n\nFußnoten\n────────\n\n[1] Notiz.\n"
+  },
+  "french words in each charset": {
+    "ascii": "Sommaire\n________\n\n1. Partie\n\n\n1 Partie\n========\n\n  Note[1] et [renvoi] et [BROKEN LINK: nulle part].\n\n   a \n  Tableau 1 : Tableau\n\n\n[renvoi] cf. section 1\n\n\n\nNotes de bas de page\n____________________\n\n[1] Une note.\n",
+    "latin1": "Table des matières\n__________________\n\n1. Partie\n\n\n1 Partie\n========\n\n  Note[1] et [renvoi] et [BROKEN LINK: nulle part].\n\n   a \n  Tableau 1 : Tableau\n\n\n[renvoi] cf. section 1\n\n\n\nNotes de bas de page\n____________________\n\n[1] Une note.\n",
+    "utf-8": "Table des matières\n──────────────────\n\n1. Partie\n\n\n1 Partie\n════════\n\n  Note[1] et [renvoi] et [BROKEN LINK: nulle part].\n\n  ━━━\n   a \n  ━━━\n  Tableau 1 : Tableau\n\n\n[renvoi] cf. section 1\n\n\n\nNotes de bas de page\n────────────────────\n\n[1] Une note.\n"
+  },
+  "japanese words": {
+    "ascii": "目次\n____\n\n1. 節\n\n\n1 節\n====\n\n  本文[1]。\n\n\n\n脚注\n____\n\n[1] 注。\n",
+    "latin1": "目次\n____\n\n1. 節\n\n\n1 節\n====\n\n  本文[1]。\n\n\n\n脚注\n____\n\n[1] 注。\n",
+    "utf-8": "目次\n────\n\n1. 節\n\n\n1 節\n════\n\n  本文[1]。\n\n\n\n脚注\n────\n\n[1] 注。\n"
+  }
+}
