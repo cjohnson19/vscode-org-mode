@@ -2,29 +2,20 @@ import * as vscode from 'vscode';
 import * as Utils from './utils';
 
 export function insertHeadingRespectContent(textEditor: vscode.TextEditor, edit: vscode.TextEditorEdit) {
-        const document = textEditor.document;
-        const cursorPos = Utils.getCursorPosition();
-        const curLine = Utils.getLine(document, cursorPos);
-        const endOfLine = curLine.length;
-        let insertPos = new vscode.Position(cursorPos.line, endOfLine);
+    const document = textEditor.document;
+    const cursorPos = Utils.getCursorPosition();
 
-        let sibling;
-        const headerPrefix = Utils.getHeaderPrefix(curLine);
+    // As in Org, the new heading is a sibling of the heading whose section holds the
+    // cursor and goes after that heading's whole subtree. Text before the first header
+    // has no such heading: a top-level heading goes after that text.
+    const headerLine = Utils.findSectionHeaderLine(document, cursorPos.line);
+    const sectionStart = new vscode.Position(headerLine ?? cursorPos.line, 0);
+    const headerPrefix = Utils.getHeaderPrefix(Utils.getLine(document, sectionStart));
+    const insertPos = Utils.findEndOfContent(document, sectionStart, headerPrefix);
 
-        if(headerPrefix) {
-            sibling = headerPrefix;
-            insertPos = Utils.findEndOfContent(document, cursorPos, sibling);
-        } else {
-            const parentHeader = Utils.findParentPrefix(document, cursorPos) || "*";
-            sibling = parentHeader;
-            insertPos = Utils.findEndOfContent(document, cursorPos, Utils.getPrefix(curLine));
-        }
-
-        if(sibling) {
-            edit.insert(insertPos, "\n" + sibling + " ");
-            Utils.moveToEndOfLine(textEditor, new vscode.Position(insertPos.line, 0));
-            textEditor.revealRange(new vscode.Range(new vscode.Position(insertPos.line, 0), insertPos));     // jump screen so cursor is in view
-        }
+    edit.insert(insertPos, "\n" + (headerPrefix || "*") + " ");
+    Utils.moveToEndOfLine(textEditor, insertPos);
+    textEditor.revealRange(new vscode.Range(insertPos, insertPos));     // jump screen so cursor is in view
 }
 
 export function insertChild(textEditor: vscode.TextEditor, edit: vscode.TextEditorEdit) {

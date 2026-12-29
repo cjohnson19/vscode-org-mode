@@ -15,6 +15,8 @@ export interface ISimpleDateTime extends ISimpleDate {
     minutes: number;
 }
 
+export type TimestampKind = "active" | "inactive";
+
 export function parseDate(dateString: string): ISimpleDate {
     const dateRegExp = /(\d{4})-(\d{1,2})-(\d{1,2})/;
     const dateResult = dateRegExp.exec(dateString);
@@ -38,7 +40,7 @@ export function isValidSimpleDate(datetime: ISimpleDate): boolean {
     return Boolean(datetime.year) && Boolean(datetime.month) && Boolean(datetime.day);
 }
 
-export function buildDateString(datetime: ISimpleDate): string {
+export function buildDateString(datetime: ISimpleDate, kind: TimestampKind): string {
     const { year, month, day, weekday } = datetime;
 
     let dateString = `${year}-${month}-${day}`;
@@ -49,7 +51,7 @@ export function buildDateString(datetime: ISimpleDate): string {
         dateString = `${dateString} ${weekday}`;
     }
 
-    return `[${dateString}]`;
+    return kind === "active" ? `<${dateString}>` : `[${dateString}]`;
 }
 
 export function buildDateTimeString(datetime: ISimpleDateTime): string {
@@ -127,7 +129,7 @@ export function modifyDate(dateString: string, action: string): string {
         newDate.weekday = undefined;
     }
 
-    return buildDateString(newDate);
+    return buildDateString(newDate, dateString.startsWith("<") ? "active" : "inactive");
 }
 
 export function getClockTotal(line) {

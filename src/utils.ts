@@ -34,18 +34,10 @@ export function getPrefix(line: string) {
     }
 }
 
-export function findParentPrefix(document: vscode.TextDocument, pos: vscode.Position) {
-    const thisLinePrefix = getHeaderPrefix(getLine(document, pos));
-    let curLine = pos.line;
-    let curLinePrefix = "";
-
-    while (curLine > 0 && curLinePrefix === thisLinePrefix) {
-        curLine--;
-        const curLineContent = getLine(document, new vscode.Position(curLine, 0));
-        curLinePrefix = getHeaderPrefix(curLineContent);
-    }
-
-    return curLinePrefix;
+/** The header line of the section that holds `line`, or undefined before the first header. */
+export function findSectionHeaderLine(document: vscode.TextDocument, line: number): number | undefined {
+    const linesUpward = Array.from({ length: line + 1 }, (_, i) => line - i);
+    return linesUpward.find((candidate) => getHeaderPrefix(document.lineAt(candidate).text) !== "");
 }
 
 export function findBeginningOfSectionWithHeader(document: vscode.TextDocument, pos: vscode.Position, levelSym: string = "") {
@@ -100,29 +92,17 @@ export function findEndOfSection(document: vscode.TextDocument, pos: vscode.Posi
 
 // TODO: write findEndOfSection
 export function findEndOfContent(document: vscode.TextDocument, pos: vscode.Position, levelSym: string = "") {
-    if (pos.line === document.lineCount - 1) {
-        return new vscode.Position(pos.line, getLine(document, pos).length);
-    }
     let sectionRegex = getSectionRegex(levelSym);
     if (levelSym.startsWith("*")) {      // add an extra star so that content stops at next header of same level
         const numStars = getStarPrefixCount(levelSym) + 1;
         sectionRegex = new RegExp(`\\*{${numStars},}`);
     }
 
-    let curLine = pos.line;
-    let curPos;
-    let curLinePrefix;
+    const linesAfter = Array.from({ length: document.lineCount - pos.line - 1 }, (_, i) => pos.line + 1 + i);
+    const nextSection = linesAfter.find((line) => !inSubsection(getPrefix(document.lineAt(line).text), sectionRegex));
+    const lastLine = (nextSection ?? document.lineCount) - 1;
 
-    do {
-        curLine++;
-        curPos = new vscode.Position(curLine, 0);
-        curLinePrefix = getPrefix(getLine(document, curPos));
-    } while (curLine < document.lineCount - 1 && inSubsection(curLinePrefix, sectionRegex));
-
-
-    return (curLine !== document.lineCount - 1) ? new vscode.Position(curPos.line - 1, getLine(document, new vscode.Position(curPos.line - 1, 0)).length + 1) :
-        new vscode.Position(curPos.line, getLine(document, new vscode.Position(curPos.line, 0)).length + 1);
-
+    return document.lineAt(lastLine).range.end;
 }
 
 export function inSubsection(linePrefix: string, sectionRegex: RegExp) {

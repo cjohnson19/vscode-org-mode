@@ -1,5 +1,6 @@
 import * as vscode from 'vscode';
 import * as assert from 'assert';
+import * as datefns from 'date-fns';
 
 interface TestEditorOptions {
     language?: string;
@@ -22,8 +23,6 @@ function move(editor: vscode.TextEditor, line: number, col: number) {
 function select(editor: vscode.TextEditor, range: vscode.Range) {
     editor.selection = new vscode.Selection(range.start, range.end);
 }
-
-const weekdayArray = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 
 suite('Commands', () => {
 
@@ -176,6 +175,19 @@ suite('Commands', () => {
         });
     });
 
+    test('IncrementContext on timestamps', async () => {
+        const initial = '<2017-04-04 Tue> [2017-04-04 Tue]';
+        const expected = '<2017-04-05 Wed> [2017-04-05 Wed]';
+
+        await inTextEditor({ language: 'org', content: initial }, async (editor, document) => {
+            move(editor, 0, 3);
+            await vscode.commands.executeCommand('org.incrementContext');
+            move(editor, 0, 20);
+            await vscode.commands.executeCommand('org.incrementContext');
+            assert.equal(document.getText(), expected);
+        });
+    });
+
     test('DemoteSubtree', async () => {
         const initial = `* Header 1
 ** Subheader
@@ -208,12 +220,8 @@ suite('Commands', () => {
 
     test('Timestamp', async () => {
         // TODO: Need to find a way to somehow mock Date
-        const now = new Date();
-        const datePart = now.toISOString().slice(0, 10);
-        const dayOfWeek = weekdayArray[now.getDay()];
-
         const initial = '';
-        const expected = `<${datePart} ${dayOfWeek}>`;
+        const expected = `<${datefns.format(new Date(), 'YYYY-MM-DD ddd')}>`;
 
         await inTextEditor({ language: 'org', content: initial }, async (_, document) => {
             await vscode.commands.executeCommand('org.timestamp');

@@ -144,7 +144,7 @@
                 },
                 "org.addLeftZero": {
                     "type": "boolean",
-                    "default": false,
+                    "default": true,
                     "description": "Add left zero to single-digit dates and months."
                 },
                 "org.clockInOutSeparator": {

@@ -6,7 +6,7 @@ export function insertTimestamp(textEditor: vscode.TextEditor, edit: vscode.Text
     const cursorPos = Utils.getCursorPosition();
 
     const dateObject = Datetime.currentDate();
-    const dateString = Datetime.buildDateString(dateObject);
+    const dateString = Datetime.buildDateString(dateObject, "active");
 
     edit.insert(cursorPos, dateString);
 }
