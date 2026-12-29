@@ -1,0 +1,960 @@
+[
+  {
+    "name": "entry: end of file",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "entry",
+    "target": {
+      "type": "file"
+    },
+    "template": "* TODO %?\n  note",
+    "existing": "#+TITLE: Inbox\n* Old\nbody\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"#+TITLE: Inbox\\n* Old\\nbody\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" entry (file ,file) \"* TODO %?\\n  note\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "entry: end of file without a final newline",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "entry",
+    "target": {
+      "type": "file"
+    },
+    "template": "* New",
+    "existing": "* Old",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Old\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" entry (file ,file) \"* New\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "entry: blank lines at the end of the file go",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "entry",
+    "target": {
+      "type": "file"
+    },
+    "template": "* New",
+    "existing": "* Old\n\n\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Old\\n\\n\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" entry (file ,file) \"* New\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "entry: empty file",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "entry",
+    "target": {
+      "type": "file"
+    },
+    "template": "* New\nbody",
+    "existing": "",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" entry (file ,file) \"* New\\nbody\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "entry: prepend goes before the first heading",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "entry",
+    "target": {
+      "type": "file"
+    },
+    "template": "* New",
+    "existing": "intro\n\n* Old\n",
+    "options": {
+      "prepend": true
+    },
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"intro\\n\\n* Old\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" entry (file ,file) \"* New\" :immediate-finish t :prepend t))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "entry: prepend in a file without headings",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "entry",
+    "target": {
+      "type": "file"
+    },
+    "template": "* New",
+    "existing": "intro\n",
+    "options": {
+      "prepend": true
+    },
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"intro\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" entry (file ,file) \"* New\" :immediate-finish t :prepend t))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "entry: last child of a headline",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "entry",
+    "target": {
+      "type": "file+headline",
+      "headline": "Tasks"
+    },
+    "template": "* TODO New\nbody",
+    "existing": "* Tasks\n** One\ntext\n\n* Other\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Tasks\\n** One\\ntext\\n\\n* Other\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" entry (file+headline ,file \"Tasks\") \"* TODO New\\nbody\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "entry: headline without children",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "entry",
+    "target": {
+      "type": "file+headline",
+      "headline": "Tasks"
+    },
+    "template": "* New",
+    "existing": "* Tasks\n* Other\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Tasks\\n* Other\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" entry (file+headline ,file \"Tasks\") \"* New\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "entry: headline is created when missing",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "entry",
+    "target": {
+      "type": "file+headline",
+      "headline": "Tasks"
+    },
+    "template": "* New",
+    "existing": "* Other\ntext",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Other\\ntext\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" entry (file+headline ,file \"Tasks\") \"* New\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "entry: headline is found whatever its keyword and tags",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "entry",
+    "target": {
+      "type": "file+headline",
+      "headline": "Tasks"
+    },
+    "template": "* New",
+    "existing": "* TODO [#A] Tasks :tag:\n* Tasks elsewhere\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* TODO [#A] Tasks :tag:\\n* Tasks elsewhere\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" entry (file+headline ,file \"Tasks\") \"* New\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "differs": true,
+    "name": "entry: the parent's statistics cookie is updated",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "entry",
+    "target": {
+      "type": "file+headline",
+      "headline": "Tasks"
+    },
+    "template": "* TODO New",
+    "existing": "* Tasks [1/1]\n** DONE One\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Tasks [1/1]\\n** DONE One\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" entry (file+headline ,file \"Tasks\") \"* TODO New\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "entry: headline match ignores case",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "entry",
+    "target": {
+      "type": "file+headline",
+      "headline": "tasks"
+    },
+    "template": "* New",
+    "existing": "* Other\n** Tasks\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Other\\n** Tasks\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" entry (file+headline ,file \"tasks\") \"* New\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "entry: prepend is the first child",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "entry",
+    "target": {
+      "type": "file+headline",
+      "headline": "Tasks"
+    },
+    "template": "* New",
+    "existing": "* Tasks\nbody\n** One\n* Other\n",
+    "options": {
+      "prepend": true
+    },
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Tasks\\nbody\\n** One\\n* Other\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" entry (file+headline ,file \"Tasks\") \"* New\" :immediate-finish t :prepend t))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "entry: prepend under a headline with no child",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "entry",
+    "target": {
+      "type": "file+headline",
+      "headline": "Tasks"
+    },
+    "template": "* New",
+    "existing": "* Tasks\nbody\n\n* Other\n",
+    "options": {
+      "prepend": true
+    },
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Tasks\\nbody\\n\\n* Other\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" entry (file+headline ,file \"Tasks\") \"* New\" :immediate-finish t :prepend t))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "entry: outline path",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "entry",
+    "target": {
+      "type": "file+olp",
+      "olp": [
+        "Projects",
+        "Home"
+      ]
+    },
+    "template": "* New",
+    "existing": "* Home\n* Projects\n** Work\n** Home\n*** Old\n** Garden\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Home\\n* Projects\\n** Work\\n** Home\\n*** Old\\n** Garden\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" entry (file+olp ,file \"Projects\" \"Home\") \"* New\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "entry: subtree levels follow the target",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "entry",
+    "target": {
+      "type": "file+olp",
+      "olp": [
+        "A",
+        "B"
+      ]
+    },
+    "template": "* New :tag:\n** Sub\ntext\n*** Subsub",
+    "existing": "* A\n** B\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* A\\n** B\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" entry (file+olp ,file \"A\" \"B\") \"* New :tag:\\n** Sub\\ntext\\n*** Subsub\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "entry: one empty line around",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "entry",
+    "target": {
+      "type": "file+headline",
+      "headline": "Tasks"
+    },
+    "template": "* New",
+    "existing": "* Tasks\n** One\n* Other\n",
+    "options": {
+      "emptyLines": 1
+    },
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Tasks\\n** One\\n* Other\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" entry (file+headline ,file \"Tasks\") \"* New\" :immediate-finish t :empty-lines 1))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "entry: empty lines before only",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "entry",
+    "target": {
+      "type": "file"
+    },
+    "template": "* New",
+    "existing": "* Old\n",
+    "options": {
+      "emptyLinesBefore": 2
+    },
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Old\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" entry (file ,file) \"* New\" :immediate-finish t :empty-lines-before 2))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "entry: empty lines after only",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "entry",
+    "target": {
+      "type": "file+headline",
+      "headline": "Tasks"
+    },
+    "template": "* New",
+    "existing": "* Tasks\n* Other\n",
+    "options": {
+      "emptyLinesAfter": 1
+    },
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Tasks\\n* Other\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" entry (file+headline ,file \"Tasks\") \"* New\" :immediate-finish t :empty-lines-after 1))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "entry: regexp on a heading",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "entry",
+    "target": {
+      "type": "file+regexp",
+      "regexp": "^\\*+ Inbox"
+    },
+    "template": "* New",
+    "existing": "* Top\n** Inbox\n*** Old\n* Other\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Top\\n** Inbox\\n*** Old\\n* Other\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" entry (file+regexp ,file \"^\\\\*+ Inbox\") \"* New\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "entry: regexp in body text",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "entry",
+    "target": {
+      "type": "file+regexp",
+      "regexp": "MARK"
+    },
+    "template": "* New",
+    "existing": "* Top\nsome MARK here\n* Other\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Top\\nsome MARK here\\n* Other\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" entry (file+regexp ,file \"MARK\") \"* New\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "entry: template is not a subtree",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "entry",
+    "target": {
+      "type": "file"
+    },
+    "template": "just text",
+    "existing": "* Old\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Old\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" entry (file ,file) \"just text\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "entry: two entries in one template",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "entry",
+    "target": {
+      "type": "file+headline",
+      "headline": "Tasks"
+    },
+    "template": "* One\n* Two\n** Sub",
+    "existing": "* Tasks\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Tasks\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" entry (file+headline ,file \"Tasks\") \"* One\\n* Two\\n** Sub\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "item: appended to the list under the headline",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "item",
+    "target": {
+      "type": "file+headline",
+      "headline": "Tasks"
+    },
+    "template": "- new",
+    "existing": "* Tasks\n- a\n- b\n\n* Other\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Tasks\\n- a\\n- b\\n\\n* Other\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" item (file+headline ,file \"Tasks\") \"- new\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "item: prepended to the list",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "item",
+    "target": {
+      "type": "file+headline",
+      "headline": "Tasks"
+    },
+    "template": "- new",
+    "existing": "* Tasks\ntext\n- a\n- b\n* Other\n",
+    "options": {
+      "prepend": true
+    },
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Tasks\\ntext\\n- a\\n- b\\n* Other\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" item (file+headline ,file \"Tasks\") \"- new\" :immediate-finish t :prepend t))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "item: no list under the headline",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "item",
+    "target": {
+      "type": "file+headline",
+      "headline": "Tasks"
+    },
+    "template": "- new",
+    "existing": "* Tasks\ntext\n\n* Other\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Tasks\\ntext\\n\\n* Other\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" item (file+headline ,file \"Tasks\") \"- new\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "item: no list, prepend goes after the planning line and drawer",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "item",
+    "target": {
+      "type": "file+headline",
+      "headline": "Tasks"
+    },
+    "template": "- new",
+    "existing": "* Tasks\nSCHEDULED: <2027-01-05 Tue>\n:PROPERTIES:\n:A: 1\n:END:\ntext\n* Other\n",
+    "options": {
+      "prepend": true
+    },
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Tasks\\nSCHEDULED: <2027-01-05 Tue>\\n:PROPERTIES:\\n:A: 1\\n:END:\\ntext\\n* Other\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" item (file+headline ,file \"Tasks\") \"- new\" :immediate-finish t :prepend t))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "item: bullet is added to plain text",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "item",
+    "target": {
+      "type": "file+headline",
+      "headline": "Tasks"
+    },
+    "template": "new\nmore",
+    "existing": "* Tasks\n- a\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Tasks\\n- a\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" item (file+headline ,file \"Tasks\") \"new\\nmore\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "item: indented list",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "item",
+    "target": {
+      "type": "file+headline",
+      "headline": "Tasks"
+    },
+    "template": "- new\n  more",
+    "existing": "* Tasks\n  - a\n    - nested\n  - b\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Tasks\\n  - a\\n    - nested\\n  - b\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" item (file+headline ,file \"Tasks\") \"- new\\n  more\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "item: numbered list continues",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "item",
+    "target": {
+      "type": "file+headline",
+      "headline": "Tasks"
+    },
+    "template": "- new",
+    "existing": "* Tasks\n1. a\n2. b\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Tasks\\n1. a\\n2. b\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" item (file+headline ,file \"Tasks\") \"- new\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "item: prepend to a numbered list",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "item",
+    "target": {
+      "type": "file+headline",
+      "headline": "Tasks"
+    },
+    "template": "- new",
+    "existing": "* Tasks\n1. a\n2. b\n",
+    "options": {
+      "prepend": true
+    },
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Tasks\\n1. a\\n2. b\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" item (file+headline ,file \"Tasks\") \"- new\" :immediate-finish t :prepend t))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "item: list bullet wins",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "item",
+    "target": {
+      "type": "file+headline",
+      "headline": "Tasks"
+    },
+    "template": "- new",
+    "existing": "* Tasks\n+ a\n+ b\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Tasks\\n+ a\\n+ b\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" item (file+headline ,file \"Tasks\") \"- new\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "item: file target finds the first list",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "item",
+    "target": {
+      "type": "file"
+    },
+    "template": "- new",
+    "existing": "intro\n\n- a\n- b\n\ntext\n* H\n- c\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"intro\\n\\n- a\\n- b\\n\\ntext\\n* H\\n- c\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" item (file ,file) \"- new\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "item: file target without a list",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "item",
+    "target": {
+      "type": "file"
+    },
+    "template": "- new",
+    "existing": "intro\n* H\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"intro\\n* H\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" item (file ,file) \"- new\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "item: file target without a list, prepend",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "item",
+    "target": {
+      "type": "file"
+    },
+    "template": "- new",
+    "existing": "intro\n* H\n",
+    "options": {
+      "prepend": true
+    },
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"intro\\n* H\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" item (file ,file) \"- new\" :immediate-finish t :prepend t))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "item: empty line between items",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "item",
+    "target": {
+      "type": "file+headline",
+      "headline": "Tasks"
+    },
+    "template": "- new",
+    "existing": "* Tasks\n- a\n- b\n",
+    "options": {
+      "emptyLines": 1
+    },
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Tasks\\n- a\\n- b\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" item (file+headline ,file \"Tasks\") \"- new\" :immediate-finish t :empty-lines 1))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "checkitem",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "checkitem",
+    "target": {
+      "type": "file+headline",
+      "headline": "Tasks"
+    },
+    "template": "- [ ] new",
+    "existing": "* Tasks\n- [X] a\n- [ ] b\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Tasks\\n- [X] a\\n- [ ] b\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" checkitem (file+headline ,file \"Tasks\") \"- [ ] new\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "table-line: appended to the table",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "table-line",
+    "target": {
+      "type": "file+headline",
+      "headline": "Log"
+    },
+    "template": "| new | 1 |",
+    "existing": "* Log\n| a | b |\n|---+---|\n| x | 10 |\n\n* Other\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Log\\n| a | b |\\n|---+---|\\n| x | 10 |\\n\\n* Other\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" table-line (file+headline ,file \"Log\") \"| new | 1 |\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "table-line: prepend goes after the first rule",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "table-line",
+    "target": {
+      "type": "file+headline",
+      "headline": "Log"
+    },
+    "template": "| new | 1 |",
+    "existing": "* Log\n| a | b |\n|---+---|\n| x | 10 |\n",
+    "options": {
+      "prepend": true
+    },
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Log\\n| a | b |\\n|---+---|\\n| x | 10 |\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" table-line (file+headline ,file \"Log\") \"| new | 1 |\" :immediate-finish t :prepend t))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "table-line: prepend without a rule",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "table-line",
+    "target": {
+      "type": "file+headline",
+      "headline": "Log"
+    },
+    "template": "| new | 1 |",
+    "existing": "* Log\n| x | 10 |\n",
+    "options": {
+      "prepend": true
+    },
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Log\\n| x | 10 |\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" table-line (file+headline ,file \"Log\") \"| new | 1 |\" :immediate-finish t :prepend t))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "table-line: no table yet",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "table-line",
+    "target": {
+      "type": "file+headline",
+      "headline": "Log"
+    },
+    "template": "| new | 1 |",
+    "existing": "* Log\ntext\n* Other\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Log\\ntext\\n* Other\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" table-line (file+headline ,file \"Log\") \"| new | 1 |\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "table-line: file target",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "table-line",
+    "target": {
+      "type": "file"
+    },
+    "template": "| longer cell | 1 |",
+    "existing": "intro\n| a | b |\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"intro\\n| a | b |\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" table-line (file ,file) \"| longer cell | 1 |\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "table-line: template is not a table line",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "table-line",
+    "target": {
+      "type": "file+headline",
+      "headline": "Log"
+    },
+    "template": "oops",
+    "existing": "* Log\n| a |\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Log\\n| a |\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" table-line (file+headline ,file \"Log\") \"oops\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "plain: end of file",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "plain",
+    "target": {
+      "type": "file"
+    },
+    "template": "some text\nmore",
+    "existing": "* Old\nbody\n\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Old\\nbody\\n\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" plain (file ,file) \"some text\\nmore\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "plain: start of file",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "plain",
+    "target": {
+      "type": "file"
+    },
+    "template": "some text",
+    "existing": "intro\n* Old\n",
+    "options": {
+      "prepend": true
+    },
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"intro\\n* Old\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" plain (file ,file) \"some text\" :immediate-finish t :prepend t))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "plain: end of the entry",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "plain",
+    "target": {
+      "type": "file+headline",
+      "headline": "Notes"
+    },
+    "template": "some text",
+    "existing": "* Notes\nbody\n\n** Child\n* Other\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Notes\\nbody\\n\\n** Child\\n* Other\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" plain (file+headline ,file \"Notes\") \"some text\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "plain: prepend goes after the meta data",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "plain",
+    "target": {
+      "type": "file+headline",
+      "headline": "Notes"
+    },
+    "template": "some text",
+    "existing": "* Notes\nSCHEDULED: <2027-01-05 Tue>\n:PROPERTIES:\n:A: 1\n:END:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:00]\n:END:\n\nbody\n",
+    "options": {
+      "prepend": true
+    },
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Notes\\nSCHEDULED: <2027-01-05 Tue>\\n:PROPERTIES:\\n:A: 1\\n:END:\\n:LOGBOOK:\\nCLOCK: [2027-01-05 Tue 09:00]\\n:END:\\n\\nbody\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" plain (file+headline ,file \"Notes\") \"some text\" :immediate-finish t :prepend t))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "plain: one empty line around",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "plain",
+    "target": {
+      "type": "file+headline",
+      "headline": "Notes"
+    },
+    "template": "some text",
+    "existing": "* Notes\nbody\n* Other\n",
+    "options": {
+      "emptyLines": 1
+    },
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Notes\\nbody\\n* Other\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" plain (file+headline ,file \"Notes\") \"some text\" :immediate-finish t :empty-lines 1))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  },
+  {
+    "name": "plain: regexp position",
+    "command": "capture",
+    "input": "‸",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "type": "plain",
+    "target": {
+      "type": "file+regexp",
+      "regexp": "MARK"
+    },
+    "template": " inserted",
+    "existing": "* Top\nsome MARK here\n* Other\n",
+    "options": {},
+    "form": "(progn (require (quote org-capture)) (require (quote org-id)) (let* ((file (make-temp-file \"oracle-capture\" nil \".org\" \"* Top\\nsome MARK here\\n* Other\\n\")) (org-id-locations-file (concat file \".ids\")) (org-id-track-globally nil) (org-capture-templates (list (backquote (\"x\" \"X\" plain (file+regexp ,file \"MARK\") \" inserted\" :immediate-finish t ))))) (unwind-protect (progn (org-capture nil \"x\") (message \"captured\") (with-current-buffer (find-buffer-visiting file) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer)))) (delete-file file))))"
+  }
+]

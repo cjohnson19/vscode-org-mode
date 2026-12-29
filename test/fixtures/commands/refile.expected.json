@@ -1,0 +1,97 @@
+{
+  "under a heading with a child": {
+    "output": "* Target\n** Child\nbody\n** Move me\ntext\n‸* Rest\n",
+    "message": "Refile to \"T\" in file /tmp/oracle-refile.org: done"
+  },
+  "under a heading without children": {
+    "output": "* Target\n** Move me\ntext\n‸* Rest\n",
+    "message": "Refile to \"T\" in file /tmp/oracle-refile.org: done"
+  },
+  "whole subtree goes down two levels": {
+    "output": "* A\n** Target\n*** Child\n*** Move me\n**** Sub\ntext\n***** Subsub\n‸* Rest\n",
+    "message": "Refile to \"T\" in file /tmp/oracle-refile.org: done"
+  },
+  "subtree comes up a level": {
+    "output": "* A\n** B\n‸* Target\n** Move me\n*** Sub\n",
+    "message": "Refile to \"T\" in file /tmp/oracle-refile.org: done"
+  },
+  "cursor in the body": {
+    "output": "* Target\n** Move me\ntext\n*** Sub\n‸* Rest\n",
+    "message": "Refile to \"T\" in file /tmp/oracle-refile.org: done"
+  },
+  "tags are realigned when the level changes": {
+    "output": "* Target\n** Move me                                                              :a:b:\n*** Sub                                                                   :c:\n‸",
+    "message": "Refile to \"T\" in file /tmp/oracle-refile.org: done"
+  },
+  "first heading's tags are realigned at the same level": {
+    "output": "* Target\n** Old\n** Move me                                                                :a:\n*** Sub :c:\n* Other\n‸",
+    "message": "Refile to \"T\" in file /tmp/oracle-refile.org: done"
+  },
+  "source ends the buffer without a newline": {
+    "output": "* Target\n** Child\n** Move me\ntext\n‸",
+    "message": "Refile to \"T\" in file /tmp/oracle-refile.org: done"
+  },
+  "target ends the buffer without a newline": {
+    "output": "‸* Target\n** Move me\ntext\n",
+    "message": "Refile to \"T\" in file /tmp/oracle-refile.org: done"
+  },
+  "blank lines travel with the subtree": {
+    "output": "* Target\nbody\n\n\n** Move me\ntext\n\n‸* Rest\n",
+    "message": "Refile to \"T\" in file /tmp/oracle-refile.org: done"
+  },
+  "target is the heading just before": {
+    "output": "* Target\n** Move me\n‸",
+    "message": "Refile to \"T\" in file /tmp/oracle-refile.org: done"
+  },
+  "target is already the parent": {
+    "output": "* Target\n‸** Sibling\n** Move me\n",
+    "message": "Refile to \"T\" in file /tmp/oracle-refile.org: done"
+  },
+  "to the top level of the file": {
+    "output": "* A\n‸* B\n* Move me\n** Sub\n",
+    "message": "Refile to \"T\" in file /tmp/oracle-refile.org: done"
+  },
+  "to the top level, last line unterminated": {
+    "output": "* A\n‸* B\n* Move me\n",
+    "message": "Refile to \"T\" in file /tmp/oracle-refile.org: done"
+  },
+  "reversed: first child": {
+    "output": "* Target\nbody\n** Move me\n** Child\n‸",
+    "message": "Refile to \"T\" in file /tmp/oracle-refile.org: done"
+  },
+  "reversed: before the first heading": {
+    "output": "intro\n* Move me\n* A\n‸* B\n",
+    "message": "Refile to \"T\" in file /tmp/oracle-refile.org: done"
+  },
+  "target inside the subtree": {
+    "output": "* ‸Move me\n** Target\n* Rest\n",
+    "error": "Cannot refile to position inside the tree or region"
+  },
+  "before the first heading": {
+    "output": "‸intro\n* Target\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "region of two subtrees": {
+    "output": "* Target\n** One\ntext\n** Two\n*** Sub\n‸* Rest\n",
+    "message": "Refile to \"T\" in file /tmp/oracle-refile.org: done"
+  },
+  "region that is not a run of subtrees": {
+    "output": "* Target\n‸One\ntext\n* Two\n* Rest\n",
+    "error": "The region is not a (sequence of) subtree(s)"
+  },
+  "another file: under a heading": {
+    "output": "‸* Rest\n",
+    "message": "refiled",
+    "value": "#+TITLE: Other\n* Target\n** Child\n** Move me\ntext\n* Later\n"
+  },
+  "another file: top level, no final newline": {
+    "output": "* A\n‸",
+    "message": "refiled",
+    "value": "* Existing\n* Move me                                                               :tag:\ntext\n"
+  },
+  "another file: empty": {
+    "output": "* A\n‸",
+    "message": "refiled",
+    "value": "* Move me\n"
+  }
+}

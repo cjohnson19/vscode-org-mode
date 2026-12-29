@@ -1,0 +1,101 @@
+{
+  "new archive file": {
+    "output": "* Project :work:\n‸** Other\n",
+    "message": "archived",
+    "value": "#    -*- mode: org -*-\n\n\nArchived entries from file /tmp/oracle/notes.org\n\n\n* TODO Task                                                          :urgent:\n:PROPERTIES:\n:ARCHIVE_TIME: 2027-01-05 Tue 09:05\n:ARCHIVE_FILE: /tmp/oracle/notes.org\n:ARCHIVE_OLPATH: Project\n:ARCHIVE_CATEGORY: notes\n:ARCHIVE_TODO: TODO\n:ARCHIVE_ITAGS: work\n:END:\nbody\n"
+  },
+  "new archive file: top-level entry": {
+    "output": "‸* Other\n",
+    "message": "archived",
+    "value": "#    -*- mode: org -*-\n\n\nArchived entries from file /tmp/oracle/notes.org\n\n\n* Task\n:PROPERTIES:\n:ARCHIVE_TIME: 2027-01-05 Tue 09:05\n:ARCHIVE_FILE: /tmp/oracle/notes.org\n:ARCHIVE_CATEGORY: notes\n:END:\nbody\n\n"
+  },
+  "existing archive file": {
+    "output": "‸* Other\n",
+    "message": "archived",
+    "value": "\nArchived entries from file /tmp/oracle/notes.org\n\n\n* Old\n\n* Task\n:PROPERTIES:\n:ARCHIVE_TIME: 2027-01-05 Tue 09:05\n:ARCHIVE_FILE: /tmp/oracle/notes.org\n:ARCHIVE_CATEGORY: notes\n:END:\nbody\n"
+  },
+  "existing archive file without a final newline": {
+    "output": "‸",
+    "message": "archived",
+    "value": "* Old\n* Task\n:PROPERTIES:\n:ARCHIVE_TIME: 2027-01-05 Tue 09:05\n:ARCHIVE_FILE: /tmp/oracle/notes.org\n:ARCHIVE_CATEGORY: notes\n:END:\n"
+  },
+  "empty archive file": {
+    "output": "‸",
+    "message": "archived",
+    "value": "#    -*- mode: org -*-\n\n\n* Task\n:PROPERTIES:\n:ARCHIVE_TIME: 2027-01-05 Tue 09:05\n:ARCHIVE_FILE: /tmp/oracle/notes.org\n:ARCHIVE_CATEGORY: notes\n:END:\n"
+  },
+  "deep entry comes up to level 1": {
+    "output": "* A\n** B\n‸",
+    "message": "archived",
+    "value": "* Old\n\n* Task                                                                    :x:\n:PROPERTIES:\n:ARCHIVE_TIME: 2027-01-05 Tue 09:05\n:ARCHIVE_FILE: /tmp/oracle/notes.org\n:ARCHIVE_OLPATH: A/B\n:ARCHIVE_CATEGORY: notes\n:END:\n** Sub                                                                    :y:\ntext\n"
+  },
+  "entry with planning and properties": {
+    "output": "‸",
+    "message": "archived",
+    "value": "* Old\n\n* DONE Task\nCLOSED: [2027-01-04 Mon 10:00]\n:PROPERTIES:\n:CUSTOM_ID: t1\n:ARCHIVE_TIME: 2027-01-05 Tue 09:05\n:ARCHIVE_FILE: /tmp/oracle/notes.org\n:ARCHIVE_CATEGORY: notes\n:ARCHIVE_TODO: DONE\n:END:\nbody\n"
+  },
+  "cursor in the body, blank lines after": {
+    "output": "‸* Other\n",
+    "message": "archived",
+    "value": "* Old\n\n* Task\n:PROPERTIES:\n:ARCHIVE_TIME: 2027-01-05 Tue 09:05\n:ARCHIVE_FILE: /tmp/oracle/notes.org\n:ARCHIVE_CATEGORY: notes\n:END:\nbody\n\n\n"
+  },
+  "last entry without a final newline": {
+    "output": "* Other\n‸",
+    "message": "archived",
+    "value": "* Old\n\n* Task\n:PROPERTIES:\n:ARCHIVE_TIME: 2027-01-05 Tue 09:05\n:ARCHIVE_FILE: /tmp/oracle/notes.org\n:ARCHIVE_CATEGORY: notes\n:END:\nbody\n"
+  },
+  "file tags and category": {
+    "output": "#+FILETAGS: :ft:\n#+CATEGORY: Cat\n* P :p:\n‸",
+    "message": "archived",
+    "value": "* Old\n\n* Task\n:PROPERTIES:\n:ARCHIVE_TIME: 2027-01-05 Tue 09:05\n:ARCHIVE_FILE: /tmp/oracle/notes.org\n:ARCHIVE_OLPATH: P\n:ARCHIVE_CATEGORY: Cat\n:ARCHIVE_ITAGS: ft p\n:END:\n"
+  },
+  "category property is inherited": {
+    "output": "* P\n:PROPERTIES:\n:CATEGORY: Prop\n:END:\n‸",
+    "message": "archived",
+    "value": "* Old\n\n* Task\n:PROPERTIES:\n:ARCHIVE_TIME: 2027-01-05 Tue 09:05\n:ARCHIVE_FILE: /tmp/oracle/notes.org\n:ARCHIVE_OLPATH: P\n:ARCHIVE_CATEGORY: Prop\n:END:\n"
+  },
+  "under a heading that is not there": {
+    "output": "‸",
+    "message": "archived",
+    "value": "* Old\ntext\n\n* Archived\n\n** Task\n:PROPERTIES:\n:ARCHIVE_TIME: 2027-01-05 Tue 09:05\n:ARCHIVE_FILE: /tmp/oracle/notes.org\n:ARCHIVE_CATEGORY: notes\n:END:\nbody\n"
+  },
+  "under a heading that is there": {
+    "output": "‸",
+    "message": "archived",
+    "value": "* Archived\n** Earlier\ntext\n\n** Task\n:PROPERTIES:\n:ARCHIVE_TIME: 2027-01-05 Tue 09:05\n:ARCHIVE_FILE: /tmp/oracle/notes.org\n:ARCHIVE_CATEGORY: notes\n:END:\nbody\n* Later\n"
+  },
+  "under a heading with tags": {
+    "output": "‸",
+    "message": "archived",
+    "value": "* Archived :ARCHIVE:\n\n** Task\n:PROPERTIES:\n:ARCHIVE_TIME: 2027-01-05 Tue 09:05\n:ARCHIVE_FILE: /tmp/oracle/notes.org\n:ARCHIVE_CATEGORY: notes\n:END:\n"
+  },
+  "under a level 2 heading in a new file": {
+    "output": "‸",
+    "message": "archived",
+    "value": "#    -*- mode: org -*-\n\n\nArchived entries from file /tmp/oracle/notes.org\n\n\n** Deep\n\n*** Task\n:PROPERTIES:\n:ARCHIVE_TIME: 2027-01-05 Tue 09:05\n:ARCHIVE_FILE: /tmp/oracle/notes.org\n:ARCHIVE_CATEGORY: notes\n:END:\n**** Sub\n"
+  },
+  "same file under a heading": {
+    "output": "* P :p:\n‸* Other\n\n* Archived Tasks\n\n** Task                                                                   :p:\n:PROPERTIES:\n:ARCHIVE_TIME: 2027-01-05 Tue 09:05\n:ARCHIVE_FILE: /tmp/oracle/notes.org\n:ARCHIVE_OLPATH: P\n:ARCHIVE_CATEGORY: notes\n:ARCHIVE_ITAGS: p\n:END:\nbody\n",
+    "message": "archived"
+  },
+  "same file, heading exists": {
+    "output": "* Archived Tasks\n** Earlier\n\n** TODO Task                                                          :p:own:\n:PROPERTIES:\n:ARCHIVE_TIME: 2027-01-05 Tue 09:05\n:ARCHIVE_FILE: /tmp/oracle/notes.org\n:ARCHIVE_OLPATH: P\n:ARCHIVE_CATEGORY: notes\n:ARCHIVE_TODO: TODO\n:ARCHIVE_ITAGS: p\n:END:\nbody\n* P :p:\n‸* Other\n",
+    "message": "archived"
+  },
+  "same file, entry is last": {
+    "output": "* P\n‸* Archived Tasks\n\n** Task\n:PROPERTIES:\n:ARCHIVE_TIME: 2027-01-05 Tue 09:05\n:ARCHIVE_FILE: /tmp/oracle/notes.org\n:ARCHIVE_OLPATH: P\n:ARCHIVE_CATEGORY: notes\n:END:\nbody\n",
+    "message": "archived"
+  },
+  "#+ARCHIVE keyword names a heading in the file": {
+    "output": "#+ARCHIVE: ::* Done\n‸* Other\n\n* Done\n\n** Task\n:PROPERTIES:\n:ARCHIVE_TIME: 2027-01-05 Tue 09:05\n:ARCHIVE_FILE: /tmp/oracle/notes.org\n:ARCHIVE_CATEGORY: notes\n:END:\n",
+    "message": "archived"
+  },
+  "ARCHIVE property is inherited": {
+    "output": "* P\n:PROPERTIES:\n:ARCHIVE: ::* Shelf\n:END:\n‸* Other\n\n* Shelf\n\n** Task\n:PROPERTIES:\n:ARCHIVE_TIME: 2027-01-05 Tue 09:05\n:ARCHIVE_FILE: /tmp/oracle/notes.org\n:ARCHIVE_OLPATH: P\n:ARCHIVE_CATEGORY: notes\n:END:\n",
+    "message": "archived"
+  },
+  "before the first heading": {
+    "output": "‸intro\n* Task\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  }
+}

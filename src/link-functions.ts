@@ -1,7 +1,9 @@
 import * as os from "os";
 import * as vscode from "vscode";
 import { dirname, resolve } from "path";
-import { getExternalLinkSchemes, getKeywords } from "./utils";
+import { findEntryById } from "./link-commands";
+import { parsedDocument } from "./org-document";
+import { getExternalLinkSchemes } from "./utils";
 
 /**
  * Types of searches that can be made in addition to matching a file name.
@@ -208,7 +210,7 @@ function findHeadline(
 ): vscode.Range | undefined {
   const target = upperCaseWords(normalize(s));
   if (target.length === 0) return undefined;
-  const todos = (getKeywords() ?? []).filter(Boolean);
+  const todos = parsedDocument(doc).settings.todo.all;
   const todoRe = todos.length > 0
     ? new RegExp(`^(?:${todos.map(escapeRe).join("|")})[ \\t]+`)
     : null;
@@ -306,12 +308,41 @@ function linkBodyAtCursor(editor: vscode.TextEditor): string | undefined {
 }
 
 async function dispatchLink(sourceDoc: vscode.TextDocument, body: string) {
+  if (body.startsWith(ID_LINK_PREFIX)) {
+    await openIdLink(sourceDoc, body.slice(ID_LINK_PREFIX.length));
+    return;
+  }
   const link = linkProperties(body);
   if (link) {
     await openFileLink(sourceDoc, link);
   } else {
     await openExternal(body);
   }
+}
+
+const ID_LINK_PREFIX = "id:";
+
+/** Follows `id:ID` and `id:ID::search`: the entry with that ID property, wherever it is. */
+async function openIdLink(sourceDoc: vscode.TextDocument, body: string) {
+  const separator = body.indexOf("::");
+  const id = separator === -1 ? body : body.slice(0, separator);
+  const search = separator === -1 ? undefined : parseSearchOption(body.slice(separator + 2));
+  const entry = await findEntryById(id, sourceDoc);
+  if (!entry) {
+    vscode.window.showWarningMessage(`Cannot find entry with ID "${id}"`);
+    return;
+  }
+  const targetDoc = await vscode.workspace.openTextDocument(entry.uri);
+  const position =
+    (search && optionRange(targetDoc, search)?.start) ?? targetDoc.positionAt(entry.offset);
+  const editor = await vscode.window.showTextDocument(targetDoc, {
+    selection: new vscode.Range(position, position),
+    preview: false,
+  });
+  editor.revealRange(
+    new vscode.Range(position, position),
+    vscode.TextEditorRevealType.InCenterIfOutsideViewport,
+  );
 }
 
 async function openExternal(body: string) {

@@ -1,0 +1,376 @@
+[
+  {
+    "name": "on a heading",
+    "command": "store",
+    "input": "* Top\n** He‸ading\nbody\n",
+    "useId": "never",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "in the body of an entry",
+    "command": "store",
+    "input": "* Top\n** Heading\nbo‸dy\n",
+    "useId": "never",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "keyword, priority, tags and cookies are left out",
+    "command": "store",
+    "input": "* TODO [#A] Buy   milk [1/2] [50%] :shop:home:\n‸body\n",
+    "useId": "never",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "a commented heading",
+    "command": "store",
+    "input": "* COMMENT Hidden‸ notes\n",
+    "useId": "never",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "a heading with a link in it",
+    "command": "store",
+    "input": "* See [[https://example.com][the site]] ‸now\n",
+    "useId": "never",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "a heading with brackets",
+    "command": "store",
+    "input": "* Draft [v2] and a\\‸\n",
+    "useId": "never",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "a heading with a custom id",
+    "command": "store",
+    "input": "* Heading\n:PROPERTIES:\n:CUSTOM_ID: here\n:END:\nbo‸dy\n",
+    "useId": "never",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "a line before the first heading",
+    "command": "store",
+    "input": "#+TITLE: Notes\nsome   intro ‸text\n* Heading\n",
+    "useId": "never",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "a blank line before the first heading",
+    "command": "store",
+    "input": "‸\nintro\n* Heading\n",
+    "useId": "never",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "a comment line before the first heading",
+    "command": "store",
+    "input": "# remember ‸this\n* Heading\n",
+    "useId": "never",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "a parenthesized line before the first heading",
+    "command": "store",
+    "input": "  (an aside) ‸\n* Heading\n",
+    "useId": "never",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "on a target",
+    "command": "store",
+    "input": "* Heading\nsome <<my tar‸get>> here\n",
+    "useId": "never",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "next to a target is not on it",
+    "command": "store",
+    "input": "* Heading\nsome <<my target>> he‸re\n",
+    "useId": "never",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "on the name of an element",
+    "command": "store",
+    "input": "* Heading\n#+NAME: sa‸les\n| a | b |\n",
+    "useId": "never",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "in a table with a name",
+    "command": "store",
+    "input": "* Heading\n#+NAME: sales\n| a‸ | b |\n",
+    "useId": "never",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "in a source block with a name",
+    "command": "store",
+    "input": "* Heading\n#+NAME: setup\n#+BEGIN_SRC sh\necho‸ hi\n#+END_SRC\n",
+    "useId": "never",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "in a paragraph with a name",
+    "command": "store",
+    "input": "* Heading\n#+NAME: intro\nsome ‸text\n",
+    "useId": "never",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "a named element before the first heading",
+    "command": "store",
+    "input": "#+NAME: intro\nsome ‸text\n* Heading\n",
+    "useId": "never",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "a region",
+    "command": "store",
+    "input": "* Heading\nsome ⁁chosen   words‸ here\n",
+    "useId": "never",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "a region over lines",
+    "command": "store",
+    "input": "* Heading\n⁁one\ntwo‸\n",
+    "useId": "never",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "a region with search syntax",
+    "command": "store",
+    "input": "* Heading\n⁁* (starred)‸\n",
+    "useId": "never",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "an id is used when the entry has one",
+    "command": "store",
+    "input": "* Top\n** Heading\n:PROPERTIES:\n:ID: abc-123\n:END:\nbo‸dy\n",
+    "useId": "useExisting",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id (quote use-existing))) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "an id is ignored unless asked for",
+    "command": "store",
+    "input": "* Heading\n:PROPERTIES:\n:ID: abc-123\n:END:\nbo‸dy\n",
+    "useId": "never",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "a parent's id does not count",
+    "command": "store",
+    "input": "* Top\n:PROPERTIES:\n:ID: abc-123\n:END:\n** Child\nbo‸dy\n",
+    "useId": "useExisting",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id (quote use-existing))) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "no id on the entry",
+    "command": "store",
+    "input": "* Heading\nbo‸dy\n",
+    "useId": "useExisting",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id (quote use-existing))) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "an id with a named element",
+    "command": "store",
+    "input": "* Heading\n:PROPERTIES:\n:ID: abc-123\n:END:\n#+NAME: setup\n#+BEGIN_SRC sh\necho‸ hi\n#+END_SRC\n",
+    "useId": "useExisting",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id (quote use-existing))) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "an id with a region",
+    "command": "store",
+    "input": "* Heading\n:PROPERTIES:\n:ID: abc-123\n:END:\nsome ⁁chosen words‸ here\n",
+    "useId": "useExisting",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id (quote use-existing))) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "an id with a custom id",
+    "command": "store",
+    "input": "* Heading\n:PROPERTIES:\n:ID: abc-123\n:CUSTOM_ID: here\n:END:\nbo‸dy\n",
+    "useId": "useExisting",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id (quote use-existing))) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "an id on a heading with a keyword and tags",
+    "command": "store",
+    "input": "* TODO [#B] Heading [1/2] :tag:\n:PROPERTIES:\n:ID: abc-123\n:END:\n‸\n",
+    "useId": "useExisting",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id (quote use-existing))) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "the id of the file",
+    "command": "store",
+    "input": ":PROPERTIES:\n:ID: file-id\n:END:\n#+TITLE: My notes\nin‸tro\n* Heading\n",
+    "useId": "useExisting",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id (quote use-existing))) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "the id of a file without a title",
+    "command": "store",
+    "input": ":PROPERTIES:\n:ID: file-id\n:END:\n‸\n* Heading\n",
+    "useId": "useExisting",
+    "org": true,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-id-link-to-org-use-id (quote use-existing))) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "a file that is not Org",
+    "command": "store",
+    "input": "function f() {\n    return   ‸1;\n}\n",
+    "useId": "never",
+    "org": false,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (fundamental-mode) (setq buffer-file-name \"/tmp/oracle/code.js\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "a blank line in a file that is not Org",
+    "command": "store",
+    "input": "function f() {\n‸\n}\n",
+    "useId": "never",
+    "org": false,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (fundamental-mode) (setq buffer-file-name \"/tmp/oracle/code.js\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  },
+  {
+    "name": "a region in a file that is not Org",
+    "command": "store",
+    "input": "function ⁁f()‸ {\n}\n",
+    "useId": "never",
+    "org": false,
+    "vars": {
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (require (quote ol)) (require (quote org-id)) (fundamental-mode) (setq buffer-file-name \"/tmp/oracle/code.js\") (unwind-protect (let ((org-id-link-to-org-use-id nil)) (org-store-link nil)) (set-buffer-modified-p nil) (setq buffer-file-name nil)))"
+  }
+]

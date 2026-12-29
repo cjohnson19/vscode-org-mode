@@ -1,0 +1,130 @@
+{
+  "the default task template": {
+    "output": "‸",
+    "value": "* TODO %?\n  [2027-01-05 Tue]\n  [[file:/tmp/oracle/notes.org::*Heading][Heading]]\n"
+  },
+  "timestamps": {
+    "output": "‸",
+    "value": "<2027-01-05 Tue> <2027-01-05 Tue 09:05> [2027-01-05 Tue] [2027-01-05 Tue 09:05]\n"
+  },
+  "initial text repeats what leads up to it": {
+    "output": "‸",
+    "value": "* Quote\n  > one\n  > two\n  > three\nend\n"
+  },
+  "initial text on its own": {
+    "output": "‸",
+    "value": "one\ntwo\n"
+  },
+  "no initial text": {
+    "output": "‸",
+    "value": "a  b\n"
+  },
+  "annotation forms": {
+    "output": "‸",
+    "value": "[[file:/tmp/oracle/notes.org::*Heading][Heading]] | [[file:/tmp/oracle/notes.org::*Heading]] | file:/tmp/oracle/notes.org::*Heading | [[file:/tmp/oracle/notes.org::*Heading][described]]\n"
+  },
+  "no annotation": {
+    "output": "‸",
+    "value": "* %?\n"
+  },
+  "empty annotation link": {
+    "output": "‸",
+    "value": "* %?\n"
+  },
+  "file names and user": {
+    "output": "‸",
+    "value": "notes.org | /tmp/oracle/notes.org | Test User\n"
+  },
+  "clipboard and kill ring": {
+    "output": "‸",
+    "value": "clip | killed\n"
+  },
+  "clock escapes are empty without a clock": {
+    "output": "‸",
+    "value": "[] []\n"
+  },
+  "custom time formats": {
+    "output": "‸",
+    "value": "2027-01-05 09:05 Tuesday January  5 005 27 Jan Tue 09 AM\n"
+  },
+  "an escaped percent stays": {
+    "output": "‸",
+    "value": "%t and \\<2027-01-05 Tue> and \\%t\n"
+  },
+  "unknown escapes stay": {
+    "output": "‸",
+    "value": "%z %q 100% %\n"
+  },
+  "prompt": {
+    "output": "‸",
+    "value": "* My title\n%?\n"
+  },
+  "prompt with a default and choices": {
+    "output": "‸",
+    "value": "task x\n"
+  },
+  "prompt without a name": {
+    "output": "‸",
+    "value": "a b\n"
+  },
+  "answers can be repeated": {
+    "output": "‸",
+    "value": "1st 2nd then 2nd 1st\n"
+  },
+  "tags on a heading": {
+    "output": "‸",
+    "value": "* Note                                                                  :a:b:\nbody\n"
+  },
+  "tags after text in the body": {
+    "output": "‸",
+    "value": "text :a:\n"
+  },
+  "tags next to colons": {
+    "output": "‸",
+    "value": "* H                                                                     :x:a:\n"
+  },
+  "no tags given": {
+    "output": "‸",
+    "value": "* Note \n"
+  },
+  "global tags prompt": {
+    "output": "‸",
+    "value": "* Note                                                                    :z:\n"
+  },
+  "date prompts": {
+    "output": "‸",
+    "value": "<2027-02-03 Wed> | <2027-02-03 Wed 10:30> | [2027-02-03 Wed] | [2027-02-03 Wed 10:30] | <2027-02-03 Wed>\n"
+  },
+  "link properties": {
+    "output": "‸",
+    "value": "http://example.com | Example | \n"
+  },
+  "initial text from the link properties": {
+    "output": "‸",
+    "value": "from plist\n"
+  },
+  "clipboard prompts": {
+    "output": "‸",
+    "value": "chosen | [[chosen2]]\n"
+  },
+  "blank lines around the template go": {
+    "output": "‸",
+    "value": "  * Indented start\ntext  \n"
+  },
+  "tabs become spaces": {
+    "output": "‸",
+    "value": "a       b\n        c\n"
+  },
+  "only whitespace": {
+    "output": "‸",
+    "value": ""
+  },
+  "empty": {
+    "output": "‸",
+    "value": ""
+  },
+  "a sexp is left alone": {
+    "output": "‸",
+    "value": "X <2027-01-05 Tue>\n"
+  }
+}
