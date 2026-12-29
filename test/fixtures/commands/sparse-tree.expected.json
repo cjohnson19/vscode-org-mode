@@ -325,35 +325,35 @@
     "message": "Sparse tree: [r]egexp [t]odo [T]odo-kwd [m]atch [p]roperty\n             [d]eadlines [b]efore-date [a]fter-date [D]ates range\n             [c]ycle through date types: scheduled/deadline",
     "value": "(0 1 9 11) ((18 19))"
   },
-  "deadlines: * TODO a⏎DEADLINE: <2024-03-20 Wed>⏎* DONE b⏎DEADLINE: <2024-03-20 Wed>⏎* c⏎SCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>⏎text DEADLINE: <2024-03-16 Sat>⏎** d⏎SCHEDULED: <2024-03-15 Fri 12:00>⏎* e⏎DEADLINE: <2024-03-29 Fri +1w -3d>⏎* f⏎DEADLINE: <2024-03-30 Sat>⏎* g⏎CLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>⏎": {
-    "output": "‸* TODO a\nDEADLINE: <2024-03-20 Wed>\n* DONE b\nDEADLINE: <2024-03-20 Wed>\n* c\nSCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>\ntext DEADLINE: <2024-03-16 Sat>\n** d\nSCHEDULED: <2024-03-15 Fri 12:00>\n* e\nDEADLINE: <2024-03-29 Fri +1w -3d>\n* f\nDEADLINE: <2024-03-30 Sat>\n* g\nCLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>\n",
-    "message": "3 deadlines past-due or due within 14 days",
-    "value": "(0 1 2 4 5 6 9 10 11 13) ((9 35) (136 162) (206 240))"
+  "deadlines: * TODO a⏎DEADLINE: <2024-03-20 Wed>⏎* DONE b⏎DEADLINE: <2024-03-20 Wed>⏎* c⏎SCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>⏎text DEADLINE: <2024-03-16 Sat>⏎** d⏎SCHEDULED: <2024-03-15 Fri 12:00>⏎* e⏎DEADLINE: <2024-03-29 Fri +1w -3d>⏎* f⏎DEADLINE: <2024-03-30 Sat>⏎deadline: <2024-03-18 Mon>⏎* g⏎CLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>⏎": {
+    "output": "‸* TODO a\nDEADLINE: <2024-03-20 Wed>\n* DONE b\nDEADLINE: <2024-03-20 Wed>\n* c\nSCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>\ntext DEADLINE: <2024-03-16 Sat>\n** d\nSCHEDULED: <2024-03-15 Fri 12:00>\n* e\nDEADLINE: <2024-03-29 Fri +1w -3d>\n* f\nDEADLINE: <2024-03-30 Sat>\ndeadline: <2024-03-18 Mon>\n* g\nCLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>\n",
+    "message": "4 deadlines past-due or due within 14 days",
+    "value": "(0 1 2 4 5 6 9 10 11 12 13 14) ((9 35) (136 162) (206 240) (272 298))"
   },
-  "deadlines 5: * TODO a⏎DEADLINE: <2024-03-20 Wed>⏎* DONE b⏎DEADLINE: <2024-03-20 Wed>⏎* c⏎SCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>⏎text DEADLINE: <2024-03-16 Sat>⏎** d⏎SCHEDULED: <2024-03-15 Fri 12:00>⏎* e⏎DEADLINE: <2024-03-29 Fri +1w -3d>⏎* f⏎DEADLINE: <2024-03-30 Sat>⏎* g⏎CLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>⏎": {
-    "output": "‸* TODO a\nDEADLINE: <2024-03-20 Wed>\n* DONE b\nDEADLINE: <2024-03-20 Wed>\n* c\nSCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>\ntext DEADLINE: <2024-03-16 Sat>\n** d\nSCHEDULED: <2024-03-15 Fri 12:00>\n* e\nDEADLINE: <2024-03-29 Fri +1w -3d>\n* f\nDEADLINE: <2024-03-30 Sat>\n* g\nCLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>\n",
-    "message": "2 deadlines past-due or due within 5 days",
-    "value": "(0 1 2 4 5 6 9 11 13) ((9 35) (136 162))"
+  "deadlines 5: * TODO a⏎DEADLINE: <2024-03-20 Wed>⏎* DONE b⏎DEADLINE: <2024-03-20 Wed>⏎* c⏎SCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>⏎text DEADLINE: <2024-03-16 Sat>⏎** d⏎SCHEDULED: <2024-03-15 Fri 12:00>⏎* e⏎DEADLINE: <2024-03-29 Fri +1w -3d>⏎* f⏎DEADLINE: <2024-03-30 Sat>⏎deadline: <2024-03-18 Mon>⏎* g⏎CLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>⏎": {
+    "output": "‸* TODO a\nDEADLINE: <2024-03-20 Wed>\n* DONE b\nDEADLINE: <2024-03-20 Wed>\n* c\nSCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>\ntext DEADLINE: <2024-03-16 Sat>\n** d\nSCHEDULED: <2024-03-15 Fri 12:00>\n* e\nDEADLINE: <2024-03-29 Fri +1w -3d>\n* f\nDEADLINE: <2024-03-30 Sat>\ndeadline: <2024-03-18 Mon>\n* g\nCLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>\n",
+    "message": "3 deadlines past-due or due within 5 days",
+    "value": "(0 1 2 4 5 6 9 11 12 13 14) ((9 35) (136 162) (272 298))"
   },
-  "before: * TODO a⏎DEADLINE: <2024-03-20 Wed>⏎* DONE b⏎DEADLINE: <2024-03-20 Wed>⏎* c⏎SCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>⏎text DEADLINE: <2024-03-16 Sat>⏎** d⏎SCHEDULED: <2024-03-15 Fri 12:00>⏎* e⏎DEADLINE: <2024-03-29 Fri +1w -3d>⏎* f⏎DEADLINE: <2024-03-30 Sat>⏎* g⏎CLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>⏎": {
-    "output": "‸* TODO a\nDEADLINE: <2024-03-20 Wed>\n* DONE b\nDEADLINE: <2024-03-20 Wed>\n* c\nSCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>\ntext DEADLINE: <2024-03-16 Sat>\n** d\nSCHEDULED: <2024-03-15 Fri 12:00>\n* e\nDEADLINE: <2024-03-29 Fri +1w -3d>\n* f\nDEADLINE: <2024-03-30 Sat>\n* g\nCLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>\n",
+  "before: * TODO a⏎DEADLINE: <2024-03-20 Wed>⏎* DONE b⏎DEADLINE: <2024-03-20 Wed>⏎* c⏎SCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>⏎text DEADLINE: <2024-03-16 Sat>⏎** d⏎SCHEDULED: <2024-03-15 Fri 12:00>⏎* e⏎DEADLINE: <2024-03-29 Fri +1w -3d>⏎* f⏎DEADLINE: <2024-03-30 Sat>⏎deadline: <2024-03-18 Mon>⏎* g⏎CLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>⏎": {
+    "output": "‸* TODO a\nDEADLINE: <2024-03-20 Wed>\n* DONE b\nDEADLINE: <2024-03-20 Wed>\n* c\nSCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>\ntext DEADLINE: <2024-03-16 Sat>\n** d\nSCHEDULED: <2024-03-15 Fri 12:00>\n* e\nDEADLINE: <2024-03-29 Fri +1w -3d>\n* f\nDEADLINE: <2024-03-30 Sat>\ndeadline: <2024-03-18 Mon>\n* g\nCLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>\n",
     "message": "2 entries before 2024-03-15",
-    "value": "(0 2 4 5 6 9 11 13 14 15) ((76 103) (301 328))"
+    "value": "(0 2 4 5 6 9 11 14 15 16) ((76 103) (328 355))"
   },
-  "before a time: * TODO a⏎DEADLINE: <2024-03-20 Wed>⏎* DONE b⏎DEADLINE: <2024-03-20 Wed>⏎* c⏎SCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>⏎text DEADLINE: <2024-03-16 Sat>⏎** d⏎SCHEDULED: <2024-03-15 Fri 12:00>⏎* e⏎DEADLINE: <2024-03-29 Fri +1w -3d>⏎* f⏎DEADLINE: <2024-03-30 Sat>⏎* g⏎CLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>⏎": {
-    "output": "‸* TODO a\nDEADLINE: <2024-03-20 Wed>\n* DONE b\nDEADLINE: <2024-03-20 Wed>\n* c\nSCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>\ntext DEADLINE: <2024-03-16 Sat>\n** d\nSCHEDULED: <2024-03-15 Fri 12:00>\n* e\nDEADLINE: <2024-03-29 Fri +1w -3d>\n* f\nDEADLINE: <2024-03-30 Sat>\n* g\nCLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>\n",
+  "before a time: * TODO a⏎DEADLINE: <2024-03-20 Wed>⏎* DONE b⏎DEADLINE: <2024-03-20 Wed>⏎* c⏎SCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>⏎text DEADLINE: <2024-03-16 Sat>⏎** d⏎SCHEDULED: <2024-03-15 Fri 12:00>⏎* e⏎DEADLINE: <2024-03-29 Fri +1w -3d>⏎* f⏎DEADLINE: <2024-03-30 Sat>⏎deadline: <2024-03-18 Mon>⏎* g⏎CLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>⏎": {
+    "output": "‸* TODO a\nDEADLINE: <2024-03-20 Wed>\n* DONE b\nDEADLINE: <2024-03-20 Wed>\n* c\nSCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>\ntext DEADLINE: <2024-03-16 Sat>\n** d\nSCHEDULED: <2024-03-15 Fri 12:00>\n* e\nDEADLINE: <2024-03-29 Fri +1w -3d>\n* f\nDEADLINE: <2024-03-30 Sat>\ndeadline: <2024-03-18 Mon>\n* g\nCLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>\n",
     "message": "3 entries before 2024-03-15 13:00",
-    "value": "(0 2 4 5 6 7 8 9 11 13 14 15) ((76 103) (168 201) (301 328))"
+    "value": "(0 2 4 5 6 7 8 9 11 14 15 16) ((76 103) (168 201) (328 355))"
   },
-  "after: * TODO a⏎DEADLINE: <2024-03-20 Wed>⏎* DONE b⏎DEADLINE: <2024-03-20 Wed>⏎* c⏎SCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>⏎text DEADLINE: <2024-03-16 Sat>⏎** d⏎SCHEDULED: <2024-03-15 Fri 12:00>⏎* e⏎DEADLINE: <2024-03-29 Fri +1w -3d>⏎* f⏎DEADLINE: <2024-03-30 Sat>⏎* g⏎CLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>⏎": {
-    "output": "‸* TODO a\nDEADLINE: <2024-03-20 Wed>\n* DONE b\nDEADLINE: <2024-03-20 Wed>\n* c\nSCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>\ntext DEADLINE: <2024-03-16 Sat>\n** d\nSCHEDULED: <2024-03-15 Fri 12:00>\n* e\nDEADLINE: <2024-03-29 Fri +1w -3d>\n* f\nDEADLINE: <2024-03-30 Sat>\n* g\nCLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>\n",
+  "after: * TODO a⏎DEADLINE: <2024-03-20 Wed>⏎* DONE b⏎DEADLINE: <2024-03-20 Wed>⏎* c⏎SCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>⏎text DEADLINE: <2024-03-16 Sat>⏎** d⏎SCHEDULED: <2024-03-15 Fri 12:00>⏎* e⏎DEADLINE: <2024-03-29 Fri +1w -3d>⏎* f⏎DEADLINE: <2024-03-30 Sat>⏎deadline: <2024-03-18 Mon>⏎* g⏎CLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>⏎": {
+    "output": "‸* TODO a\nDEADLINE: <2024-03-20 Wed>\n* DONE b\nDEADLINE: <2024-03-20 Wed>\n* c\nSCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>\ntext DEADLINE: <2024-03-16 Sat>\n** d\nSCHEDULED: <2024-03-15 Fri 12:00>\n* e\nDEADLINE: <2024-03-29 Fri +1w -3d>\n* f\nDEADLINE: <2024-03-30 Sat>\ndeadline: <2024-03-18 Mon>\n* g\nCLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>\n",
     "message": "6 entries after 2024-03-15",
-    "value": "(0 1 2 3 4 5 6 7 8 9 10 11 12 13) ((9 35) (45 71) (104 130) (168 201) (206 240) (245 271))"
+    "value": "(0 1 2 3 4 5 6 7 8 9 10 11 12 13 14) ((9 35) (45 71) (104 130) (168 201) (206 240) (245 271))"
   },
-  "range: * TODO a⏎DEADLINE: <2024-03-20 Wed>⏎* DONE b⏎DEADLINE: <2024-03-20 Wed>⏎* c⏎SCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>⏎text DEADLINE: <2024-03-16 Sat>⏎** d⏎SCHEDULED: <2024-03-15 Fri 12:00>⏎* e⏎DEADLINE: <2024-03-29 Fri +1w -3d>⏎* f⏎DEADLINE: <2024-03-30 Sat>⏎* g⏎CLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>⏎": {
-    "output": "‸* TODO a\nDEADLINE: <2024-03-20 Wed>\n* DONE b\nDEADLINE: <2024-03-20 Wed>\n* c\nSCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>\ntext DEADLINE: <2024-03-16 Sat>\n** d\nSCHEDULED: <2024-03-15 Fri 12:00>\n* e\nDEADLINE: <2024-03-29 Fri +1w -3d>\n* f\nDEADLINE: <2024-03-30 Sat>\n* g\nCLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>\n",
+  "range: * TODO a⏎DEADLINE: <2024-03-20 Wed>⏎* DONE b⏎DEADLINE: <2024-03-20 Wed>⏎* c⏎SCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>⏎text DEADLINE: <2024-03-16 Sat>⏎** d⏎SCHEDULED: <2024-03-15 Fri 12:00>⏎* e⏎DEADLINE: <2024-03-29 Fri +1w -3d>⏎* f⏎DEADLINE: <2024-03-30 Sat>⏎deadline: <2024-03-18 Mon>⏎* g⏎CLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>⏎": {
+    "output": "‸* TODO a\nDEADLINE: <2024-03-20 Wed>\n* DONE b\nDEADLINE: <2024-03-20 Wed>\n* c\nSCHEDULED: <2024-03-01 Fri> DEADLINE: <2024-04-20 Sat>\ntext DEADLINE: <2024-03-16 Sat>\n** d\nSCHEDULED: <2024-03-15 Fri 12:00>\n* e\nDEADLINE: <2024-03-29 Fri +1w -3d>\n* f\nDEADLINE: <2024-03-30 Sat>\ndeadline: <2024-03-18 Mon>\n* g\nCLOSED: [2024-03-02 Sat] SCHEDULED: <2024-03-02 Sat>\n",
     "message": "2 entries between 2024-03-02 and 2024-03-20",
-    "value": "(0 2 4 7 8 9 11 13 14 15) ((168 201) (301 328))"
+    "value": "(0 2 4 7 8 9 11 14 15 16) ((168 201) (328 355))"
   },
   "next match: ‸* A needle⏎needleneedle x needle⏎": {
     "output": "* A ‸needle\nneedleneedle x needle\n"

@@ -283,8 +283,9 @@ export const propertyTree = (ctx: CommandContext, key: string, value: string): S
   return matchTree(ctx, `${key.replace(/-/g, "\\-")}=${operand}`);
 };
 
-const PLANNED = /\b(?:DEADLINE|SCHEDULED): *<([^>]+)>/g;
-const DEADLINE = /\bDEADLINE: *<([^>]+)>/g;
+// `org-occur` searches without regard to case, whatever its caller asked for.
+const PLANNED = /\b(?:DEADLINE|SCHEDULED): *<([^>]+)>/gi;
+const DEADLINE = /\bDEADLINE: *<([^>]+)>/gi;
 
 /** `org-check-deadlines`: deadlines of open entries that are past or due within `days`. */
 export const deadlineTree = (
