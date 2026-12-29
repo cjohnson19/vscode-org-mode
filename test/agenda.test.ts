@@ -278,6 +278,18 @@ suite("Agenda", function () {
     assert.match(read(first), /CLOCK: \[[^\]]+\]--\[[^\]]+\] => +\d+:\d\d\n/);
   });
 
+  test("clocking out stops the clock that runs, not an open CLOCK line left behind", async () => {
+    const { first, second } = await freshFiles();
+    const stale = "* Stale\nCLOCK: [2020-01-01 Wed 10:00]\n";
+    fs.appendFileSync(first, stale);
+    await run("org.todoList");
+    moveTo("Gamma");
+    await run("org.agendaClockIn");
+    await run("org.agendaClockOut");
+    assert.match(read(second), /CLOCK: \[[^\]]+\]--\[[^\]]+\] => +\d+:\d\d\n/);
+    assert.ok(read(first).endsWith(stale));
+  });
+
   test("the view follows edits made in the files", async () => {
     const { first } = await freshFiles();
     await run("org.todoList");

@@ -3,6 +3,7 @@ import * as vscode from 'vscode';
 import { registerAgenda } from './agenda-commands';
 import { executeSrcBlockAtCursor, registerBabel } from './babel-commands';
 import { registerCaptureRefileLinks, setCaptureDateParser } from './capture-commands';
+import { registerClock } from './clock-commands';
 import { registerExport } from './export-commands';
 import { agendaHooks, captureDate } from './feature-hooks';
 import { registerHighlight } from './highlight';
@@ -17,14 +18,10 @@ import { registerStructure } from './structure-commands';
 import { registerTables } from './table-commands';
 import { registerTasks } from './task-commands';
 import { registerTime } from './time-commands';
-import * as TimestampFunctions from './timestamp-functions';
 import { registerVisibility } from './visibility';
 
 const TEXT_EDITOR_COMMANDS: [string, (editor: vscode.TextEditor, edit: vscode.TextEditorEdit) => void][] = [
     ['org.openLink', LinkFunctions.openLink],
-    ['org.clockin', TimestampFunctions.clockIn],
-    ['org.clockout', TimestampFunctions.clockOut],
-    ['org.updateclock', TimestampFunctions.updateClock],
     ['org.butterfly', PascuaneseFunctions.butterfly],
 ];
 
@@ -45,6 +42,7 @@ export function activate(context: vscode.ExtensionContext) {
     addCtrlCCtrlCHandler(executeSrcBlockAtCursor);
     registerTasks(context);
     registerTime(context);
+    registerClock(context);
     registerModifyContext(context);
     registerOrgKeys(context);
     registerCaptureRefileLinks(context);

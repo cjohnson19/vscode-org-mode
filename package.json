@@ -84,6 +84,18 @@
                 "title": "Org: Update Clock Total"
             },
             {
+                "command": "org.clockCancel",
+                "title": "Org: Clock Cancel"
+            },
+            {
+                "command": "org.clockGoto",
+                "title": "Org: Clock Goto"
+            },
+            {
+                "command": "org.clockMenu",
+                "title": "Org: Clock Menu"
+            },
+            {
                 "command": "org.incrementContext",
                 "title": "Org: Increment Context"
             },
@@ -771,20 +783,52 @@
                     ],
                     "description": "TODO keywords in the order they cycle, written as on a #+TODO: line: \"|\" separates the states that count as done (without it the last keyword is the done state), and \"WAIT(w)\" gives a keyword a selection key. A file's own #+TODO: lines take precedence."
                 },
-                "org.addLeftZero": {
-                    "type": "boolean",
+                "org.clockIntoDrawer": {
+                    "type": [
+                        "boolean",
+                        "integer",
+                        "string"
+                    ],
                     "default": true,
-                    "description": "Add left zero to single-digit dates and months."
+                    "description": "Where an entry's CLOCK lines go. true puts them in the LOGBOOK drawer, or in the drawer org.logIntoDrawer names; a name puts them in a drawer of that name; a number makes the drawer once the entry has that many clock lines; false leaves them under the heading. An entry's CLOCK_INTO_DRAWER property takes precedence."
                 },
-                "org.clockInOutSeparator": {
-                    "type": "string",
-                    "default": "--",
-                    "description": "Clock in and clock out separator"
+                "org.clockOutRemoveZeroTimeClocks": {
+                    "type": "boolean",
+                    "default": false,
+                    "description": "On clocking out, remove the CLOCK line when no time was spent."
                 },
-                "org.clockTotalSeparator": {
+                "org.clockOutWhenDone": {
+                    "type": [
+                        "boolean",
+                        "array"
+                    ],
+                    "items": {
+                        "type": "string"
+                    },
+                    "default": true,
+                    "description": "Stop the clock when the entry it runs on moves to a done state, or to one of the TODO keywords listed here."
+                },
+                "org.clockInSwitchToState": {
                     "type": "string",
-                    "default": " =>  ",
-                    "description": "Clock total separator"
+                    "default": "",
+                    "description": "The TODO keyword an entry moves to when the clock starts on it; empty leaves the state alone."
+                },
+                "org.clockOutSwitchToState": {
+                    "type": "string",
+                    "default": "",
+                    "description": "The TODO keyword an entry moves to when its clock is stopped; empty leaves the state alone."
+                },
+                "org.clockModeLineTotal": {
+                    "type": "string",
+                    "enum": [
+                        "auto",
+                        "all",
+                        "today",
+                        "repeat",
+                        "current"
+                    ],
+                    "default": "auto",
+                    "description": "What the clock in the status bar adds to the running time: every clock of the task (all), those of today, those since the task last repeated, or nothing (current). auto means since the last repeat for a repeating task and all otherwise. An entry's CLOCK_MODELINE_TOTAL property takes precedence."
                 },
                 "org.externalLinkSchemes": {
                     "type": "array",
@@ -837,6 +881,19 @@
                     ],
                     "default": "none",
                     "description": "What to record when a task moves to a done state: \"time\" adds a CLOSED timestamp under the heading. \"note\" does the same; closing notes are not supported yet. A file's #+STARTUP: logdone or nologdone takes precedence."
+                },
+                "org.logIntoDrawer": {
+                    "type": [
+                        "boolean",
+                        "string"
+                    ],
+                    "default": false,
+                    "description": "The drawer an entry's log lines go in: true for LOGBOOK, or a drawer name; false puts them under the heading. An entry's LOG_INTO_DRAWER property and a file's #+STARTUP: logdrawer or nologdrawer take precedence."
+                },
+                "org.logStatesOrderReversed": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Put a new log line above the older ones. A file's #+STARTUP: logstatesreversed or nologstatesreversed takes precedence."
                 },
                 "org.useFastTodoSelection": {
                     "type": "boolean",
@@ -1311,6 +1368,16 @@
             {
                 "command": "org.updateclock",
                 "key": "ctrl+alt+o ctrl+u",
+                "when": "editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockCancel",
+                "key": "ctrl+alt+o ctrl+x ctrl+q",
+                "when": "editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockGoto",
+                "key": "ctrl+alt+o ctrl+x ctrl+j",
                 "when": "editorLangId == 'org'"
             },
             {
@@ -1796,6 +1863,16 @@
             {
                 "command": "org.updateclock",
                 "mac": "ctrl+c ctrl+y",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockCancel",
+                "mac": "ctrl+c ctrl+x ctrl+q",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockGoto",
+                "mac": "ctrl+c ctrl+x ctrl+j",
                 "when": "editorTextFocus && editorLangId == 'org'"
             },
             {

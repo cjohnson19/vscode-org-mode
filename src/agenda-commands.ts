@@ -1,5 +1,6 @@
 import * as path from "path";
 import * as vscode from "vscode";
+import { clockInEntry, clockOutRunning } from "./clock-commands";
 import {
   AGENDA_SCHEME,
   AgendaBuffer,
@@ -18,7 +19,6 @@ import {
   parseIsoDate,
   plannedStamp,
   replanned,
-  runningClockHeadline,
 } from "./core/agenda/actions";
 import { Span, shiftSpan, spanName, spanStart } from "./core/agenda/calendar";
 import {
@@ -36,26 +36,17 @@ import {
 import { agendaStart } from "./core/agenda/render";
 import { AgendaItem } from "./core/agenda/types";
 import { TextChange } from "./core/edit";
-import { Headline } from "./core/element-types";
 import {
   LocalDateTime,
   Timestamp,
   dayNumber,
   formatDate,
   formatTime,
-  formatTimestamp,
   localDateTime,
   timestampOf,
 } from "./core/timestamp";
 import { editorConfig } from "./org-document";
-import {
-  OrgFile,
-  agendaFileUris,
-  agendaFiles,
-  editFile,
-  expandHome,
-  orgFile,
-} from "./org-workspace";
+import { agendaFileUris, editFile, expandHome, orgFile } from "./org-workspace";
 
 /** What the rest of the extension can put in place of the agenda's own entry edits. */
 export interface AgendaHooks {
@@ -316,7 +307,7 @@ const agendaCommands = (
       say("The agenda was out of date and has been rebuilt");
       return false;
     }
-    const changes = await edit({ src, tree, settings, headline }, item);
+    const changes = await edit({ src, tree, settings, headline, file: item.file }, item);
     if (changes === null) say(notApplicable);
     if (!changes) return false;
     await editFile(uri, changes);
@@ -368,47 +359,28 @@ const agendaCommands = (
     );
   };
 
-  /** The clock that runs in one of the agenda files, standing in for the one clock Org has. */
-  const runningClock = async (): Promise<
-    { file: OrgFile; headline: Headline } | undefined
-  > =>
-    (await agendaFiles()).flatMap((file) => {
-      const headline = runningClockHeadline(file.src, file.tree);
-      return headline ? [{ file, headline }] : [];
-    })[0];
-
-  const stopRunningClock = async (): Promise<boolean> => {
-    const running = await runningClock();
-    const changes = running
-      ? actions.clockOut({ ...running.file, headline: running.headline }, now())
-      : null;
-    return running && changes ? editFile(running.file.uri, changes) : false;
-  };
-
+  /** `org-agenda-clock-in': the one clock moves to the entry behind the line. */
   const clockIn = async (): Promise<void> => {
     const item = currentItem();
     if (!item) return;
-    const running = await runningClock();
-    if (
-      running?.file.uri.toString() === item.file &&
-      headlineOfItem(running.file.src, running.file.tree, item) === running.headline
-    ) {
-      say(`Clock continues in "${running.headline.rawValue}"`);
+    const uri = vscode.Uri.parse(item.file);
+    const { src, tree } = await orgFile(uri);
+    const headline = headlineOfItem(src, tree, item);
+    if (headline === null) {
+      await buffer.refresh();
+      say("The agenda was out of date and has been rebuilt");
       return;
     }
-    await stopRunningClock();
-    const started = await remote((target) => actions.clockIn(target, now()));
-    if (started) {
-      say(
-        `Clock starts at ${formatTimestamp(timestampOf(now(), { active: false, time: now() }))}`,
-      );
-    }
+    const message = await clockInEntry(uri, headline.begin);
+    await buffer.refresh();
+    if (message) say(message);
   };
 
+  /** `org-agenda-clock-out': stops the running clock, wherever it runs. */
   const clockOut = async (): Promise<void> => {
-    const stopped = await stopRunningClock();
-    say(stopped ? "Clock stopped" : "No active clock");
-    if (stopped) await buffer.refresh();
+    const message = await clockOutRunning();
+    await buffer.refresh();
+    say(message);
   };
 
   const startOf = (request: Extract<ViewRequest, { type: "agenda" }>): number =>

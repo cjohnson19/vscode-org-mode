@@ -1,6 +1,7 @@
 import { AgendaHooks } from "./agenda-commands";
+import { clockOffset, dropClock } from "./clock-state";
 import { EntryTarget } from "./core/agenda/actions";
-import { CommandContext } from "./core/edit";
+import { CommandContext, TextChange } from "./core/edit";
 import { priority } from "./core/priority";
 import { PreferFuture, readDate } from "./core/read-date";
 import { setTags } from "./core/tags";
@@ -21,7 +22,15 @@ const entryContext = (target: EntryTarget, now: LocalDateTime): CommandContext =
   cursor: target.headline.begin,
   selection: { start: target.headline.begin, end: target.headline.begin },
   now,
+  clock: target.file === undefined ? undefined : clockOffset(target.file, target.src),
 });
+
+/** `org-todo' from the agenda, which stops the clock of an entry it marks done. */
+const changeTodo = (target: EntryTarget, now: LocalDateTime): TextChange[] => {
+  const result = todo(entryContext(target, now));
+  if (result?.clock === null) dropClock();
+  return result?.changes ?? [];
+};
 
 const read = (input: string, now: LocalDateTime) => {
   const config = editorConfig();
@@ -39,7 +48,7 @@ const agendaDate = (input: string, now: LocalDateTime): Timestamp => {
 export const agendaHooks: AgendaHooks = {
   readDate: agendaDate,
   actions: {
-    todo: (target, now) => todo(entryContext(target, now))?.changes ?? [],
+    todo: changeTodo,
     priority: (target, direction) =>
       priority(entryContext(target, localDateTime(new Date())), direction)?.changes ?? [],
     tags: (target, tags) =>

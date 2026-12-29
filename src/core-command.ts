@@ -1,4 +1,5 @@
 import * as vscode from "vscode";
+import { clockOffset, reportClock } from "./clock-state";
 import {
   CommandContext,
   CoreCommand,
@@ -12,8 +13,10 @@ import { editorConfig, parsedDocument } from "./org-document";
 /** What a core command gets to see of the editor. */
 export function commandContext(editor: vscode.TextEditor): CommandContext {
   const { document, selection } = editor;
+  const parsed = parsedDocument(document);
   return {
-    ...parsedDocument(document),
+    ...parsed,
+    clock: clockOffset(document.uri, parsed.src),
     config: editorConfig(document.uri),
     cursor: document.offsetAt(selection.active),
     selection: {
@@ -55,6 +58,7 @@ export async function applyResult(
     document.positionAt(active),
   );
   editor.revealRange(editor.selection);
+  if (result.clock !== undefined) reportClock(document, result.clock);
   if (result.message) vscode.window.setStatusBarMessage(result.message, 5000);
   return true;
 }

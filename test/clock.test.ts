@@ -1,0 +1,235 @@
+import * as assert from "assert";
+import * as vscode from "vscode";
+import { clockStatusText, restoreClock } from "../src/clock-commands";
+import { dropClock, trackedClock } from "../src/clock-state";
+import {
+  acceptPicker,
+  closeEditors,
+  openFile,
+  removeDir,
+  setting,
+  tempDir,
+  writeFile,
+} from "./support/temp-files";
+
+const run = (id: string, argument?: unknown) =>
+  vscode.commands.executeCommand(id, argument);
+
+/** Opens `content` as an Org document that has no file, with the cursor at `offset`. */
+async function openText(content: string, offset = 0): Promise<vscode.TextEditor> {
+  const document = await vscode.workspace.openTextDocument({ language: "org", content });
+  const editor = await vscode.window.showTextDocument(document);
+  const position = document.positionAt(offset);
+  editor.selection = new vscode.Selection(position, position);
+  return editor;
+}
+
+const STAMP = String.raw`\[\d{4}-\d\d-\d\d \w+ \d\d:\d\d\]`;
+const OPEN = new RegExp(`CLOCK: ${STAMP}\\n`);
+const CLOSED = new RegExp(`CLOCK: ${STAMP}--${STAMP} => +\\d+:\\d\\d\\n`);
+
+suite("Clock", function () {
+  this.timeout(30000);
+
+  const directory = tempDir();
+
+  suiteSetup(async () => {
+    await vscode.extensions.getExtension("vscode-org-mode.org-mode")!.activate();
+  });
+
+  setup(() => dropClock());
+
+  teardown(async () => {
+    dropClock();
+    await Promise.all(
+      ["clockIntoDrawer", "clockOutWhenDone", "clockInSwitchToState"].map((key) =>
+        setting(key, undefined),
+      ),
+    );
+  });
+
+  suiteTeardown(async () => {
+    await closeEditors();
+    removeDir(directory);
+  });
+
+  test("org.clockin starts the clock in the entry's LOGBOOK and the status bar shows it", async () => {
+    const editor = await openText("* TODO [#A] Task :tag:\nbody\n", 25);
+    await run("org.clockin");
+    assert.match(
+      editor.document.getText(),
+      new RegExp(`^\\* TODO \\[#A\\] Task :tag:\\n:LOGBOOK:\\nCLOCK: ${STAMP}\\n:END:\\nbody\\n$`),
+    );
+    assert.strictEqual(trackedClock()?.heading, "Task");
+    assert.strictEqual(clockStatusText(), "[0:00] (Task)");
+  });
+
+  test("org.clockout closes the clock from another entry after the file was edited", async () => {
+    const editor = await openText("* Task\nbody\n* Other\n", 2);
+    await run("org.clockin");
+    await editor.edit((edit) => {
+      edit.insert(new vscode.Position(0, 0), "#+TITLE: Notes\n\n");
+      edit.insert(new vscode.Position(1, 0), ":PROPERTIES:\n:Effort: 1:00\n:END:\n");
+    });
+    const end = editor.document.positionAt(editor.document.getText().length);
+    editor.selection = new vscode.Selection(end, end);
+    await run("org.clockout");
+    assert.match(
+      editor.document.getText(),
+      new RegExp(
+        `^#\\+TITLE: Notes\\n\\n\\* Task\\n:PROPERTIES:\\n:Effort: 1:00\\n:END:\\n:LOGBOOK:\\n` +
+          `CLOCK: ${STAMP}--${STAMP} =>  0:00\\n:END:\\nbody\\n\\* Other\\n$`,
+      ),
+    );
+    assert.strictEqual(trackedClock(), undefined);
+    assert.strictEqual(clockStatusText(), "");
+  });
+
+  test("the clock follows its start time when that is changed in the file", async () => {
+    const editor = await openText("* Task\n", 2);
+    await run("org.clockin");
+    const { document } = editor;
+    const from = document.getText().indexOf("[");
+    const to = document.getText().indexOf("]") + 1;
+    await editor.edit((edit) =>
+      edit.replace(
+        new vscode.Range(document.positionAt(from), document.positionAt(to)),
+        "[2020-01-01 Wed 10:00]",
+      ),
+    );
+    assert.strictEqual(trackedClock()?.stamp, "[2020-01-01 Wed 10:00]");
+    assert.match(clockStatusText(), /^\[\d+d \d+:\d\d\] \(Task\)$/);
+    await run("org.clockout");
+    assert.match(
+      document.getText(),
+      new RegExp(`CLOCK: \\[2020-01-01 Wed 10:00\\]--${STAMP} => \\d+:\\d\\d\n`),
+    );
+  });
+
+  test("a clock whose line was deleted stays until it is canceled", async () => {
+    const editor = await openText("* Task\n", 2);
+    await run("org.clockin");
+    const { document } = editor;
+    await editor.edit((edit) =>
+      edit.delete(new vscode.Range(new vscode.Position(1, 0), new vscode.Position(4, 0))),
+    );
+    assert.strictEqual(document.getText(), "* Task\n");
+    await run("org.clockout");
+    assert.strictEqual(trackedClock()?.heading, "Task");
+    await run("org.clockCancel");
+    assert.strictEqual(trackedClock(), undefined);
+    assert.strictEqual(document.getText(), "* Task\n");
+  });
+
+  test("org.clockout says so when no clock runs", async () => {
+    const editor = await openText("* Task\nCLOCK: [2027-01-05 Tue 09:05]\n");
+    await run("org.clockout");
+    assert.strictEqual(editor.document.getText(), "* Task\nCLOCK: [2027-01-05 Tue 09:05]\n");
+  });
+
+  test("org.clockCancel takes the clock line and its drawer out again", async () => {
+    const editor = await openText("* Task\nbody\n", 8);
+    await run("org.clockin");
+    await run("org.clockCancel");
+    assert.strictEqual(editor.document.getText(), "* Task\nbody\n");
+    assert.strictEqual(trackedClock(), undefined);
+  });
+
+  test("org.clockin puts the clock where org.clockIntoDrawer says", async () => {
+    await setting("clockIntoDrawer", false);
+    const editor = await openText("* Task\nbody\n", 2);
+    await run("org.clockin");
+    assert.match(editor.document.getText(), new RegExp(`^\\* Task\\nCLOCK: ${STAMP}\\nbody\\n$`));
+  });
+
+  test("org.clockin moves the entry to the state of org.clockInSwitchToState", async () => {
+    await setting("clockInSwitchToState", "DONE");
+    await setting("clockOutWhenDone", false);
+    const editor = await openText("* TODO Task\n", 2);
+    await run("org.clockin");
+    assert.match(editor.document.getText(), /^\* DONE Task\n:LOGBOOK:\nCLOCK: [^\n]+\]\n:END:\n$/);
+    assert.strictEqual(trackedClock()?.heading, "Task");
+  });
+
+  test("clocking in stops the clock that runs in another file", async () => {
+    const first = writeFile(directory, "first.org", "* One\n");
+    const second = writeFile(directory, "second.org", "* Two\n* Three\n");
+    const one = await openFile(first);
+    await run("org.clockin");
+    assert.match(one.document.getText(), OPEN);
+    const two = await openFile(second, 8);
+    await run("org.clockin");
+    assert.match(one.document.getText(), CLOSED);
+    assert.match(two.document.getText(), new RegExp(`^\\* Two\\n\\* Three\\n:LOGBOOK:\\nCLOCK: ${STAMP}\\n:END:\\n$`));
+    assert.strictEqual(trackedClock()?.heading, "Three");
+    await openFile(first);
+    await run("org.clockout");
+    assert.match(two.document.getText(), CLOSED);
+    assert.strictEqual(trackedClock(), undefined);
+  });
+
+  test("org.clockGoto shows the clocked task from another file", async () => {
+    const clocked = writeFile(directory, "clocked.org", "* Above\n* Clocked\nbody\n");
+    await openFile(clocked, 18);
+    await run("org.clockin");
+    await openText("* Elsewhere\n");
+    await run("org.clockGoto");
+    const editor = vscode.window.activeTextEditor;
+    assert.strictEqual(editor?.document.uri.fsPath, clocked);
+    assert.strictEqual(editor?.selection.active.line, 1);
+    assert.strictEqual(editor?.selection.active.character, 0);
+  });
+
+  test("org.clockMenu offers clocking out first", async () => {
+    const editor = await openText("* Task\n", 2);
+    await run("org.clockin");
+    const accepted = acceptPicker();
+    await run("org.clockMenu");
+    await accepted;
+    assert.match(editor.document.getText(), CLOSED);
+    assert.strictEqual(trackedClock(), undefined);
+  });
+
+  test("marking the clocked entry done stops the clock", async () => {
+    const editor = await openText("* TODO Task\n* TODO Other\n", 2);
+    await run("org.clockin");
+    const other = editor.document.positionAt(editor.document.getText().indexOf("Other"));
+    editor.selection = new vscode.Selection(other, other);
+    await run("org.todo");
+    assert.match(editor.document.getText(), OPEN);
+    assert.strictEqual(trackedClock()?.heading, "Task");
+    editor.selection = new vscode.Selection(0, 2, 0, 2);
+    await run("org.todo");
+    assert.match(editor.document.getText(), /^\* DONE Task\n/);
+    assert.match(editor.document.getText(), CLOSED);
+    assert.strictEqual(trackedClock(), undefined);
+  });
+
+  test("a clock comes back when its open CLOCK line is still in the file", async () => {
+    const file = writeFile(directory, "kept.org", "* Kept\n");
+    const editor = await openFile(file);
+    await run("org.clockin");
+    const running = trackedClock();
+    assert.ok(running);
+    const saved = { uri: running.uri, offset: 0, stamp: running.stamp };
+    dropClock();
+    await restoreClock(saved);
+    assert.deepStrictEqual(trackedClock(), running);
+    await run("org.clockout");
+    assert.match(editor.document.getText(), CLOSED);
+    await restoreClock(saved);
+    assert.strictEqual(trackedClock(), undefined);
+  });
+
+  test("org.updateclock works the total out again from both stamps", async () => {
+    const editor = await openText(
+      "* Task\nCLOCK: [2027-01-04 Mon 22:00]--[2027-01-05 Tue 01:30] =>  0:00\n",
+      10,
+    );
+    await run("org.updateclock");
+    assert.strictEqual(
+      editor.document.getText(),
+      "* Task\nCLOCK: [2027-01-04 Mon 22:00]--[2027-01-05 Tue 01:30] =>  3:30\n",
+    );
+  });
+});
