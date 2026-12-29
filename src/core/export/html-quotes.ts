@@ -1,0 +1,126 @@
+// Generated from the :html forms of `org-export-smart-quotes-alist` of Org
+// 9.7.11; do not edit by hand.
+
+import { QuoteTable } from "./smart-quotes";
+
+export const HTML_SMART_QUOTES: Record<string, QuoteTable> = {
+  ar: {
+    "primary-opening": "&laquo;",
+    "primary-closing": "&raquo;",
+    "secondary-opening": "&lsaquo;",
+    "secondary-closing": "&rsaquo;",
+    "apostrophe": "&rsquo;",
+  },
+  da: {
+    "primary-opening": "&raquo;",
+    "primary-closing": "&laquo;",
+    "secondary-opening": "&rsaquo;",
+    "secondary-closing": "&lsaquo;",
+    "apostrophe": "&rsquo;",
+  },
+  de: {
+    "primary-opening": "&bdquo;",
+    "primary-closing": "&ldquo;",
+    "secondary-opening": "&sbquo;",
+    "secondary-closing": "&lsquo;",
+    "apostrophe": "&rsquo;",
+  },
+  el: {
+    "primary-opening": "&laquo;",
+    "primary-closing": "&raquo;",
+    "secondary-opening": "&ldquo;",
+    "secondary-closing": "&rdquo;",
+    "apostrophe": "&rsquo;",
+  },
+  en: {
+    "primary-opening": "&ldquo;",
+    "primary-closing": "&rdquo;",
+    "secondary-opening": "&lsquo;",
+    "secondary-closing": "&rsquo;",
+    "apostrophe": "&rsquo;",
+  },
+  es: {
+    "primary-opening": "&laquo;",
+    "primary-closing": "&raquo;",
+    "secondary-opening": "&ldquo;",
+    "secondary-closing": "&rdquo;",
+    "apostrophe": "&rsquo;",
+  },
+  fa: {
+    "primary-opening": "&laquo;",
+    "primary-closing": "&raquo;",
+    "secondary-opening": "&lsaquo;",
+    "secondary-closing": "&rsaquo;",
+    "apostrophe": "&rsquo;",
+  },
+  fr: {
+    "primary-opening": "&laquo;&nbsp;",
+    "primary-closing": "&nbsp;&raquo;",
+    "secondary-opening": "&ldquo;",
+    "secondary-closing": "&rdquo;",
+    "apostrophe": "&rsquo;",
+  },
+  is: {
+    "primary-opening": "&bdquo;",
+    "primary-closing": "&ldquo;",
+    "secondary-opening": "&sbquo;",
+    "secondary-closing": "&lsquo;",
+    "apostrophe": "&rsquo;",
+  },
+  it: {
+    "primary-opening": "&ldquo;",
+    "primary-closing": "&rdquo;",
+    "secondary-opening": "&lsquo;",
+    "secondary-closing": "&rsquo;",
+    "apostrophe": "&rsquo;",
+  },
+  no: {
+    "primary-opening": "&laquo;",
+    "primary-closing": "&raquo;",
+    "secondary-opening": "&lsquo;",
+    "secondary-closing": "&rsquo;",
+    "apostrophe": "&rsquo;",
+  },
+  nb: {
+    "primary-opening": "&laquo;",
+    "primary-closing": "&raquo;",
+    "secondary-opening": "&lsquo;",
+    "secondary-closing": "&rsquo;",
+    "apostrophe": "&rsquo;",
+  },
+  nn: {
+    "primary-opening": "&laquo;",
+    "primary-closing": "&raquo;",
+    "secondary-opening": "&lsquo;",
+    "secondary-closing": "&rsquo;",
+    "apostrophe": "&rsquo;",
+  },
+  ro: {
+    "primary-opening": "&bdquo;",
+    "primary-closing": "&rdquo;",
+    "secondary-opening": "&laquo;",
+    "secondary-closing": "&raquo;",
+    "apostrophe": "&rsquo;",
+  },
+  ru: {
+    "primary-opening": "&laquo;",
+    "primary-closing": "&raquo;",
+    "secondary-opening": "&bdquo;",
+    "secondary-closing": "&ldquo;",
+    "apostrophe": "&#39;",
+  },
+  sl: {
+    "primary-opening": "&laquo;",
+    "primary-closing": "&raquo;",
+    "secondary-opening": "&bdquo;",
+    "secondary-closing": "&ldquo;",
+    "apostrophe": "&rsquo;",
+  },
+  sv: {
+    "primary-opening": "&rdquo;",
+    "primary-closing": "&rdquo;",
+    "secondary-opening": "&rsquo;",
+    "secondary-closing": "&rsquo;",
+    "apostrophe": "&rsquo;",
+  },
+};

@@ -1,0 +1,35 @@
+{"oracle":"org-objects","org":"9.7.11","emacs":"30.2"}
+{"type":"bold","begin":53,"end":60,"postBlank":1,"contentsBegin":54,"contentsEnd":58}
+{"type":"link","begin":64,"end":85,"postBlank":0,"contentsBegin":79,"contentsEnd":83,"linkType":"https","path":"//x.y","format":"bracket","rawLink":"https://x.y","application":null,"searchOption":null}
+{"type":"italic","begin":113,"end":120,"postBlank":0,"contentsBegin":114,"contentsEnd":119}
+{"type":"timestamp","begin":125,"end":142,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"timestampType":"active","rangeType":null,"rawValue":"<2027-01-05 Tue>"}
+{"type":"statistics-cookie","begin":154,"end":159,"postBlank":0,"contentsBegin":null,"contentsEnd":null,"value":"[1/2]"}
+{"type":"verbatim","begin":167,"end":174,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"value":"verb"}
+{"type":"bold","begin":193,"end":207,"postBlank":1,"contentsBegin":194,"contentsEnd":205}
+{"type":"bold","begin":227,"end":233,"postBlank":0,"contentsBegin":228,"contentsEnd":232}
+{"type":"italic","begin":245,"end":253,"postBlank":0,"contentsBegin":246,"contentsEnd":252}
+{"type":"code","begin":274,"end":280,"postBlank":0,"contentsBegin":null,"contentsEnd":null,"value":"code"}
+{"type":"verbatim","begin":295,"end":301,"postBlank":0,"contentsBegin":null,"contentsEnd":null,"value":"item"}
+{"type":"bold","begin":314,"end":320,"postBlank":0,"contentsBegin":315,"contentsEnd":319}
+{"type":"underline","begin":333,"end":339,"postBlank":0,"contentsBegin":334,"contentsEnd":338}
+{"type":"table-cell","begin":367,"end":373,"postBlank":0,"contentsBegin":368,"contentsEnd":371}
+{"type":"bold","begin":368,"end":371,"postBlank":0,"contentsBegin":369,"contentsEnd":370}
+{"type":"table-cell","begin":373,"end":379,"postBlank":0,"contentsBegin":374,"contentsEnd":377}
+{"type":"italic","begin":374,"end":377,"postBlank":0,"contentsBegin":375,"contentsEnd":376}
+{"type":"table-cell","begin":379,"end":385,"postBlank":0,"contentsBegin":380,"contentsEnd":383}
+{"type":"verbatim","begin":380,"end":383,"postBlank":0,"contentsBegin":null,"contentsEnd":null,"value":"c"}
+{"type":"table-cell","begin":407,"end":428,"postBlank":0,"contentsBegin":408,"contentsEnd":426}
+{"type":"link","begin":408,"end":426,"postBlank":0,"contentsBegin":423,"contentsEnd":424,"linkType":"https","path":"//x.y","format":"bracket","rawLink":"https://x.y","application":null,"searchOption":null}
+{"type":"table-cell","begin":428,"end":434,"postBlank":0,"contentsBegin":433,"contentsEnd":433}
+{"type":"table-cell","begin":434,"end":453,"postBlank":0,"contentsBegin":435,"contentsEnd":451}
+{"type":"timestamp","begin":435,"end":451,"postBlank":0,"contentsBegin":null,"contentsEnd":null,"timestampType":"active","rangeType":null,"rawValue":"<2027-01-05 Tue>"}
+{"type":"table-cell","begin":455,"end":461,"postBlank":0,"contentsBegin":456,"contentsEnd":459}
+{"type":"superscript","begin":457,"end":459,"postBlank":0,"contentsBegin":458,"contentsEnd":459,"useBrackets":false}
+{"type":"table-cell","begin":461,"end":467,"postBlank":0,"contentsBegin":462,"contentsEnd":465}
+{"type":"subscript","begin":463,"end":465,"postBlank":0,"contentsBegin":464,"contentsEnd":465,"useBrackets":false}
+{"type":"table-cell","begin":467,"end":483,"postBlank":0,"contentsBegin":468,"contentsEnd":483}
+{"type":"bold","begin":505,"end":511,"postBlank":0,"contentsBegin":506,"contentsEnd":510}
+{"type":"italic","begin":523,"end":532,"postBlank":1,"contentsBegin":524,"contentsEnd":530}
+{"type":"line-break","begin":532,"end":535,"postBlank":0,"contentsBegin":null,"contentsEnd":null}
+{"type":"bold","begin":573,"end":580,"postBlank":1,"contentsBegin":574,"contentsEnd":578}
+{"type":"bold","begin":668,"end":681,"postBlank":1,"contentsBegin":669,"contentsEnd":679}

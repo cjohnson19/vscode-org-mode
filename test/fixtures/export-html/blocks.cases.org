@@ -1,0 +1,371 @@
+=== paragraphs
+First paragraph
+on two lines.
+
+Second paragraph.
+
+
+Third after two blank lines.
+=== indented paragraph
+  Indented by two
+  on both lines.
+
+    Four here
+  two here.
+=== unordered list
+- one
+- two
+  continued
+- three
+=== ordered list
+1. one
+2. two
+3) three
+=== ordered list with counter
+1. one
+2. [@5] five
+3. six
+=== description list
+- term :: definition
+- another *term* :: other definition
+  on two lines
+- no description
+=== nested lists
+- top
+  - nested one
+  - nested two
+    1. deep
+- back
+  text after
+
+  second paragraph
+=== checkboxes
+- [X] done
+- [ ] open
+- [-] partial
+  - [X] sub
+  - [ ] sub
+1. [X] numbered
+=== description list with checkbox
+- [X] term :: definition
+- [ ] other :: thing
+=== list with blocks
+- item with code:
+  #+begin_src sh
+  echo hi
+  #+end_src
+- item with quote
+  #+begin_quote
+  quoted
+  #+end_quote
+=== list items with two paragraphs
+- first
+
+  second
+- other
+=== simple table
+| a | b |
+| c | d |
+=== table with header
+| Name  | Qty |
+|-------+-----|
+| apple |   3 |
+| pear  |  12 |
+=== table with groups
+| H1 | H2 |
+|----+----|
+| a  | 1  |
+| b  | 2  |
+|----+----|
+| c  | 3  |
+=== table alignment cookies
+| <l> | <c> | <r> |
+| a   | b   | c   |
+| 1   | 2   | 3   |
+=== table column groups
+| / | <  |   | >  | <> |
+|   | a  | b | c  | d  |
+|   | 1  | 2 | 3  | 4  |
+=== table special rows
+| ! | name | value |
+|---+------+-------|
+| # | x    |     1 |
+| ^ | n1   |    v1 |
+|   | y    |     2 |
+=== table with empty cells and markup
+| *bold* |      | [[https://orgmode.org][link]] |
+|        | ~c~  | x_1                           |
+=== table caption and name
+#+CAPTION: A /table/ caption
+#+NAME: tbl:one
+| a | b |
+
+See [[tbl:one]] and [[tbl:one][the table]].
+=== table attributes
+#+ATTR_HTML: :border 1 :class data :rules all
+| a | b |
+=== table starting with rule
+|---+---|
+| a | b |
+|---+---|
+=== table numbers
+| 1 | a | 1.5e3 |
+| 2 | b | n/a   |
+|   | c | -4    |
+=== src block
+#+begin_src python
+def f(x):
+    return x < 1 & True
+#+end_src
+=== src block without language
+#+begin_src
+plain
+#+end_src
+=== src block indentation
+  #+begin_src emacs-lisp
+    (defun f ()
+      nil)
+
+    (f)
+  #+end_src
+=== src block preserve indentation
+#+begin_src c -i
+    int x;
+  int y;
+#+end_src
+=== src block line numbers
+#+begin_src c -n
+int a;
+int b;
+#+end_src
+
+#+begin_src c +n
+int c;
+#+end_src
+
+#+begin_src c -n 10
+int d;
+#+end_src
+=== src block coderefs
+#+begin_src emacs-lisp -n -r
+(save-excursion                  (ref:sc)
+   (goto-char (point-min)))      (ref:jump)
+#+end_src
+
+In line [[(sc)]] we save, in [[(jump)][line (jump)]] we jump.
+=== src block coderefs kept
+#+begin_src emacs-lisp
+(one)   (ref:a)
+(two)
+#+end_src
+
+See [[(a)]].
+=== src block named with caption
+#+NAME: lst:hello
+#+CAPTION: Say hello
+#+begin_src sh
+echo hello
+#+end_src
+
+See [[lst:hello]].
+=== src block with escaped lines
+#+begin_src org
+,* Not a heading
+,#+begin_src c
+,#+end_src
+,,* doubly
+#+end_src
+=== example block
+#+begin_example
+<b> not bold & raw
+  indented
+#+end_example
+=== example block with switches
+#+begin_example -n 5
+five
+six
+#+end_example
+=== example attributes
+#+ATTR_HTML: :class wide :id ex1
+#+begin_example
+x
+#+end_example
+=== fixed width
+: fixed <width>
+:   indented
+:
+: last
+=== quote block
+#+begin_quote
+Quoted /text/.
+
+Second paragraph.
+#+end_quote
+=== center block
+#+begin_center
+Centered
+#+end_center
+=== verse block
+#+begin_verse
+Roses are red,
+   Violets are *blue*.
+
+Sugar is sweet.
+#+end_verse
+=== special block
+#+begin_warning
+Careful!
+#+end_warning
+
+#+ATTR_HTML: :class big
+#+begin_aside
+Aside
+#+end_aside
+=== empty blocks
+#+begin_quote
+#+end_quote
+
+#+begin_center
+#+end_center
+
+#+begin_src c
+#+end_src
+=== export blocks
+#+begin_export html
+<div class="raw">
+  <p>Raw</p>
+</div>
+#+end_export
+
+#+begin_export latex
+\newpage
+#+end_export
+=== html keyword
+#+HTML: <hr class="mine" />
+After.
+=== horizontal rule
+Before
+-----
+After
+=== comments
+Before
+# a comment line
+After
+
+# another
+
+#+begin_comment
+block comment
+#+end_comment
+End.
+=== comment between paragraphs
+One.
+# comment
+Two.
+=== drawers
+:MYDRAWER:
+Inside drawer.
+:END:
+:LOGBOOK:
+- Note taken
+:END:
+After.
+=== latex environment
+\begin{equation}
+x = y < z
+\end{equation}
+
+#+NAME: eq:named
+\begin{align}
+a &= b
+\end{align}
+
+See [[eq:named]].
+=== keywords ignored
+#+FOO: bar
+#+STARTUP: overview
+Text.
+=== named paragraph link
+#+NAME: para
+A named paragraph.
+
+See [[para]] and [[para][it]].
+=== dynamic block
+#+BEGIN: clocktable :scope file
+Generated content.
+#+END:
+=== figure with attributes and caption
+#+CAPTION: First figure
+#+ATTR_HTML: :width 50%
+[[file:a.png]]
+
+#+CAPTION: Second figure
+#+NAME: fig:b
+[[file:b.png]]
+
+[[file:c.png]]
+
+Refer to [[fig:b]].
+=== paragraph attributes
+#+ATTR_HTML: :class lead :style color:red;
+Styled paragraph.
+=== list attributes
+#+ATTR_HTML: :class compact
+- a
+- b
+=== quote attributes and name
+#+NAME: q1
+#+ATTR_HTML: :cite https://example.com
+#+begin_quote
+Text
+#+end_quote
+=== textarea
+#+ATTR_HTML: :textarea t :width 40
+#+begin_example
+one
+two
+#+end_example
+=== diary sexp and babel call
+%%(diary-anniversary 1 1 2000)
+Text.
+=== table.el table | differs
++---+---+
+| a | b |
++---+---+
+=== tabs in source and example blocks
+#+begin_src emacs-lisp
+(let (bound
+	   (repl (if x
+		     y)))
+  	
+  z)
+#+end_src
+
+#+begin_example
+one
+	two
+  	
+		three
+#+end_example
+
+#+begin_src c -i
+	int x;
+#+end_src
+=== indented blocks with tabs
+  #+begin_src c
+  int a;
+	int b;
+  #+end_src
+
+  #+begin_example
+  one
+	two
+   
+  #+end_example
+=== deep tabs in indented example
+  #+begin_example
+  one
+		two
+	   three
+            
+  #+end_example

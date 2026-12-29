@@ -1,0 +1,275 @@
+{
+  "smart quotes": {
+    "html": "<p>\nHe said &ldquo;hello&rdquo; and it&rsquo;s &rsquo;fine&rsquo;.\n</p>\n"
+  },
+  "citation": {
+    "html": "<p>\nSee (??, ????) for details.\n</p>\n"
+  },
+  "babel call": {
+    "error": "Unknown Babel reference: nothing"
+  },
+  "inline babel call": {
+    "error": "Unknown Babel reference: nothing"
+  },
+  "eval macro": {
+    "html": "<p>\n3\n</p>\n"
+  },
+  "heading with link to itself and code": {
+    "html": "<div id=\"table-of-contents\" role=\"doc-toc\">\n<h2>Table of Contents</h2>\n<div id=\"text-table-of-contents\" role=\"doc-toc\">\n<ul>\n<li><a href=\"#org667e670\">1. Use <code>org-export</code> &amp; <code>verbatim</code> &lt;now&gt;</a></li>\n</ul>\n</div>\n</div>\n<div id=\"outline-container-org667e670\" class=\"outline-2\">\n<h2 id=\"org667e670\"><span class=\"section-number-2\">1.</span> Use <code>org-export</code> &amp; <code>verbatim</code> &lt;now&gt;</h2>\n<div class=\"outline-text-2\" id=\"text-1\">\n<p>\nBody.\n</p>\n</div>\n</div>\n"
+  },
+  "item starting with code block": {
+    "html": "<ul class=\"org-ul\">\n<li><pre class=\"example\" id=\"orgf14b2f9\">\nx\n</pre></li>\n</ul>\n"
+  },
+  "list after paragraph without blank": {
+    "html": "<p>\nParagraph\n</p>\n<ul class=\"org-ul\">\n<li>item</li>\n</ul>\n<p>\nMore\n</p>\n"
+  },
+  "description list term with link": {
+    "html": "<dl class=\"org-dl\">\n<dt><a href=\"https://orgmode.org\">Org</a></dt><dd>site</dd>\n<dt><code>code</code></dt><dd>thing</dd>\n</dl>\n"
+  },
+  "deeply nested mixed lists": {
+    "html": "<ol class=\"org-ol\">\n<li>one\n<ul class=\"org-ul\">\n<li>a\n<dl class=\"org-dl\">\n<dt class=\"off\"><code>[&#xa0;]</code> x</dt><dd>y</dd>\n</dl></li>\n<li>b</li>\n</ul></li>\n<li>two</li>\n</ol>\n"
+  },
+  "table inside list": {
+    "html": "<ul class=\"org-ul\">\n<li><p>\nitem\n</p>\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-right\" />\n\n<col  class=\"org-right\" />\n</colgroup>\n<thead>\n<tr>\n<th scope=\"col\" class=\"org-right\">a</th>\n<th scope=\"col\" class=\"org-right\">b</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class=\"org-right\">1</td>\n<td class=\"org-right\">2</td>\n</tr>\n</tbody>\n</table></li>\n</ul>\n"
+  },
+  "paragraph ending with link break": {
+    "html": "<p>\nText <a href=\"https://orgmode.org\">https://orgmode.org</a>\nnext line.\n</p>\n"
+  },
+  "two tables with captions": {
+    "html": "<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n<caption class=\"t-above\"><span class=\"table-number\">Table 1:</span> First</caption>\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">a</td>\n</tr>\n</tbody>\n</table>\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n<caption class=\"t-above\"><span class=\"table-number\">Table 2:</span> Second</caption>\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">b</td>\n</tr>\n</tbody>\n</table>\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">c</td>\n</tr>\n</tbody>\n</table>\n"
+  },
+  "short caption": {
+    "html": "<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n<caption class=\"t-above\"><span class=\"table-number\">Table 1:</span> Long caption</caption>\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">a</td>\n</tr>\n</tbody>\n</table>\n"
+  },
+  "multiple caption lines": {
+    "html": "\n<div id=\"orgc0717d3\" class=\"figure\">\n<p><img src=\"a.png\" alt=\"a.png\" />\n</p>\n<p><span class=\"figure-number\">Figure 1: </span>Part one part two</p>\n</div>\n"
+  },
+  "verse with indentation and blank lines": {
+    "html": "<p class=\"verse\">\nFirst<br />\n&#xa0;&#xa0;Second<br />\n<br />\nThird <br />\nFourth<br />\n</p>\n"
+  },
+  "quote with nested list and src": {
+    "html": "<blockquote>\n<ul class=\"org-ul\">\n<li>a</li>\n<li>b</li>\n</ul>\n\n<div class=\"org-src-container\">\n<pre class=\"src src-sh\">ls\n</pre>\n</div>\n</blockquote>\n"
+  },
+  "nested blocks": {
+    "html": "<div class=\"org-center\">\n<blockquote>\n<p>\nInner\n</p>\n</blockquote>\n</div>\n"
+  },
+  "footnote in heading and table": {
+    "html": "<div id=\"table-of-contents\" role=\"doc-toc\">\n<h2>Table of Contents</h2>\n<div id=\"text-table-of-contents\" role=\"doc-toc\">\n<ul>\n<li><a href=\"#orgcf9a325\">1. Head</a></li>\n</ul>\n</div>\n</div>\n<div id=\"outline-container-orgcf9a325\" class=\"outline-2\">\n<h2 id=\"orgcf9a325\"><span class=\"section-number-2\">1.</span> Head<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup></h2>\n<div class=\"outline-text-2\" id=\"text-1\">\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">cell<sup><a id=\"fnr.2\" class=\"footref\" href=\"#fn.2\" role=\"doc-backlink\">2</a></sup></td>\n</tr>\n</tbody>\n</table>\n</div>\n</div>\n<div id=\"footnotes\">\n<h2 class=\"footnotes\">Footnotes: </h2>\n<div id=\"text-footnotes\">\n\n<div class=\"footdef\"><sup><a id=\"fn.1\" class=\"footnum\" href=\"#fnr.1\" role=\"doc-backlink\">1</a></sup> <div class=\"footpara\" role=\"doc-footnote\"><p class=\"footpara\">\nOne.\n</p></div></div>\n\n<div class=\"footdef\"><sup><a id=\"fn.2\" class=\"footnum\" href=\"#fnr.2\" role=\"doc-backlink\">2</a></sup> <div class=\"footpara\" role=\"doc-footnote\"><p class=\"footpara\">\nTwo.\n</p></div></div>\n\n\n</div>\n</div>"
+  },
+  "footnote definition with block": {
+    "html": "<p>\nText<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup>.\n</p>\n<div id=\"footnotes\">\n<h2 class=\"footnotes\">Footnotes: </h2>\n<div id=\"text-footnotes\">\n\n<div class=\"footdef\"><sup><a id=\"fn.1\" class=\"footnum\" href=\"#fnr.1\" role=\"doc-backlink\">1</a></sup> <div class=\"footpara\" role=\"doc-footnote\"><p class=\"footpara\">\nIntro\n</p>\n<div class=\"org-src-container\">\n<pre class=\"src src-sh\">ls\n</pre>\n</div></div></div>\n\n\n</div>\n</div>"
+  },
+  "anonymous footnotes numbering": {
+    "html": "<p>\nA<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup> B<sup><a id=\"fnr.2\" class=\"footref\" href=\"#fn.2\" role=\"doc-backlink\">2</a></sup> C<sup><a id=\"fnr.x\" class=\"footref\" href=\"#fn.x\" role=\"doc-backlink\">3</a></sup> D<sup><a id=\"fnr.x.3\" class=\"footref\" href=\"#fn.x\" role=\"doc-backlink\">3</a></sup>.\n</p>\n<div id=\"footnotes\">\n<h2 class=\"footnotes\">Footnotes: </h2>\n<div id=\"text-footnotes\">\n\n<div class=\"footdef\"><sup><a id=\"fn.1\" class=\"footnum\" href=\"#fnr.1\" role=\"doc-backlink\">1</a></sup> <div class=\"footpara\" role=\"doc-footnote\"><p class=\"footpara\">first</p></div></div>\n\n<div class=\"footdef\"><sup><a id=\"fn.2\" class=\"footnum\" href=\"#fnr.2\" role=\"doc-backlink\">2</a></sup> <div class=\"footpara\" role=\"doc-footnote\"><p class=\"footpara\">second</p></div></div>\n\n<div class=\"footdef\"><sup><a id=\"fn.x\" class=\"footnum\" href=\"#fnr.x\" role=\"doc-backlink\">3</a></sup> <div class=\"footpara\" role=\"doc-footnote\"><p class=\"footpara\">third</p></div></div>\n\n\n</div>\n</div>"
+  },
+  "link to heading with todo and tags": {
+    "error": "Org export aborted.  Unable to resolve link: \"*TODO Target heading\"\nSee ‘org-export-with-broken-links’"
+  },
+  "radio target with markup": {
+    "html": "<p>\n<a id=\"org568dbad\"><b>bold</b> radio</a> and later <a href=\"#org568dbad\"><b>bold</b> radio</a>.\n</p>\n"
+  },
+  "plain link edge characters": {
+    "html": "<p>\n(see <a href=\"https://example.com/a_(b)\">https://example.com/a_(b)</a>) and <a href=\"https://example.com/x\">https://example.com/x</a>, then <a href=\"https://a.b/c%20d\">https://a.b/c%20d</a>.\n</p>\n"
+  },
+  "unknown link type": {
+    "error": "Org export aborted.  Unable to resolve link: \"foo:bar\"\nSee ‘org-export-with-broken-links’"
+  },
+  "link abbreviation": {
+    "html": "<p>\n<a href=\"https://github.com/org/repo\">repo</a> and <a href=\"https://github.com/x\">https://github.com/x</a>.\n</p>\n"
+  },
+  "relative file links": {
+    "html": "<p>\n<a href=\"../up.html#id\">up</a> and <a href=\"sub/a.html\">sub</a>.\n</p>\n"
+  },
+  "attach and shell links": {
+    "html": "<p>\n<a href=\"shell:ls\">run</a> <a href=\"elisp:(message%20%22x%22)\">eval</a> <a href=\"help:org-mode\">help</a>.\n</p>\n"
+  },
+  "entity forms": {
+    "html": "<p>\n&Alpha;&beta; &nbsp;&nbsp; &alpha;- \\alphabet &ensp;\\{ \\% &#x00ad; &there4;.\n</p>\n"
+  },
+  "subscript after entity and braces": {
+    "html": "<p>\n&alpha;<sub>i</sub> x<sub>a b</sub> y<sup>(n)</sup> z<sub>*</sub> w<sup>*</sup> v<sub>-1</sub> u<sub>1.5</sub> t<sub>a,b</sub>.\n</p>\n"
+  },
+  "emphasis boundaries": {
+    "html": "<p>\n<b>a</b>. (<b>b</b>) \"<b>c</b>\" '<b>d</b>' <b>e*f g*h</b> -<b>i</b>- {<b>j</b>} <b>k\nl</b> <b>m n</b>\n</p>\n"
+  },
+  "nested emphasis and verbatim markers": {
+    "html": "<p>\n<i>italic with <b>bold</b> and <code>verb</code> and <code>code</code> inside</i> and <span class=\"underline\"><del>both</del></span>.\n</p>\n"
+  },
+  "code spanning lines": {
+    "html": "<p>\nA <code>code that\nspans</code> lines and <code>verb\ntoo</code>.\n</p>\n"
+  },
+  "empty document": {
+    "html": ""
+  },
+  "only keywords": {
+    "html": ""
+  },
+  "blank lines only": {
+    "html": ""
+  },
+  "heading only": {
+    "html": "<div id=\"table-of-contents\" role=\"doc-toc\">\n<h2>Table of Contents</h2>\n<div id=\"text-table-of-contents\" role=\"doc-toc\">\n<ul>\n<li><a href=\"#org284b3bc\">1. Heading</a></li>\n</ul>\n</div>\n</div>\n<div id=\"outline-container-org284b3bc\" class=\"outline-2\">\n<h2 id=\"org284b3bc\"><span class=\"section-number-2\">1.</span> Heading</h2>\n</div>\n"
+  },
+  "trailing blank lines": {
+    "html": "<p>\nText.\n</p>\n"
+  },
+  "windows style content": {
+    "html": "<p>\nLine one   \nline two with trailing spaces   \n</p>\n"
+  },
+  "tabs": {
+    "html": "<p>\nTabbed paragraph\n</p>\n<ul class=\"org-ul\">\n<li>item\twith tab</li>\n</ul>\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-left\" />\n\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">a\tb</td>\n<td class=\"org-left\">c</td>\n</tr>\n</tbody>\n</table>\n"
+  },
+  "long ordered list alphabetical": {
+    "html": "<p>\na. one\nb. two\n</p>\n"
+  },
+  "ordered list parens": {
+    "html": "<ol class=\"org-ol\">\n<li>one</li>\n<li>two\n<ol class=\"org-ol\">\n<li>nested</li>\n</ol></li>\n</ol>\n"
+  },
+  "fixed width then example": {
+    "html": "<pre class=\"example\">\none\n</pre>\n\n<pre class=\"example\" id=\"org9d0a612\">\ntwo\n</pre>\n<pre class=\"example\">\nthree\n</pre>\n"
+  },
+  "latex with special characters": {
+    "html": "<p>\n\\(a<b\\) &amp; \\(x>y\\) and $1 and $2.\n</p>\n"
+  },
+  "src with html special chars and tabs": {
+    "html": "<div class=\"org-src-container\">\n<pre class=\"src src-html\">&lt;div class=\"a\"&gt;\t&amp;amp;&lt;/div&gt;\n</pre>\n</div>\n"
+  },
+  "example with trailing blank lines": {
+    "html": "<pre class=\"example\" id=\"org62a189b\">\none\n\n</pre>\n"
+  },
+  "src block blank lines numbering": {
+    "html": "<div class=\"org-src-container\">\n<pre class=\"src src-c\"><span class=\"linenr\">1: </span>a\n<span class=\"linenr\">2: </span>\n<span class=\"linenr\">3: </span>b\n</pre>\n</div>\n"
+  },
+  "headline with only tags": {
+    "html": "<div id=\"table-of-contents\" role=\"doc-toc\">\n<h2>Table of Contents</h2>\n<div id=\"text-table-of-contents\" role=\"doc-toc\">\n<ul>\n<li><a href=\"#org3efdaf9\">1. &#xa0;&#xa0;&#xa0;<span class=\"tag\"><span class=\"tag\">tag</span></span></a></li>\n<li><a href=\"#org4699a4f\">2. <span class=\"todo TODO\">TODO</span> </a></li>\n</ul>\n</div>\n</div>\n<div id=\"outline-container-org3efdaf9\" class=\"outline-2\">\n<h2 id=\"org3efdaf9\"><span class=\"section-number-2\">1.</span> &#xa0;&#xa0;&#xa0;<span class=\"tag\"><span class=\"tag\">tag</span></span></h2>\n</div>\n<div id=\"outline-container-org4699a4f\" class=\"outline-2\">\n<h2 id=\"org4699a4f\"><span class=\"section-number-2\">2.</span> <span class=\"todo TODO\">TODO</span> </h2>\n</div>\n"
+  },
+  "inlinetask like deep heading": {
+    "html": "<div id=\"table-of-contents\" role=\"doc-toc\">\n<h2>Table of Contents</h2>\n<div id=\"text-table-of-contents\" role=\"doc-toc\">\n<ul>\n<li><a href=\"#org2be546c\">1. Deep</a></li>\n</ul>\n</div>\n</div>\n<div id=\"outline-container-org2be546c\" class=\"outline-2\">\n<h2 id=\"org2be546c\"><span class=\"section-number-2\">1.</span> Deep</h2>\n<div class=\"outline-text-2\" id=\"text-1\">\n<p>\nText.\n</p>\n</div>\n</div>\n"
+  },
+  "timestamp with time range and repeater": {
+    "html": "<p>\n<span class=\"timestamp-wrapper\"><span class=\"timestamp\">&lt;2026-03-04 Wed 10:00-11:00 +1w&gt; </span></span> and <span class=\"timestamp-wrapper\"><span class=\"timestamp\">&lt;2026-03-04 Wed 10:00&gt;&#x2013;&lt;2026-03-04 Wed 11:00&gt;</span></span>.\n</p>\n"
+  },
+  "planning without options": {
+    "html": "<div id=\"table-of-contents\" role=\"doc-toc\">\n<h2>Table of Contents</h2>\n<div id=\"text-table-of-contents\" role=\"doc-toc\">\n<ul>\n<li><a href=\"#orgbf5f905\">1. Task</a></li>\n</ul>\n</div>\n</div>\n<div id=\"outline-container-orgbf5f905\" class=\"outline-2\">\n<h2 id=\"orgbf5f905\"><span class=\"section-number-2\">1.</span> Task</h2>\n<div class=\"outline-text-2\" id=\"text-1\">\n<p>\nBody.\n</p>\n</div>\n</div>\n"
+  },
+  "property drawer hidden by default": {
+    "html": "<div id=\"table-of-contents\" role=\"doc-toc\">\n<h2>Table of Contents</h2>\n<div id=\"text-table-of-contents\" role=\"doc-toc\">\n<ul>\n<li><a href=\"#orga4589f3\">1. Task</a></li>\n</ul>\n</div>\n</div>\n<div id=\"outline-container-orga4589f3\" class=\"outline-2\">\n<h2 id=\"orga4589f3\"><span class=\"section-number-2\">1.</span> Task</h2>\n<div class=\"outline-text-2\" id=\"text-1\">\n<p>\nBody.\n</p>\n</div>\n</div>\n"
+  },
+  "document property drawer": {
+    "html": "<pre class=\"example\">\nA: 1\n</pre>\n<p>\nText.\n</p>\n"
+  },
+  "html head not in body": {
+    "html": "<b>raw</b>\n<i>lower</i>\n"
+  },
+  "toc keyword tables and listings": {
+    "html": "<div id=\"list-of-tables\">\n<h2>List of Tables</h2>\n<div id=\"text-list-of-tables\">\n<ul>\n<li><span class=\"table-number\">Table 1:</span> T</li>\n</ul>\n</div>\n</div>\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n<caption class=\"t-above\"><span class=\"table-number\">Table 1:</span> T</caption>\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">a</td>\n</tr>\n</tbody>\n</table>\n"
+  },
+  "center and quote in list item": {
+    "html": "<ul class=\"org-ul\">\n<li><p>\nitem\n</p>\n<div class=\"org-center\">\n<p>\nc\n</p>\n</div></li>\n</ul>\n"
+  },
+  "keyword macros in options": {
+    "html": "<p>\nA &amp; B\n</p>\n"
+  },
+  "select tags keyword": {
+    "html": "<div id=\"table-of-contents\" role=\"doc-toc\">\n<h2>Table of Contents</h2>\n<div id=\"text-table-of-contents\" role=\"doc-toc\">\n<ul>\n<li><a href=\"#orgea0bbf7\">1. A&#xa0;&#xa0;&#xa0;<span class=\"tag\"><span class=\"keep\">keep</span></span></a></li>\n</ul>\n</div>\n</div>\n<div id=\"outline-container-orgea0bbf7\" class=\"outline-2\">\n<h2 id=\"orgea0bbf7\"><span class=\"section-number-2\">1.</span> A&#xa0;&#xa0;&#xa0;<span class=\"tag\"><span class=\"keep\">keep</span></span></h2>\n</div>\n"
+  },
+  "exclude wins over select": {
+    "html": "<div id=\"table-of-contents\" role=\"doc-toc\">\n<h2>Table of Contents</h2>\n<div id=\"text-table-of-contents\" role=\"doc-toc\">\n<ul>\n<li><a href=\"#orgd2c3bfd\">1. B&#xa0;&#xa0;&#xa0;<span class=\"tag\"><span class=\"export\">export</span></span></a></li>\n</ul>\n</div>\n</div>\n<div id=\"outline-container-orgd2c3bfd\" class=\"outline-2\">\n<h2 id=\"orgd2c3bfd\"><span class=\"section-number-2\">1.</span> B&#xa0;&#xa0;&#xa0;<span class=\"tag\"><span class=\"export\">export</span></span></h2>\n</div>\n"
+  },
+  "tag inheritance for select": {
+    "html": "<div id=\"table-of-contents\" role=\"doc-toc\">\n<h2>Table of Contents</h2>\n<div id=\"text-table-of-contents\" role=\"doc-toc\">\n<ul>\n<li><a href=\"#org25c672a\">1. A</a></li>\n</ul>\n</div>\n</div>\n<div id=\"outline-container-org25c672a\" class=\"outline-2\">\n<h2 id=\"org25c672a\"><span class=\"section-number-2\">1.</span> A</h2>\n</div>\n"
+  },
+  "noexport child of selected": {
+    "html": "<div id=\"table-of-contents\" role=\"doc-toc\">\n<h2>Table of Contents</h2>\n<div id=\"text-table-of-contents\" role=\"doc-toc\">\n<ul>\n<li><a href=\"#org78c8285\">1. A&#xa0;&#xa0;&#xa0;<span class=\"tag\"><span class=\"export\">export</span></span></a>\n<ul>\n<li><a href=\"#orgd09ba70\">1.1. C</a></li>\n</ul>\n</li>\n</ul>\n</div>\n</div>\n<div id=\"outline-container-org78c8285\" class=\"outline-2\">\n<h2 id=\"org78c8285\"><span class=\"section-number-2\">1.</span> A&#xa0;&#xa0;&#xa0;<span class=\"tag\"><span class=\"export\">export</span></span></h2>\n<div class=\"outline-text-2\" id=\"text-1\">\n</div>\n<div id=\"outline-container-orgd09ba70\" class=\"outline-3\">\n<h3 id=\"orgd09ba70\"><span class=\"section-number-3\">1.1.</span> C</h3>\n</div>\n</div>\n"
+  },
+  "todo keyword with fast key and done class": {
+    "html": "<div id=\"table-of-contents\" role=\"doc-toc\">\n<h2>Table of Contents</h2>\n<div id=\"text-table-of-contents\" role=\"doc-toc\">\n<ul>\n<li><a href=\"#orgf918068\">1. <span class=\"todo OPEN\">OPEN</span> Item</a></li>\n<li><a href=\"#org5d9e16a\">2. <span class=\"done CLOSED\">CLOSED</span> Item</a></li>\n</ul>\n</div>\n</div>\n<div id=\"outline-container-orgf918068\" class=\"outline-2\">\n<h2 id=\"orgf918068\"><span class=\"section-number-2\">1.</span> <span class=\"todo OPEN\">OPEN</span> Item</h2>\n</div>\n<div id=\"outline-container-org5d9e16a\" class=\"outline-2\">\n<h2 id=\"org5d9e16a\"><span class=\"section-number-2\">2.</span> <span class=\"done CLOSED\">CLOSED</span> Item</h2>\n</div>\n"
+  },
+  "priority off by default": {
+    "html": "<div id=\"table-of-contents\" role=\"doc-toc\">\n<h2>Table of Contents</h2>\n<div id=\"text-table-of-contents\" role=\"doc-toc\">\n<ul>\n<li><a href=\"#org3977c28\">1. Heading</a></li>\n</ul>\n</div>\n</div>\n<div id=\"outline-container-org3977c28\" class=\"outline-2\">\n<h2 id=\"org3977c28\"><span class=\"section-number-2\">1.</span> Heading</h2>\n</div>\n"
+  },
+  "entities in headings and toc": {
+    "html": "<div id=\"table-of-contents\" role=\"doc-toc\">\n<h2>Table of Contents</h2>\n<div id=\"text-table-of-contents\" role=\"doc-toc\">\n<ul>\n<li><a href=\"#orgaff9c0c\">1. &alpha; &amp; &beta;s</a></li>\n</ul>\n</div>\n</div>\n<div id=\"outline-container-orgaff9c0c\" class=\"outline-2\">\n<h2 id=\"orgaff9c0c\"><span class=\"section-number-2\">1.</span> &alpha; &amp; &beta;s</h2>\n</div>\n"
+  },
+  "star not at heading": {
+    "html": "<ul class=\"org-ul\">\n<li>not a heading</li>\n</ul>\n<p>\n*not either\n</p>\n"
+  },
+  "line break at paragraph end": {
+    "html": "<p>\nText<br />\n</p>\n"
+  },
+  "footnote reference at start": {
+    "html": ""
+  },
+  "footnote only definitions": {
+    "html": "<p>\nText.\n</p>\n"
+  },
+  "description item with double colons": {
+    "html": "<dl class=\"org-dl\">\n<dt>a :: b</dt><dd>c</dd>\n<dt>(no term)</dt><dd>::</dd>\n</dl>\n"
+  },
+  "literal examples in items": {
+    "html": "<ul class=\"org-ul\">\n<li><p>\none\n</p>\n<pre class=\"example\">\nfixed\n</pre></li>\n<li>two</li>\n</ul>\n"
+  },
+  "strike and underline nesting": {
+    "html": "<p>\n<del>struck <span class=\"underline\">under</span> <b>bold</b></del> plain.\n</p>\n"
+  },
+  "url with ampersand in text and description": {
+    "html": "<p>\n<a href=\"https://example.com/?a=1&amp;b=2\">A &amp; B</a> <a href=\"https://example.com/?a=1&amp;b=2\">https://example.com/?a=1&amp;b=2</a>\n</p>\n"
+  },
+  "image with link description image": {
+    "html": "\n<div id=\"orgfa2d46e\" class=\"figure\">\n<p><a href=\"big.png\"><img src=\"thumb.png\" alt=\"thumb.png\" /></a>\n</p>\n</div>\n"
+  },
+  "svg and attributes": {
+    "html": "\n<div id=\"org1acaa0f\" class=\"figure\">\n<p><img src=\"pic.svg\" alt=\"pic.svg\" class=\"org-svg\" width=\"100px\" />\n</p>\n</div>\n"
+  },
+  "image link in heading": {
+    "html": "<div id=\"table-of-contents\" role=\"doc-toc\">\n<h2>Table of Contents</h2>\n<div id=\"text-table-of-contents\" role=\"doc-toc\">\n<ul>\n<li><a href=\"#orgd45a331\">1. Head file:a.png</a></li>\n</ul>\n</div>\n</div>\n<div id=\"outline-container-orgd45a331\" class=\"outline-2\">\n<h2 id=\"orgd45a331\"><span class=\"section-number-2\">1.</span> Head <img src=\"a.png\" alt=\"a.png\" /></h2>\n</div>\n"
+  },
+  "mixed attr lines": {
+    "html": "\n<div id=\"orgb7c0c8d\" class=\"figure\">\n<p><img src=\"a.png\" alt=\"a.png\" class=\"a\" id=\"b\" />\n</p>\n</div>\n"
+  },
+  "table header only": {
+    "html": "<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-left\" />\n\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">a</td>\n<td class=\"org-left\">b</td>\n</tr>\n</tbody>\n</table>\n"
+  },
+  "table with only rules": {
+    "html": "<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n</table>\n"
+  },
+  "table uneven rows": {
+    "html": "<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-left\" />\n\n<col  class=\"org-left\" />\n\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">a</td>\n<td class=\"org-left\">b</td>\n<td class=\"org-left\">c</td>\n</tr>\n\n<tr>\n<td class=\"org-left\">d</td>\n</tr>\n</tbody>\n</table>\n"
+  },
+  "table column group alignment mix": {
+    "html": "<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-right\" />\n</colgroup>\n\n<colgroup>\n<col  class=\"org-left\" />\n\n<col  class=\"org-right\" />\n</colgroup>\n<thead>\n<tr>\n<th scope=\"col\" class=\"org-right\">N</th>\n<th scope=\"col\" class=\"org-left\">Name</th>\n<th scope=\"col\" class=\"org-right\">Val</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class=\"org-right\">1</td>\n<td class=\"org-left\">x</td>\n<td class=\"org-right\">2.5</td>\n</tr>\n</tbody>\n</table>\n"
+  },
+  "table formula line": {
+    "html": "<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-right\" />\n\n<col  class=\"org-right\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-right\">1</td>\n<td class=\"org-right\">2</td>\n</tr>\n</tbody>\n</table>\n"
+  },
+  "subtree at first heading": {
+    "html": "<div id=\"table-of-contents\" role=\"doc-toc\">\n<h2>Table of Contents</h2>\n<div id=\"text-table-of-contents\" role=\"doc-toc\">\n<ul>\n<li><a href=\"#orge15735c\">1. Child</a></li>\n</ul>\n</div>\n</div>\n<p>\nBody.\n</p>\n<div id=\"outline-container-orge15735c\" class=\"outline-2\">\n<h2 id=\"orge15735c\"><span class=\"section-number-2\">1.</span> Child</h2>\n</div>\n"
+  },
+  "subtree with tags and select": {
+    "html": "<p>\nText.\n</p>\n"
+  },
+  "subtree export_file_name ignored": {
+    "html": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n\"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" xml:lang=\"en\">\n<head>\n<!-- 2026-12-28 Mon 10:00 -->\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=utf-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n<title>Custom</title>\n<meta name=\"author\" content=\"Test Author\" />\n<meta name=\"generator\" content=\"Org Mode\" />\n</head>\n<body>\n<div id=\"content\" class=\"content\">\n<h1 class=\"title\">Custom</h1>\n<p>\nText.\n</p>\n</div>\n<div id=\"postamble\" class=\"status\">\n<p class=\"author\">Author: Test Author</p>\n<p class=\"date\">Created: 2026-12-28 Mon 10:00</p>\n<p class=\"validation\"><a href=\"https://validator.w3.org/check?uri=referer\">Validate</a></p>\n</div>\n</body>\n</html>"
+  },
+  "smart quotes nested": {
+    "html": "<p>\nShe said &ldquo;it&rsquo;s a &lsquo;nested&rsquo; quote&rdquo; and &rsquo;not nested&rsquo; here. &ldquo;Don&rsquo;t &lsquo;stop&rsquo;.&rdquo;\n</p>\n"
+  },
+  "smart quotes across markup": {
+    "html": "<p>\nA &ldquo;quote with <b>bold</b> inside&rdquo; and &ldquo;&lsquo;<i>italic</i>&rsquo; start&rdquo; and &ldquo;end <code>code</code>&rsquo;s&rdquo; and &ldquo;a &lsquo;b&rsquo;&rdquo;.\n</p>\n"
+  },
+  "smart quotes unbalanced": {
+    "html": "<p>\nAn \"unbalanced quote with &rsquo;inner&rsquo; text.\n</p>\n\n<p>\nBalanced &ldquo;one&rdquo; then \"open &rsquo;x y.\n</p>\n"
+  },
+  "smart quotes french": {
+    "html": "<p>\nIl dit &laquo;&nbsp;bonjour &ldquo;toi&rdquo;&nbsp;&raquo; et l&rsquo;ami.\n</p>\n"
+  },
+  "smart quotes unknown language": {
+    "html": "<p>\nA \"quote\" and it's.\n</p>\n"
+  },
+  "smart quotes in heading and list": {
+    "html": "<div id=\"table-of-contents\" role=\"doc-toc\">\n<h2>Table of Contents</h2>\n<div id=\"text-table-of-contents\" role=\"doc-toc\">\n<ul>\n<li><a href=\"#orgf7282f5\">1. A &ldquo;quoted&rdquo; heading</a></li>\n</ul>\n</div>\n</div>\n<div id=\"outline-container-orgf7282f5\" class=\"outline-2\">\n<h2 id=\"orgf7282f5\"><span class=\"section-number-2\">1.</span> A &ldquo;quoted&rdquo; heading</h2>\n<div class=\"outline-text-2\" id=\"text-1\">\n<dl class=\"org-dl\">\n<dt>item &ldquo;one&rdquo;</dt><dd>desc &rsquo;two&rsquo;</dd>\n</dl>\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">&ldquo;cell&rdquo;</td>\n</tr>\n</tbody>\n</table>\n</div>\n</div>\n"
+  },
+  "smart quotes with special characters": {
+    "html": "<p>\n&ldquo;&lt;tag&gt; &amp; &lsquo;x&rsquo;&rdquo; and 5&rsquo; 6&ldquo; tall and &rdquo;a&ldquo;-&rdquo;b&ldquo; (&rdquo;c&ldquo;) &rsquo;tis &rdquo;&rsquo;tis\".\n</p>\n"
+  }
+}

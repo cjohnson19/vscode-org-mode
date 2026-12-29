@@ -1,0 +1,77 @@
+=== simple macro
+#+MACRO: hello Hello, $1!
+{{{hello(World)}}} and {{{hello(Org)}}}.
+=== macro arguments
+#+MACRO: pair ($1|$2|$3)
+{{{pair(a, b)}}} {{{pair(a\, b, c)}}} {{{pair}}} {{{pair( x , y , z )}}}
+=== macro expanding to markup
+#+MACRO: kbd @@html:<kbd>$1</kbd>@@
+#+MACRO: strong *$1*
+Press {{{kbd(C-c C-e)}}} to {{{strong(export)}}}.
+=== nested macros
+#+MACRO: inner [$1]
+#+MACRO: outer <{{{inner($1)}}}>
+{{{outer(x)}}}
+=== builtin title author email
+#+TITLE: The Title
+#+AUTHOR: Jane Doe
+#+EMAIL: jane@example.org
+{{{title}}} by {{{author}}} ({{{email}}}).
+=== date macro
+#+DATE: <2026-03-04 Wed>
+On {{{date}}} or {{{date(%Y)}}} or {{{date(%d %B %Y)}}}.
+=== date macro plain text
+#+DATE: Some day
+On {{{date}}} and {{{date(%Y)}}}.
+=== time macro
+Now {{{time(%Y-%m-%d %H:%M)}}} and {{{time(%A %e %b %y)}}}.
+=== keyword macro
+#+SUBTITLE: Sub
+#+FOO: one
+#+FOO: two
+{{{keyword(FOO)}}} {{{keyword(SUBTITLE)}}} [{{{keyword(NOPE)}}}]
+=== property macro
+* Heading
+:PROPERTIES:
+:VERSION: 1.2
+:END:
+Version {{{property(VERSION)}}} and [{{{property(MISSING)}}}].
+** Child
+No inheritance: [{{{property(VERSION)}}}] but {{{property(VERSION,*Heading)}}}.
+=== counter macro
+{{{n}}} {{{n}}} {{{n(fig)}}} {{{n}}} {{{n(fig)}}} {{{n(fig,-)}}} {{{n(fig,10)}}} {{{n(fig)}}} {{{n(,reset)}}} {{{n}}}
+=== macro in heading and table and list
+#+MACRO: v 9.7
+* Version {{{v}}}
+| Org | {{{v}}} |
+- item {{{v}}} :: desc {{{v}}}
+=== macro not expanded in code
+#+MACRO: v 9.7
+In ~{{{v}}}~ and ={{{v}}}= and:
+#+begin_src org
+{{{v}}}
+#+end_src
+: {{{v}}}
+=== macro in title keyword
+#+MACRO: v 9.7
+#+TITLE: Org {{{v}}}
+{{{title}}}
+=== undefined macro
+A {{{nope}}} macro.
+=== macro keeps trailing space
+#+MACRO: w word
+{{{w}}} {{{w}}}  end.
+=== first definition wins
+#+MACRO: a first
+#+MACRO: a second
+{{{a}}}
+=== macro in caption
+#+MACRO: v 9.7
+#+CAPTION: Org {{{v}}}
+| a |
+=== macro with newline argument
+#+MACRO: two $1 and $2
+{{{two(one,
+two)}}}
+=== results macro left alone
+A {{{results(=42=)}}} here.

@@ -1,0 +1,254 @@
+=== headings
+Preamble text.
+
+* First
+Body one.
+** Child
+Child body.
+*** Grandchild
+Deep.
+* Second
+=== headings beyond the limit
+* One
+** Two
+*** Three
+**** Four
+Text four.
+**** Four again
+***** Five
+Text five.
+*** Three again
+=== heading levels start at two
+** Starts at two
+Text.
+*** Three
+* Then one
+=== skipped levels
+* One
+*** Three
+** Two
+=== todo priority and tags
+* TODO [#A] Task one :work:urgent:
+* DONE Finished :home:
+* [#C] Only priority
+* Plain *bold* heading with ~code~
+=== todo priority and tags off
+#+OPTIONS: todo:nil pri:t tags:nil
+* TODO [#A] Task one :work:urgent:
+* DONE Finished :home:
+=== tags not in toc
+#+OPTIONS: tags:not-in-toc pri:t
+* TODO [#B] Tagged :a_b:c@d:
+=== custom todo keywords
+#+TODO: NEXT WAIT(w) | CANCELLED
+* NEXT Go
+* WAIT Hold on
+* CANCELLED Stop
+* TODO Not a keyword
+=== custom ids and links
+* Alpha
+:PROPERTIES:
+:CUSTOM_ID: alpha
+:END:
+See [[#beta]] and [[#beta][Beta section]] and [[*Gamma delta]] and [[Gamma delta]].
+* Beta
+:PROPERTIES:
+:CUSTOM_ID: beta
+:END:
+Back to [[#alpha]].
+* Gamma delta
+:PROPERTIES:
+:ID: 1234-abcd
+:END:
+By id [[id:1234-abcd]] and [[id:1234-abcd][named]].
+=== links to headings without numbers
+#+OPTIONS: num:nil
+* Alpha
+See [[*Beta]] and [[*Beta][text]].
+* Beta
+=== heading link with cookie and case
+* Tasks [1/2] done
+Link [[*tasks done]] and [[*Tasks [1/2] done]].
+=== duplicate headings
+* Same
+First.
+* Same
+Second. [[*Same]]
+=== target in heading and item
+* Section
+- item one
+- item <<in item>> two
+  1. nested <<deep>> thing
+
+Text <<in text>> here.
+
+Refs: [[in item]], [[deep]], [[in text]].
+=== unnumbered
+* Numbered
+* Not numbered
+:PROPERTIES:
+:UNNUMBERED: t
+:END:
+** Child of unnumbered
+* Not in toc
+:PROPERTIES:
+:UNNUMBERED: notoc
+:END:
+* Numbered again
+=== num limit
+#+OPTIONS: num:1
+* One
+** Two
+*** Three
+=== toc depth
+#+OPTIONS: toc:1
+* One
+** Two
+* Another
+=== no toc
+#+OPTIONS: toc:nil
+* One
+** Two
+=== toc keyword
+#+OPTIONS: toc:nil
+* One
+#+TOC: headlines 1
+** Two
+#+TOC: headlines 2 local
+*** Three
+** Two bis
+* Another
+=== toc with markup and footnote
+* A /title/ with [[https://orgmode.org][a link]] and note[fn:1] and <<target>>
+* Other https://example.com
+
+[fn:1] Note.
+=== alt title
+* A very long title
+:PROPERTIES:
+:ALT_TITLE: Short
+:END:
+=== noexport
+* Kept
+* Dropped :noexport:
+Gone.
+** Also gone
+* Kept too
+=== select tags
+Intro goes away.
+* Not selected
+** Selected child :export:
+Kept.
+*** Its child
+* Other
+=== exclude tags keyword
+#+EXCLUDE_TAGS: private secret
+* Public
+* Hidden :private:
+* Noexport is fine now :noexport:
+=== comment trees
+* Shown
+* COMMENT Hidden
+Not exported.
+** Child hidden
+* Shown too
+=== archived
+* Normal
+* Archived :ARCHIVE:
+Hidden body.
+** Hidden child
+=== archived fully
+#+OPTIONS: arch:t
+* Archived :ARCHIVE:
+Shown body.
+=== archived off
+#+OPTIONS: arch:nil
+* Normal
+* Archived :ARCHIVE:
+Hidden body.
+=== tasks options
+#+OPTIONS: tasks:nil
+* TODO Task
+* DONE Done
+* Plain
+=== tasks done only
+#+OPTIONS: tasks:done
+* TODO Task
+* DONE Done
+* Plain
+=== tasks by keyword
+#+OPTIONS: tasks:("TODO")
+* TODO Task
+* DONE Done
+=== footnote section heading
+Text[fn:1].
+* Section
+More[fn:2].
+* Footnotes
+
+[fn:1] One.
+
+[fn:2] Two.
+=== footnote under noexport
+Text[fn:1].
+* Hidden :noexport:
+[fn:1] Defined in a hidden place.
+=== container properties
+* Styled
+:PROPERTIES:
+:HTML_CONTAINER_CLASS: fancy box
+:HTML_HEADLINE_CLASS: big
+:HTML_CONTAINER: section
+:END:
+Text.
+=== html container keyword
+#+HTML_CONTAINER: section
+* One
+** Two
+=== heading without section but children
+* Parent
+** Child
+Text.
+=== empty headings
+* One
+* Two
+
+* Three
+=== inherited noexport tag
+#+FILETAGS: :noexport:
+* Everything
+Gone.
+=== heading with planning and properties
+#+OPTIONS: p:t prop:t
+* TODO Task
+SCHEDULED: <2026-03-04 Wed>
+:PROPERTIES:
+:Effort: 1:00
+:CUSTOM_ID: task
+:END:
+Body.
+=== properties selected
+#+OPTIONS: prop:("Effort")
+* Task
+:PROPERTIES:
+:Effort: 1:00
+:Other: x
+:END:
+=== statistics cookies in headings
+#+OPTIONS: stat:nil
+* Tasks [1/2]
+- [X] a [100%]
+- [ ] b
+=== low level headings with content
+#+OPTIONS: H:1 num:nil
+* One
+** Two
+Text.
+*** Three
+** Two again
+=== low level numbered with todo
+#+OPTIONS: H:1
+* One
+** TODO Two :tag:
+Body.
+** Other

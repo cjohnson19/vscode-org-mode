@@ -1,0 +1,135 @@
+=== emphasis
+Some *bold*, /italic/, _underline_, +strike+, =verbatim= and ~code~ text.
+=== nested emphasis
+A */bold italic/* and _*underlined bold*_ with *bold ~code~ inside*.
+=== emphasis across lines
+A *bold that
+spans* two lines and /italic
+too/.
+=== emphasis that is not
+A * b * and a/b/c and 2*3*4 and snake_case_name and =a= b=.
+=== escaping
+Tom & Jerry <tag> "quoted" 'single' a > b < c.
+=== verbatim keeps markup
+=<b> & *not bold*= and ~a < b~.
+=== special strings
+An en--dash, an em---dash, ellipsis... and a soft\-hyphen. Also -- alone and ---- four.
+=== entities
+\alpha \beta{}x \to \nbsp{} \copy 2026 \Agrave \leq \quot \unknownthing \pi{}r and \alpha_1.
+=== subscript and superscript
+H_2O and x^2 and a_{i,j} and e^{-x} and x_y_z and A^* and a_b^c.
+=== subscript needs a word before
+_nothing and ^nothing and a _b and (x)_1.
+=== line breaks
+First line\\
+second line \\
+third line.
+=== line break not at end
+A \\ in the middle.
+=== timestamps
+Active <2026-03-04 Wed> inactive [2026-03-04 Wed 12:30] range <2026-03-04 Wed>--<2026-03-06 Fri> time range <2026-03-04 Wed 10:00-12:00> repeater <2026-03-04 Wed +1w>.
+=== timestamp alone
+<2026-03-04 Wed>
+=== timestamps alone on lines
+<2026-03-04 Wed>
+[2026-03-05 Thu]
+=== plain links
+See https://orgmode.org and http://example.com/a?b=c&d=e or mailto:someone@example.org now.
+=== angle links
+See <https://orgmode.org/manual/> and <mailto:a@b.c>.
+=== bracket links
+A [[https://orgmode.org][link *with* markup]] and [[https://orgmode.org]] bare.
+=== link with special characters
+[[https://example.com/a b?q=x&y="z"][desc]] and [[https://example.com/ü][u]].
+=== file links
+[[file:notes.org][notes]] [[file:notes.org]] [[file:/abs/path/doc.pdf][pdf]] [[./rel/doc.txt]] [[file:other.org::#custom][other]] [[file:a b.txt]].
+=== image links
+[[file:img/cat.png]] and [[https://example.com/dog.jpg]] and [[file:pic.svg]].
+=== image link with description
+[[file:img/cat.png][a cat]] and [[https://example.com][file:img/cat.png]] and [[https://example.com][https://example.com/dog.jpg]].
+=== image alone in paragraph
+[[file:img/cat.png]]
+=== captioned image
+#+CAPTION: A cat
+#+NAME: fig:cat
+[[file:img/cat.png]]
+
+See [[fig:cat]].
+=== image attributes
+#+ATTR_HTML: :width 300 :alt A "quoted" cat :title nil
+[[file:img/cat.png]]
+=== link attributes
+#+ATTR_HTML: :class external :target _blank
+A [[https://orgmode.org][first]] and [[https://example.com][second]] link.
+=== targets and fuzzy links
+A <<target one>> here. Jump to [[target one]] or [[target one][there]].
+=== radio targets
+A <<<radio word>>> defined. Later radio word appears and Radio Word too.
+=== mailto and other types
+[[mailto:me@example.org][Mail me]] [[news:comp.emacs]] [[ftp://ftp.example.org/file]] [[doi:10.1000/182]] [[doi:10.1000/182][a paper]].
+=== footnotes
+Text with a note[fn:1] and another[fn:name].
+
+[fn:1] The first note.
+
+[fn:name] The named note with *bold*.
+=== footnote referenced twice
+One[fn:1] two[fn:1] three[fn:1].
+
+[fn:1] Shared.
+=== adjacent footnotes
+Both[fn:1][fn:2] here.
+
+[fn:1] One.
+[fn:2] Two.
+=== inline footnotes
+An inline[fn:: anonymous /note/] and a labeled[fn:lab: labeled note] reused[fn:lab].
+=== nested footnotes
+Outer[fn:1] and later[fn:3].
+
+[fn:1] Has inner[fn:2] reference.
+
+[fn:2] Inner.
+
+[fn:3] Last.
+=== footnote with several paragraphs
+Text[fn:1].
+
+[fn:1] First paragraph.
+
+Second paragraph with a list:
+- a
+- b
+=== undefined footnote
+Text[fn:missing].
+=== export snippets
+Text @@html:<span class="x">raw</span>@@ and @@latex:\LaTeX@@ gone and @@html:@@.
+=== inline source | differs
+Call src_python{print("a < b")} and src_sh[:results output]{echo hi}.
+=== latex fragments
+Inline $a < b$ and \(c > d\) and display $$e = mc^2$$ and \[x\] and \begin{equation}y\end{equation}.
+=== statistics cookies
+Progress [1/3] and [33%] done.
+=== non-breaking and unicode
+Café — naïve ☃ 日本語 text.
+=== code with trailing space
+A ~code~ , =verb=.
+=== link then punctuation
+Visit [[https://orgmode.org][Org]]. And (https://orgmode.org) too.
+=== broken fuzzy link
+Go [[nowhere]].
+=== custom id link without heading
+Go [[#missing]].
+=== file link to a heading of another file | differs
+[[file:other.org::*Heading][other]]
+=== zero width space escapes
+A ~nil~​s and *bold*​text and in​/word/​markup and *​not bold*.
+=== continuation lines after objects
+- Edit =local.mk= to change the value of =LANGUAGES=
+  to remove "sh" and *include*
+  "shell".
+- plain
+     deeper continuation
+  and back
+=== info links
+[[info:org#Repeating commands]["Repeating commands"]] and [[info:elisp#Coding Conventions]] and [[info:libc]] and [[info:mymanual#1st node: a/b]] and info:emacs#Top and [[info:]].

@@ -1,0 +1,162 @@
+=== emphasis off
+#+OPTIONS: *:nil
+Some *bold* and /italic/ and _under_ and +strike+ and ~code~ and =verb=.
+=== entities off
+#+OPTIONS: e:nil
+An \alpha and \beta{} here.
+=== sub superscript off
+#+OPTIONS: ^:nil
+H_2O and x^2 and a_{b}.
+=== sub superscript braces only
+#+OPTIONS: ^:{}
+H_2O and x^{2} and a_{b} and c_d.
+=== special strings off
+#+OPTIONS: -:nil
+An en--dash and em---dash and dots... and <2026-03-04 Wed>--<2026-03-05 Thu>.
+=== preserve breaks
+#+OPTIONS: \n:t
+Line one
+line two\\
+line three
+
+- item one
+  continued
+=== footnotes off
+#+OPTIONS: f:nil
+Text[fn:1] and inline[fn::gone].
+
+[fn:1] Dropped.
+=== tables off
+#+OPTIONS: |:nil
+Before
+| a | b |
+After
+=== fixed width off
+#+OPTIONS: ::nil
+Before
+: fixed
+After
+=== timestamps off
+#+OPTIONS: <:nil
+Inline <2026-03-04 Wed> stays.
+
+<2026-03-04 Wed>
+
+[2026-03-05 Thu]
+=== active timestamps only
+#+OPTIONS: <:active
+<2026-03-04 Wed>
+
+[2026-03-05 Thu]
+=== inactive timestamps only
+#+OPTIONS: <:inactive
+<2026-03-04 Wed>
+
+[2026-03-05 Thu]
+=== drawers all
+#+OPTIONS: d:t
+:LOGBOOK:
+- Note
+:END:
+:OTHER:
+Text
+:END:
+=== drawers none
+#+OPTIONS: d:nil
+:OTHER:
+Text
+:END:
+After.
+=== drawers listed
+#+OPTIONS: d:("OTHER")
+:LOGBOOK:
+- Note
+:END:
+:OTHER:
+Text
+:END:
+=== drawers excluded
+#+OPTIONS: d:(not "OTHER")
+:LOGBOOK:
+- Note
+:END:
+:OTHER:
+Text
+:END:
+=== clocks and planning
+#+OPTIONS: c:t p:t d:t
+* Task
+DEADLINE: <2026-03-10 Tue>
+:LOGBOOK:
+CLOCK: [2026-03-04 Wed 10:00]--[2026-03-04 Wed 11:15] =>  1:15
+:END:
+=== latex off
+#+OPTIONS: tex:nil
+Math $x$ and \(y\) gone.
+
+\begin{equation}
+z
+\end{equation}
+
+After.
+=== latex verbatim
+#+OPTIONS: tex:verbatim
+Math $x < y$ and \(y\) kept.
+
+\begin{equation}
+z < 1
+\end{equation}
+=== broken links marked
+#+OPTIONS: broken-links:mark
+Go [[nowhere]] and [[#missing][there]] now.
+=== broken links ignored
+#+OPTIONS: broken-links:t
+Go [[nowhere]] and [[#missing][there]] now.
+=== several option lines
+#+OPTIONS: toc:nil num:nil
+#+OPTIONS: num:t H:1
+* One
+** Two
+=== options later line wins
+#+OPTIONS: *:nil
+#+OPTIONS: *:t
+A *bold* word.
+=== headline levels zero
+#+OPTIONS: H:0 toc:nil
+* One
+Text.
+** Two
+=== title in body only
+#+TITLE: Ignored here
+#+AUTHOR: Nobody
+Body.
+=== html5 doctype in body
+#+HTML_DOCTYPE: html5
+Line\\
+break and
+
+-----
+[[file:a.png]]
+=== html5 fancy
+#+HTML_DOCTYPE: html5
+#+OPTIONS: html5-fancy:t
+* Head
+#+begin_aside
+Aside text.
+#+end_aside
+
+#+begin_other
+Other.
+#+end_other
+
+#+CAPTION: Cap
+[[file:a.png]]
+=== exports header
+#+begin_src sh :exports none
+echo hidden
+#+end_src
+
+#+begin_src sh :exports code
+echo shown
+#+end_src
+After.

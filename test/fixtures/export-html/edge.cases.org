@@ -1,0 +1,334 @@
+=== smart quotes
+#+OPTIONS: ':t
+He said "hello" and it's 'fine'.
+=== citation | differs
+See [cite:@key] for details.
+=== babel call | differs
+#+CALL: nothing()
+Text.
+=== inline babel call | differs
+A call_nothing() here.
+=== eval macro | differs
+#+MACRO: sum (eval (+ 1 2))
+{{{sum}}}
+=== heading with link to itself and code
+* Use ~org-export~ & =verbatim= <now>
+Body.
+=== item starting with code block
+- 
+  #+begin_example
+  x
+  #+end_example
+=== list after paragraph without blank
+Paragraph
+- item
+More
+=== description list term with link
+- [[https://orgmode.org][Org]] :: site
+- ~code~ :: thing
+=== deeply nested mixed lists
+1. one
+   - a
+     - [ ] x :: y
+   - b
+2. two
+=== table inside list
+- item
+  | a | b |
+  |---+---|
+  | 1 | 2 |
+=== paragraph ending with link break
+Text [[https://orgmode.org]]
+next line.
+=== two tables with captions
+#+CAPTION: First
+| a |
+
+#+CAPTION: Second
+| b |
+
+| c |
+=== short caption
+#+CAPTION[Short]: Long caption
+| a |
+=== multiple caption lines
+#+CAPTION: Part one
+#+CAPTION: part two
+[[file:a.png]]
+=== verse with indentation and blank lines
+#+begin_verse
+  First
+    Second
+
+  Third \\
+  Fourth
+#+end_verse
+=== quote with nested list and src
+#+begin_quote
+- a
+- b
+
+#+begin_src sh
+ls
+#+end_src
+#+end_quote
+=== nested blocks
+#+begin_center
+#+begin_quote
+Inner
+#+end_quote
+#+end_center
+=== footnote in heading and table
+* Head[fn:1]
+| cell[fn:2] |
+
+[fn:1] One.
+[fn:2] Two.
+=== footnote definition with block
+Text[fn:1].
+
+[fn:1] Intro
+#+begin_src sh
+ls
+#+end_src
+=== anonymous footnotes numbering
+A[fn::first] B[fn::second] C[fn:x:third] D[fn:x].
+=== link to heading with todo and tags
+* TODO [#A] Target heading :tag:
+* Other
+[[*Target heading]] and [[*TODO Target heading]].
+=== radio target with markup
+<<<*bold* radio>>> and later *bold* radio.
+=== plain link edge characters
+(see https://example.com/a_(b)) and https://example.com/x, then <https://a.b/c d>.
+=== unknown link type
+[[foo:bar][baz]] and [[foo:bar]] and foo:bar.
+=== link abbreviation
+#+LINK: gh https://github.com/%s
+[[gh:org/repo][repo]] and [[gh:x]].
+=== relative file links
+[[file:../up.org::#id][up]] and [[file:sub/a.org][sub]].
+=== attach and shell links
+[[shell:ls][run]] [[elisp:(message "x")][eval]] [[help:org-mode][help]].
+=== entity forms
+\Alpha\beta \nbsp\nbsp \alpha- \alphabet \_ \{ \% \- \there4{}.
+=== subscript after entity and braces
+\alpha_i x_{a b} y^{(n)} z_{*} w^* v_-1 u_1.5 t_a,b.
+=== emphasis boundaries
+*a*. (*b*) "*c*" '*d*' *e*f g*h* -*i*- {*j*} *k
+l* *m n*
+=== nested emphasis and verbatim markers
+/italic with *bold* and =verb= and ~code~ inside/ and _+both+_.
+=== code spanning lines
+A ~code that
+spans~ lines and =verb
+too=.
+=== empty document
+=== only keywords
+#+TITLE: T
+#+AUTHOR: A
+=== blank lines only
+
+=== heading only
+* Heading
+=== trailing blank lines
+Text.
+
+
+
+=== windows style content
+Line one   
+line two with trailing spaces   
+=== tabs
+	Tabbed paragraph
+- item	with tab
+| a	b | c |
+=== long ordered list alphabetical
+a. one
+b. two
+=== ordered list parens
+1) one
+2) two
+   1) nested
+=== fixed width then example
+: one
+#+begin_example
+two
+#+end_example
+: three
+=== latex with special characters
+$a<b$ & \(x>y\) and $1 and $2.
+=== src with html special chars and tabs
+#+begin_src html
+<div class="a">	&amp;</div>
+#+end_src
+=== example with trailing blank lines
+#+begin_example
+one
+
+#+end_example
+=== src block blank lines numbering
+#+begin_src c -n
+a
+
+b
+#+end_src
+=== headline with only tags
+* :tag:
+* TODO
+=== inlinetask like deep heading
+*************** Deep
+Text.
+=== timestamp with time range and repeater
+<2026-03-04 Wed 10:00-11:00 +1w> and <2026-03-04 Wed 10:00>--<2026-03-04 Wed 11:00>.
+=== planning without options
+* Task
+SCHEDULED: <2026-03-04 Wed>
+Body.
+=== property drawer hidden by default
+* Task
+:PROPERTIES:
+:A: 1
+:END:
+Body.
+=== document property drawer
+:PROPERTIES:
+:A: 1
+:END:
+#+OPTIONS: prop:t
+Text.
+=== html head not in body
+#+HTML_HEAD: <style>x</style>
+#+HTML: <b>raw</b>
+#+html: <i>lower</i>
+#+LATEX: \newpage
+=== toc keyword tables and listings
+#+TOC: tables
+#+TOC: listings
+#+CAPTION: T
+| a |
+=== center and quote in list item
+- item
+  #+begin_center
+  c
+  #+end_center
+=== keyword macros in options
+#+OPTIONS: toc:nil title:t
+#+TITLE: A & B
+{{{title}}}
+=== select tags keyword
+#+SELECT_TAGS: keep
+* A :keep:
+* B :export:
+=== exclude wins over select
+* A :export:noexport:
+* B :export:
+=== tag inheritance for select
+#+FILETAGS: :export:
+Intro.
+* A
+=== noexport child of selected
+* A :export:
+** B :noexport:
+** C
+=== todo keyword with fast key and done class
+#+SEQ_TODO: OPEN(o) | CLOSED(c)
+* OPEN Item
+* CLOSED Item
+=== priority off by default
+* [#A] Heading
+=== entities in headings and toc
+* \alpha & \beta{}s
+=== star not at heading
+ * not a heading
+*not either
+=== line break at paragraph end
+Text\\
+=== footnote reference at start
+[fn:1] is a definition only.
+=== footnote only definitions
+Text.
+
+[fn:unused] Not referenced.
+=== description item with double colons
+- a :: b :: c
+- ::
+=== literal examples in items
+- one
+  : fixed
+- two
+=== strike and underline nesting
++struck _under_ *bold*+ plain.
+=== url with ampersand in text and description
+[[https://example.com/?a=1&b=2][A & B]] https://example.com/?a=1&b=2
+=== image with link description image
+[[file:big.png][file:thumb.png]]
+=== svg and attributes
+#+ATTR_HTML: :width 100px
+[[file:pic.svg]]
+=== image link in heading
+* Head [[file:a.png]]
+=== mixed attr lines
+#+ATTR_HTML: :class a
+#+ATTR_LATEX: :width 5cm
+#+ATTR_HTML: :id b
+[[file:a.png]]
+=== table header only
+| a | b |
+|---+---|
+=== table with only rules
+|---|
+=== table uneven rows
+| a | b | c |
+| d |
+=== table column group alignment mix
+| N | Name | Val |
+|---+------+-----|
+| / |    < |   > |
+| 1 | x    | 2.5 |
+=== table formula line
+| 1 | 2 |
+#+TBLFM: $2=$1*2
+=== subtree at first heading | subtree
+‸* Only
+Body.
+** Child
+=== subtree with tags and select | subtree
+* Parent :noexport:
+** Chi‸ld
+Text.
+=== subtree export_file_name ignored | subtree | full
+#+OPTIONS: html-style:nil
+* Sub
+:PROPERTIES:
+:EXPORT_FILE_NAME: other
+:EXPORT_TITLE: Custom
+:END:
+Te‸xt.
+=== smart quotes nested
+#+OPTIONS: ':t
+She said "it's a 'nested' quote" and 'not nested' here. "Don't 'stop'."
+=== smart quotes across markup
+#+OPTIONS: ':t
+A "quote with *bold* inside" and "'/italic/' start" and "end ~code~'s" and "a 'b'".
+=== smart quotes unbalanced
+#+OPTIONS: ':t
+An "unbalanced quote with 'inner' text.
+
+Balanced "one" then "open 'x y.
+=== smart quotes french
+#+OPTIONS: ':t
+#+LANGUAGE: fr
+Il dit "bonjour 'toi'" et l'ami.
+=== smart quotes unknown language
+#+OPTIONS: ':t
+#+LANGUAGE: xx
+A "quote" and it's.
+=== smart quotes in heading and list
+#+OPTIONS: ':t
+* A "quoted" heading
+- item "one" :: desc 'two'
+| "cell" |
+=== smart quotes with special characters
+#+OPTIONS: ':t
+"<tag> & 'x'" and 5' 6" tall and "a"-"b" ("c") 'tis "'tis".

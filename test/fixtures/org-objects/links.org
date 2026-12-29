@@ -1,0 +1,10 @@
+A [[https://orgmode.org][described link]] and [[https://orgmode.org]] bare.
+Internal [[#custom-id]] [[*Heading]] [[target]] [[(coderef)]] [[file:notes.org::*Sec][file]].
+File paths [[./rel/file.org]] [[/abs/file.txt]] [[~/home.org]] [[../up.png]] [[file+sys:x.pdf]] [[file:///tmp/a.txt]].
+Plain https://example.com/path?q=1 and http://a.b/c. and (https://in.parens/x) and mailto:me@example.com, file:foo.org.
+Angle <https://example.com/a b> and <mailto:x@y.z>.
+Escaped [[file:a\]b.org][desc]] and [[https://x.y][desc with *bold* and ~code~]] and [[https://x.y][a [bracket] desc]].
+Not links: [[]] [[ ]] [x] [[unclosed https: http:// id:
+doi:10.1000/182 news:comp.emacs id:abc-123 shell:ls help:org-mode elisp:(message) info:org#Top
+[[id:1234-abcd][id link]] [[elisp:(+ 1 2)]] [[shell:ls *.org]] [[https://example.com/a(b)c]]
+URL in text: see https://example.com/a_b_c/*x*/d, or https://example.com/~user/ end

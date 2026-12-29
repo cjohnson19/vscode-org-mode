@@ -1,0 +1,13 @@
+Timestamps <2027-01-05 Tue> [2027-01-05 Tue 10:00] <2027-01-05 Tue 10:00-11:00> <2027-01-05 Tue>--<2027-01-07 Thu>.
+Repeat <2027-01-05 Tue +1w> warn <2027-01-05 Tue -2d> [2027-01-05 Tue]--[2027-01-06 Wed] <%%(diary-float t 4 2)> <2027-1-5>.
+Footnotes[fn:1] and[fn:name] inline[fn:: an *inline* note] named inline[fn:lbl: text [with] brackets] bad[fn:] [fn:a b].
+Cookies [1/3] [50%] [/] [%] [1/] [/3] [12] [a/b].
+Targets <<target>> <<<radio target>>> << no>> <<no >> <<a b>>.
+Macros {{{title}}} {{{macro(arg1, arg2)}}} {{{m(a\,b,c)}}} {{{1bad}}} {{{ x }}} {{{date(%Y-%m-%d)}}}.
+Snippets @@html:<b>raw</b>@@ @@latex:\LaTeX@@ @@bad @@x:y@@.
+Inline src_python{print(1)} src_sh[:results output]{echo hi} call_fn(x=1) call_fn[:a b](y)[:c d] xsrc_py{1}.
+Math $x$ $$y = 1$$ \(a + b\) \[c\] $a$b $ a$ $a $ ($x$) $1,000 and $2 \foo{bar} \begin{x}.
+Line one \\
+line two \\  
+last \\ not break
+A radio target mention here.

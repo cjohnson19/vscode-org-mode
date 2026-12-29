@@ -1,0 +1,36 @@
+#+TITLE: Title with *bold*
+
+* TODO [#A] Heading with *bold* and [[https://x.y][link]] :tag:
+** COMMENT Commented /title/
+*** <2027-01-05 Tue> stamp title [1/2]
+* DONE =verb= only
+Paragraph one *bold
+across* lines.
+
+- item with *bold*
+- tag with /italic/ :: description with ~code~
+- [X] checked =item=
+  continued *text*
+  1. nested _item_
+  2. tag ignored :: here
+
+| *a* | /b/ | =c= |
+|-----+-----+-----|
+| [[https://x.y][l]] |     | <2027-01-05 Tue> |
+| x^2 | a_b | no trailing bar
+
+#+begin_verse
+Verse *bold*
+  indented /italic/ \\
+end
+#+end_verse
+
+#+begin_quote
+Quoted *bold* text.
+#+end_quote
+
+#+begin_example
+*not bold* in example
+#+end_example
+
+[fn:1] Footnote *definition* text.
