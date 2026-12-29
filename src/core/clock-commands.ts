@@ -11,58 +11,105 @@ import {
   startClock,
   stopClock,
 } from "./clock";
-import { CommandContext, EditResult, minimalChange, sequence } from "./edit";
-import { headlineAt } from "./entry";
+import { CommandContext, EditResult, minimalChange, sequence, shiftLineStart } from "./edit";
+import { Headline } from "./element-types";
+import { formatHeadingLine, headingFields, headingLineOf, headlineAt } from "./entry";
 import { CLOCK_PREFIX, escapeRegExp } from "./patterns";
-import { entryAtCursor } from "./selection";
+import { entryAtCursor, sameHeadline } from "./selection";
 import { lineAt } from "./source";
 import { clockLineUpdated } from "./timestamp-commands";
 import { formatTimestamp, timestampOf } from "./timestamp";
-import { todo } from "./todo";
+import { LogNote, settleLog } from "./log-note";
+import { logClockOut } from "./log-settings";
+import { todoUnlogged } from "./todo";
 
 /**
- * Moves the entry whose heading starts at `begin` to `state` unless it is in
- * it, as the switch-to-state options of the clock commands do. The cursor
- * stays with its text.
+ * Moves the entry of `headline` to `state` unless it is in it, as the
+ * switch-to-state options of the clock commands do. The cursor stays with
+ * its text, and the log line the change makes stays in the result's `note`.
  */
 const switchState = (
   ctx: CommandContext,
-  begin: number,
+  headline: Headline | null,
   state: string,
 ): EditResult | undefined => {
+  if (headline === null) return undefined;
+  const { begin } = headline;
   const line = ctx.src.lines[lineAt(ctx.src, begin)] ?? "";
   const inState = new RegExp(`^\\*+ [ \\t]*${escapeRegExp(state)}(?:[ \\t]|$)`);
   if (state === "" || inState.test(line)) return undefined;
-  const changed = todo(
+  const changed = todoUnlogged(
     { ...ctx, cursor: begin, selection: { start: begin, end: begin }, clock: undefined },
     { keyword: state },
   );
-  return changed && { changes: changed.changes, message: changed.message };
+  return (
+    changed && {
+      changes: changed.changes,
+      message: changed.message,
+      ...(changed.note ? { note: changed.note } : {}),
+    }
+  );
 };
 
 const invalidState = (result: EditResult | undefined): boolean =>
   /^State .* not valid in this file$/.test(result?.message ?? "");
 
+/** The heading with its keyword and priority and without its tags. */
+const headingText = (ctx: CommandContext, headline: Headline): string =>
+  formatHeadingLine({
+    ...headingFields(ctx.src.lines[headingLineOf(ctx.src, headline)], ctx.settings.todo),
+    tags: [],
+  }).replace(/^\*+ /, "");
+
+/** A note on the clock whose line starts at `clock`; Org names the task by its heading when the note is asked for. */
+const clockOutNote = (ctx: CommandContext, clock: number): LogNote => {
+  const headline = headlineAt(ctx.src, ctx.tree, clock);
+  return {
+    purpose: "clock-out",
+    state: null,
+    previous: null,
+    time: ctx.now,
+    how: "note",
+    at: clock,
+    about: `Task: ${headline ? headingText(ctx, headline) : ""}`,
+  };
+};
+
+/**
+ * `org-clock-out' with the log line it makes left in the result's `note`:
+ * that of the state change, or with `org-log-note-clock-out' a note on the
+ * clock instead, since Org has room for one.
+ */
+const clockOutUnlogged = (ctx: CommandContext): EditResult => {
+  const { clock } = ctx;
+  const stopped = stopClock(ctx);
+  const headline = clock === undefined ? null : headlineAt(ctx.src, ctx.tree, clock);
+  if (stopped.clock !== null || clock === undefined || headline === null) return stopped;
+  const state = ctx.config.get<string>("clockOutSwitchToState", "");
+  const asks = logClockOut(ctx) && !/LINE REMOVED$/.test(stopped.message ?? "");
+  return sequence(ctx, stopped, (after) => {
+    const switched = switchState(after, sameHeadline(ctx, headline, after), state);
+    const result: EditResult = {
+      changes: [],
+      ...switched,
+      message: invalidState(switched) ? switched?.message : stopped.message,
+    };
+    const line = shiftLineStart(stopped.changes, clock);
+    return asks
+      ? sequence(after, result, (last) => ({
+          changes: [],
+          note: clockOutNote(last, shiftLineStart(result.changes, line)),
+        }))
+      : result;
+  });
+};
+
 /**
  * `org-clock-out': stops the running clock, then moves its entry to the
  * `org.clockOutSwitchToState` state when one is set.
  */
-export const clockOut = (ctx: CommandContext): EditResult => {
-  const stopped = stopClock(ctx);
-  const state = ctx.config.get<string>("clockOutSwitchToState", "");
-  const headline =
-    ctx.clock === undefined ? null : headlineAt(ctx.src, ctx.tree, ctx.clock);
-  if (stopped.clock !== null || headline === null || state === "") return stopped;
-  return sequence(ctx, stopped, (after) => {
-    const switched = switchState(after, headline.begin, state);
-    return (
-      switched && {
-        changes: switched.changes,
-        message: invalidState(switched) ? switched.message : stopped.message,
-      }
-    );
-  });
-};
+export const clockOut = (ctx: CommandContext): EditResult =>
+  settleLog(ctx, clockOutUnlogged(ctx));
 
 /** `org-clock-cancel': takes the running clock back out of the file. */
 export const clockCancel = (ctx: CommandContext): EditResult => cancelClock(ctx);
@@ -76,6 +123,11 @@ const quoted = (text: string): string => `"${text.replace(/[\\"]/g, "\\$&")}"`;
  * first heading.
  */
 export const clockIn = (ctx: CommandContext): EditResult | undefined => {
+  const result = clockInUnlogged(ctx);
+  return result && settleLog(ctx, result);
+};
+
+const clockInUnlogged = (ctx: CommandContext): EditResult | undefined => {
   const headline = entryAtCursor(ctx);
   if (headline === null) return undefined;
   if (isClockedEntry(ctx, headline)) {
@@ -87,14 +139,14 @@ export const clockIn = (ctx: CommandContext): EditResult | undefined => {
   }
   // Org stops the other clock quietly: one whose line is gone is just dropped.
   const interrupted: EditResult =
-    ctx.clock === undefined ? { changes: [] } : { ...clockOut(ctx), clock: null };
+    ctx.clock === undefined ? { changes: [] } : { ...clockOutUnlogged(ctx), clock: null };
   const state = ctx.config.get<string>("clockInSwitchToState", "");
-  const switched = sequence(ctx, interrupted, (after, shift) =>
-    switchState(after, shift(headline.begin), state),
+  const switched = sequence(ctx, interrupted, (after) =>
+    switchState(after, sameHeadline(ctx, headline, after), state),
   );
   if (invalidState(switched)) return switched;
-  return sequence(ctx, switched, (after, shift) => {
-    const entry = headlineAt(after.src, after.tree, shift(headline.begin));
+  return sequence(ctx, switched, (after) => {
+    const entry = sameHeadline(ctx, headline, after);
     if (entry === null) return undefined;
     const stamp = formatTimestamp(timestampOf(after.now, { active: false, time: after.now }));
     return {

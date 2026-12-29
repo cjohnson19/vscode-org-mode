@@ -20,6 +20,18 @@ export const allHeadlines = (tree: OrgData): Headline[] =>
   );
 
 /**
+ * `headline` of `before` as the text of `after` has it, where the edits in
+ * between added and removed no headings. Offsets do not carry over as well:
+ * edits that touch are reported as one, and what is inside it has no place.
+ */
+export const sameHeadline = (
+  before: CommandContext,
+  headline: Headline,
+  after: CommandContext,
+): Headline | null =>
+  allHeadlines(after.tree)[allHeadlines(before.tree).indexOf(headline)] ?? null;
+
+/**
  * The headlines a command acts on, as `org-loop-over-headlines-in-active-region`
  * has it: with a selection every headline whose line starts inside it, else
  * the headline of the entry at the cursor.

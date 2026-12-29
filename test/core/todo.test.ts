@@ -1,8 +1,8 @@
 import * as assert from "assert";
 import { CommandContext, configOf, createContext } from "../../src/core/edit";
+import { logDone } from "../../src/core/log-settings";
 import {
   hasFastKeys,
-  logDone,
   nextTodoState,
   todo,
   todoChoices,

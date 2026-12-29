@@ -103,10 +103,11 @@ export const radioTargets = (src: Source, tree: OrgData): string[] =>
       : [],
   );
 
-const secondaryObjects = (
+/** The objects directly in an element: in a heading's title, an item's tag, or the text of a paragraph or the like. */
+export const ownObjects = (
   src: Source,
   element: OrgElement,
-  options: ObjectOptions,
+  options: ObjectOptions = {},
 ): ObjectNode[] =>
   element.type === "headline"
     ? titleObjects(src, element, options)
@@ -123,7 +124,7 @@ export const documentObjects = (
   const withRadio = { radioTargets: radioTargets(src, tree), ...options };
   return flattenElements(tree)
     .flatMap((element) =>
-      flattenObjects(secondaryObjects(src, element, withRadio)),
+      flattenObjects(ownObjects(src, element, withRadio)),
     )
     .sort((a, b) => a.begin - b.begin || b.end - a.end);
 };

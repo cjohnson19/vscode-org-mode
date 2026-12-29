@@ -1,0 +1,2417 @@
+[
+ {
+  "name": "scheduled <2027-01-05 Tue +1d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue +1d>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-01 Tue +1w>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-01 Tue +2w>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +2w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2027-01-31 Sun +1m>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-01-31 Sun +1m>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2024-02-29 Thu +1y>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2024-02-29 Thu +1y>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2027-01-10 Sun +1d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-01-10 Sun +1d>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-01 Tue 10:00 +1w>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue 10:00 +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-01 Tue 10:00-11:30 +1w>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue 10:00-11:30 +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2027-01-05 Tue 08:00 +3h>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue 08:00 +3h>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2027-01-05 Tue 23:00 +3h>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue 23:00 +3h>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2027-01-05 Tue 08:00-09:30 +20h>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue 08:00-09:30 +20h>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-01 Tue ++1w>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue ++1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2027-01-05 Tue ++1w>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue ++1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2027-01-05 Tue 08:00 ++1w>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue 08:00 ++1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2027-01-05 Tue 23:00 ++1w>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue 23:00 ++1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2027-01-20 Wed ++1w>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-01-20 Wed ++1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-10-31 Sat ++1m>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-10-31 Sat ++1m>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-08-31 Mon ++1m>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-08-31 Mon ++1m>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2020-02-29 Sat ++1y>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2020-02-29 Sat ++1y>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-30 Wed ++1d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-30 Wed ++1d>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2025-01-01 Wed ++1d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2025-01-01 Wed ++1d>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2027-01-05 Tue 08:00 ++1h>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue 08:00 ++1h>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2027-01-05 Tue 08:05 ++1h>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue 08:05 ++1h>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2027-01-05 Tue 12:00 ++1h>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue 12:00 ++1h>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2027-01-04 Mon 08:00-08:30 ++5h>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-01-04 Mon 08:00-08:30 ++5h>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-01 Tue .+1w>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue .+1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2027-01-05 Tue .+1d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue .+1d>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2027-01-20 Wed .+1d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-01-20 Wed .+1d>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-31 Thu .+1m>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-31 Thu .+1m>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-01 Tue 10:00 .+2d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue 10:00 .+2d>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2027-01-04 Mon 08:00 .+3h>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-01-04 Mon 08:00 .+3h>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2027-01-05 Tue 12:30 .+3h>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue 12:30 .+3h>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2027-01-05 Tue 08:00-08:30 .+3h>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue 08:00-08:30 .+3h>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-01 Tue .+2d/4d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue .+2d/4d>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-01 Tue +1w -3d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w -3d>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-01 Tue +1w --3d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w --3d>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-01 Tue ++1w --3d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue ++1w --3d>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-01 Tue .+1w --3d -2d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue .+1w --3d -2d>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-01 Tue +0d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +0d>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-01 Tue ++0d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue ++0d>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-01 Tue .+0d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue .+0d>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-01 Tue +10d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +10d>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-01 Tue -3d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue -3d>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-01 Tue>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-01 +1w>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-01 Di +1w>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Di +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-01 Tue  +1w>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue  +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-01 Tue +1w >",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w >\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled <2026-12-01 Tue 9:00 +1w>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue 9:00 +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled [2026-12-01 Tue +1w]",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: [2026-12-01 Tue +1w]\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2026-12-01 Tue +1w -3d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-01 Tue +1w -3d>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "time later in the day",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue 20:00 ++1d>\n",
+  "time": "2027-01-05 23:59",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "hours without a time",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +3h>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "differs": true
+ },
+ {
+  "name": "a long stamp",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue 10:00-11:00 .+1w/2w --2d>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "differs": true
+ },
+ {
+  "name": "scheduled and deadline",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w> DEADLINE: <2026-12-03 Thu +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled and deadline, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w> DEADLINE: <2026-12-03 Thu +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "deadline and scheduled",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-03 Thu +1w> SCHEDULED: <2026-12-01 Tue +1w>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline and scheduled, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-03 Thu +1w> SCHEDULED: <2026-12-01 Tue +1w>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "scheduled without a repeater goes",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue> DEADLINE: <2026-12-03 Thu +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled without a repeater goes, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue> DEADLINE: <2026-12-03 Thu +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "scheduled last without a repeater goes",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-03 Thu +1w> SCHEDULED: <2026-12-01 Tue>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled last without a repeater goes, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-03 Thu +1w> SCHEDULED: <2026-12-01 Tue>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "scheduled alone without a repeater goes",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue>\nMeet <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "scheduled alone without a repeater goes, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue>\nMeet <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "deadline without a repeater stays",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-02 Wed> SCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline without a repeater stays, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-02 Wed> SCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "closed goes",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nCLOSED: [2026-11-30 Mon 08:00] SCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "closed goes, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nCLOSED: [2026-11-30 Mon 08:00] SCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "in the heading",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task <2026-12-01 Tue +1w>‸\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "in the heading, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task <2026-12-01 Tue +1w>‸\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "in the heading after a cursor",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Ta‸sk <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "in the heading after a cursor, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Ta‸sk <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "in the body",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nMeet <2026-12-01 Tue +1w> and <2026-12-02 Wed> and <2026-12-03 Thu ++1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "in the body, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nMeet <2026-12-01 Tue +1w> and <2026-12-02 Wed> and <2026-12-03 Thu ++1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "in a list and a table",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\n- <2026-12-01 Tue +1w>\n| <2026-12-01 Tue +1w> | x |\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "in a list and a table, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\n- <2026-12-01 Tue +1w>\n| <2026-12-01 Tue +1w> | x |\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "a range",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\n<2026-12-01 Tue +1w>--<2026-12-02 Wed +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "a range, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\n<2026-12-01 Tue +1w>--<2026-12-02 Wed +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "in a property",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\n:PROPERTIES:\n:WHEN: <2026-12-01 Tue +1w>\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "in a property, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\n:PROPERTIES:\n:WHEN: <2026-12-01 Tue +1w>\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "in an example block",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\n#+begin_example\n<2026-12-01 Tue +1w>\n#+end_example\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "in an example block, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\n#+begin_example\n<2026-12-01 Tue +1w>\n#+end_example\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "in a comment",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\n# <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "in a comment, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\n# <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "in verbatim text",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\n=<2026-12-01 Tue +1w>= ~<2026-12-01 Tue +1w>~\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "in verbatim text, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\n=<2026-12-01 Tue +1w>= ~<2026-12-01 Tue +1w>~\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "in a comment beside a scheduled date",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n# <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "in a comment beside a scheduled date, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n# <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "in a child",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\n** Child\n<2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "in a child, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\n** Child\n<2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "in a parent",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* Parent\n<2026-12-01 Tue +1w>\n** TODO Task‸\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "in a parent, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* Parent\n<2026-12-01 Tue +1w>\n** TODO Task‸\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "first one repeats zero times",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +0w>\n<2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "first one repeats zero times, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +0w>\n<2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "later one repeats zero times",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n<2026-12-01 Tue +0w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "later one repeats zero times, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n<2026-12-01 Tue +0w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "planning on the last line",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "planning on the last line, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "indented planning",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\n  SCHEDULED: <2026-12-01 Tue +1w>\n  body\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "indented planning, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\n  SCHEDULED: <2026-12-01 Tue +1w>\n  body\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "before a heading",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n* Next\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "before a heading, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n* Next\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "a list body",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n- one\n- two\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "a list body, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n- one\n- two\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "a property drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:K: v\n:END:\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "a property drawer, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:K: v\n:END:\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "an earlier repeat",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2026-12-01 Tue 08:00]\n:END:\n- State \"DONE\"       from \"TODO\"       [2026-12-01 Tue 08:00]\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "an earlier repeat, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2026-12-01 Tue 08:00]\n:END:\n- State \"DONE\"       from \"TODO\"       [2026-12-01 Tue 08:00]\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "from the body",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task\nSCHEDULED: <2026-12-01 Tue +1w>\nbo‸dy\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "from the body, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task\nSCHEDULED: <2026-12-01 Tue +1w>\nbo‸dy\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "cursor at the start of the body",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task\nSCHEDULED: <2026-12-01 Tue +1w>\n‸body\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "cursor at the start of the body, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task\nSCHEDULED: <2026-12-01 Tue +1w>\n‸body\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "cursor in the keyword",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TO‸DO Task\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "cursor in the keyword, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TO‸DO Task\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "cursor before the stamp",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task\nSCHEDULED:‸ <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "cursor before the stamp, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task\nSCHEDULED:‸ <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "cursor at the stamp",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task\nSCHEDULED: ‸<2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "cursor at the stamp, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task\nSCHEDULED: ‸<2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "cursor in the stamp",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task\nSCHEDULED: <2026-1‸2-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "cursor in the stamp, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task\nSCHEDULED: <2026-1‸2-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "cursor after the stamp",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task\nSCHEDULED: <2026-12-01 Tue +1w>‸\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "cursor after the stamp, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task\nSCHEDULED: <2026-12-01 Tue +1w>‸\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "cursor in a stamp in the body",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task\nMeet <2026-12-01 Tue ++‸1w> there\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "cursor in a stamp in the body, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task\nMeet <2026-12-01 Tue ++‸1w> there\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "tags",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸ :a:\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "tags, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸ :a:\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "priority",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO [#A] Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "priority, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO [#A] Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "parent's cookie",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* Parent [0/2]\n** TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n** TODO Other\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "parent's cookie, no log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* Parent [0/2]\n** TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n** TODO Other\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "a stamp without a repeater",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-done": "'time"
+  },
+  "config": {
+   "logDone": "time"
+  }
+ },
+ {
+  "name": "not a done state",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo \"WAIT\")) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "#+TODO: TODO WAIT | DONE\n* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   {
+    "keyword": "WAIT"
+   }
+  ]
+ },
+ {
+  "name": "done to done",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo \"DROPPED\")) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "#+TODO: TODO | DONE DROPPED\n* DONE Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   {
+    "keyword": "DROPPED"
+   }
+  ]
+ },
+ {
+  "name": "from no state",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "by cycling",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo nil)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "cycle"
+  ]
+ },
+ {
+  "name": "by going right",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'right)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "right"
+  ]
+ },
+ {
+  "name": "to the head of the sequence",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* WAIT Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "logs the done state it reached",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo \"DROPPED\")) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* WAIT Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   {
+    "keyword": "DROPPED"
+   }
+  ]
+ },
+ {
+  "name": "second sequence",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n#+TODO: BUG OPEN | FIXED\n* OPEN Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "to the state in REPEAT_TO_STATE",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:REPEAT_TO_STATE: NEXT\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "REPEAT_TO_STATE is not a keyword",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* WAIT Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:REPEAT_TO_STATE: NOPE\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "REPEAT_TO_STATE is not inherited",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* P\n:PROPERTIES:\n:REPEAT_TO_STATE: NEXT\n:END:\n** TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "REPEAT_TO_STATE is a done state",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:REPEAT_TO_STATE: DROPPED\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "to the previous state",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* WAIT Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-todo-repeat-to-state": "t"
+  },
+  "config": {
+   "todoRepeatToState": true
+  }
+ },
+ {
+  "name": "to the previous state from none",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-todo-repeat-to-state": "t"
+  },
+  "config": {
+   "todoRepeatToState": true
+  }
+ },
+ {
+  "name": "to a state from the settings",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* WAIT Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-todo-repeat-to-state": "\"NEXT\""
+  },
+  "config": {
+   "todoRepeatToState": "NEXT"
+  }
+ },
+ {
+  "name": "property over the settings",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* WAIT Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:REPEAT_TO_STATE: TODO\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-todo-repeat-to-state": "\"NEXT\""
+  },
+  "config": {
+   "todoRepeatToState": "NEXT"
+  }
+ },
+ {
+  "name": "types go back to the type",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "#+TYP_TODO: Fred Sara | DONE\n* Sara Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "log: none but a clock",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "log: note",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"went well\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "went well",
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "'note"
+  },
+  "config": {
+   "logRepeat": "note"
+  }
+ },
+ {
+  "name": "log: note abandoned",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "'note"
+  },
+  "config": {
+   "logRepeat": "note"
+  }
+ },
+ {
+  "name": "log: in a drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "log: with closed on",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-done": "'time"
+  },
+  "config": {
+   "logDone": "time"
+  }
+ },
+ {
+  "name": "log: done note",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"fine\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "fine",
+   "done"
+  ],
+  "vars": {
+   "org-log-done": "'note"
+  },
+  "config": {
+   "logDone": "note"
+  }
+ },
+ {
+  "name": "log: done note over a repeat note",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"fine\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "fine",
+   "done"
+  ],
+  "vars": {
+   "org-log-done": "'note",
+   "org-log-repeat": "'note"
+  },
+  "config": {
+   "logDone": "note",
+   "logRepeat": "note"
+  }
+ },
+ {
+  "name": "log: state marker",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "#+TODO: TODO(!) WAIT(@) | DONE(!) DROPPED(@)\n* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "log: state marker without a repeat log",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "#+TODO: TODO(!) WAIT(@) | DONE(!) DROPPED(@)\n* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "log: state marker made a note",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"why\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "#+TODO: TODO(!) WAIT(@) | DONE(!) DROPPED(@)\n* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "why",
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "'note"
+  },
+  "config": {
+   "logRepeat": "note"
+  }
+ },
+ {
+  "name": "log: state note",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo \"DROPPED\")) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"why\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "#+TODO: TODO(!) WAIT(@) | DONE(!) DROPPED(@)\n* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "why",
+   {
+    "keyword": "DROPPED"
+   }
+  ]
+ },
+ {
+  "name": "log: state note from no state",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo \"DROPPED\")) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"why\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "#+TODO: TODO(!) WAIT(@) | DONE(!) DROPPED(@)\n* Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "why",
+   {
+    "keyword": "DROPPED"
+   }
+  ]
+ },
+ {
+  "name": "log: forced note",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo '(4))) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"why\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "why",
+   "cycle",
+   {
+    "note": true
+   }
+  ]
+ },
+ {
+  "name": "log: #+STARTUP nologrepeat",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "#+STARTUP: nologrepeat\n* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "log: #+STARTUP lognoterepeat",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"hm\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "#+STARTUP: lognoterepeat\n* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "hm",
+   "done"
+  ]
+ },
+ {
+  "name": "log: #+STARTUP logrepeat",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "#+STARTUP: logrepeat\n* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "log: LOGGING nil",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:LOGGING: nil\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "log: LOGGING logrepeat",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:LOGGING: logrepeat\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "log: LOGGING lognoterepeat",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"local\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:LOGGING: lognoterepeat\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "local",
+   "done"
+  ]
+ },
+ {
+  "name": "log: LOGGING logs the way back",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"local\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:LOGGING: TODO(!) DONE(@)\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "local",
+   "done"
+  ]
+ },
+ {
+  "name": "log: LOGGING logs the way back and repeats",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:LOGGING: TODO(!) DONE(!) logrepeat\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "log: LOGGING logs the way back, repeat note",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"local\") (org-store-log-note)))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:LOGGING: TODO(!) lognoterepeat\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "local",
+   "done"
+  ]
+ },
+ {
+  "name": "log: LOGGING with closed and the way back",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:LOGGING: logdone TODO(!)\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "region: each repeats, one is logged",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "⁁* TODO A\nSCHEDULED: <2026-12-01 Tue +1w>\n* TODO B\nDEADLINE: <2026-12-03 Thu +1w>\nbody\n* TODO C\n‸* D\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "region: a marker logs the last",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "#+TODO: TODO(!) WAIT(@) | DONE(!) DROPPED(@)\n⁁* TODO A\nSCHEDULED: <2026-12-01 Tue +1w>\n* TODO B\nDEADLINE: <2026-12-03 Thu +1w>\n‸* D\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "region: parent and child",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "⁁* TODO A [0/1]\nSCHEDULED: <2026-12-01 Tue +1w>\n** TODO B\nDEADLINE: <2026-12-03 Thu +1w>\n‸* D\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "clock: stops and repeats",
+  "command": "todoClocked",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]\n:END:\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "clock: stops and logs in the drawer",
+  "command": "todoClocked",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]\n:END:\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "clock: stops without a log",
+  "command": "todoClocked",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]\n:END:\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "clock: left running",
+  "command": "todoClocked",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]\n:END:\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-clock-out-when-done": "nil"
+  },
+  "config": {
+   "clockOutWhenDone": false
+  }
+ },
+ {
+  "name": "cancel: scheduled",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo -1)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "cycle",
+   {
+    "cancelRepeater": true
+   }
+  ]
+ },
+ {
+  "name": "cancel: deadline",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo -1)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-03 Thu +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "cycle",
+   {
+    "cancelRepeater": true
+   }
+  ]
+ },
+ {
+  "name": "cancel: only the first stamp",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo -1)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-03 Thu +1w> SCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "cycle",
+   {
+    "cancelRepeater": true
+   }
+  ]
+ },
+ {
+  "name": "cancel: catch-up",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo -1)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue ++1w -2d>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "cycle",
+   {
+    "cancelRepeater": true
+   }
+  ]
+ },
+ {
+  "name": "cancel: body",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo -1)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\n<2026-12-01 Tue .+12w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "cycle",
+   {
+    "cancelRepeater": true
+   }
+  ]
+ },
+ {
+  "name": "cancel: first stamp does not repeat",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo -1)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue> DEADLINE: <2026-12-03 Thu +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "cycle",
+   {
+    "cancelRepeater": true
+   }
+  ]
+ },
+ {
+  "name": "cancel: no stamp",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo -1)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) value)",
+  "input": "* TODO Task‸\nbody +3d\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "cycle",
+   {
+    "cancelRepeater": true
+   }
+  ]
+ }
+]

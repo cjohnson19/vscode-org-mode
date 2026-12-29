@@ -1,6 +1,7 @@
 import { Config, configOf } from "./config";
 import { OrgData } from "./element-types";
 import { FileSettings, configuredTodo, fileSettings } from "./file-settings";
+import { LogNote } from "./log-note";
 import { parseOrg } from "./parse";
 import { Source, createSource } from "./source";
 import { LocalDateTime } from "./timestamp";
@@ -30,6 +31,8 @@ export interface EditResult {
    * that leave the clock as it is.
    */
   clock?: number | null;
+  /** A log line that waits for the user to write its note. Its entry is given in the text after the changes. */
+  note?: LogNote;
 }
 
 export interface CommandContext {
@@ -272,7 +275,15 @@ export const sequence = (
   };
   const second = follow(after, (offset) => shiftOffset(first.changes, offset));
   if (second === undefined) return first;
-  const settled = second.clock !== undefined ? second.clock : first.clock;
+  const note =
+    second.note ??
+    (first.note && { ...first.note, at: shiftLineStart(second.changes, first.note.at) });
+  const settled =
+    second.clock !== undefined
+      ? second.clock
+      : typeof first.clock === "number"
+        ? shiftLineStart(second.changes, first.clock)
+        : first.clock;
   return {
     changes: composeChanges(ctx.src.text, first.changes, second.changes),
     cursor: second.cursor ?? shiftOffset(second.changes, cursor),
@@ -284,5 +295,6 @@ export const sequence = (
       ? { message: second.message ?? first.message }
       : {}),
     ...(settled === undefined ? {} : { clock: settled }),
+    ...(note === undefined ? {} : { note }),
   };
 };

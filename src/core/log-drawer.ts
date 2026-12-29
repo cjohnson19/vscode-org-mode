@@ -7,20 +7,12 @@ import { CommandContext, TextChange } from "./edit";
 import { lastTextLine } from "./element-lines";
 import { Drawer, Headline, OrgElement, PlainList } from "./element-types";
 import { headingLineOf, planningOf, propertyDrawerOf } from "./entry";
+import { startupOption } from "./log-settings";
 import { HEADLINE } from "./patterns";
 import { entryProperty } from "./properties";
 import { Source, contentEnd, indentation, lineAt, skipBlank } from "./source";
 import { TextBuffer, insertAt, insertBeforePoint } from "./text-buffer";
 import { flattenElements } from "./traverse";
-
-/** The last of the `#+STARTUP:` words in `values` the file gives, as that word's value. */
-const startupOption = <T>(
-  ctx: CommandContext,
-  values: Record<string, T>,
-): T | undefined => {
-  const given = ctx.settings.startup.filter((word) => word in values);
-  return given.length > 0 ? values[given[given.length - 1]] : undefined;
-};
 
 /**
  * `org-log-into-drawer': the drawer an entry's notes and state changes go

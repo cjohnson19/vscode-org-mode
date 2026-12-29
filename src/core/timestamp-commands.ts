@@ -145,7 +145,7 @@ const stampText = (
 };
 
 /** The date and time in a stamp, midnight when it has no time. */
-const stampTime = (text: string): LocalDateTime | null => {
+export const stampTime = (text: string): LocalDateTime | null => {
   const match = STAMP_FIELDS.exec(text);
   return match === null
     ? null
@@ -261,8 +261,13 @@ const changedStamp = (text: string, change: StampChange): string => {
 const CLOCK_LINE =
   /^([ \t]*CLOCK: *)([[<][^\]>]+[\]>])(-+)([[<][^\]>]+[\]>])([ \t]*=>.*)?/i;
 
-const minutesOf = (time: LocalDateTime): number =>
+/** Minutes since 1970, for comparing and subtracting wall-clock times. */
+export const minutesOf = (time: LocalDateTime): number =>
   dayNumber(time) * 1440 + time.hour * 60 + time.minute;
+
+/** The stamp `text` with `field` moved by exactly `amount`, in Org's standard form. */
+export const movedStamp = (text: string, amount: number, field: StampField): string =>
+  changedStamp(text, { amount, field, part: field, minuteStep: null });
 
 const unchanged: StampChange = { amount: 0, field: "day", part: "day", minuteStep: null };
 
