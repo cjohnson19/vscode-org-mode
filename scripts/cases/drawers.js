@@ -3,6 +3,8 @@ const named = (name) => `(org-insert-drawer nil ${JSON.stringify(name)})`;
 
 const places = [
   "‸",
+  "‸\n",
+  "‸\ntext\n",
   "text‸",
   "te‸xt\n",
   "a\n‸b\n",
@@ -55,9 +57,20 @@ const nested = [
   { input: "    x\n\n⁁a\n:LOGBOOK:\nl\n:END:\nb‸\n", differs: true },
 ];
 
+// Emacs indents the opening line with TAB while the region is still active.
+// With point at the start of the region, or the mark inside its first line,
+// that indents the selected lines too, and can take them out of the item
+// they were in. The port leaves them as they are.
+const reindented = [
+  "‸  a\n  b⁁\n",
+  "  x\n‸a\nb⁁\n",
+  "  x\na⁁a\nb‸\n",
+  "- item\n‸  a\n  b⁁\n",
+].map((input) => ({ input, differs: true }));
+
 module.exports = [
   g("at the cursor", named("NOTE"), ["NOTE"], places),
-  g("around", named("NOTE"), ["NOTE"], [...regions, ...nested]),
+  g("around", named("NOTE"), ["NOTE"], [...regions, ...nested, ...reindented]),
   g("around with a headline", named("NOTE"), ["NOTE"], refused),
   g("bad name", named("A B"), ["A B"], ["a‸\n", "⁁a‸\n"]),
   g("empty name", named(""), [""], ["a‸\n"]),

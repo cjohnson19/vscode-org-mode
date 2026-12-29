@@ -102,6 +102,15 @@ const lists = [
   "⁁- a [fn:1]\n- b‸\n\n[fn:1] note\n",
   "⁁- a\n  SCHEDULED: <2024-01-02 Tue>\n- b‸\n",
 ];
+// The region starts where the selection does: a line it only touches the end
+// of is left out.
+const fromLineEnd = [
+  "one⁁\ntwo\nthree‸\n",
+  "one  ⁁  \ntwo‸\n",
+  "- a‸\n- b\n- c⁁\n",
+  "\ttab⁁\n‸é ü\n",
+  "* A⁁\n** B\ntext‸\n",
+];
 // Emacs builds the entries by exporting the list: that loses comments,
 // rewrites keywords, widens the space after a timestamp and
 // adds a blank line after `: text`. It also cuts an
@@ -118,6 +127,8 @@ const different = [
 
 module.exports = [
   heading("", [...headings, ...texts, ...lists, ...different]),
+  heading(" from a line end", fromLineEnd),
+  item(" from a line end", fromLineEnd),
   heading(" three stars", ["a‸\n", "** H\na‸\n", "⁁a\nb‸\n"], { arg: "3", args: [3] }),
   item("", [
     "pl‸ain\n",

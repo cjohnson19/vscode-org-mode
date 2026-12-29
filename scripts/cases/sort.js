@@ -105,6 +105,16 @@ const lists = [
   "#+begin_quote\n- b‸\n- a\n#+end_quote\n",
   "- b‸\n- a\n\n\n- z\n",
 ];
+// Org repairs only the items it sorted, so the list around them keeps its
+// checkboxes, numbers and bullets.
+const sublists = [
+  "- [ ] parent\n  - [X] b‸\n  - [X] a\n",
+  "- [X] parent\n  - [ ] b‸\n  - [X] a\n",
+  "1. x\n3. y\n   - b‸\n   - a\n",
+  "-\n  - b‸\n  - a\n",
+  "1. p\n   3. b‸\n   2. a\n5. q\n",
+  "- p\n  - b‸\n    - [X] y\n    - [ ] x\n  - a\n- [X] q\n",
+];
 // Emacs stops with an error on an item that has nothing after its bullet.
 const bareItem = ["- b‸\n-\n- a"].map((input) => ({ input, differs: true }));
 const checklist = ["- [X]b‸\n- [ ] a\n- [-] c\n- d\n-  [ ] e\n- [X] f\n", ...lists.slice(6, 7)];
@@ -123,6 +133,7 @@ module.exports = [
   ...entries("r", properties, { property: "P" }),
   ...entries("k", clocks),
   ...["a", "n", "t", "x"].flatMap((key) => list(key, [...lists, ...bareItem])),
+  ...list("a", sublists),
   ...list("a", lists.slice(0, 2), { withCase: true }),
   ...list("x", checklist.slice(0, 1)),
 ];

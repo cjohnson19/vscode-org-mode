@@ -267,6 +267,37 @@
   "heading: ⁁- a⏎  : fixed⏎⏎  text⏎- b‸⏎": {
     "output": "‸* a\n: fixed\n\n\ntext\n* b\n"
   },
+  "heading from a line end: one⁁⏎two⏎three‸⏎": {
+    "output": "one\n* two\n* three‸\n"
+  },
+  "heading from a line end: one  ⁁  ⏎two‸⏎": {
+    "output": "one    \n* two‸\n"
+  },
+  "heading from a line end: - a‸⏎- b⏎- c⁁⏎": {
+    "output": "- a‸\n* b\n* c\n"
+  },
+  "heading from a line end: \ttab⁁⏎‸é ü⏎": {
+    "output": "\ttab\n‸é ü\n",
+    "message": "Cannot toggle heading from here"
+  },
+  "heading from a line end: * A⁁⏎** B⏎text‸⏎": {
+    "output": "* A\nB\ntext‸\n"
+  },
+  "item from a line end: one⁁⏎two⏎three‸⏎": {
+    "output": "one\n- two\n- three‸\n"
+  },
+  "item from a line end: one  ⁁  ⏎two‸⏎": {
+    "output": "one    \n- two‸\n"
+  },
+  "item from a line end: - a‸⏎- b⏎- c⁁⏎": {
+    "output": "- a‸\nb\nc\n"
+  },
+  "item from a line end: \ttab⁁⏎‸é ü⏎": {
+    "output": "\ttab\n‸é ü\n"
+  },
+  "item from a line end: * A⁁⏎** B⏎text‸⏎": {
+    "output": "* A\n- B\n  text‸\n"
+  },
   "heading three stars: a‸⏎": {
     "output": "*** a‸\n"
   },

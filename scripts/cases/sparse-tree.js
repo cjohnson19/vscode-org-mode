@@ -91,6 +91,7 @@ needle
 `;
 const loose = "** Low\nneedle\n* A\n** B\nneedle\n\n";
 const flat = "needle\n\nother\n";
+const above = "needle\n* A\nbody\n** B\nb\n* C :ARCHIVE:\nc\n** D\n\n* E\n";
 const tasks = `* TODO a
 body
 ** DONE b
@@ -175,7 +176,8 @@ module.exports = [
   occur("top|b body", [outline], { lisp: "top\\|b body" }),
   occur("other", [drawers]),
   ...DETAILS.flatMap((detail) => [
-    relabel(detail, occur("needle", [outline, drawers, loose], detailed(detail))),
+    relabel(detail, occur("needle", [outline, drawers, loose, above], detailed(detail))),
+    relabel(detail, occur("intro", [outline], detailed(detail))),
     relabel(detail, occur("c2a", [outline], detailed(detail))),
     relabel(detail, occur("a2 body", [outline], detailed(detail))),
   ]),

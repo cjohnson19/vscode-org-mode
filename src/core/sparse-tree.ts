@@ -115,14 +115,19 @@ const ancestorsAt = (sections: Section[], index: number): number[] => {
   return parent === -1 ? [] : [parent, ...ancestorsAt(sections, parent)];
 };
 
-/** `org-fold-show-set-visibility`: the lines `detail` brings to light around `line`. */
+/**
+ * `org-fold-show-set-visibility`: the lines `detail` brings to light around
+ * `line`. Above the first heading Org takes the rest of the file for the
+ * subtree `ancestors-full` shows.
+ */
 const contextLines = (
   sections: Section[],
   line: number,
   detail: ContextDetail,
+  lineCount: number,
 ): number[] => {
   const index = findLastIndexBefore(sections, sections.length, 0, (s) => s.line <= line);
-  if (index === -1) return [];
+  if (index === -1) return detail === "ancestors-full" ? lineRange(line, lineCount) : [];
   const section = sections[index];
   const entry = ({ line: from, entryEnd }: Section): number[] => lineRange(from, entryEnd);
   const onHeading = section.line === line && detail !== "local";
@@ -181,7 +186,7 @@ const sparseTree = (
   const pointLines = [...new Set(points.map(({ line }) => line))];
   const shown = new Set([
     ...overviewLines(sections, lines.length),
-    ...pointLines.flatMap((line) => contextLines(sections, line, detail)),
+    ...pointLines.flatMap((line) => contextLines(sections, line, detail, lines.length)),
   ]);
   const folded = flattenElements(tree)
     .filter(({ type }) => type === "drawer" || type === "property-drawer")

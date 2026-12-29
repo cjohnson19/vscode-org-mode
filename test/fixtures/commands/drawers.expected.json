@@ -2,6 +2,12 @@
   "at the cursor: ‸": {
     "output": ":NOTE:\n‸\n:END:\n"
   },
+  "at the cursor: ‸⏎": {
+    "output": ":NOTE:\n‸\n:END:\n\n"
+  },
+  "at the cursor: ‸⏎text⏎": {
+    "output": ":NOTE:\n‸\n:END:\n\ntext\n"
+  },
   "at the cursor: text‸": {
     "output": "text\n:NOTE:\n‸\n:END:\n"
   },
@@ -127,6 +133,18 @@
   },
   "around:     x⏎⏎⁁a⏎:LOGBOOK:⏎l⏎:END:⏎b‸⏎": {
     "output": "    x\n\n    :NOTE:\na\n:LOGBOOK:\nl\n:END:\nb‸\n:END:\n"
+  },
+  "around: ‸  a⏎  b⁁⏎": {
+    "output": ":NOTE:\na\nb‸\n:END:\n"
+  },
+  "around:   x⏎‸a⏎b⁁⏎": {
+    "output": "  x\n  :NOTE:\n  a\n  b\n ‸ :END:\n"
+  },
+  "around:   x⏎a⁁a⏎b‸⏎": {
+    "output": "  x\n  :NOTE:\n  aa\nb\n ‸ :END:\n"
+  },
+  "around: - item⏎‸  a⏎  b⁁⏎": {
+    "output": "- item\n:NOTE:\na\nb‸\n:END:\n"
   },
   "around with a headline: ‸a⏎* B⁁⏎": {
     "output": "‸a\n* B\n",

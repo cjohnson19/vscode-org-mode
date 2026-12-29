@@ -1,4 +1,11 @@
-import { CommandContext, CoreCommand, EditResult, andThen, minimalChange } from "./edit";
+import {
+  CommandContext,
+  EditResult,
+  applyChanges,
+  createContext,
+  minimalChange,
+  shiftOffset,
+} from "./edit";
 import { Headline } from "./element-types";
 import { headingFields, headingLineOf } from "./entry";
 import { findIndexFrom, iterate, matchAll } from "./iterate";
@@ -202,32 +209,42 @@ const itemValue = (
   return values[key]();
 };
 
-/** `org-sort-list`: sorts the items next to the one at the cursor, each with what it holds. */
+/**
+ * `org-sort-list`: sorts the items next to the one at the cursor, each with
+ * what it holds. Org repairs the list while it sees nothing but those items,
+ * so the numbers and checkboxes of the list around them stay as they are.
+ */
 export const sortList = (
   ctx: CommandContext,
   options: SortOptions<ListSortKey>,
-): EditResult | undefined => {
-  const sortItems: CoreCommand = (at) => {
+): EditResult | undefined =>
+  withLineFeeds((at) => {
     const found = listAtCursorLine(at);
     if (found === undefined) return undefined;
     const { view, item } = found;
     const text = at.src.text.slice(view.start, view.end);
     const prevs = prevsOf(view.struct);
     const first = firstSibling(prevs, item);
-    const records = siblingsFrom(view.struct, prevs, first).map((sibling) => ({
+    const siblings = siblingsFrom(view.struct, prevs, first);
+    const records = siblings.map((sibling) => ({
       start: sibling.pos,
       end: endBeforeBlank(text, sibling),
       value: itemValue(at, lineTextAt(text, sibling.pos), options),
     }));
+    const end = Math.min(siblings[siblings.length - 1].end, text.length);
     const sorted = sortRecords(text, records, options.reverse);
+    const items = sorted.slice(first, end);
+    const repair = repairList(createContext(items, { config: at.config, now: at.now })) ?? {
+      changes: [],
+    };
+    const repaired =
+      sorted.slice(0, first) + applyChanges(items, repair.changes) + sorted.slice(end);
     return {
-      changes: sorted === text ? [] : [minimalChange(view.start, text, sorted)],
-      cursor: view.start + first,
+      changes: repaired === text ? [] : [minimalChange(view.start, text, repaired)],
+      cursor: view.start + first + (repair.cursor ?? shiftOffset(repair.changes, 0)),
       message: "Sorting items...done",
     };
-  };
-  return withLineFeeds(andThen(sortItems, repairList))(ctx);
-};
+  })(ctx);
 
 const siblingsFrom = (
   struct: StructItem[],

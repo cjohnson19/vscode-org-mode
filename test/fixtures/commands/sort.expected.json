@@ -943,6 +943,54 @@
     "error": "Wrong type argument: stringp, (5 . 6)",
     "message": "Sorting items..."
   },
+  "list a: (progn (require 'org-timer) (org-sort-list nil ?a)): - [ ] parent⏎  - [X] b‸⏎  - [X] a⏎": {
+    "output": "- [ ] parent\n‸  - [X] a\n  - [X] b\n",
+    "message": "Sorting items...done"
+  },
+  "list a: (progn (require 'org-timer) (org-sort-list nil ?a)): - [X] parent⏎  - [ ] b‸⏎  - [X] a⏎": {
+    "output": "- [X] parent\n‸  - [X] a\n  - [ ] b\n",
+    "message": "Sorting items...done"
+  },
+  "list a: (progn (require 'org-timer) (org-sort-list nil ?a)): 1. x⏎3. y⏎   - b‸⏎   - a⏎": {
+    "output": "1. x\n3. y\n‸   - a\n   - b\n",
+    "message": "Sorting items...done"
+  },
+  "list a: (progn (require 'org-timer) (org-sort-list nil ?a)): -⏎  - b‸⏎  - a⏎": {
+    "output": "-\n‸  - a\n  - b\n",
+    "message": "Sorting items...done"
+  },
+  "list a: (progn (require 'org-timer) (org-sort-list nil ?a)): 1. p⏎   3. b‸⏎   2. a⏎5. q⏎": {
+    "output": "1. p\n‸   1. a\n   2. b\n5. q\n",
+    "message": "Sorting items...done"
+  },
+  "list a: (progn (require 'org-timer) (org-sort-list nil ?a)): - p⏎  - b‸⏎    - [X] y⏎    - [ ] x⏎  - a⏎- [X] q⏎": {
+    "output": "- p\n‸  - a\n  - b\n    - [X] y\n    - [ ] x\n- [X] q\n",
+    "message": "Sorting items...done"
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list nil ?A)): - [ ] parent⏎  - [X] b‸⏎  - [X] a⏎": {
+    "output": "- [ ] parent\n‸  - [X] b\n  - [X] a\n",
+    "message": "Sorting items...done"
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list nil ?A)): - [X] parent⏎  - [ ] b‸⏎  - [X] a⏎": {
+    "output": "- [X] parent\n‸  - [ ] b\n  - [X] a\n",
+    "message": "Sorting items...done"
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list nil ?A)): 1. x⏎3. y⏎   - b‸⏎   - a⏎": {
+    "output": "1. x\n3. y\n‸   - b\n   - a\n",
+    "message": "Sorting items...done"
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list nil ?A)): -⏎  - b‸⏎  - a⏎": {
+    "output": "-\n‸  - b\n  - a\n",
+    "message": "Sorting items...done"
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list nil ?A)): 1. p⏎   3. b‸⏎   2. a⏎5. q⏎": {
+    "output": "1. p\n‸   1. b\n   2. a\n5. q\n",
+    "message": "Sorting items...done"
+  },
+  "list A: (progn (require 'org-timer) (org-sort-list nil ?A)): - p⏎  - b‸⏎    - [X] y⏎    - [ ] x⏎  - a⏎- [X] q⏎": {
+    "output": "- p\n‸  - b\n    - [X] y\n    - [ ] x\n  - a\n- [X] q\n",
+    "message": "Sorting items...done"
+  },
   "list a: (progn (require 'org-timer) (org-sort-list t ?a)): - b‸⏎- a⏎- C⏎": {
     "output": "‸- C\n- a\n- b\n",
     "message": "Sorting items...done"

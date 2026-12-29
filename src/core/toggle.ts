@@ -110,7 +110,7 @@ const lineSpan = (
   const { src, cursor, selection } = ctx;
   const { text } = src;
   const selected = hasSelection(ctx);
-  const first = selected && !skipComments ? selection.start : lineStart(text, selected ? selection.start : cursor);
+  const first = selected ? selection.start : lineStart(text, cursor);
   const pastComments = skipComments
     ? iterate(first, (at) =>
         at < text.length && COMMENT.test(lineTextAt(text, at)) ? nextLine(text, at) : undefined,

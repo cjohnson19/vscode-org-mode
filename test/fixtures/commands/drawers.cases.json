@@ -1,5 +1,7 @@
 [
   {"name":"at the cursor: ‸","command":"insertDrawer","form":"(org-insert-drawer nil \"NOTE\")","args":["NOTE"],"input":"‸"},
+  {"name":"at the cursor: ‸⏎","command":"insertDrawer","form":"(org-insert-drawer nil \"NOTE\")","args":["NOTE"],"input":"‸\n"},
+  {"name":"at the cursor: ‸⏎text⏎","command":"insertDrawer","form":"(org-insert-drawer nil \"NOTE\")","args":["NOTE"],"input":"‸\ntext\n"},
   {"name":"at the cursor: text‸","command":"insertDrawer","form":"(org-insert-drawer nil \"NOTE\")","args":["NOTE"],"input":"text‸"},
   {"name":"at the cursor: te‸xt⏎","command":"insertDrawer","form":"(org-insert-drawer nil \"NOTE\")","args":["NOTE"],"input":"te‸xt\n"},
   {"name":"at the cursor: a⏎‸b⏎","command":"insertDrawer","form":"(org-insert-drawer nil \"NOTE\")","args":["NOTE"],"input":"a\n‸b\n"},
@@ -42,6 +44,10 @@
   {"name":"around: * A⏎  SCHEDULED: <2024-01-01 Mon>⏎⁁text‸⏎","command":"insertDrawer","form":"(org-insert-drawer nil \"NOTE\")","args":["NOTE"],"input":"* A\n  SCHEDULED: <2024-01-01 Mon>\n⁁text‸\n"},
   {"name":"around: ⁁\ta⏎\tb‸⏎","command":"insertDrawer","form":"(org-insert-drawer nil \"NOTE\")","args":["NOTE"],"input":"⁁\ta\n\tb‸\n"},
   {"name":"around:     x⏎⏎⁁a⏎:LOGBOOK:⏎l⏎:END:⏎b‸⏎","command":"insertDrawer","form":"(org-insert-drawer nil \"NOTE\")","args":["NOTE"],"differs":true,"input":"    x\n\n⁁a\n:LOGBOOK:\nl\n:END:\nb‸\n"},
+  {"name":"around: ‸  a⏎  b⁁⏎","command":"insertDrawer","form":"(org-insert-drawer nil \"NOTE\")","args":["NOTE"],"differs":true,"input":"‸  a\n  b⁁\n"},
+  {"name":"around:   x⏎‸a⏎b⁁⏎","command":"insertDrawer","form":"(org-insert-drawer nil \"NOTE\")","args":["NOTE"],"differs":true,"input":"  x\n‸a\nb⁁\n"},
+  {"name":"around:   x⏎a⁁a⏎b‸⏎","command":"insertDrawer","form":"(org-insert-drawer nil \"NOTE\")","args":["NOTE"],"differs":true,"input":"  x\na⁁a\nb‸\n"},
+  {"name":"around: - item⏎‸  a⏎  b⁁⏎","command":"insertDrawer","form":"(org-insert-drawer nil \"NOTE\")","args":["NOTE"],"differs":true,"input":"- item\n‸  a\n  b⁁\n"},
   {"name":"around with a headline: ‸a⏎* B⁁⏎","command":"insertDrawer","form":"(org-insert-drawer nil \"NOTE\")","args":["NOTE"],"input":"‸a\n* B⁁\n"},
   {"name":"around with a headline: a⏎‸* B⁁⏎","command":"insertDrawer","form":"(org-insert-drawer nil \"NOTE\")","args":["NOTE"],"input":"a\n‸* B⁁\n"},
   {"name":"around with a headline: x⏎‸a⏎⏎* B⏎c⁁⏎","command":"insertDrawer","form":"(org-insert-drawer nil \"NOTE\")","args":["NOTE"],"input":"x\n‸a\n\n* B\nc⁁\n"},

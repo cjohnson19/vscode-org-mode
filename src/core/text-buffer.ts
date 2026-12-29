@@ -12,7 +12,7 @@ export interface TextBuffer {
 }
 
 export const lineStart = (text: string, offset: number): number =>
-  text.lastIndexOf("\n", offset - 1) + 1;
+  offset === 0 ? 0 : text.lastIndexOf("\n", offset - 1) + 1;
 
 export const lineEnd = (text: string, offset: number): number => {
   const newline = text.indexOf("\n", offset);
