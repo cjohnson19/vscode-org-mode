@@ -269,7 +269,7 @@ const unchanged: StampChange = { amount: 0, field: "day", part: "day", minuteSte
  * `org-clock-update-time-maybe': a closed CLOCK line with both stamps in
  * standard form and its duration worked out again; any other line as it is.
  */
-const clockLineUpdated = (line: string): string => {
+export const clockLineUpdated = (line: string): string => {
   const match = CLOCK_LINE.exec(line);
   if (match === null) return line;
   const [whole, head, first, dashes, second, total] = match;

@@ -1,0 +1,984 @@
+{
+  "in: bare heading": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: from the body": {
+    "output": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody‸\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: heading on the last line": {
+    "output": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n‸",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: body on the last line": {
+    "output": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody‸",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: after planning": {
+    "output": "* Task\nSCHEDULED: <2027-01-05 Tue>\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n‸body\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: after properties": {
+    "output": "* Task\n:PROPERTIES:\n:K: v\n:END:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody‸\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: after planning and properties": {
+    "output": "* TODO Task :tag:\nDEADLINE: <2027-01-05 Tue>\n:PROPERTIES:\n:K: v\n:END:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n\nbody‸\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: planning on the last line": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-05 Tue>\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: properties on the last line": {
+    "output": "* Task‸\n:PROPERTIES:\n:K: v\n:END:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: before blank lines": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n\n\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: before a child": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n** Child\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: nested entry": {
+    "output": "* Parent\n** Child\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\ntext‸\n** Sibling\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: before a list": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n- item one\n- item two\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: before the first heading": {
+    "output": "intro‸\n* Task\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "in: cursor where the drawer goes": {
+    "output": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n‸body\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: cursor at the end of the text": {
+    "output": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n‸",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: cursor at the end after the heading": {
+    "output": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n‸",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: cursor on the next heading": {
+    "output": "* Task\nbody\n‸* Next\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: cursor at the end of the last line": {
+    "output": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody‸",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: with a selection": {
+    "output": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbo‸dy\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: commented heading": {
+    "output": "* COMMENT Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: keyword, priority and tags": {
+    "output": "* TODO [#A] Task [1/2] [[https://x.org][link]] :a:b:‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: drawer: first in it": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: drawer: empty": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: drawer: after the body": {
+    "output": "* Task‸\nbody\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nmore\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: drawer: lower case": {
+    "output": "* Task‸\n:logbook:\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:end:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: drawer: holds an open clock": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: drawer: indented": {
+    "output": "* Task‸\n  :LOGBOOK:\n  CLOCK: [2027-01-05 Tue 09:05]\n  CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n  :END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: drawer: indented with a tab": {
+    "output": "* Task‸\n\t:LOGBOOK:\n        CLOCK: [2027-01-05 Tue 09:05]\n\tCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n\t:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: drawer: cursor on its first line": {
+    "output": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n‸CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: drawer: cursor on its last line": {
+    "output": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n‸:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: drawer: cursor after its name": {
+    "output": "* Task\n:LOGBOOK:‸\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: drawer: not one inside a block": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n#+begin_example\n:LOGBOOK:\n:END:\n#+end_example\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: drawer: of the entry only": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n** Child\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: indent: like the properties": {
+    "output": "* Task\n  SCHEDULED: <2027-01-05 Tue>\n  :PROPERTIES:\n  :K: v\n  :END:\n  :LOGBOOK:\n  CLOCK: [2027-01-05 Tue 09:05]\n  :END:\n  body‸\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: indent: before a sibling": {
+    "output": "* Task‸\n  :PROPERTIES:\n  :K: v\n  :END:\n  :LOGBOOK:\n  CLOCK: [2027-01-05 Tue 09:05]\n  :END:\n* Next\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: indent: at the end": {
+    "output": "* Task‸\n  :PROPERTIES:\n  :K: v\n  :END:\n  :LOGBOOK:\n  CLOCK: [2027-01-05 Tue 09:05]\n  :END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: indent: on the last line": {
+    "output": "* Task‸\n  :PROPERTIES:\n  :K: v\n  :END:\n  :LOGBOOK:\n  CLOCK: [2027-01-05 Tue 09:05]\n  :END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: indent: before a child": {
+    "output": "* Task‸\n  :PROPERTIES:\n  :K: v\n  :END:\n  :LOGBOOK:\n  CLOCK: [2027-01-05 Tue 09:05]\n  :END:\n** Child\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: indent: before blank lines": {
+    "output": "* Task‸\n  :PROPERTIES:\n  :K: v\n  :END:\n  :LOGBOOK:\n  CLOCK: [2027-01-05 Tue 09:05]\n  :END:\n\n* Next\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: indent: properties more than planning": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-05 Tue>\n  :PROPERTIES:\n  :K: v\n  :END:\n  :LOGBOOK:\n  CLOCK: [2027-01-05 Tue 09:05]\n  :END:\n** Child\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: indent: properties less than planning": {
+    "output": "* Task‸\n  SCHEDULED: <2027-01-05 Tue>\n:PROPERTIES:\n:K: v\n:END:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n** Child\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: indent: like the planning line": {
+    "output": "* Task‸\n  SCHEDULED: <2027-01-05 Tue>\n  :LOGBOOK:\n  CLOCK: [2027-01-05 Tue 09:05]\n  :END:\n  body\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: indent: not like text before the heading": {
+    "output": "  intro\n* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: indent: no drawer, like the properties": {
+    "output": "* Task‸\n  :PROPERTIES:\n  :K: v\n  :END:\n  CLOCK: [2027-01-05 Tue 09:05]\n  body\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: indent: no drawer, before a sibling": {
+    "output": "* Task‸\n  :PROPERTIES:\n  :K: v\n  :END:\n  CLOCK: [2027-01-05 Tue 09:05]\n* Next\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: indent: no drawer, before an indented clock": {
+    "output": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]\n  CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n  body\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: indent: no drawer, after indented text": {
+    "output": "* Task‸\n  text\n  CLOCK: [2027-01-05 Tue 09:05]\n  CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n  body\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: wrap: two clocks": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: wrap: three clocks": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-02 Sat 10:00]--[2027-01-02 Sat 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: wrap: one clock": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: wrap: clocks apart": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n\nmore\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: wrap: after text": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nsome text\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: wrap: indented clocks": {
+    "output": "* Task‸\n  SCHEDULED: <2027-01-05 Tue>\n  :PROPERTIES:\n  :K: v\n  :END:\n:LOGBOOK:\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\n  body\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: wrap: one indented clock": {
+    "output": "* Task‸\n  SCHEDULED: <2027-01-05 Tue>\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n  body\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: wrap: an open clock": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: wrap: clock on the last line": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: wrap: blank line before the clock": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: wrap: blank lines around the clock": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-05 Tue>\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: wrap: not the clocks of a child": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n** Child\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: wrap: clock in another drawer": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n:OLD:\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: wrap: not a clock inside a block": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n#+begin_example\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n#+end_example\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: wrap: cursor where the drawer goes": {
+    "output": "* Task\n:LOGBOOK:\n‸CLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: wrap: cursor in the first clock": {
+    "output": "* Task\n:LOGBOOK:\n‸CLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: wrap: cursor in the second clock": {
+    "output": "* Task\n:LOGBOOK:\n‸CLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: wrap: cursor after the clocks": {
+    "output": "* Task\n:LOGBOOK:\n‸CLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: wrap: cursor in the body": {
+    "output": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbo‸dy\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: wrap: one clock, cursor on it": {
+    "output": "* Task\n:LOGBOOK:\n‸CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: wrap: one clock, cursor in it": {
+    "output": "* Task\n:LOGBOOK:\n‸CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: no drawer: bare heading": {
+    "output": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: no drawer: from the body": {
+    "output": "* Task\nCLOCK: [2027-01-05 Tue 09:05]\nbody‸\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: no drawer: after planning": {
+    "output": "* Task\nSCHEDULED: <2027-01-05 Tue>\nCLOCK: [2027-01-05 Tue 09:05]\nbody‸\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: no drawer: heading on the last line": {
+    "output": "* Task\nCLOCK: [2027-01-05 Tue 09:05]\n‸",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: no drawer: cursor at the end after the heading": {
+    "output": "* Task\nCLOCK: [2027-01-05 Tue 09:05]\n‸",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: no drawer: before the first clock": {
+    "output": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: no drawer: clock after text": {
+    "output": "* Task‸\nsome text\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: no drawer: clocks in a drawer": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: no drawer: before a list": {
+    "output": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]\n- item one\n- item two\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: no drawer: clock after a list": {
+    "output": "* Task‸\n- item one\n- item two\n\n\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: no drawer: cursor on the first clock": {
+    "output": "* Task\nCLOCK: [2027-01-05 Tue 09:05]\n‸CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: from 1 clocks: none yet": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: from 1 clocks: one": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: from 1 clocks: two": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: from 1 clocks: drawer there": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: from 2 clocks: none yet": {
+    "output": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: from 2 clocks: one": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: from 2 clocks: two": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: from 2 clocks: drawer there": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: from 3 clocks: none yet": {
+    "output": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: from 3 clocks: one": {
+    "output": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: from 3 clocks: two": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: from 3 clocks: drawer there": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: named drawer: new": {
+    "output": "* Task‸\n:CLOCKING:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: named drawer: beside the log drawer": {
+    "output": "* Task‸\n:CLOCKING:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- note\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: named drawer: there": {
+    "output": "* Task‸\n:CLOCKING:\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: log drawer: default name": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: log drawer: named": {
+    "output": "* Task‸\n:NOTES:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: log drawer: above the notes": {
+    "output": "* Task‸\n:NOTES:\nCLOCK: [2027-01-05 Tue 09:05]\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: log drawer: named, from 2 clocks": {
+    "output": "* Task‸\n:NOTES:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: log drawer: startup word, from 2 clocks": {
+    "output": "#+STARTUP: logdrawer\n* Task‸\nCLOCK: [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: CLOCK_INTO_DRAWER nil, one clock": {
+    "output": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: nil\n:END:\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: CLOCK_INTO_DRAWER nil, no clock": {
+    "output": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: nil\n:END:\nCLOCK: [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: CLOCK_INTO_DRAWER t, one clock": {
+    "output": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: t\n:END:\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: CLOCK_INTO_DRAWER t, no clock": {
+    "output": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: t\n:END:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: CLOCK_INTO_DRAWER 3, one clock": {
+    "output": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: 3\n:END:\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: CLOCK_INTO_DRAWER 3, no clock": {
+    "output": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: 3\n:END:\nCLOCK: [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: CLOCK_INTO_DRAWER MYCLOCKS, one clock": {
+    "output": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: MYCLOCKS\n:END:\n:MYCLOCKS:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: CLOCK_INTO_DRAWER MYCLOCKS, no clock": {
+    "output": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: MYCLOCKS\n:END:\n:MYCLOCKS:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: CLOCK_INTO_DRAWER 0, one clock": {
+    "output": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: 0\n:END:\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: CLOCK_INTO_DRAWER 0, no clock": {
+    "output": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: 0\n:END:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: CLOCK_INTO_DRAWER 1, one clock": {
+    "output": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: 1\n:END:\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: CLOCK_INTO_DRAWER 1, no clock": {
+    "output": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: 1\n:END:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: inherited": {
+    "output": "* Parent\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: nil\n:END:\n** Task‸\nCLOCK: [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: inherited, overridden": {
+    "output": "* Parent\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: nil\n:END:\n** Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: t\n:END:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: file keyword": {
+    "output": "#+PROPERTY: CLOCK_INTO_DRAWER nil\n* Task‸\nCLOCK: [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: file drawer": {
+    "output": ":PROPERTIES:\n:CLOCK_INTO_DRAWER: FILEDRAWER\n:END:\n* Task‸\n:FILEDRAWER:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: LOG_INTO_DRAWER nil": {
+    "output": "* Task‸\n:PROPERTIES:\n:LOG_INTO_DRAWER: nil\n:END:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: LOG_INTO_DRAWER nil, no clock drawer": {
+    "output": "* Task‸\n:PROPERTIES:\n:LOG_INTO_DRAWER: nil\n:END:\nCLOCK: [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: LOG_INTO_DRAWER t": {
+    "output": "* Task‸\n:PROPERTIES:\n:LOG_INTO_DRAWER: t\n:END:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: LOG_INTO_DRAWER t, no clock drawer": {
+    "output": "* Task‸\n:PROPERTIES:\n:LOG_INTO_DRAWER: t\n:END:\nCLOCK: [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: LOG_INTO_DRAWER NOTES": {
+    "output": "* Task‸\n:PROPERTIES:\n:LOG_INTO_DRAWER: NOTES\n:END:\n:NOTES:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: LOG_INTO_DRAWER NOTES, no clock drawer": {
+    "output": "* Task‸\n:PROPERTIES:\n:LOG_INTO_DRAWER: NOTES\n:END:\nCLOCK: [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: both": {
+    "output": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: t\n:LOG_INTO_DRAWER: NOTES\n:END:\n:NOTES:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: number, log drawer named": {
+    "output": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: 1\n:LOG_INTO_DRAWER: NOTES\n:END:\n:NOTES:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: oldest first: last in the drawer": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: oldest first: empty drawer": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: oldest first: new drawer": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: oldest first: wrap two": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: oldest first: wrap three": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-02 Sat 10:00]--[2027-01-02 Sat 11:00] =>  1:00\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: oldest first: wrap one": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: oldest first: wrap one, cursor on it": {
+    "output": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n‸CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: oldest first: no drawer": {
+    "output": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: oldest first: startup word": {
+    "output": "#+STARTUP: nologstatesreversed\n* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: oldest first: startup word against the setting": {
+    "output": "#+STARTUP: logstatesreversed\n* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: oldest first: cursor on the drawer end": {
+    "output": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n‸:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: oldest first: after a note": {
+    "output": "* Task‸\n  :LOGBOOK:\n  - note\n    more\n  CLOCK: [2027-01-05 Tue 09:05]\n  :END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: oldest first: like the last clock": {
+    "output": "* Task‸\n:LOGBOOK:\n    CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n    CLOCK: [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: oldest first: blank line in the drawer": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: state: switched": {
+    "output": "#+TODO: TODO STARTED | DONE\n* STARTED Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: state: already there": {
+    "output": "#+TODO: TODO STARTED | DONE\n* STARTED Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: state: from none": {
+    "output": "#+TODO: TODO STARTED | DONE\n* STARTED Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: state: from the body": {
+    "output": "#+TODO: TODO STARTED | DONE\n* STARTED Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbo‸dy\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: state: reopened": {
+    "output": "#+TODO: TODO STARTED | DONE\n* STARTED Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: state: not in the file": {
+    "output": "* TODO Task‸\nbody\n",
+    "error": "State ‘STARTED’ not valid in this file"
+  },
+  "in: state: tags realigned": {
+    "output": "#+TODO: TODO STARTED | DONE\n* STARTED Task                                                            :a:‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: total: today": {
+    "output": "* Task‸\n:PROPERTIES:\n:CLOCK_MODELINE_TOTAL: today\n:END:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing today's task time."
+  },
+  "in: total: current": {
+    "output": "* Task‸\n:PROPERTIES:\n:CLOCK_MODELINE_TOTAL: current\n:END:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing time in current clock instance"
+  },
+  "in: total: repeat": {
+    "output": "* Task‸\n:PROPERTIES:\n:CLOCK_MODELINE_TOTAL: repeat\n:END:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing task time since last repeat."
+  },
+  "in: total: all": {
+    "output": "* Task‸\n:PROPERTIES:\n:CLOCK_MODELINE_TOTAL: all\n:LAST_REPEAT: [2027-01-03 Sun 10:00]\n:END:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: total: since the last repeat": {
+    "output": "* Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-03 Sun 10:00]\n:END:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing task time since last repeat."
+  },
+  "in: total: setting": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing today's task time."
+  },
+  "in: total: property is not inherited": {
+    "output": "* P\n:PROPERTIES:\n:CLOCK_MODELINE_TOTAL: today\n:END:\n** Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: total: property over the setting": {
+    "output": "* Task‸\n:PROPERTIES:\n:CLOCK_MODELINE_TOTAL: current\n:END:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing time in current clock instance"
+  },
+  "out: from the body": {
+    "output": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbo‸dy\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: cursor at the end of the clock line": {
+    "output": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]‸--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: cursor in the stamp": {
+    "output": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:‸05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: cursor at the start of the clock line": {
+    "output": "* Task\n:LOGBOOK:\n‸CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: from an entry before": {
+    "output": "* Other‸\n* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: from an entry after": {
+    "output": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n* Later\ntext‸\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: clock under the heading": {
+    "output": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: indented": {
+    "output": "* Task‸\n  :LOGBOOK:\n  CLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n  :END:\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: spaces after the stamp": {
+    "output": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: cursor in the spaces after the stamp": {
+    "output": "* Task\nCLOCK: [2027-01-05 Tue 09:05]‸--[2027-01-05 Tue 10:15] =>  1:10\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: over midnight": {
+    "output": "* Task‸\nCLOCK: [2027-01-04 Mon 23:50]--[2027-01-05 Tue 10:15] => 10:25\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 10:25"
+  },
+  "out: over days": {
+    "output": "* Task‸\nCLOCK: [2027-01-01 Fri 08:00]--[2027-01-05 Tue 10:15] => 98:15\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 4d 2:15"
+  },
+  "out: over a hundred hours": {
+    "output": "* Task‸\nCLOCK: [2026-12-25 Fri 08:00]--[2027-01-05 Tue 10:15] => 266:15\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 11d 2:15"
+  },
+  "out: start after now": {
+    "output": "* Task‸\nCLOCK: [2027-01-05 Tue 10:20]--[2027-01-05 Tue 10:15] => -1:55\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after -0:05"
+  },
+  "out: start a day after now": {
+    "output": "* Task‸\nCLOCK: [2027-01-06 Wed 12:20]--[2027-01-05 Tue 10:15] => -27:55\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after -1d 2:05"
+  },
+  "out: no time spent": {
+    "output": "* Task‸\nCLOCK: [2027-01-05 Tue 10:15]--[2027-01-05 Tue 10:15] =>  0:00\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 0:00"
+  },
+  "out: clock on the last line": {
+    "output": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: zero: line and drawer removed": {
+    "output": "* Task‸\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 0:00 => LINE REMOVED"
+  },
+  "out: zero: drawer kept for other clocks": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 0:00 => LINE REMOVED"
+  },
+  "out: zero: under the heading": {
+    "output": "* Task‸\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 0:00 => LINE REMOVED"
+  },
+  "out: zero: cursor on the line": {
+    "output": "* Task\n‸body\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 0:00 => LINE REMOVED"
+  },
+  "out: zero: cursor on the drawer end": {
+    "output": "* Task\n‸body\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 0:00 => LINE REMOVED"
+  },
+  "out: zero: last line of the text": {
+    "output": "* Task‸\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 0:00 => LINE REMOVED"
+  },
+  "out: zero: before the next heading": {
+    "output": "* Task\n‸* Next\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 0:00 => LINE REMOVED"
+  },
+  "out: zero: time was spent": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:14]--[2027-01-05 Tue 10:15] =>  0:01\n:END:\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 0:01"
+  },
+  "out: empty drawers: of the entry and below it": {
+    "output": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n** Child\ntext\n* Sibling\n:LOGBOOK:\n:END:\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: empty drawers: before the clock": {
+    "output": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n\n\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: empty drawers: blank lines kept": {
+    "output": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n\n\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: empty drawers: not other drawers": {
+    "output": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:NOTES:\n:END:\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: empty drawers: named by the setting": {
+    "output": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:LOGBOOK:\n:END:\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: empty drawers: none without a clock drawer": {
+    "output": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:LOGBOOK:\n:END:\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: state: switched": {
+    "output": "* DONE Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: state: already there": {
+    "output": "* DONE Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: state: closed stamp added": {
+    "output": "* DONE Task‸\nCLOSED: [2027-01-05 Tue 10:15]\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: state: not in the file": {
+    "output": "* TODO Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n",
+    "error": "State ‘WAIT’ not valid in this file",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "out: state: from another entry": {
+    "output": "* Other‸\n* DONE Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: state: cursor in the title": {
+    "output": "* DONE Ta‸sk\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: odd line: lower case is gone": {
+    "output": "* Task‸\nclock: [2027-01-05 Tue 09:05]\n",
+    "error": "Clock start time is gone"
+  },
+  "out: odd line: stamp without a day name": {
+    "output": "* Task‸\nCLOCK: [2027-01-05 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: odd line: text after the stamp": {
+    "output": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: odd line: already closed": {
+    "output": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "cancel: from the body": {
+    "output": "* Task\nbo‸dy\n",
+    "message": "Clock canceled"
+  },
+  "cancel: cursor on the clock line": {
+    "output": "* Task\n‸body\n",
+    "message": "Clock canceled"
+  },
+  "cancel: drawer kept for other clocks": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock canceled"
+  },
+  "cancel: last of the drawer": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock canceled"
+  },
+  "cancel: clock under the heading": {
+    "output": "* Task‸\nbody\n",
+    "message": "Clock canceled"
+  },
+  "cancel: clock on the last line": {
+    "output": "* Task‸",
+    "message": "Clock canceled"
+  },
+  "cancel: indented drawer": {
+    "output": "* Task‸\n\nbody\n",
+    "message": "Clock canceled"
+  },
+  "cancel: cursor at the start of the clock line": {
+    "output": "* Task\n‸body\n",
+    "message": "Clock canceled"
+  },
+  "cancel: cursor at the start of the drawer end": {
+    "output": "* Task\n‸body\n",
+    "message": "Clock canceled"
+  },
+  "cancel: cursor after the drawer": {
+    "output": "* Task\n‸body\n",
+    "message": "Clock canceled"
+  },
+  "cancel: after an empty drawer": {
+    "output": "* Task‸\nbody\n",
+    "message": "Clock canceled"
+  },
+  "cancel: lower case": {
+    "output": "* Task‸\n",
+    "message": "Clock canceled"
+  },
+  "interrupt: another entry after": {
+    "output": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n* Other‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:15]\n:END:\ntext\n",
+    "message": "Clock starts at [2027-01-05 Tue 10:15] - showing entire task time."
+  },
+  "interrupt: another entry before": {
+    "output": "* Other‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:15]\n:END:\ntext\n* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 10:15] - showing entire task time."
+  },
+  "interrupt: the same entry": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock continues in \"Task\""
+  },
+  "interrupt: the same entry from its body": {
+    "output": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbo‸dy\n",
+    "message": "Clock continues in \"Task\""
+  },
+  "interrupt: the same entry, link in the heading": {
+    "output": "* TODO [#A] See [[https://x.org][the \"site\"]] :tag:‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock continues in \"See the \\\"site\\\"\""
+  },
+  "interrupt: a child of the clocked entry": {
+    "output": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n** Child‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:15]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 10:15] - showing entire task time."
+  },
+  "interrupt: the parent of the clocked entry": {
+    "output": "* Parent‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:15]\n:END:\n** Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 10:15] - showing entire task time."
+  },
+  "interrupt: no time spent, line removed": {
+    "output": "* Task\nbody\n* Other‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:15]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 10:15] - showing entire task time."
+  },
+  "interrupt: no time spent, entry before": {
+    "output": "* Other‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:15]\n:END:\n* Task\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 10:15] - showing entire task time."
+  },
+  "interrupt: states switched on both": {
+    "output": "#+TODO: TODO STARTED | DONE\n* TODO Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n* STARTED Other‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:15]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 10:15] - showing entire task time."
+  },
+  "interrupt: cursor on the heading after the clock": {
+    "output": "* Task\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n‸* Other\nCLOCK: [2027-01-05 Tue 10:15]\n",
+    "message": "Clock starts at [2027-01-05 Tue 10:15] - showing entire task time."
+  },
+  "todo: done stops the clock": {
+    "output": "* DONE Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "todo: from the body": {
+    "output": "* DONE Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbo‸dy\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "todo: closed stamp above the clock": {
+    "output": "* DONE Task‸\nCLOSED: [2027-01-05 Tue 10:15]\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "todo: cycling to done": {
+    "output": "* DONE Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "todo: a state that is not done": {
+    "output": "* TODO Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "TODO state changed to TODO"
+  },
+  "todo: another entry": {
+    "output": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n* DONE Other‸\n",
+    "message": "TODO state changed to DONE"
+  },
+  "todo: a child of the clocked entry": {
+    "output": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n** DONE Child‸\n",
+    "message": "TODO state changed to DONE"
+  },
+  "todo: the parent of the clocked entry": {
+    "output": "* DONE Parent‸\n** Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "TODO state changed to DONE"
+  },
+  "todo: setting off": {
+    "output": "* DONE Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "TODO state changed to DONE"
+  },
+  "todo: listed state": {
+    "output": "#+TODO: TODO WAIT | DONE\n* WAIT Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "todo: done is not listed": {
+    "output": "#+TODO: TODO WAIT | DONE\n* DONE Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "TODO state changed to DONE"
+  },
+  "todo: done once more": {
+    "output": "* DONE Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "todo: no time spent, line removed": {
+    "output": "* DONE Task‸\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 0:00 => LINE REMOVED"
+  },
+  "todo: selection of headings": {
+    "output": "* DONE A\n* DONE Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n‸",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "todo: clock under the heading": {
+    "output": "* DONE Task‸\nCLOSED: [2027-01-05 Tue 10:15]\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "todo: cursor on the clock line": {
+    "output": "* DONE Task\nCLOSED: [2027-01-05 Tue 10:15]\nCLOCK: [2027-01-05 Tue 09:05]‸--[2027-01-05 Tue 10:15] =>  1:10\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "todo: parent cookie": {
+    "output": "* Parent [1/1]\n** DONE Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "update: total wrong": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30]‸ =>  1:30\n"
+  },
+  "update: no total": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30]‸ =>  1:30\n"
+  },
+  "update: day names wrong": {
+    "output": "* Task\nCLO‸CK: [2027-01-04 Mon 10:00]--[2027-01-05 Tue 11:30] => 25:30\n"
+  },
+  "update: over days": {
+    "output": "* Task\n‸CLOCK: [2027-01-01 Fri 08:00]--[2027-01-05 Tue 10:15] => 98:15\n"
+  },
+  "update: end before start": {
+    "output": "* Task\nCLOCK: [2027-01-05 Tue 10:20]--[2027-01-05 Tue 10:15]‸ => -0:05\n"
+  },
+  "update: indented": {
+    "output": "* Task\n  CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30]‸ =>  1:30\n"
+  },
+  "update: cursor in the total": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30]‸ =>  1:30\n"
+  },
+  "update: cursor in the first stamp": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:‸00]--[2027-01-04 Mon 11:30] =>  1:30\n"
+  },
+  "update: stamps without day names, cursor at the end": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mo‸n 11:30] =>  1:30\n"
+  },
+  "update: stamps without day names, cursor in the second": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04‸ Mon 11:30] =>  1:30\n"
+  },
+  "update: stamps without day names, cursor between them": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:‸00]--[2027-01-04 Mon 11:30] =>  1:30\n"
+  },
+  "update: text after the stamps": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30] and more‸ =>  1:30\n"
+  },
+  "update: open clock": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:00]‸\n"
+  },
+  "update: not a clock line": {
+    "output": "* Task\nbody‸ [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30]\n"
+  },
+  "update: total already right": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30]‸ =>  1:30\n"
+  }
+}

@@ -1,4 +1,11 @@
-import { CommandContext, EditResult, TextChange, shiftOffset } from "./edit";
+import { stopClock, stopsClock } from "./clock";
+import {
+  CommandContext,
+  EditResult,
+  TextChange,
+  sequence,
+  shiftOffset,
+} from "./edit";
 import { Headline } from "./element-types";
 import {
   headingLineOf,
@@ -162,13 +169,31 @@ const keywordRegion = (
 /**
  * `org-todo`: changes the TODO state of the entry the cursor is in, or with a
  * selection of every heading in it. Keeps the CLOSED stamp and the parents'
- * statistics cookies in step. Undefined before the first heading.
+ * statistics cookies in step, and stops the clock that runs in an entry it
+ * marks done. Undefined before the first heading.
  */
 export const todo = (
   ctx: CommandContext,
   action: TodoAction = "cycle",
   options: TodoOptions = {},
 ): EditResult | undefined => {
+  const changed = changeState(ctx, action, options);
+  return changed?.stopsClock
+    ? sequence(ctx, changed.result, stopClock)
+    : changed?.result;
+};
+
+interface StateChange {
+  result: EditResult;
+  /** `org-clock-out-if-current': the entry the clock runs in reached a state that stops it. */
+  stopsClock: boolean;
+}
+
+const changeState = (
+  ctx: CommandContext,
+  action: TodoAction,
+  options: TodoOptions,
+): StateChange | undefined => {
   const headlines = targetHeadlines(ctx);
   if (headlines.length === 0) return undefined;
   const settings = ctx.settings.todo;
@@ -181,7 +206,10 @@ export const todo = (
   );
   if ([...states.values()].includes(undefined)) {
     const name = typeof action === "object" && "keyword" in action ? action.keyword : "";
-    return { changes: [], message: `State "${name}" not valid in this file` };
+    return {
+      result: { changes: [], message: `State "${name}" not valid in this file` },
+      stopsClock: false,
+    };
   }
   const stateOf = (headline: Headline): string | null =>
     states.has(headline) ? (states.get(headline) ?? null) : headline.todoKeyword;
@@ -207,9 +235,11 @@ export const todo = (
       closedChanges(ctx, headline, headline.todoKeyword, stateOf(headline)),
     ),
   ];
+  const stops = headlines.some((headline) => stopsClock(ctx, headline, stateOf(headline)));
+  const done = (result: EditResult): StateChange => ({ result, stopsClock: stops });
   const [only] = headlines;
   const line = headingLineOf(ctx.src, only);
-  if (hasSelection(ctx) || lineAt(ctx.src, ctx.cursor) !== line) return { changes };
+  if (hasSelection(ctx) || lineAt(ctx.src, ctx.cursor) !== line) return done({ changes });
   const state = stateOf(only);
   const message =
     state !== null && state === only.todoKeyword
@@ -219,13 +249,15 @@ export const todo = (
   // cursor, so a cursor anywhere in the region ends up right behind it.
   const region = keywordRegion(ctx.src.lines[line], only.todoKeyword);
   const column = ctx.cursor - ctx.src.starts[line];
-  if (column < region.start || column > region.end) return { changes, ...message };
+  if (column < region.start || column > region.end) {
+    return done({ changes, ...message });
+  }
   const behind = region.start + 1 + (state === null ? 0 : state.length + 1);
-  return {
+  return done({
     changes,
     cursor: shiftOffset(changes, ctx.src.starts[line]) + behind,
     ...message,
-  };
+  });
 };
 
 const onHeadingLine = (ctx: CommandContext): boolean =>
