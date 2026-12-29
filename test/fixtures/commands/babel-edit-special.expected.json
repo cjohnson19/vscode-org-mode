@@ -1,0 +1,99 @@
+{
+  "contents: plain block": {
+    "output": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+    "value": "x = 1\nif x:\n    print(x)\n"
+  },
+  "contents: indented body": {
+    "output": "#+begin_src python\n‸  x = 1\n  if x:\n      print(x)\n#+end_src\n",
+    "value": "x = 1\nif x:\n    print(x)\n"
+  },
+  "contents: indented block in a list": {
+    "output": "- item\n  #+begin_src python\n‸    x = 1\n\n    y = 2\n  #+end_src\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "x = 1\n\ny = 2\n"
+  },
+  "contents: escaped lines": {
+    "output": "#+begin_src org\n‸,* heading\n,#+key: value\n,,* twice\n#+end_src\n",
+    "value": "* heading\n#+key: value\n,* twice\n"
+  },
+  "contents: empty block": {
+    "output": "#+begin_src python\n‸#+end_src\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": ""
+  },
+  "contents: one blank line": {
+    "output": "#+begin_src python\n‸\n#+end_src\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "\n"
+  },
+  "contents: preserved with -i": {
+    "output": "#+begin_src python -i\n‸    x = 1\n  y = 2\n#+end_src\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "    x = 1\n  y = 2\n"
+  },
+  "contents: example block": {
+    "output": "#+begin_example\n‸  some\n    text\n#+end_example\n",
+    "value": "some\n  text\n"
+  },
+  "contents: export block": {
+    "output": "#+begin_export html\n‸  <b>bold</b>\n#+end_export\n",
+    "value": "<b>bold</b>\n"
+  },
+  "contents: cursor on the begin line": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n",
+    "message": "Indentation setup for shell type zsh",
+    "value": "echo hi\n"
+  },
+  "contents: uneven indentation": {
+    "output": "#+begin_src python\n‸    a\n  b\n      c\n#+end_src\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "  a\nb\n    c\n"
+  },
+  "contents: tabs": {
+    "output": "#+begin_src python\n‸\tx = 1\n\t\ty = 2\n#+end_src\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "x = 1\n\ty = 2\n"
+  },
+  "write back: plain block": {
+    "output": "#+begin_src python\n  y = 2\n  if y:\n      print(y)‸\n#+end_src\n"
+  },
+  "write back: without a final newline": {
+    "output": "#+begin_src python\n  y = 2‸\n#+end_src\n"
+  },
+  "write back: empty": {
+    "output": "#+begin_src python\n‸#+end_src\n"
+  },
+  "write back: blank lines stay empty": {
+    "output": "#+begin_src python\n  a\n\n      \n  b‸\n#+end_src\n"
+  },
+  "write back: needs escaping": {
+    "output": "#+begin_src org\n  ,* heading\n  ,#+key: v\n  ,,* comma\n    ,* indented star‸\n#+end_src\n"
+  },
+  "write back: indented block": {
+    "output": "- item\n  #+begin_src python\n    def f():\n        return 1‸\n  #+end_src\n- next\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "write back: preserved with -i": {
+    "output": "#+begin_src python -i\ndef f():\n    return 1‸\n#+end_src\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "write back: example block": {
+    "output": "#+begin_example\n  new\n    text‸\n#+end_example\n"
+  },
+  "write back: export block": {
+    "output": "  #+begin_export html\n  <i>new</i>\n    <p>x</p>‸\n  #+end_export\n"
+  },
+  "write back: block followed by text": {
+    "output": "#+begin_src python\n  z = 3‸\n#+end_src\n\nafter\n"
+  },
+  "write back: tabs in the code": {
+    "output": "#+begin_src python\n  if x:\n  \treturn 1‸\n#+end_src\n"
+  },
+  "write back: content indentation zero": {
+    "output": "#+begin_src python\ny = 2‸\n#+end_src\n"
+  },
+  "write back: preserve indentation setting": {
+    "output": "  #+begin_src python\ny = 2\n  z = 3‸\n  #+end_src\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  }
+}

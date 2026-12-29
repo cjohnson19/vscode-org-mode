@@ -1,0 +1,900 @@
+[
+ {
+  "name": "cycle: none to TODO",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* Tit‸le\n"
+ },
+ {
+  "name": "cycle: TODO to DONE",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TODO Tit‸le\n"
+ },
+ {
+  "name": "cycle: DONE to none",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* DONE Tit‸le\n"
+ },
+ {
+  "name": "cycle: from the body",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TODO Title\nbody ‸text\n"
+ },
+ {
+  "name": "cycle: nested entry from its body",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* A\n** TODO B\ntext‸\n** C\n"
+ },
+ {
+  "name": "cycle: before the first heading",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "intro‸\n* A\n"
+ },
+ {
+  "name": "cycle: no trailing newline",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TODO A‸"
+ },
+ {
+  "name": "cycle: last line of file from body",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TODO A\nbody‸"
+ },
+ {
+  "name": "cycle: keeps priority",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TODO [#A] Tit‸le\n"
+ },
+ {
+  "name": "cycle: adds before priority",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* [#B] Tit‸le\n"
+ },
+ {
+  "name": "cycle: realigns tags",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TODO Title‸ :a:b:\n"
+ },
+ {
+  "name": "cycle: tags already aligned",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TODO Title                                                            :a:b:\n‸body\n"
+ },
+ {
+  "name": "cycle: removing realigns tags",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* DONE Title                                                            :a:b:\n‸body\n"
+ },
+ {
+  "name": "cycle: commented heading",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* COMMENT Tit‸le\n"
+ },
+ {
+  "name": "cycle: commented heading with keyword",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TODO COMMENT Tit‸le\n"
+ },
+ {
+  "name": "cycle: deep heading",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "**** TODO Deep‸\n"
+ },
+ {
+  "name": "cycle: extra spaces around keyword",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "*   TODO   Tit‸le\n"
+ },
+ {
+  "name": "empty: add keyword",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* ‸\n"
+ },
+ {
+  "name": "empty: TODO to DONE",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TODO‸\n"
+ },
+ {
+  "name": "empty: TODO with trailing space",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TODO ‸\n"
+ },
+ {
+  "name": "empty: DONE to none",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* DONE‸\n"
+ },
+ {
+  "name": "empty: only tags",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TODO‸ :a:\n",
+  "cursor": false
+ },
+ {
+  "name": "cursor: at line start",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "‸* TODO Title\n"
+ },
+ {
+  "name": "cursor: inside stars",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "*‸* TODO Title\n"
+ },
+ {
+  "name": "cursor: after stars",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "*‸ TODO Title\n"
+ },
+ {
+  "name": "cursor: before keyword",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* ‸TODO Title\n"
+ },
+ {
+  "name": "cursor: inside keyword",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TO‸DO Title\n"
+ },
+ {
+  "name": "cursor: after keyword",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TODO‸ Title\n"
+ },
+ {
+  "name": "cursor: at title start",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TODO ‸Title\n"
+ },
+ {
+  "name": "cursor: one into title",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TODO T‸itle\n"
+ },
+ {
+  "name": "cursor: at title start without keyword",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* ‸Title\n"
+ },
+ {
+  "name": "cursor: one into title without keyword",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* T‸itle\n"
+ },
+ {
+  "name": "cursor: removing with cursor on keyword",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* DO‸NE Title\n"
+ },
+ {
+  "name": "cursor: removing with cursor in title",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* DONE Ti‸tle\n"
+ },
+ {
+  "name": "cursor: end of line",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TODO Title‸\n"
+ },
+ {
+  "name": "right: none to first",
+  "command": "todo",
+  "form": "(org-todo 'right)",
+  "input": "* Tit‸le\n",
+  "args": [
+   "right"
+  ]
+ },
+ {
+  "name": "right: last to none",
+  "command": "todo",
+  "form": "(org-todo 'right)",
+  "input": "* DONE Tit‸le\n",
+  "args": [
+   "right"
+  ]
+ },
+ {
+  "name": "left: none to last",
+  "command": "todo",
+  "form": "(org-todo 'left)",
+  "input": "* Tit‸le\n",
+  "args": [
+   "left"
+  ]
+ },
+ {
+  "name": "left: first to none",
+  "command": "todo",
+  "form": "(org-todo 'left)",
+  "input": "* TODO Tit‸le\n",
+  "args": [
+   "left"
+  ]
+ },
+ {
+  "name": "left: DONE to TODO",
+  "command": "todo",
+  "form": "(org-todo 'left)",
+  "input": "* DONE Tit‸le\n",
+  "args": [
+   "left"
+  ]
+ },
+ {
+  "name": "set: done",
+  "command": "todo",
+  "form": "(org-todo 'done)",
+  "input": "* Tit‸le\n",
+  "args": [
+   "done"
+  ]
+ },
+ {
+  "name": "set: none",
+  "command": "todo",
+  "form": "(org-todo 'none)",
+  "input": "* TODO Tit‸le\n",
+  "args": [
+   "none"
+  ]
+ },
+ {
+  "name": "set: named keyword",
+  "command": "todo",
+  "form": "(org-todo \"DONE\")",
+  "input": "* Tit‸le\n",
+  "args": [
+   {
+    "keyword": "DONE"
+   }
+  ]
+ },
+ {
+  "name": "set: same keyword",
+  "command": "todo",
+  "form": "(org-todo \"TODO\")",
+  "input": "* TODO Tit‸le\n",
+  "args": [
+   {
+    "keyword": "TODO"
+   }
+  ]
+ },
+ {
+  "name": "set: empty string",
+  "command": "todo",
+  "form": "(org-todo \"\")",
+  "input": "* TODO Tit‸le\n",
+  "args": [
+   {
+    "keyword": ""
+   }
+  ]
+ },
+ {
+  "name": "set: unknown keyword",
+  "command": "todo",
+  "form": "(org-todo \"NOPE\")",
+  "input": "* TODO Tit‸le\n",
+  "args": [
+   {
+    "keyword": "NOPE"
+   }
+  ]
+ },
+ {
+  "name": "set: by number",
+  "command": "todo",
+  "form": "(org-todo 2)",
+  "input": "* Tit‸le\n",
+  "args": [
+   {
+    "index": 2
+   }
+  ]
+ },
+ {
+  "name": "file keywords: cycle within sequence",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* TODO Tit‸le\n"
+ },
+ {
+  "name": "file keywords: NEXT to DONE",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* NEXT Tit‸le\n"
+ },
+ {
+  "name": "file keywords: first done to second done",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* DONE Tit‸le\n"
+ },
+ {
+  "name": "file keywords: final done to none",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* CANCELED Tit‸le\n"
+ },
+ {
+  "name": "file keywords: second sequence",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* BUG Tit‸le\n"
+ },
+ {
+  "name": "file keywords: second sequence done to none",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* FIXED Tit‸le\n"
+ },
+ {
+  "name": "file keywords: right crosses sequences",
+  "command": "todo",
+  "form": "(org-todo 'right)",
+  "input": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* CANCELED Tit‸le\n",
+  "args": [
+   "right"
+  ]
+ },
+ {
+  "name": "file keywords: left crosses sequences",
+  "command": "todo",
+  "form": "(org-todo 'left)",
+  "input": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* BUG Tit‸le\n",
+  "args": [
+   "left"
+  ]
+ },
+ {
+  "name": "file keywords: done word of the sequence",
+  "command": "todo",
+  "form": "(org-todo 'done)",
+  "input": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* BUG Tit‸le\n",
+  "args": [
+   "done"
+  ]
+ },
+ {
+  "name": "file keywords: next set",
+  "command": "todo",
+  "form": "(org-todo 'nextset)",
+  "input": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* NEXT Tit‸le\n",
+  "args": [
+   "nextset"
+  ]
+ },
+ {
+  "name": "file keywords: next set wraps",
+  "command": "todo",
+  "form": "(org-todo 'nextset)",
+  "input": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* BUG Tit‸le\n",
+  "args": [
+   "nextset"
+  ]
+ },
+ {
+  "name": "file keywords: next set from none",
+  "command": "todo",
+  "form": "(org-todo 'nextset)",
+  "input": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* Tit‸le\n",
+  "args": [
+   "nextset"
+  ]
+ },
+ {
+  "name": "file keywords: previous set",
+  "command": "todo",
+  "form": "(org-todo 'previousset)",
+  "input": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* TODO Tit‸le\n",
+  "args": [
+   "previousset"
+  ]
+ },
+ {
+  "name": "file keywords: default word is not a keyword",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "#+SEQ_TODO: OPEN WAITING | FINISHED\n* TODO Tit‸le\n"
+ },
+ {
+  "name": "file keywords: no bar",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "#+TODO: A B C\n* B Tit‸le\n"
+ },
+ {
+  "name": "file keywords: fast keys in the line",
+  "command": "todo",
+  "form": "(org-todo \"WAIT\")",
+  "input": "#+TODO: TODO(t) WAIT(w) | DONE(d)\n* TODO Tit‸le\n",
+  "args": [
+   {
+    "keyword": "WAIT"
+   }
+  ]
+ },
+ {
+  "name": "types: none to first type",
+  "command": "todo",
+  "form": "(let ((this-command 'org-todo) (last-command 'other)) (org-todo))",
+  "input": "#+TYP_TODO: Fred Sara | DONE\n* Tit‸le\n"
+ },
+ {
+  "name": "types: type to done",
+  "command": "todo",
+  "form": "(let ((this-command 'org-todo) (last-command 'other)) (org-todo))",
+  "input": "#+TYP_TODO: Fred Sara | DONE\n* Fred Tit‸le\n"
+ },
+ {
+  "name": "types: repeated command walks types",
+  "command": "todo",
+  "form": "(let ((this-command 'org-todo) (last-command 'org-todo)) (org-todo))",
+  "input": "#+TYP_TODO: Fred Sara | DONE\n* Fred Tit‸le\n",
+  "args": [
+   "cycle",
+   {
+    "repeated": true
+   }
+  ]
+ },
+ {
+  "name": "types: done to none",
+  "command": "todo",
+  "form": "(let ((this-command 'org-todo) (last-command 'other)) (org-todo))",
+  "input": "#+TYP_TODO: Fred Sara | DONE\n* DONE Tit‸le\n"
+ },
+ {
+  "name": "configured: NEXT to DONE",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* NEXT Tit‸le\n",
+  "vars": {
+   "org-todo-keywords": "'((sequence \"TODO\" \"NEXT\" \"|\" \"DONE\" \"CANCELED\"))"
+  },
+  "config": {
+   "todoKeywords": [
+    "TODO",
+    "NEXT",
+    "|",
+    "DONE",
+    "CANCELED"
+   ]
+  }
+ },
+ {
+  "name": "configured: DONE to CANCELED",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* DONE Tit‸le\n",
+  "vars": {
+   "org-todo-keywords": "'((sequence \"TODO\" \"NEXT\" \"|\" \"DONE\" \"CANCELED\"))"
+  },
+  "config": {
+   "todoKeywords": [
+    "TODO",
+    "NEXT",
+    "|",
+    "DONE",
+    "CANCELED"
+   ]
+  }
+ },
+ {
+  "name": "configured: CANCELED to none",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* CANCELED Tit‸le\n",
+  "vars": {
+   "org-todo-keywords": "'((sequence \"TODO\" \"NEXT\" \"|\" \"DONE\" \"CANCELED\"))"
+  },
+  "config": {
+   "todoKeywords": [
+    "TODO",
+    "NEXT",
+    "|",
+    "DONE",
+    "CANCELED"
+   ]
+  }
+ },
+ {
+  "name": "closed: added when done",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TODO Tit‸le\nbody\n",
+  "vars": {
+   "org-log-done": "'time"
+  },
+  "config": {
+   "logDone": "time"
+  },
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "closed: added on the last line",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TODO Tit‸le",
+  "vars": {
+   "org-log-done": "'time"
+  },
+  "config": {
+   "logDone": "time"
+  },
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "closed: added beside SCHEDULED",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TODO Tit‸le\nSCHEDULED: <2027-01-06 Wed>\nbody\n",
+  "vars": {
+   "org-log-done": "'time"
+  },
+  "config": {
+   "logDone": "time"
+  },
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "closed: added before a drawer",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TODO Tit‸le\n:PROPERTIES:\n:K: 1\n:END:\n",
+  "vars": {
+   "org-log-done": "'time"
+  },
+  "config": {
+   "logDone": "time"
+  },
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "closed: replaced when done again",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TODO Tit‸le\nCLOSED: [2026-12-01 Tue 08:00]\n",
+  "vars": {
+   "org-log-done": "'time"
+  },
+  "config": {
+   "logDone": "time"
+  },
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "closed: removed when reopened",
+  "command": "todo",
+  "form": "(org-todo \"TODO\")",
+  "input": "* DONE Tit‸le\nCLOSED: [2026-12-01 Tue 08:00]\nbody\n",
+  "args": [
+   {
+    "keyword": "TODO"
+   }
+  ],
+  "vars": {
+   "org-log-done": "'time"
+  },
+  "config": {
+   "logDone": "time"
+  },
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "closed: removed with the keyword",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* DONE Tit‸le\nCLOSED: [2026-12-01 Tue 08:00]\nbody\n",
+  "vars": {
+   "org-log-done": "'time"
+  },
+  "config": {
+   "logDone": "time"
+  },
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "closed: removed beside DEADLINE",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* DONE Tit‸le\nCLOSED: [2026-12-01 Tue 08:00] DEADLINE: <2027-01-08 Fri>\n",
+  "vars": {
+   "org-log-done": "'time"
+  },
+  "config": {
+   "logDone": "time"
+  },
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "closed: done to done keeps stamp",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* DONE Tit‸le\nCLOSED: [2026-12-01 Tue 08:00]\n",
+  "vars": {
+   "org-log-done": "'time"
+  },
+  "config": {
+   "logDone": "time"
+  },
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "closed: none to done",
+  "command": "todo",
+  "form": "(org-todo 'done)",
+  "input": "* Tit‸le\n",
+  "args": [
+   "done"
+  ],
+  "vars": {
+   "org-log-done": "'time"
+  },
+  "config": {
+   "logDone": "time"
+  },
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "closed: from the body",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TODO Title\nbody‸\n",
+  "vars": {
+   "org-log-done": "'time"
+  },
+  "config": {
+   "logDone": "time"
+  },
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "closed: startup keyword",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "#+STARTUP: logdone\n* TODO Tit‸le\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "closed: startup keyword turns it off",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "#+STARTUP: nologdone\n* TODO Tit‸le\n",
+  "vars": {
+   "org-log-done": "'time"
+  },
+  "config": {
+   "logDone": "time"
+  },
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "closed: note setting still stamps",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TODO Tit‸le\n",
+  "vars": {
+   "org-log-done": "'note"
+  },
+  "config": {
+   "logDone": "note"
+  },
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "closed: kept without logging",
+  "command": "todo",
+  "form": "(org-todo \"TODO\")",
+  "input": "* DONE Tit‸le\nCLOSED: [2026-12-01 Tue 08:00]\n",
+  "args": [
+   {
+    "keyword": "TODO"
+   }
+  ]
+ },
+ {
+  "name": "closed: not added without logging",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TODO Tit‸le\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "stats: parent fraction",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* Parent [0/2]\n** TODO A‸\n** TODO B\n"
+ },
+ {
+  "name": "stats: parent percent",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* Parent [0%]\n** TODO A‸\n** TODO B\n** TODO C\n"
+ },
+ {
+  "name": "stats: both cookies",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* Parent [/] [%]\n** TODO A‸\n** DONE B\n"
+ },
+ {
+  "name": "stats: back to not done",
+  "command": "todo",
+  "form": "(org-todo \"TODO\")",
+  "input": "* Parent [2/2]\n** DONE A‸\n** DONE B\n",
+  "args": [
+   {
+    "keyword": "TODO"
+   }
+  ]
+ },
+ {
+  "name": "stats: keyword removed",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* Parent [1/2]\n** DONE A‸\n** TODO B\n"
+ },
+ {
+  "name": "stats: keyword added",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* Parent [0/1]\n** A‸\n** TODO B\n"
+ },
+ {
+  "name": "stats: parent with tags",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* Parent [9/10]                                                        :tag:\n** DONE 1\n** DONE 2\n** DONE 3\n** DONE 4\n** DONE 5\n** DONE 6\n** DONE 7\n** DONE 8\n** DONE 9\n** TODO 10‸\n"
+ },
+ {
+  "name": "stats: only direct children count",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* Parent [0/0]\n** TODO A‸\n*** TODO A1\n** TODO B\n"
+ },
+ {
+  "name": "stats: grandparent left alone",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* Top [0/1]\n** TODO Parent [0/1]\n*** TODO A‸\n"
+ },
+ {
+  "name": "stats: recursive property",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* Top [0/0]\n:PROPERTIES:\n:COOKIE_DATA: todo recursive\n:END:\n** TODO Parent [0/0]\n*** TODO A‸\n*** TODO B\n"
+ },
+ {
+  "name": "stats: checkbox cookie data",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* Parent [0/1]\n:PROPERTIES:\n:COOKIE_DATA: checkbox\n:END:\n** TODO A‸\n"
+ },
+ {
+  "name": "stats: no cookie",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* Parent\n** TODO A‸\n"
+ },
+ {
+  "name": "stats: with closed",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* Parent [0/1]\n** TODO A‸\n",
+  "vars": {
+   "org-log-done": "'time"
+  },
+  "config": {
+   "logDone": "time"
+  },
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "stats: not hierarchical counts the subtree",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* Top [0/0]\n** TODO Parent [0/0]\n*** TODO A‸\n*** TODO B\n** TODO C\n",
+  "vars": {
+   "org-hierarchical-todo-statistics": "nil"
+  },
+  "config": {
+   "hierarchicalTodoStatistics": false
+  }
+ },
+ {
+  "name": "stats: skipped level",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* Parent [0/0]\n*** TODO A‸\n*** TODO B\n"
+ },
+ {
+  "name": "region: every heading",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "⁁* TODO A\n* B\n** TODO C\ntext\n‸* D\n"
+ },
+ {
+  "name": "region: starts mid-line",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* TO⁁DO A\n* TODO B\n* TODO C‸\n",
+  "cursor": false
+ },
+ {
+  "name": "region: ends in a body",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* A\n⁁** TODO B\ntext\n** TODO C\nmore‸ text\n** TODO D\n"
+ },
+ {
+  "name": "region: set done",
+  "command": "todo",
+  "form": "(org-todo 'done)",
+  "input": "⁁* TODO A\n* B\n‸* C\n",
+  "args": [
+   "done"
+  ]
+ },
+ {
+  "name": "region: parent and children",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "⁁* TODO Parent [0/2]\n** TODO A\n** TODO B\n‸"
+ },
+ {
+  "name": "region: closed for each",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "⁁* TODO A\n* TODO B\n‸",
+  "vars": {
+   "org-log-done": "'time"
+  },
+  "config": {
+   "logDone": "time"
+  },
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "region: no heading inside",
+  "command": "todo",
+  "form": "(org-todo)",
+  "input": "* A\n⁁text\nmore‸\n"
+ }
+]

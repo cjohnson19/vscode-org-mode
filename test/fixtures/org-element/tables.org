@@ -1,0 +1,31 @@
+| a | b |
+|---+---|
+| 1 | 2 |
+#+TBLFM: $2=$1*2
+#+TBLFM: @2$1=1
+
+#+NAME: named
+#+CAPTION: A caption
+| only | row |
+
+  | indented | table |
+  |----------+-------|
+text right after a table
+
+| a |
+#+tblfm: $1=1
+
+text
+| table right after text |
+
++---+---+
+| a | b |
++---+---+
+
++---+
+not a table
+
+| row with trailing text | x
+|-
+|
+|| empty cells ||

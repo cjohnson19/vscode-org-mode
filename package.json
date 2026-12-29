@@ -17,13 +17,24 @@
     },
     "icon": "images/logo.png",
     "engines": {
-        "vscode": "^1.23.0"
+        "vscode": "^1.87.0"
     },
     "categories": [
         "Languages"
     ],
     "activationEvents": [
-        "onLanguage:org"
+        "onLanguage:org",
+        "onCommand:org.capture",
+        "onCommand:org.storeLink",
+        "onLanguage:org-agenda",
+        "onCommand:org.agenda",
+        "onCommand:org.agendaList",
+        "onCommand:org.todoList",
+        "onCommand:org.tagsView",
+        "onCommand:org.tagsViewTodoOnly",
+        "onCommand:org.agendaFileToFront",
+        "onCommand:org.removeFile",
+        "onCommand:org.cycleAgendaFiles"
     ],
     "main": "./out/src/extension",
     "contributes": {
@@ -98,7 +109,15 @@
             },
             {
                 "command": "org.verbose",
-                "title": "Org: Verbose"
+                "title": "Org: Verbatim"
+            },
+            {
+                "command": "org.strikeThrough",
+                "title": "Org: Strike Through"
+            },
+            {
+                "command": "org.emphasize",
+                "title": "Org: Emphasize"
             },
             {
                 "command": "org.literal",
@@ -107,6 +126,594 @@
             {
                 "command": "org.butterfly",
                 "title": "Org: Butterfly"
+            },
+            {
+                "command": "org.cycle",
+                "title": "Org: Cycle Visibility"
+            },
+            {
+                "command": "org.globalCycle",
+                "title": "Org: Cycle Global Visibility"
+            },
+            {
+                "command": "org.setStartupVisibility",
+                "title": "Org: Set Startup Visibility"
+            },
+            {
+                "command": "org.todo",
+                "title": "Org: Change TODO State"
+            },
+            {
+                "command": "org.todoSelect",
+                "title": "Org: Select TODO State"
+            },
+            {
+                "command": "org.todoNextSet",
+                "title": "Org: Switch to Next TODO Keyword Set"
+            },
+            {
+                "command": "org.todoPreviousSet",
+                "title": "Org: Switch to Previous TODO Keyword Set"
+            },
+            {
+                "command": "org.priority",
+                "title": "Org: Set Priority"
+            },
+            {
+                "command": "org.priorityUp",
+                "title": "Org: Priority Up"
+            },
+            {
+                "command": "org.priorityDown",
+                "title": "Org: Priority Down"
+            },
+            {
+                "command": "org.toggleCheckbox",
+                "title": "Org: Toggle Checkbox"
+            },
+            {
+                "command": "org.toggleCheckboxPresence",
+                "title": "Org: Add or Remove Checkbox"
+            },
+            {
+                "command": "org.setCheckboxPartial",
+                "title": "Org: Set Checkbox to Partial"
+            },
+            {
+                "command": "org.updateStatistics",
+                "title": "Org: Update Statistics Cookies"
+            },
+            {
+                "command": "org.updateAllStatistics",
+                "title": "Org: Update All Statistics Cookies"
+            },
+            {
+                "command": "org.setTags",
+                "title": "Org: Set Tags"
+            },
+            {
+                "command": "org.setProperty",
+                "title": "Org: Set Property"
+            },
+            {
+                "command": "org.deleteProperty",
+                "title": "Org: Delete Property"
+            },
+            {
+                "command": "org.deletePropertyGlobally",
+                "title": "Org: Delete Property Globally"
+            },
+            {
+                "command": "org.propertyAction",
+                "title": "Org: Property Action"
+            },
+            {
+                "command": "org.timestampInactive",
+                "title": "Org: Timestamp Inactive"
+            },
+            {
+                "command": "org.timestampNow",
+                "title": "Org: Timestamp Now"
+            },
+            {
+                "command": "org.timestampInactiveNow",
+                "title": "Org: Timestamp Inactive Now"
+            },
+            {
+                "command": "org.timestampUp",
+                "title": "Org: Timestamp Up"
+            },
+            {
+                "command": "org.timestampDown",
+                "title": "Org: Timestamp Down"
+            },
+            {
+                "command": "org.timestampUpDay",
+                "title": "Org: Timestamp Up Day"
+            },
+            {
+                "command": "org.timestampDownDay",
+                "title": "Org: Timestamp Down Day"
+            },
+            {
+                "command": "org.toggleTimestampType",
+                "title": "Org: Toggle Timestamp Type"
+            },
+            {
+                "command": "org.schedule",
+                "title": "Org: Schedule"
+            },
+            {
+                "command": "org.deadline",
+                "title": "Org: Deadline"
+            },
+            {
+                "command": "org.removeSchedule",
+                "title": "Org: Remove Schedule"
+            },
+            {
+                "command": "org.removeDeadline",
+                "title": "Org: Remove Deadline"
+            },
+            {
+                "command": "org.capture",
+                "title": "Org: Capture"
+            },
+            {
+                "command": "org.captureFinalize",
+                "title": "Org: Finalize Capture"
+            },
+            {
+                "command": "org.captureAbort",
+                "title": "Org: Abort Capture"
+            },
+            {
+                "command": "org.refile",
+                "title": "Org: Refile"
+            },
+            {
+                "command": "org.archiveSubtree",
+                "title": "Org: Archive Subtree"
+            },
+            {
+                "command": "org.storeLink",
+                "title": "Org: Store Link"
+            },
+            {
+                "command": "org.insertLink",
+                "title": "Org: Insert Link"
+            },
+            {
+                "command": "org.insertLastStoredLink",
+                "title": "Org: Insert Last Stored Link"
+            },
+            {
+                "command": "org.toggleLinkDisplay",
+                "title": "Org: Toggle Link Display"
+            },
+            {
+                "command": "org.agenda",
+                "title": "Org: Agenda"
+            },
+            {
+                "command": "org.agendaList",
+                "title": "Org: Agenda List"
+            },
+            {
+                "command": "org.todoList",
+                "title": "Org: Todo List"
+            },
+            {
+                "command": "org.tagsView",
+                "title": "Org: Tags View"
+            },
+            {
+                "command": "org.tagsViewTodoOnly",
+                "title": "Org: Tags View Todo Only"
+            },
+            {
+                "command": "org.agendaFileToFront",
+                "title": "Org: Agenda File To Front"
+            },
+            {
+                "command": "org.removeFile",
+                "title": "Org: Remove File"
+            },
+            {
+                "command": "org.cycleAgendaFiles",
+                "title": "Org: Cycle Agenda Files"
+            },
+            {
+                "command": "org.agendaRedo",
+                "title": "Org: Agenda Redo"
+            },
+            {
+                "command": "org.agendaQuit",
+                "title": "Org: Agenda Quit"
+            },
+            {
+                "command": "org.agendaNextLine",
+                "title": "Org: Agenda Next Line"
+            },
+            {
+                "command": "org.agendaPreviousLine",
+                "title": "Org: Agenda Previous Line"
+            },
+            {
+                "command": "org.agendaNextItem",
+                "title": "Org: Agenda Next Item"
+            },
+            {
+                "command": "org.agendaPreviousItem",
+                "title": "Org: Agenda Previous Item"
+            },
+            {
+                "command": "org.agendaSwitchTo",
+                "title": "Org: Agenda Switch To"
+            },
+            {
+                "command": "org.agendaGoto",
+                "title": "Org: Agenda Goto"
+            },
+            {
+                "command": "org.agendaShow",
+                "title": "Org: Agenda Show"
+            },
+            {
+                "command": "org.agendaTodo",
+                "title": "Org: Agenda Todo"
+            },
+            {
+                "command": "org.agendaPriorityUp",
+                "title": "Org: Agenda Priority Up"
+            },
+            {
+                "command": "org.agendaPriorityDown",
+                "title": "Org: Agenda Priority Down"
+            },
+            {
+                "command": "org.agendaSetTags",
+                "title": "Org: Agenda Set Tags"
+            },
+            {
+                "command": "org.agendaDateLater",
+                "title": "Org: Agenda Date Later"
+            },
+            {
+                "command": "org.agendaDateEarlier",
+                "title": "Org: Agenda Date Earlier"
+            },
+            {
+                "command": "org.agendaSchedule",
+                "title": "Org: Agenda Schedule"
+            },
+            {
+                "command": "org.agendaDeadline",
+                "title": "Org: Agenda Deadline"
+            },
+            {
+                "command": "org.agendaClockIn",
+                "title": "Org: Agenda Clock In"
+            },
+            {
+                "command": "org.agendaClockOut",
+                "title": "Org: Agenda Clock Out"
+            },
+            {
+                "command": "org.agendaLater",
+                "title": "Org: Agenda Later"
+            },
+            {
+                "command": "org.agendaEarlier",
+                "title": "Org: Agenda Earlier"
+            },
+            {
+                "command": "org.agendaDayView",
+                "title": "Org: Agenda Day View"
+            },
+            {
+                "command": "org.agendaWeekView",
+                "title": "Org: Agenda Week View"
+            },
+            {
+                "command": "org.agendaFortnightView",
+                "title": "Org: Agenda Fortnight View"
+            },
+            {
+                "command": "org.agendaMonthView",
+                "title": "Org: Agenda Month View"
+            },
+            {
+                "command": "org.agendaYearView",
+                "title": "Org: Agenda Year View"
+            },
+            {
+                "command": "org.agendaGotoToday",
+                "title": "Org: Agenda Goto Today"
+            },
+            {
+                "command": "org.agendaGotoDate",
+                "title": "Org: Agenda Goto Date"
+            },
+            {
+                "command": "org.insertHeading",
+                "title": "Org: Insert Heading"
+            },
+            {
+                "command": "org.insertTodoHeading",
+                "title": "Org: Insert Todo Heading"
+            },
+            {
+                "command": "org.insertTodoHeadingRespectContent",
+                "title": "Org: Insert Todo Heading Respect Content"
+            },
+            {
+                "command": "org.insertTodoSubheading",
+                "title": "Org: Insert Todo Subheading"
+            },
+            {
+                "command": "org.moveSubtreeUp",
+                "title": "Org: Move Subtree Up"
+            },
+            {
+                "command": "org.moveSubtreeDown",
+                "title": "Org: Move Subtree Down"
+            },
+            {
+                "command": "org.nextVisibleHeading",
+                "title": "Org: Next Visible Heading"
+            },
+            {
+                "command": "org.previousVisibleHeading",
+                "title": "Org: Previous Visible Heading"
+            },
+            {
+                "command": "org.forwardHeadingSameLevel",
+                "title": "Org: Forward Heading Same Level"
+            },
+            {
+                "command": "org.backwardHeadingSameLevel",
+                "title": "Org: Backward Heading Same Level"
+            },
+            {
+                "command": "org.outlineUpHeading",
+                "title": "Org: Outline Up Heading"
+            },
+            {
+                "command": "org.insertItem",
+                "title": "Org: Insert Item"
+            },
+            {
+                "command": "org.insertCheckboxItem",
+                "title": "Org: Insert Checkbox Item"
+            },
+            {
+                "command": "org.moveItemUp",
+                "title": "Org: Move Item Up"
+            },
+            {
+                "command": "org.moveItemDown",
+                "title": "Org: Move Item Down"
+            },
+            {
+                "command": "org.indentItem",
+                "title": "Org: Indent Item"
+            },
+            {
+                "command": "org.outdentItem",
+                "title": "Org: Outdent Item"
+            },
+            {
+                "command": "org.indentItemTree",
+                "title": "Org: Indent Item Tree"
+            },
+            {
+                "command": "org.outdentItemTree",
+                "title": "Org: Outdent Item Tree"
+            },
+            {
+                "command": "org.nextItem",
+                "title": "Org: Next Item"
+            },
+            {
+                "command": "org.previousItem",
+                "title": "Org: Previous Item"
+            },
+            {
+                "command": "org.listRepair",
+                "title": "Org: List Repair"
+            },
+            {
+                "command": "org.tableAlign",
+                "title": "Org: Align Table"
+            },
+            {
+                "command": "org.tableNextField",
+                "title": "Org: Next Table Field"
+            },
+            {
+                "command": "org.tablePreviousField",
+                "title": "Org: Previous Table Field"
+            },
+            {
+                "command": "org.tableNextRow",
+                "title": "Org: Next Table Row"
+            },
+            {
+                "command": "org.tableCreate",
+                "title": "Org: Create Table Or Convert Region"
+            },
+            {
+                "command": "org.tableConvertRegion",
+                "title": "Org: Convert Region To Table"
+            },
+            {
+                "command": "org.tableInsertColumn",
+                "title": "Org: Insert Table Column"
+            },
+            {
+                "command": "org.tableDeleteColumn",
+                "title": "Org: Delete Table Column"
+            },
+            {
+                "command": "org.tableMoveColumnLeft",
+                "title": "Org: Move Table Column Left"
+            },
+            {
+                "command": "org.tableMoveColumnRight",
+                "title": "Org: Move Table Column Right"
+            },
+            {
+                "command": "org.tableInsertRow",
+                "title": "Org: Insert Table Row"
+            },
+            {
+                "command": "org.tableKillRow",
+                "title": "Org: Delete Table Row"
+            },
+            {
+                "command": "org.tableMoveRowUp",
+                "title": "Org: Move Table Row Up"
+            },
+            {
+                "command": "org.tableMoveRowDown",
+                "title": "Org: Move Table Row Down"
+            },
+            {
+                "command": "org.tableInsertHline",
+                "title": "Org: Insert Table Horizontal Line"
+            },
+            {
+                "command": "org.tableHlineAndMove",
+                "title": "Org: Insert Table Horizontal Line And Move"
+            },
+            {
+                "command": "org.tab",
+                "title": "Org: Tab"
+            },
+            {
+                "command": "org.shiftTab",
+                "title": "Org: Shift Tab"
+            },
+            {
+                "command": "org.return",
+                "title": "Org: Return"
+            },
+            {
+                "command": "org.metaReturn",
+                "title": "Org: Meta Return"
+            },
+            {
+                "command": "org.shiftMetaReturn",
+                "title": "Org: Shift Meta Return"
+            },
+            {
+                "command": "org.metaLeft",
+                "title": "Org: Meta Left"
+            },
+            {
+                "command": "org.metaRight",
+                "title": "Org: Meta Right"
+            },
+            {
+                "command": "org.metaUp",
+                "title": "Org: Meta Up"
+            },
+            {
+                "command": "org.metaDown",
+                "title": "Org: Meta Down"
+            },
+            {
+                "command": "org.shiftMetaLeft",
+                "title": "Org: Shift Meta Left"
+            },
+            {
+                "command": "org.shiftMetaRight",
+                "title": "Org: Shift Meta Right"
+            },
+            {
+                "command": "org.shiftMetaUp",
+                "title": "Org: Shift Meta Up"
+            },
+            {
+                "command": "org.shiftMetaDown",
+                "title": "Org: Shift Meta Down"
+            },
+            {
+                "command": "org.shiftUp",
+                "title": "Org: Shift Up"
+            },
+            {
+                "command": "org.shiftDown",
+                "title": "Org: Shift Down"
+            },
+            {
+                "command": "org.shiftLeft",
+                "title": "Org: Shift Left"
+            },
+            {
+                "command": "org.shiftRight",
+                "title": "Org: Shift Right"
+            },
+            {
+                "command": "org.ctrlCCtrlC",
+                "title": "Org: Ctrl-C Ctrl-C"
+            },
+            {
+                "command": "org.babelExecuteSrcBlock",
+                "title": "Org: Babel Execute Source Block"
+            },
+            {
+                "command": "org.babelExecuteBuffer",
+                "title": "Org: Babel Execute Buffer"
+            },
+            {
+                "command": "org.babelExecuteSubtree",
+                "title": "Org: Babel Execute Subtree"
+            },
+            {
+                "command": "org.babelRemoveResult",
+                "title": "Org: Babel Remove Result"
+            },
+            {
+                "command": "org.babelTangle",
+                "title": "Org: Babel Tangle"
+            },
+            {
+                "command": "org.babelDemarcateBlock",
+                "title": "Org: Babel Demarcate Block"
+            },
+            {
+                "command": "org.insertStructureTemplate",
+                "title": "Org: Insert Structure Template"
+            },
+            {
+                "command": "org.editSpecial",
+                "title": "Org: Edit Special"
+            },
+            {
+                "command": "org.editSrcExit",
+                "title": "Org: Edit Source Exit"
+            },
+            {
+                "command": "org.editSrcAbort",
+                "title": "Org: Edit Source Abort"
+            },
+            {
+                "command": "org.exportDispatch",
+                "title": "Org: Export Dispatch"
+            },
+            {
+                "command": "org.exportHtmlToFile",
+                "title": "Org: Export To HTML File"
+            },
+            {
+                "command": "org.exportHtmlToFileAndOpen",
+                "title": "Org: Export To HTML File And Open"
+            },
+            {
+                "command": "org.exportHtmlToBuffer",
+                "title": "Org: Export To HTML Buffer"
             }
         ],
         "languages": [
@@ -121,13 +728,35 @@
                     ".org"
                 ],
                 "configuration": "./org.configuration.json"
+            },
+            {
+                "id": "org-agenda",
+                "aliases": [
+                    "Org Agenda"
+                ],
+                "filenames": [
+                    "Org Agenda"
+                ]
             }
         ],
         "grammars": [
             {
                 "language": "org",
                 "scopeName": "source.org",
-                "path": "./syntaxes/org.tmLanguage.json"
+                "path": "./syntaxes/org.tmLanguage.json",
+                "tokenTypes": {
+                    "string.unquoted.meta.org": "other",
+                    "string.unquoted.document-info.org": "other",
+                    "string.unquoted.property-value.org": "other",
+                    "string.other.formula.org": "other",
+                    "string.other.header-args.org": "other",
+                    "string.other.link.title.org": "other"
+                }
+            },
+            {
+                "language": "org-agenda",
+                "scopeName": "text.org-agenda",
+                "path": "./syntaxes/org-agenda.tmLanguage.json"
             }
         ],
         "configuration": {
@@ -140,11 +769,11 @@
                         "TODO",
                         "DONE"
                     ],
-                    "description": "Specifies the types of TODO statuses available (for switching)."
+                    "description": "TODO keywords in the order they cycle, written as on a #+TODO: line: \"|\" separates the states that count as done (without it the last keyword is the done state), and \"WAIT(w)\" gives a keyword a selection key. A file's own #+TODO: lines take precedence."
                 },
                 "org.addLeftZero": {
                     "type": "boolean",
-                    "default": false,
+                    "default": true,
                     "description": "Add left zero to single-digit dates and months."
                 },
                 "org.clockInOutSeparator": {
@@ -159,7 +788,9 @@
                 },
                 "org.externalLinkSchemes": {
                     "type": "array",
-                    "items": { "type": "string" },
+                    "items": {
+                        "type": "string"
+                    },
                     "default": [
                         "mailto",
                         "tel",
@@ -168,6 +799,460 @@
                         "doi"
                     ],
                     "description": "Non-URL link schemes (no `://`) that should be opened externally instead of treated as in-document search text. URL-shaped links (`scheme://…`) are always external and don't need to be listed."
+                },
+                "org.startupFolded": {
+                    "type": "string",
+                    "enum": [
+                        "overview",
+                        "content",
+                        "showall",
+                        "showeverything",
+                        "show2levels",
+                        "show3levels",
+                        "show4levels",
+                        "show5levels"
+                    ],
+                    "default": "showeverything",
+                    "description": "How an Org file is folded when it is first shown, unless a #+STARTUP: line says otherwise."
+                },
+                "org.todoKeywordColors": {
+                    "type": "object",
+                    "additionalProperties": {
+                        "type": "string"
+                    },
+                    "default": {},
+                    "description": "Colors for individual TODO keywords, as CSS colors by keyword, for example {\"WAITING\": \"#d19a66\"}. Keywords not listed use the org.todoKeywordForeground and org.doneKeywordForeground theme colors."
+                },
+                "org.fontifyDoneHeadline": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Dim the rest of a heading whose TODO keyword is a done state."
+                },
+                "org.logDone": {
+                    "type": "string",
+                    "enum": [
+                        "none",
+                        "time",
+                        "note"
+                    ],
+                    "default": "none",
+                    "description": "What to record when a task moves to a done state: \"time\" adds a CLOSED timestamp under the heading. \"note\" does the same; closing notes are not supported yet. A file's #+STARTUP: logdone or nologdone takes precedence."
+                },
+                "org.useFastTodoSelection": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "When the TODO keywords declare selection keys, as in \"TODO(t)\", ask for the new state instead of cycling."
+                },
+                "org.priorityHighest": {
+                    "type": "string",
+                    "default": "A",
+                    "description": "The highest priority a heading can have. A file's #+PRIORITIES: line takes precedence."
+                },
+                "org.priorityLowest": {
+                    "type": "string",
+                    "default": "C",
+                    "description": "The lowest priority a heading can have. A file's #+PRIORITIES: line takes precedence."
+                },
+                "org.priorityDefault": {
+                    "type": "string",
+                    "default": "B",
+                    "description": "The priority of headings without a priority cookie, where raising or lowering a priority starts. A file's #+PRIORITIES: line takes precedence."
+                },
+                "org.tagsColumn": {
+                    "type": "number",
+                    "default": -77,
+                    "description": "The column tags are aligned to in a heading. A negative number aligns the end of the tags to that column."
+                },
+                "org.hierarchicalTodoStatistics": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Statistics cookies such as [1/3] on a heading count only its direct TODO children. When off they count the whole subtree."
+                },
+                "org.checkboxHierarchicalStatistics": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Statistics cookies count only the checkboxes directly below them. When off they count checkboxes at every depth."
+                },
+                "org.readDatePreferFuture": {
+                    "type": [
+                        "boolean",
+                        "string"
+                    ],
+                    "enum": [
+                        true,
+                        false,
+                        "time"
+                    ],
+                    "default": true,
+                    "description": "When a date typed at the date prompt leaves out the month or the year, take the next such date instead of one in the past. With \"time\", a time of day that has already passed today also means tomorrow."
+                },
+                "org.readDateForceCompatibleDates": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Keep dates typed at the date prompt between the years 1970 and 2037."
+                },
+                "org.timestampRoundingMinutes": {
+                    "type": "array",
+                    "items": {
+                        "type": "number"
+                    },
+                    "minItems": 2,
+                    "maxItems": 2,
+                    "default": [
+                        0,
+                        5
+                    ],
+                    "description": "Two numbers of minutes. New timestamps are rounded to a multiple of the first (0 leaves them alone); changing the minutes of a timestamp moves them in steps of the second."
+                },
+                "org.directory": {
+                    "type": "string",
+                    "default": "~/org",
+                    "description": "Directory that relative capture target files are resolved against. `~` and `${workspaceFolder}` are expanded."
+                },
+                "org.defaultNotesFile": {
+                    "type": "string",
+                    "default": "~/org/notes.org",
+                    "description": "File that capture templates without a target file write to. Relative paths are resolved against `org.directory`."
+                },
+                "org.captureTemplates": {
+                    "type": "array",
+                    "default": [],
+                    "description": "Capture templates. With none, a single Task template files `* TODO` entries under the Tasks heading of `org.defaultNotesFile`.",
+                    "items": {
+                        "type": "object",
+                        "required": [
+                            "key"
+                        ],
+                        "properties": {
+                            "key": {
+                                "type": "string",
+                                "description": "What is typed to pick the template."
+                            },
+                            "description": {
+                                "type": "string"
+                            },
+                            "type": {
+                                "type": "string",
+                                "enum": [
+                                    "entry",
+                                    "item",
+                                    "checkitem",
+                                    "table-line",
+                                    "plain"
+                                ],
+                                "default": "entry"
+                            },
+                            "target": {
+                                "type": "object",
+                                "properties": {
+                                    "type": {
+                                        "type": "string",
+                                        "enum": [
+                                            "file",
+                                            "file+headline",
+                                            "file+olp",
+                                            "file+regexp",
+                                            "id"
+                                        ],
+                                        "default": "file"
+                                    },
+                                    "file": {
+                                        "type": "string",
+                                        "description": "Absolute, or relative to `org.directory`. Empty for `org.defaultNotesFile`."
+                                    },
+                                    "headline": {
+                                        "type": "string",
+                                        "description": "For file+headline: the heading to file under, created when missing."
+                                    },
+                                    "olp": {
+                                        "type": "array",
+                                        "items": {
+                                            "type": "string"
+                                        },
+                                        "description": "For file+olp: the headings from the top level down to the target."
+                                    },
+                                    "regexp": {
+                                        "type": "string",
+                                        "description": "For file+regexp: a JavaScript regular expression that finds the place."
+                                    },
+                                    "id": {
+                                        "type": "string",
+                                        "description": "For id: the ID property of the entry to file under."
+                                    }
+                                }
+                            },
+                            "template": {
+                                "type": "string",
+                                "description": "The text to file, with Org's % escapes such as %?, %t, %u, %a, %i and %^{Prompt}."
+                            },
+                            "prepend": {
+                                "type": "boolean",
+                                "default": false,
+                                "description": "File the capture first at its target, not last."
+                            },
+                            "immediateFinish": {
+                                "type": "boolean",
+                                "default": false,
+                                "description": "File the capture at once, without opening it for editing."
+                            },
+                            "emptyLines": {
+                                "type": "integer",
+                                "default": 0,
+                                "description": "Empty lines to leave before and after the capture."
+                            },
+                            "emptyLinesBefore": {
+                                "type": "integer",
+                                "description": "Empty lines to leave before the capture."
+                            },
+                            "emptyLinesAfter": {
+                                "type": "integer",
+                                "description": "Empty lines to leave after the capture."
+                            }
+                        }
+                    }
+                },
+                "org.refileScope": {
+                    "type": "string",
+                    "enum": [
+                        "agenda",
+                        "file"
+                    ],
+                    "default": "agenda",
+                    "description": "Where refile targets come from: the current file and the agenda files, or the current file only."
+                },
+                "org.refileMaxLevel": {
+                    "type": "integer",
+                    "default": 3,
+                    "minimum": 1,
+                    "description": "Deepest heading level offered as a refile target."
+                },
+                "org.reverseNoteOrder": {
+                    "type": "boolean",
+                    "default": false,
+                    "description": "Refile entries as the first child of their target, not the last."
+                },
+                "org.archiveLocation": {
+                    "type": "string",
+                    "default": "%s_archive::",
+                    "description": "Where archived subtrees go, as `file::heading`. `%s` stands for the name of the current file; an empty file means the current file. `#+ARCHIVE:` lines and ARCHIVE properties take precedence."
+                },
+                "org.storeLinkUseId": {
+                    "type": "string",
+                    "enum": [
+                        "never",
+                        "useExisting",
+                        "create"
+                    ],
+                    "default": "useExisting",
+                    "description": "When storing a link to an entry, link to its ID property: never, when the entry has one, or always, creating one when needed."
+                },
+                "org.descriptiveLinks": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Show links as their description, hiding brackets and target, except where the cursor is."
+                },
+                "org.agendaFiles": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    },
+                    "default": [
+                        "**/*.org"
+                    ],
+                    "description": "The files the agenda reads, in order: absolute files, directories (their .org files) and glob patterns relative to the workspace folders. An entry that starts with `!` takes files out of the list."
+                },
+                "org.agendaSpan": {
+                    "type": [
+                        "string",
+                        "integer"
+                    ],
+                    "default": "week",
+                    "description": "How many days the agenda shows: day, week, fortnight, month, year or a number of days."
+                },
+                "org.agendaStartOnWeekday": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ],
+                    "default": 1,
+                    "minimum": 0,
+                    "maximum": 6,
+                    "description": "The weekday a week or fortnight agenda starts on, 0 for Sunday. With null it starts on the day it is asked for."
+                },
+                "org.agendaShowAllDates": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Show every day of the agenda's span, also days without entries."
+                },
+                "org.agendaUseTimeGrid": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Draw the time grid and the current time on a day that has entries with a time: on today, and on any day shown alone."
+                },
+                "org.agendaTagsColumn": {
+                    "type": "integer",
+                    "default": -80,
+                    "description": "The column tags go to in the agenda. A negative number aligns them flush right to that column."
+                },
+                "org.deadlineWarningDays": {
+                    "type": "integer",
+                    "default": 14,
+                    "description": "How many days before a deadline the agenda starts to show it on today, unless its timestamp says otherwise, as in <2027-01-05 Tue -3d>."
+                },
+                "org.agendaSkipScheduledIfDone": {
+                    "type": "boolean",
+                    "default": false,
+                    "description": "Leave scheduled entries that are done out of the agenda."
+                },
+                "org.agendaSkipDeadlineIfDone": {
+                    "type": "boolean",
+                    "default": false,
+                    "description": "Leave deadlines of entries that are done out of the agenda."
+                },
+                "org.agendaSkipTimestampIfDone": {
+                    "type": "boolean",
+                    "default": false,
+                    "description": "Leave timestamps of entries that are done out of the agenda."
+                },
+                "org.agendaCustomCommands": {
+                    "type": "array",
+                    "default": [],
+                    "description": "Agenda views of your own, offered by Org: Agenda under their keys.",
+                    "items": {
+                        "type": "object",
+                        "required": [
+                            "key",
+                            "type"
+                        ],
+                        "properties": {
+                            "key": {
+                                "type": "string",
+                                "description": "The key that starts the view from Org: Agenda."
+                            },
+                            "description": {
+                                "type": "string",
+                                "description": "What Org: Agenda shows next to the key."
+                            },
+                            "type": {
+                                "type": "string",
+                                "enum": [
+                                    "agenda",
+                                    "todo",
+                                    "tags",
+                                    "tags-todo"
+                                ],
+                                "description": "agenda is the day-by-day view, todo the TODO list, tags a match view, tags-todo a match view of unfinished TODO entries."
+                            },
+                            "match": {
+                                "type": "string",
+                                "description": "For tags and tags-todo the match, as in +work-boss/NEXT; for todo the keyword, or several as in NEXT|WAITING."
+                            },
+                            "span": {
+                                "type": [
+                                    "string",
+                                    "integer"
+                                ],
+                                "description": "For agenda: day, week, fortnight, month, year or a number of days."
+                            }
+                        }
+                    }
+                },
+                "org.blankBeforeNewEntry.heading": {
+                    "type": "string",
+                    "enum": [
+                        "auto",
+                        "always",
+                        "never"
+                    ],
+                    "default": "auto",
+                    "description": "Whether a new heading gets a blank line before it. With `auto` it does when the headings around it are set apart that way."
+                },
+                "org.blankBeforeNewEntry.plainListItem": {
+                    "type": "string",
+                    "enum": [
+                        "auto",
+                        "always",
+                        "never"
+                    ],
+                    "default": "auto",
+                    "description": "Whether a new plain list item gets a blank line before it. With `auto` it does when the items around it are set apart that way."
+                },
+                "org.tableDefaultSize": {
+                    "type": "string",
+                    "default": "5x2",
+                    "pattern": "^ *[0-9]+ *[xX] *[0-9]+ *$",
+                    "description": "The size offered for a new table, as Columns x Rows."
+                },
+                "org.tableNumberFraction": {
+                    "type": "number",
+                    "default": 0.5,
+                    "minimum": 0,
+                    "maximum": 1,
+                    "description": "A table column is right-aligned when at least this fraction of its non-empty fields are numbers."
+                },
+                "org.tableTabJumpsOverHlines": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Whether moving to the next table field skips horizontal lines."
+                },
+                "org.supportShiftSelect": {
+                    "enum": [
+                        false,
+                        true,
+                        "always"
+                    ],
+                    "default": true,
+                    "description": "Where the shifted arrow keys select text instead of changing Org values, as Org's org-support-shift-select does. false: they act on headings, list items and timestamps. true: they act on headings and timestamps and select elsewhere. \"always\": they act on timestamps only."
+                },
+                "org.babel.confirmEvaluate": {
+                    "type": "boolean",
+                    "default": true,
+                    "scope": "machine",
+                    "description": "Ask before running a source block (org-confirm-babel-evaluate). A block's `:eval query` asks even when this is off, and `:eval no` or `never` keeps it from running at all. Only user settings can change this, so a workspace cannot turn the question off."
+                },
+                "org.babel.commands": {
+                    "type": "object",
+                    "default": {},
+                    "scope": "machine",
+                    "additionalProperties": {
+                        "type": "string"
+                    },
+                    "description": "The command that runs each source block language, by language name, for example `{\"python\": \"python3.12\"}`. Shell languages, python (python3), js (node), ruby and perl have defaults. Any other language named here gets its code on standard input and its output becomes the result."
+                },
+                "org.babel.minLinesForBlockOutput": {
+                    "type": "number",
+                    "default": 10,
+                    "description": "Results with fewer lines than this are written as `: ` lines, longer ones as an example block (org-babel-min-lines-for-block-output)."
+                },
+                "org.babel.defaultHeaderArgs": {
+                    "type": "object",
+                    "default": {},
+                    "description": "Header arguments for every source block, by name without the colon, on top of Org's defaults (session none, results replace, exports code, cache no, noweb no, hlines no, tangle no)."
+                },
+                "org.src.preserveIndentation": {
+                    "type": "boolean",
+                    "default": false,
+                    "description": "Keep the indentation of source block bodies as written when running, tangling and editing them (org-src-preserve-indentation)."
+                },
+                "org.src.contentIndentation": {
+                    "type": "number",
+                    "default": 2,
+                    "description": "Columns a source block's code is indented past its `#+begin_src` line when written back from its own editor (org-edit-src-content-indentation)."
+                },
+                "org.exportAuthor": {
+                    "type": "string",
+                    "default": "",
+                    "description": "Author of exported documents that have no #+AUTHOR line."
+                },
+                "org.exportEmail": {
+                    "type": "string",
+                    "default": "",
+                    "description": "Email address of exported documents that have no #+EMAIL line."
+                },
+                "org.exportOptions": {
+                    "type": "string",
+                    "default": "",
+                    "description": "Export options for every document, written as on an #+OPTIONS line (for example \"toc:nil num:nil\"). A document overrides them with its own lines."
                 }
             }
         },
@@ -229,16 +1314,6 @@
                 "when": "editorLangId == 'org'"
             },
             {
-                "command": "org.incrementContext",
-                "key": "alt+right",
-                "when": "editorLangId == 'org'"
-            },
-            {
-                "command": "org.decrementContext",
-                "key": "alt+left",
-                "when": "editorLangId == 'org'"
-            },
-            {
                 "command": "org.bold",
                 "key": "ctrl+alt+o b",
                 "when": "editorLangId == 'org'"
@@ -267,8 +1342,978 @@
                 "command": "org.literal",
                 "key": "ctrl+alt+o l",
                 "when": "editorLangId == 'org'"
+            },
+            {
+                "command": "org.tab",
+                "key": "tab",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible && !editorHasSelection"
+            },
+            {
+                "command": "org.tab",
+                "key": "tab",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible && !editorHasSelection"
+            },
+            {
+                "command": "org.tab",
+                "key": "tab",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atFoldable && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible && !editorHasSelection"
+            },
+            {
+                "command": "org.shiftTab",
+                "key": "shift+tab",
+                "when": "editorTextFocus && editorLangId == 'org' && !org.atSrcBody && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible && !editorHasSelection"
+            },
+            {
+                "command": "org.return",
+                "key": "enter",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible && !editorHasSelection"
+            },
+            {
+                "command": "org.metaReturn",
+                "key": "alt+enter",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.shiftMetaReturn",
+                "key": "alt+shift+enter",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.insertHeadingRespectContent",
+                "key": "ctrl+enter",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.insertTodoHeadingRespectContent",
+                "key": "ctrl+shift+enter",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.metaLeft",
+                "key": "alt+left",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading"
+            },
+            {
+                "command": "org.metaLeft",
+                "key": "alt+left",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atItemLine"
+            },
+            {
+                "command": "org.metaLeft",
+                "key": "alt+left",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
+            },
+            {
+                "command": "org.metaRight",
+                "key": "alt+right",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading"
+            },
+            {
+                "command": "org.metaRight",
+                "key": "alt+right",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atItemLine"
+            },
+            {
+                "command": "org.metaRight",
+                "key": "alt+right",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
+            },
+            {
+                "command": "org.metaUp",
+                "key": "alt+up",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading"
+            },
+            {
+                "command": "org.metaUp",
+                "key": "alt+up",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atItemLine"
+            },
+            {
+                "command": "org.metaUp",
+                "key": "alt+up",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
+            },
+            {
+                "command": "org.metaDown",
+                "key": "alt+down",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading"
+            },
+            {
+                "command": "org.metaDown",
+                "key": "alt+down",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atItemLine"
+            },
+            {
+                "command": "org.metaDown",
+                "key": "alt+down",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
+            },
+            {
+                "command": "org.shiftMetaLeft",
+                "key": "alt+shift+left",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading"
+            },
+            {
+                "command": "org.shiftMetaLeft",
+                "key": "alt+shift+left",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atItemLine"
+            },
+            {
+                "command": "org.shiftMetaLeft",
+                "key": "alt+shift+left",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
+            },
+            {
+                "command": "org.shiftMetaRight",
+                "key": "alt+shift+right",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading"
+            },
+            {
+                "command": "org.shiftMetaRight",
+                "key": "alt+shift+right",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atItemLine"
+            },
+            {
+                "command": "org.shiftMetaRight",
+                "key": "alt+shift+right",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
+            },
+            {
+                "command": "org.shiftMetaUp",
+                "key": "alt+shift+up",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
+            },
+            {
+                "command": "org.shiftMetaDown",
+                "key": "alt+shift+down",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
+            },
+            {
+                "command": "org.shiftUp",
+                "key": "shift+up",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTimestamp && !editorHasSelection"
+            },
+            {
+                "command": "org.shiftUp",
+                "key": "shift+up",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && config.org.supportShiftSelect != 'always' && !editorHasSelection"
+            },
+            {
+                "command": "org.shiftUp",
+                "key": "shift+up",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atItemLine && !config.org.supportShiftSelect && !editorHasSelection"
+            },
+            {
+                "command": "org.shiftDown",
+                "key": "shift+down",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTimestamp && !editorHasSelection"
+            },
+            {
+                "command": "org.shiftDown",
+                "key": "shift+down",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && config.org.supportShiftSelect != 'always' && !editorHasSelection"
+            },
+            {
+                "command": "org.shiftDown",
+                "key": "shift+down",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atItemLine && !config.org.supportShiftSelect && !editorHasSelection"
+            },
+            {
+                "command": "org.shiftLeft",
+                "key": "shift+left",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTimestamp && !editorHasSelection"
+            },
+            {
+                "command": "org.shiftLeft",
+                "key": "shift+left",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && config.org.supportShiftSelect != 'always' && !editorHasSelection"
+            },
+            {
+                "command": "org.shiftRight",
+                "key": "shift+right",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTimestamp && !editorHasSelection"
+            },
+            {
+                "command": "org.shiftRight",
+                "key": "shift+right",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && config.org.supportShiftSelect != 'always' && !editorHasSelection"
+            },
+            {
+                "command": "org.cycleAgendaFiles",
+                "key": "ctrl+'",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.ctrlCCtrlC",
+                "key": "ctrl+alt+o ctrl+c",
+                "when": "editorTextFocus && editorLangId == 'org' && !org.captureActive"
+            },
+            {
+                "command": "org.ctrlCCtrlC",
+                "mac": "ctrl+c ctrl+c",
+                "when": "editorTextFocus && editorLangId == 'org' && !org.captureActive"
+            },
+            {
+                "command": "org.captureFinalize",
+                "key": "ctrl+alt+o ctrl+c",
+                "when": "editorTextFocus && editorLangId == 'org' && org.captureActive"
+            },
+            {
+                "command": "org.captureFinalize",
+                "mac": "ctrl+c ctrl+c",
+                "when": "editorTextFocus && editorLangId == 'org' && org.captureActive"
+            },
+            {
+                "command": "org.captureAbort",
+                "key": "ctrl+alt+o ctrl+k",
+                "when": "editorTextFocus && editorLangId == 'org' && org.captureActive"
+            },
+            {
+                "command": "org.captureAbort",
+                "mac": "ctrl+c ctrl+k",
+                "when": "editorTextFocus && editorLangId == 'org' && org.captureActive"
+            },
+            {
+                "command": "org.todo",
+                "key": "ctrl+alt+o ctrl+t",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.todo",
+                "mac": "ctrl+c ctrl+t",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.schedule",
+                "key": "ctrl+alt+o ctrl+s",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.schedule",
+                "mac": "ctrl+c ctrl+s",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.deadline",
+                "key": "ctrl+alt+o ctrl+d",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.deadline",
+                "mac": "ctrl+c ctrl+d",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.timestamp",
+                "key": "ctrl+alt+o .",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.timestamp",
+                "mac": "ctrl+c .",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.timestampInactive",
+                "key": "ctrl+alt+o shift+1",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.timestampInactive",
+                "mac": "ctrl+c shift+1",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.setTags",
+                "key": "ctrl+alt+o ctrl+q",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.setTags",
+                "mac": "ctrl+c ctrl+q",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.priority",
+                "key": "ctrl+alt+o ,",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.priority",
+                "mac": "ctrl+c ,",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.setProperty",
+                "key": "ctrl+alt+o ctrl+x p",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.setProperty",
+                "mac": "ctrl+c ctrl+x p",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.toggleCheckbox",
+                "key": "ctrl+alt+o ctrl+x ctrl+b",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.toggleCheckbox",
+                "mac": "ctrl+c ctrl+x ctrl+b",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.updateStatistics",
+                "key": "ctrl+alt+o shift+3",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.updateStatistics",
+                "mac": "ctrl+c shift+3",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.refile",
+                "key": "ctrl+alt+o ctrl+w",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.refile",
+                "mac": "ctrl+c ctrl+w",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.archiveSubtree",
+                "key": "ctrl+alt+o ctrl+x ctrl+s",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.archiveSubtree",
+                "mac": "ctrl+c ctrl+x ctrl+s",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.archiveSubtree",
+                "key": "ctrl+alt+o shift+4",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.archiveSubtree",
+                "mac": "ctrl+c shift+4",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.insertLink",
+                "key": "ctrl+alt+o ctrl+l",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.insertLink",
+                "mac": "ctrl+c ctrl+l",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.insertLastStoredLink",
+                "key": "ctrl+alt+o alt+l",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.insertLastStoredLink",
+                "mac": "ctrl+c alt+l",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.openLink",
+                "key": "ctrl+alt+o o",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.openLink",
+                "mac": "ctrl+c ctrl+o",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.nextVisibleHeading",
+                "key": "ctrl+alt+o ctrl+n",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.nextVisibleHeading",
+                "mac": "ctrl+c ctrl+n",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.previousVisibleHeading",
+                "key": "ctrl+alt+o ctrl+p",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.previousVisibleHeading",
+                "mac": "ctrl+c ctrl+p",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.forwardHeadingSameLevel",
+                "key": "ctrl+alt+o ctrl+f",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.forwardHeadingSameLevel",
+                "mac": "ctrl+c ctrl+f",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.backwardHeadingSameLevel",
+                "key": "ctrl+alt+o ctrl+b",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.backwardHeadingSameLevel",
+                "mac": "ctrl+c ctrl+b",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.outlineUpHeading",
+                "key": "ctrl+alt+o shift+u",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.outlineUpHeading",
+                "mac": "ctrl+c ctrl+u",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockin",
+                "mac": "ctrl+c ctrl+x ctrl+i",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockout",
+                "mac": "ctrl+c ctrl+x ctrl+o",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.updateclock",
+                "mac": "ctrl+c ctrl+y",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.tableCreate",
+                "key": "ctrl+alt+o shift+\\",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.tableCreate",
+                "mac": "ctrl+c shift+\\",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.tableInsertHline",
+                "key": "ctrl+alt+o -",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
+            },
+            {
+                "command": "org.tableInsertHline",
+                "mac": "ctrl+c -",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
+            },
+            {
+                "command": "org.tableHlineAndMove",
+                "key": "ctrl+alt+o enter",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
+            },
+            {
+                "command": "org.tableHlineAndMove",
+                "mac": "ctrl+c enter",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
+            },
+            {
+                "command": "org.agendaFileToFront",
+                "key": "ctrl+alt+o [",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.agendaFileToFront",
+                "mac": "ctrl+c [",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.removeFile",
+                "key": "ctrl+alt+o ]",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.removeFile",
+                "mac": "ctrl+c ]",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.agenda",
+                "key": "ctrl+alt+o a",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.agenda",
+                "mac": "ctrl+c a",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.capture",
+                "key": "ctrl+alt+o shift+c",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.capture",
+                "mac": "ctrl+c c",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.storeLink",
+                "key": "ctrl+alt+o shift+l",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.storeLink",
+                "mac": "ctrl+c l",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.babelExecuteSrcBlock",
+                "key": "ctrl+alt+o ctrl+v e",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.babelExecuteSrcBlock",
+                "mac": "ctrl+c ctrl+v e",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.babelExecuteBuffer",
+                "key": "ctrl+alt+o ctrl+v b",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.babelExecuteBuffer",
+                "mac": "ctrl+c ctrl+v b",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.babelExecuteSubtree",
+                "key": "ctrl+alt+o ctrl+v s",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.babelExecuteSubtree",
+                "mac": "ctrl+c ctrl+v s",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.babelRemoveResult",
+                "key": "ctrl+alt+o ctrl+v k",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.babelRemoveResult",
+                "mac": "ctrl+c ctrl+v k",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.babelTangle",
+                "key": "ctrl+alt+o ctrl+v t",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.babelTangle",
+                "mac": "ctrl+c ctrl+v t",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.babelDemarcateBlock",
+                "key": "ctrl+alt+o ctrl+v d",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.babelDemarcateBlock",
+                "mac": "ctrl+c ctrl+v d",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.insertStructureTemplate",
+                "key": "ctrl+alt+o ctrl+,",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.insertStructureTemplate",
+                "mac": "ctrl+c ctrl+,",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.exportDispatch",
+                "key": "ctrl+alt+o ctrl+e",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.exportDispatch",
+                "mac": "ctrl+c ctrl+e",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.emphasize",
+                "key": "ctrl+alt+o ctrl+x ctrl+f",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.emphasize",
+                "mac": "ctrl+c ctrl+x ctrl+f",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.editSpecial",
+                "key": "ctrl+alt+o '",
+                "when": "editorTextFocus && editorLangId == 'org' && !org.editingSrcBlock"
+            },
+            {
+                "command": "org.editSpecial",
+                "mac": "ctrl+c '",
+                "when": "editorTextFocus && editorLangId == 'org' && !org.editingSrcBlock"
+            },
+            {
+                "command": "org.editSrcExit",
+                "key": "ctrl+alt+o '",
+                "when": "editorTextFocus && org.editingSrcBlock"
+            },
+            {
+                "command": "org.editSrcExit",
+                "mac": "ctrl+c '",
+                "when": "editorTextFocus && org.editingSrcBlock"
+            },
+            {
+                "command": "org.editSrcAbort",
+                "key": "ctrl+alt+o ctrl+k",
+                "when": "editorTextFocus && org.editingSrcBlock"
+            },
+            {
+                "command": "org.editSrcAbort",
+                "mac": "ctrl+c ctrl+k",
+                "when": "editorTextFocus && org.editingSrcBlock"
+            },
+            {
+                "command": "org.agendaRedo",
+                "key": "r",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaRedo",
+                "key": "g",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaQuit",
+                "key": "q",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaNextLine",
+                "key": "n",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaPreviousLine",
+                "key": "p",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaNextItem",
+                "key": "shift+n",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaPreviousItem",
+                "key": "shift+p",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaSwitchTo",
+                "key": "enter",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaGoto",
+                "key": "tab",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaShow",
+                "key": "space",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaTodo",
+                "key": "t",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaPriorityUp",
+                "key": "shift+up",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaPriorityUp",
+                "key": "shift+=",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaPriorityDown",
+                "key": "shift+down",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaPriorityDown",
+                "key": "-",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaSetTags",
+                "key": "shift+;",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaDateLater",
+                "key": "shift+right",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaDateEarlier",
+                "key": "shift+left",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaSchedule",
+                "key": "ctrl+alt+o ctrl+s",
+                "mac": "ctrl+c ctrl+s",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaDeadline",
+                "key": "ctrl+alt+o ctrl+d",
+                "mac": "ctrl+c ctrl+d",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaClockIn",
+                "key": "shift+i",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaClockOut",
+                "key": "shift+o",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaLater",
+                "key": "f",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaEarlier",
+                "key": "b",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaDayView",
+                "key": "d",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaDayView",
+                "key": "v d",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaWeekView",
+                "key": "w",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaWeekView",
+                "key": "v w",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaFortnightView",
+                "key": "v t",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaMonthView",
+                "key": "v m",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaYearView",
+                "key": "v y",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaGotoToday",
+                "key": ".",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
+            },
+            {
+                "command": "org.agendaGotoDate",
+                "key": "j",
+                "when": "editorTextFocus && editorLangId == 'org-agenda'"
             }
-        ]
+        ],
+        "colors": [
+            {
+                "id": "org.todoKeywordForeground",
+                "description": "Color of TODO keywords in Org headings that are not done states.",
+                "defaults": {
+                    "dark": "charts.red",
+                    "light": "charts.red",
+                    "highContrast": "charts.red",
+                    "highContrastLight": "charts.red"
+                }
+            },
+            {
+                "id": "org.doneKeywordForeground",
+                "description": "Color of TODO keywords in Org headings that are done states.",
+                "defaults": {
+                    "dark": "charts.green",
+                    "light": "charts.green",
+                    "highContrast": "charts.green",
+                    "highContrastLight": "charts.green"
+                }
+            },
+            {
+                "id": "org.doneHeadlineForeground",
+                "description": "Color of the rest of an Org heading whose TODO keyword is a done state.",
+                "defaults": {
+                    "dark": "descriptionForeground",
+                    "light": "descriptionForeground",
+                    "highContrast": "descriptionForeground",
+                    "highContrastLight": "descriptionForeground"
+                }
+            }
+        ],
+        "menus": {
+            "commandPalette": [
+                {
+                    "command": "org.agendaRedo",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaQuit",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaNextLine",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaPreviousLine",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaNextItem",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaPreviousItem",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaSwitchTo",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaGoto",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaShow",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaTodo",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaPriorityUp",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaPriorityDown",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaSetTags",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaDateLater",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaDateEarlier",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaSchedule",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaDeadline",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaClockIn",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaClockOut",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaLater",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaEarlier",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaDayView",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaWeekView",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaFortnightView",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaMonthView",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaYearView",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaGotoToday",
+                    "when": "editorLangId == 'org-agenda'"
+                },
+                {
+                    "command": "org.agendaGotoDate",
+                    "when": "editorLangId == 'org-agenda'"
+                }
+            ]
+        }
     },
     "scripts": {
         "vscode:prepublish": "tsc -p ./",
@@ -277,7 +2322,14 @@
         "lint": "eslint src --ext .ts",
         "fix": "eslint --fix src --ext .ts",
         "test": "npm run compile && vscode-test",
-        "generate-syntax": "node syntaxes/populate-syntax.js"
+        "test-core": "npm run compile && mocha --ui tdd \"out/test/core/**/*.test.js\"",
+        "generate-syntax": "node syntaxes/populate-syntax.js",
+        "generate-oracle": "node scripts/org-element-oracle.js generate",
+        "diff-oracle": "npm run compile && node scripts/org-element-oracle.js diff",
+        "fuzz-oracle": "npm run compile && node scripts/org-element-oracle.js fuzz",
+        "generate-cases": "node scripts/generate-cases.js",
+        "record-commands": "node scripts/org-command-oracle.js",
+        "record-agenda": "node scripts/org-agenda-oracle.js"
     },
     "devDependencies": {
         "@types/mocha": "^2.2.48",
@@ -292,7 +2344,9 @@
         "mocha": "^6.0.1",
         "typescript": "^5.4.3",
         "vscode-coverage-test-runner": "^1.0.0",
-        "vscode-test": "^1.6.1"
+        "vscode-test": "^1.6.1",
+        "vscode-oniguruma": "^2.0.1",
+        "vscode-textmate": "^9.4.1"
     },
     "dependencies": {
         "date-fns": "^1.28.3"

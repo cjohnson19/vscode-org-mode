@@ -1,0 +1,284 @@
+[
+ {
+  "name": "tangle yes",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+begin_src python :tangle yes\nprint(1)\n#+end_src\n"
+ },
+ {
+  "name": "default is no tangle",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+begin_src python\nprint(1)\n#+end_src\n"
+ },
+ {
+  "name": "two blocks pad with a blank line",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+begin_src python :tangle yes\na = 1\n#+end_src\n\ntext\n\n#+begin_src python :tangle yes\nb = 2\n#+end_src\n"
+ },
+ {
+  "name": "padline no",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+begin_src python :tangle yes\na = 1\n#+end_src\n#+begin_src python :tangle yes :padline no\nb = 2\n#+end_src\n"
+ },
+ {
+  "name": "named file",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+begin_src python :tangle other.py\na = 1\n#+end_src\n#+begin_src sh :tangle b.sh\necho hi\n#+end_src\n"
+ },
+ {
+  "name": "languages go to their own files",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+begin_src python :tangle yes\na = 1\n#+end_src\n#+begin_src sh :tangle yes\necho\n#+end_src\n#+begin_src emacs-lisp :tangle yes\n(a)\n#+end_src\n#+begin_src ruby :tangle yes\nx\n#+end_src\n#+begin_src js :tangle yes\ny\n#+end_src\n#+begin_src perl :tangle yes\nz\n#+end_src\n#+begin_src C :tangle yes\nint x;\n#+end_src\n#+begin_src foo :tangle yes\nbar\n#+end_src\n"
+ },
+ {
+  "name": "file property",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+PROPERTY: header-args :tangle yes\n\n#+begin_src python\na = 1\n#+end_src\n#+begin_src python :tangle no\nb = 2\n#+end_src\n#+begin_src python\nc = 3\n#+end_src\n"
+ },
+ {
+  "name": "shebang sets the mode",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+begin_src sh :tangle run.sh :shebang #!/bin/sh\necho hi\n#+end_src\n"
+ },
+ {
+  "name": "shebang on a later block",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+begin_src sh :tangle run.sh\necho a\n#+end_src\n#+begin_src sh :tangle run.sh :shebang #!/bin/bash\necho b\n#+end_src\n"
+ },
+ {
+  "name": "tangle-mode",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+begin_src sh :tangle run.sh :tangle-mode o700\necho hi\n#+end_src\n"
+ },
+ {
+  "name": "tangle-mode ls style",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+begin_src sh :tangle run.sh :tangle-mode rwxr-x---\necho hi\n#+end_src\n"
+ },
+ {
+  "name": "mkdirp",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+begin_src python :tangle deep/er/a.py :mkdirp yes\na = 1\n#+end_src\n"
+ },
+ {
+  "name": "comments link",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸* Heading one\n#+begin_src python :tangle yes :comments link\na = 1\n#+end_src\n** Sub [1/2] heading  :tag:\n#+begin_src python :tangle yes :comments link\nb = 2\n#+end_src\n#+NAME: named\n#+begin_src python :tangle yes :comments link\nc = 3\n#+end_src\n"
+ },
+ {
+  "name": "comments link before any heading",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+begin_src python :tangle yes :comments link\na = 1\n#+end_src\n"
+ },
+ {
+  "name": "comments link with custom id",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸* TODO [#A] Heading\n:PROPERTIES:\n:CUSTOM_ID: here\n:END:\n#+begin_src sh :tangle yes :comments link\necho\n#+end_src\n"
+ },
+ {
+  "name": "comments link into a subdirectory",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸* H\n#+begin_src python :tangle sub/a.py :comments link :mkdirp yes\na = 1\n#+end_src\n"
+ },
+ {
+  "name": "comments yes in several languages",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸* H\n#+begin_src python :tangle yes :comments yes\nx\n#+end_src\n#+begin_src sh :tangle yes :comments yes\nx\n#+end_src\n#+begin_src js :tangle yes :comments yes\nx\n#+end_src\n#+begin_src emacs-lisp :tangle yes :comments yes\nx\n#+end_src\n#+begin_src C :tangle yes :comments yes\nx\n#+end_src\n#+begin_src ruby :tangle yes :comments yes\nx\n#+end_src\n#+begin_src perl :tangle yes :comments yes\nx\n#+end_src\n"
+ },
+ {
+  "name": "comments no",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸* H\n#+begin_src python :tangle yes :comments no\na = 1\n#+end_src\n"
+ },
+ {
+  "name": "counter restarts under each heading",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸* A\n#+begin_src python :tangle yes :comments link\na = 1\n#+end_src\n#+begin_src python\nskip\n#+end_src\n#+begin_src python :tangle yes :comments link\nb = 2\n#+end_src\n* B\n#+begin_src python :tangle yes :comments link\nc = 3\n#+end_src\n"
+ },
+ {
+  "name": "noweb",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+NAME: setup\n#+begin_src python\nx = 1\n#+end_src\n#+begin_src python :tangle yes :noweb yes\n<<setup>>\nprint(x)\n#+end_src\n"
+ },
+ {
+  "name": "noweb prefix",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+NAME: lines\n#+begin_src python\na\nb\n#+end_src\n#+begin_src python :tangle yes :noweb yes\n# <<lines>>\n  <<lines>> # tail\n#+end_src\n"
+ },
+ {
+  "name": "noweb prefix off",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+NAME: lines\n#+begin_src python\na\nb\n#+end_src\n#+begin_src python :tangle yes :noweb yes :noweb-prefix no\nx = [<<lines>>]\n#+end_src\n"
+ },
+ {
+  "name": "noweb-ref collects blocks",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+begin_src sh :noweb-ref parts\necho 1\n#+end_src\n#+begin_src sh :noweb-ref parts :noweb-sep \";\"\necho 2\n#+end_src\n#+begin_src sh :noweb-ref parts\necho 3\n#+end_src\n#+begin_src sh :tangle yes :noweb yes\n<<parts>>\n#+end_src\n"
+ },
+ {
+  "name": "noweb off leaves references",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+NAME: setup\n#+begin_src python\nx = 1\n#+end_src\n#+begin_src python :tangle yes\n<<setup>>\n#+end_src\n"
+ },
+ {
+  "name": "noweb tangle",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+NAME: setup\n#+begin_src python\nx = 1\n#+end_src\n#+begin_src python :tangle yes :noweb tangle\n<<setup>>\n#+end_src\n"
+ },
+ {
+  "name": "noweb eval only",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+NAME: setup\n#+begin_src python\nx = 1\n#+end_src\n#+begin_src python :tangle yes :noweb eval\n<<setup>>\n#+end_src\n"
+ },
+ {
+  "name": "noweb strip-tangle",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+NAME: setup\n#+begin_src python\nx = 1\n#+end_src\n#+begin_src python :tangle yes :noweb strip-tangle\n<<setup>>\ny = 2\n#+end_src\n"
+ },
+ {
+  "name": "nested noweb",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+NAME: a\n#+begin_src python\nx = 1\n#+end_src\n#+NAME: b\n#+begin_src python :noweb yes\n<<a>>\ny = 2\n#+end_src\n#+begin_src python :tangle yes :noweb yes\n<<b>>\nz = 3\n#+end_src\n"
+ },
+ {
+  "name": "nested noweb not expanded in a block that says no",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+NAME: a\n#+begin_src python\nx = 1\n#+end_src\n#+NAME: b\n#+begin_src python\n<<a>>\ny = 2\n#+end_src\n#+begin_src python :tangle yes :noweb yes\n<<b>>\n#+end_src\n"
+ },
+ {
+  "name": "missing noweb reference",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+begin_src python :tangle yes :noweb yes\na = <<nothing>>\nb\n#+end_src\n"
+ },
+ {
+  "name": "two references on one line",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+NAME: one\n#+begin_src python\n1\n#+end_src\n#+NAME: two\n#+begin_src python\n2\n#+end_src\n#+begin_src python :tangle yes :noweb yes\nx = <<one>> + <<two>>\n#+end_src\n"
+ },
+ {
+  "name": "variables",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+begin_src python :tangle yes :var x=1 y=\"two\"\nprint(x, y)\n#+end_src\n"
+ },
+ {
+  "name": "variable from a table",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+NAME: data\n| a | 1 |\n| b | 2 |\n\n#+begin_src python :tangle yes :var data=data\nprint(data)\n#+end_src\n#+begin_src sh :tangle yes :var data=data\necho $data\n#+end_src\n#+begin_src ruby :tangle yes :var data=data\np data\n#+end_src\n#+begin_src js :tangle yes :var data=data\nconsole.log(data)\n#+end_src\n#+begin_src perl :tangle yes :var data=data\nprint $data\n#+end_src\n"
+ },
+ {
+  "name": "table with a header",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+NAME: data\n| k | v |\n|---+---|\n| a | 1 |\n| b | 2.5 |\n\n#+begin_src python :tangle yes :var data=data\nprint(data)\n#+end_src\n#+begin_src python :tangle w.py :var data=data :colnames no\nprint(data)\n#+end_src\n#+begin_src python :tangle h.py :var data=data :hlines yes :colnames no\nprint(data)\n#+end_src\n"
+ },
+ {
+  "name": "variable from a list and example",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+NAME: items\n- one\n- two\n  more\n- 3\n\n#+NAME: text\n#+begin_example\n  some\n   text\n#+end_example\n\n#+NAME: fixed\n: 42\n\n#+begin_src python :tangle yes :var a=items b=text c=fixed\npass\n#+end_src\n"
+ },
+ {
+  "name": "no-expand",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+begin_src python :tangle yes :var x=1 :no-expand\nprint(x)\n#+end_src\n"
+ },
+ {
+  "name": "prologue and epilogue",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+begin_src python :tangle yes :prologue \"import os\" :epilogue \"done()\"\nb\n#+end_src\n"
+ },
+ {
+  "name": "commented and archived headings are skipped",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸* COMMENT Hidden\n#+begin_src python :tangle yes\na\n#+end_src\n* Old  :ARCHIVE:\n#+begin_src python :tangle yes\nb\n#+end_src\n* Kept\n#+begin_src python :tangle yes\nc\n#+end_src\n"
+ },
+ {
+  "name": "block without a language",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+begin_src :tangle yes\nnothing\n#+end_src\n#+begin_src python :tangle yes\na\n#+end_src\n"
+ },
+ {
+  "name": "tangling into the Org file itself",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+begin_src org :tangle yes\ntext\n#+end_src\n"
+ },
+ {
+  "name": "indented block and escaped lines",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸- item\n  #+begin_src org :tangle out.org\n    ,* heading\n    ,#+key: v\n      text\n  #+end_src\n"
+ },
+ {
+  "name": "blank lines around the body are trimmed",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+begin_src python :tangle yes\n\n\n  a = 1\n\n  b = 2\n\n\n#+end_src\n"
+ },
+ {
+  "name": "preserved indentation",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+begin_src python -i :tangle yes\n\n    a = 1\n  b = 2\n\n#+end_src\n"
+ },
+ {
+  "name": "coderefs removed with -r",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+begin_src python -r :tangle yes\na = 1 (ref:one)\nb = 2\n#+end_src\n#+begin_src python :tangle yes\nc = 3 (ref:two)\n#+end_src\n"
+ },
+ {
+  "name": "header line and property",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸* H\n:PROPERTIES:\n:header-args:python: :tangle p.py\n:END:\n#+HEADER: :padline no\n#+begin_src python\na\n#+end_src\n#+begin_src python\nb\n#+end_src\n#+begin_src sh\nc\n#+end_src\n"
+ },
+ {
+  "name": "empty body",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸#+begin_src python :tangle yes\n#+end_src\n"
+ },
+ {
+  "name": "nothing to tangle",
+  "command": "tangle",
+  "form": "(let* ((dir (file-truename (make-temp-file \"tangle\" t)))\n       (org (expand-file-name \"doc.org\" dir))\n       (text (buffer-string)))\n  (require 'ob-tangle) (require 'ob-python) (require 'ob-shell) (require 'ob-js) (require 'ob-ruby) (require 'ob-perl)\n  (with-temp-file org (insert text))\n  (let* ((buf (find-file-noselect org))\n         (shell-file-name \"/bin/sh\")\n         (files (with-current-buffer buf (org-babel-tangle))))\n    (mapconcat (lambda (f) (format \"== %s %o\\n%s\" (file-relative-name f dir) (file-modes f) (with-temp-buffer (insert-file-contents f) (buffer-string)))) (sort files #'string<) \"\")))",
+  "input": "‸just text\n"
+ }
+]

@@ -1,0 +1,59 @@
+{"oracle":"org-element","org":"9.7.11","emacs":"30.2"}
+{"type":"org-data","begin":0,"end":1340,"postAffiliated":0,"contentsBegin":0,"contentsEnd":1340,"postBlank":0}
+{"type":"section","begin":0,"end":1305,"postAffiliated":0,"contentsBegin":0,"contentsEnd":1305,"postBlank":0}
+{"type":"keyword","begin":0,"end":18,"postAffiliated":0,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"key":"TITLE","value":"Keywords"}
+{"type":"keyword","begin":18,"end":58,"postAffiliated":18,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"key":"AUTHOR","value":"lowercase key, padded value"}
+{"type":"keyword","begin":58,"end":67,"postAffiliated":58,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"key":"EMPTY","value":""}
+{"type":"keyword","begin":67,"end":92,"postAffiliated":67,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"key":"OPTIONS","value":"toc:nil num:t"}
+{"type":"comment","begin":92,"end":136,"postAffiliated":92,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"value":"A comment\n\nafter an empty comment line"}
+{"type":"paragraph","begin":136,"end":152,"postAffiliated":136,"contentsBegin":136,"contentsEnd":151,"postBlank":1}
+{"type":"comment","begin":152,"end":173,"postAffiliated":152,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"value":"indented comment"}
+{"type":"fixed-width","begin":173,"end":212,"postAffiliated":173,"contentsBegin":null,"contentsEnd":null,"postBlank":1,"value":"fixed width\n\n  keeps extra spaces"}
+{"type":"paragraph","begin":212,"end":230,"postAffiliated":212,"contentsBegin":212,"contentsEnd":229,"postBlank":1}
+{"type":"horizontal-rule","begin":230,"end":236,"postAffiliated":230,"contentsBegin":null,"contentsEnd":null,"postBlank":0}
+{"type":"paragraph","begin":236,"end":241,"postAffiliated":236,"contentsBegin":236,"contentsEnd":241,"postBlank":0}
+{"type":"horizontal-rule","begin":241,"end":249,"postAffiliated":241,"contentsBegin":null,"contentsEnd":null,"postBlank":0}
+{"type":"diary-sexp","begin":249,"end":289,"postAffiliated":249,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"value":"%%(diary-anniversary 10 31 1948) Arthur"}
+{"type":"paragraph","begin":289,"end":314,"postAffiliated":289,"contentsBegin":289,"contentsEnd":313,"postBlank":1}
+{"type":"babel-call","begin":314,"end":334,"postAffiliated":314,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"value":"square(x=2)"}
+{"type":"babel-call","begin":334,"end":384,"postAffiliated":334,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"value":"lower[:results output](x=1) :exports none"}
+{"type":"babel-call","begin":384,"end":405,"postAffiliated":384,"contentsBegin":null,"contentsEnd":null,"postBlank":1,"value":"no-brackets"}
+{"type":"latex-environment","begin":405,"end":444,"postAffiliated":405,"contentsBegin":null,"contentsEnd":null,"postBlank":1}
+{"type":"paragraph","begin":444,"end":511,"postAffiliated":444,"contentsBegin":444,"contentsEnd":510,"postBlank":1}
+{"type":"paragraph","begin":511,"end":565,"postAffiliated":511,"contentsBegin":511,"contentsEnd":564,"postBlank":1}
+{"type":"paragraph","begin":565,"end":684,"postAffiliated":639,"contentsBegin":639,"contentsEnd":683,"postBlank":1}
+{"type":"keyword","begin":684,"end":725,"postAffiliated":684,"contentsBegin":null,"contentsEnd":null,"postBlank":1,"key":"NAME","value":"orphan followed by a blank line"}
+{"type":"keyword","begin":725,"end":757,"postAffiliated":725,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"key":"NAME","value":"orphan before a comment"}
+{"type":"comment","begin":757,"end":767,"postAffiliated":757,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"value":"comment"}
+{"type":"fixed-width","begin":767,"end":790,"postAffiliated":784,"contentsBegin":null,"contentsEnd":null,"postBlank":2,"value":"42"}
+{"type":"fixed-width","begin":790,"end":822,"postAffiliated":816,"contentsBegin":null,"contentsEnd":null,"postBlank":2,"value":"43"}
+{"type":"src-block","begin":822,"end":873,"postAffiliated":841,"contentsBegin":null,"contentsEnd":null,"postBlank":1,"language":"python","parameters":null}
+{"type":"plain-list","begin":873,"end":899,"postAffiliated":891,"contentsBegin":891,"contentsEnd":898,"postBlank":1,"listType":"unordered"}
+{"type":"item","begin":891,"end":898,"postAffiliated":891,"contentsBegin":893,"contentsEnd":898,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":893,"end":898,"postAffiliated":893,"contentsBegin":893,"contentsEnd":898,"postBlank":0}
+{"type":"keyword","begin":899,"end":929,"postAffiliated":899,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"key":"FOO[BAR]","value":"brackets in a key"}
+{"type":"paragraph","begin":929,"end":941,"postAffiliated":929,"contentsBegin":929,"contentsEnd":941,"postBlank":0}
+{"type":"paragraph","begin":941,"end":999,"postAffiliated":987,"contentsBegin":987,"contentsEnd":998,"postBlank":1}
+{"type":"paragraph","begin":999,"end":1009,"postAffiliated":999,"contentsBegin":999,"contentsEnd":1009,"postBlank":0}
+{"type":"keyword","begin":1009,"end":1041,"postAffiliated":1009,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"key":"KEY","value":"keyword ends a paragraph"}
+{"type":"paragraph","begin":1041,"end":1051,"postAffiliated":1041,"contentsBegin":1041,"contentsEnd":1051,"postBlank":0}
+{"type":"fixed-width","begin":1051,"end":1073,"postAffiliated":1051,"contentsBegin":null,"contentsEnd":null,"postBlank":1,"value":"so does fixed width"}
+{"type":"paragraph","begin":1073,"end":1083,"postAffiliated":1073,"contentsBegin":1073,"contentsEnd":1083,"postBlank":0}
+{"type":"horizontal-rule","begin":1083,"end":1089,"postAffiliated":1083,"contentsBegin":null,"contentsEnd":null,"postBlank":0}
+{"type":"paragraph","begin":1089,"end":1099,"postAffiliated":1089,"contentsBegin":1089,"contentsEnd":1099,"postBlank":0}
+{"type":"plain-list","begin":1099,"end":1112,"postAffiliated":1099,"contentsBegin":1099,"contentsEnd":1112,"postBlank":0,"listType":"unordered"}
+{"type":"item","begin":1099,"end":1112,"postAffiliated":1099,"contentsBegin":1101,"contentsEnd":1112,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":1101,"end":1112,"postAffiliated":1101,"contentsBegin":1101,"contentsEnd":1112,"postBlank":0}
+{"type":"paragraph","begin":1112,"end":1122,"postAffiliated":1112,"contentsBegin":1112,"contentsEnd":1122,"postBlank":0}
+{"type":"comment","begin":1122,"end":1138,"postAffiliated":1122,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"value":"and a comment"}
+{"type":"paragraph","begin":1138,"end":1148,"postAffiliated":1138,"contentsBegin":1138,"contentsEnd":1148,"postBlank":0}
+{"type":"footnote-definition","begin":1148,"end":1305,"postAffiliated":1148,"contentsBegin":1155,"contentsEnd":1305,"postBlank":0,"label":"1"}
+{"type":"paragraph","begin":1155,"end":1191,"postAffiliated":1155,"contentsBegin":1155,"contentsEnd":1191,"postBlank":0}
+{"type":"diary-sexp","begin":1191,"end":1206,"postAffiliated":1191,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"value":"%%(and a sexp)"}
+{"type":"paragraph","begin":1206,"end":1216,"postAffiliated":1206,"contentsBegin":1206,"contentsEnd":1216,"postBlank":0}
+{"type":"drawer","begin":1216,"end":1231,"postAffiliated":1216,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"name":"DRAWER"}
+{"type":"paragraph","begin":1231,"end":1273,"postAffiliated":1231,"contentsBegin":1231,"contentsEnd":1273,"postBlank":0}
+{"type":"keyword","begin":1273,"end":1305,"postAffiliated":1273,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"key":"NAME","value":"orphan before a heading"}
+{"type":"headline","begin":1305,"end":1340,"postAffiliated":1305,"contentsBegin":1315,"contentsEnd":1340,"postBlank":0,"level":1,"rawValue":"Heading","todoKeyword":null,"todoType":null,"priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"section","begin":1315,"end":1340,"postAffiliated":1315,"contentsBegin":1315,"contentsEnd":1340,"postBlank":0}
+{"type":"keyword","begin":1315,"end":1340,"postAffiliated":1315,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"key":"NAME","value":"last line orphan"}

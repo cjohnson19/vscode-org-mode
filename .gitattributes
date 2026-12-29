@@ -1,0 +1,7 @@
+# Offsets in the golden files depend on every byte of these, line endings included.
+test/fixtures/org-element/* -text
+# Offsets recorded from Emacs depend on every byte of these too.
+test/fixtures/agenda/* -text
+# These hold tabs and trailing spaces that the recorded parses and pages depend on.
+test/fixtures/org-objects/** -text
+test/fixtures/export-html/** -text

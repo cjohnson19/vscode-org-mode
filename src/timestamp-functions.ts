@@ -2,15 +2,6 @@ import * as vscode from 'vscode';
 import * as Datetime from './simple-datetime';
 import * as Utils from './utils';
 
-export function insertTimestamp(textEditor: vscode.TextEditor, edit: vscode.TextEditorEdit) {
-    const cursorPos = Utils.getCursorPosition();
-
-    const dateObject = Datetime.currentDate();
-    const dateString = Datetime.buildDateString(dateObject);
-
-    edit.insert(cursorPos, dateString);
-}
-
 export function clockIn(textEditor: vscode.TextEditor, edit: vscode.TextEditorEdit) {
     const document = Utils.getActiveTextEditorEdit();
     const cursorPos = Utils.getCursorPosition();

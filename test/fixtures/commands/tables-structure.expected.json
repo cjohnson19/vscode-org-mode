@@ -1,0 +1,482 @@
+{
+  "insert column: first column": {
+    "output": "| ‸  | a   | bb | c  |\n|   | ddd | e  | ff |\n"
+  },
+  "insert column: middle column": {
+    "output": "| a   | ‸  | bb | c  |\n| ddd |   | e  | ff |\n"
+  },
+  "insert column: last column": {
+    "output": "| a   | bb | ‸  | c  |\n| ddd | e  |   | ff |\n"
+  },
+  "insert column: before the first bar": {
+    "output": "| ‸  | a   | bb | c  |\n|   | ddd | e  | ff |\n"
+  },
+  "insert column: after the last bar": {
+    "output": "| a   | bb | c  | ‸  |\n| ddd | e  | ff |   |\n"
+  },
+  "insert column: with rules": {
+    "output": "|   | a | bb |\n|---+---+----|\n| ‸  | d | e  |\n|---+---+----|\n"
+  },
+  "insert column: on a rule": {
+    "output": "| a |   | bb |\n|---+---+----|\n| d | ‸  | e  |\n"
+  },
+  "insert column: on the last rule": {
+    "output": "| a | bb |\n|---+----|\n‸",
+    "error": "Cannot find data row for column operation"
+  },
+  "insert column: ragged rows": {
+    "output": "|   | a | b | c |\n| ‸  | d |   |   |\n|   | e | f |   |\n"
+  },
+  "insert column: ragged rows, wide column": {
+    "output": "| a | b | ‸  | c |\n| d |   |   |   |\n| e | f |   |   |\n"
+  },
+  "insert column: unaligned": {
+    "output": "| a   | ‸  | b |\n| ccc |   | d |\n"
+  },
+  "insert column: missing closing bar": {
+    "output": "| a | ‸  | b |\n| c |   | d |\n"
+  },
+  "insert column: no final newline": {
+    "output": "| a   | ‸  | bb |\n| ddd |   | e  |\n"
+  },
+  "insert column: no final newline, cursor at end": {
+    "output": "| a   | bb |   |\n| ddd | e  | ‸  |\n"
+  },
+  "insert column: indented": {
+    "output": "  | a   | ‸  | bb |\n  | ddd |   | e  |\n"
+  },
+  "insert column: formulas shift": {
+    "output": "| a |   | b | c |\n| 1 | ‸  | 2 | 3 |\n#+TBLFM: $4=$1+$3::@2$1=5::$3=remote(other, $2)\n",
+    "message": "The formulas in #+TBLFM have been updated"
+  },
+  "insert column: formulas before the column stay": {
+    "output": "| a | b |   | c |\n| 1 | 2 | ‸  | 3 |\n#+TBLFM: $4=$1+$2\n",
+    "message": "The formulas in #+TBLFM have been updated"
+  },
+  "insert column: two formula lines": {
+    "output": "|   | a | b |\n| ‸  | 1 | 2 |\n#+TBLFM: $3=$2\n#+tblfm: $2=$3\n",
+    "message": "The formulas in #+TBLFM have been updated"
+  },
+  "delete column: first column": {
+    "output": "| ‸bb | c  |\n| e  | ff |\n"
+  },
+  "delete column: middle column": {
+    "output": "| a   | ‸c  |\n| ddd | ff |\n"
+  },
+  "delete column: last column": {
+    "output": "| a   | bb |‸\n| ddd | e  |\n"
+  },
+  "delete column: after the last bar": {
+    "output": "| a   | bb |‸\n| ddd | e  |\n"
+  },
+  "delete column: before the first bar": {
+    "output": "‸| a | bb | c |\n| ddd | e | ff |\n",
+    "error": "Not in table data field"
+  },
+  "delete column: only column": {
+    "output": "|‸|\n||\n"
+  },
+  "delete column: with rules": {
+    "output": "| a |\n|---|\n| d |‸\n"
+  },
+  "delete column: on a rule": {
+    "output": "| a |\n|---|\n| d |‸\n"
+  },
+  "delete column: on the last rule": {
+    "output": "| a | bb |\n|---+----|\n‸",
+    "error": "Cannot find data row for column operation"
+  },
+  "delete column: ragged rows": {
+    "output": "| a | b |‸\n| d |   |\n| e | f |\n"
+  },
+  "delete column: empty fields": {
+    "output": "| a | c |\n| d | ‸f |\n"
+  },
+  "delete column: unaligned empty fields": {
+    "output": "| a |   | c |\n| d | ‸f |   |\n"
+  },
+  "delete column: no final newline": {
+    "output": "| a   |‸\n| ddd |"
+  },
+  "delete column: indented": {
+    "output": "  | a   |‸\n  | ddd |\n"
+  },
+  "delete column: formulas shift": {
+    "output": "| b | c |\n| ‸2 | 3 |\n#+TBLFM: $2=$1*2::$1=7\n",
+    "message": "The formulas in #+TBLFM have been updated"
+  },
+  "delete column: formula of the column goes": {
+    "output": "| a | c |\n| 1 | ‸3 |\n#+TBLFM: $2=$1*2::\n",
+    "message": "The formulas in #+TBLFM have been updated"
+  },
+  "delete column: formula range breaks": {
+    "output": "| a | c |\n| 1 | ‸3 |\n#+TBLFM: $2=vsum($1..$INVALID)\n",
+    "message": "The formulas in #+TBLFM have been updated"
+  },
+  "delete column: formula on a range end": {
+    "output": "| a | b |\n| 1 | 2 |‸\n#+TBLFM: @1$1..@2$3=1\n",
+    "error": "Change makes TBLFM term @2$3=1 invalid, use undo to recover"
+  },
+  "move column left: middle column": {
+    "output": "| ‸bb | a   | c  |\n| e  | ddd | ff |\n"
+  },
+  "move column left: first column": {
+    "output": "| a‸ | bb | c |\n| ddd | e | ff |\n",
+    "error": "Cannot move column further left"
+  },
+  "move column left: last column": {
+    "output": "| a   | ‸c  | bb |\n| ddd | ff | e  |\n"
+  },
+  "move column left: after the last bar": {
+    "output": "| a | bb | c |‸\n| ddd | e | ff |\n",
+    "error": "Not in table data field"
+  },
+  "move column left: before the first bar": {
+    "output": "‸| a | bb | c |\n| ddd | e | ff |\n",
+    "error": "Not in table data field"
+  },
+  "move column left: with rules": {
+    "output": "| bb | a |\n|----+---|\n| ‸e  | d |\n"
+  },
+  "move column left: on a rule": {
+    "output": "| bb | a |\n|----+---|\n| ‸e  | d |\n"
+  },
+  "move column left: empty field": {
+    "output": "| a | c |   |\n| d | ‸f | e |\n"
+  },
+  "move column left: unaligned empty field": {
+    "output": "| a |   | c |\n| d | ‸f | e |\n"
+  },
+  "move column left: ragged rows": {
+    "output": "| a | ‸c | b |\n| d |   |   |\n| e | f |   |\n"
+  },
+  "move column left: no final newline": {
+    "output": "| ‸bb | a   |\n| e  | ddd |\n"
+  },
+  "move column left: formulas swap": {
+    "output": "| b | a | c |\n| ‸2 | 1 | 3 |\n#+TBLFM: $3=$2+$1::$2=4\n",
+    "message": "The formulas in #+TBLFM have been updated"
+  },
+  "move column right: middle column": {
+    "output": "| a   | c  | ‸bb |\n| ddd | ff | e  |\n"
+  },
+  "move column right: first column": {
+    "output": "| bb | ‸a   | c  |\n| e  | ddd | ff |\n"
+  },
+  "move column right: last column": {
+    "output": "| a | bb | c‸ |\n| ddd | e | ff |\n",
+    "error": "Cannot move column further right"
+  },
+  "move column right: cursor before a bar": {
+    "output": "| a   | c  | ‸bb |\n| ddd | ff | e  |\n"
+  },
+  "move column right: with rules": {
+    "output": "| bb | a |\n|----+---|\n| e  | ‸d |\n"
+  },
+  "move column right: ragged rows": {
+    "output": "| b | ‸a | c |\n| d |   |   |\n| f | e |   |\n"
+  },
+  "move column right: indented": {
+    "output": "  | bb | ‸a   |\n  | e  | ddd |\n"
+  },
+  "move column right: formulas swap": {
+    "output": "| a | c | b |\n| 1 | 3 | ‸2 |\n#+TBLFM: $2=$1+$3::$1=4\n",
+    "message": "The formulas in #+TBLFM have been updated"
+  },
+  "insert row: above the first row": {
+    "output": "| ‸    |    |\n| a   | bb |\n| ddd | e  |\n"
+  },
+  "insert row: above a middle row": {
+    "output": "| a   | bb |\n| ‸    |    |\n| ddd | e  |\n"
+  },
+  "insert row: above a rule": {
+    "output": "| a   | bb |\n| ‸    |    |\n|-----+----|\n| ddd | e  |\n"
+  },
+  "insert row: unaligned": {
+    "output": "| a   | bb |\n| ‸    |    |\n| ddd | e  |\n"
+  },
+  "insert row: missing closing bar": {
+    "output": "| a   | bb |\n| ‸    |    |\n| ddd | e  |\n"
+  },
+  "insert row: recalc marker": {
+    "output": "| ‸# |   |    |\n| # | a | bb |\n"
+  },
+  "insert row: no final newline": {
+    "output": "| a   | bb |\n| ‸    |    |\n| ddd | e  |\n"
+  },
+  "insert row: no final newline, cursor at end": {
+    "output": "| a   | bb |\n| ‸    |    |\n| ddd | e  |\n"
+  },
+  "insert row: indented": {
+    "output": "  | a   | bb |\n  | ‸    |    |\n  | ddd | e  |\n"
+  },
+  "insert row: wide characters": {
+    "output": "| ‸     |   |\n| 日本 | a |\n"
+  },
+  "insert row: before the first bar": {
+    "output": "| a   | bb |\n| ‸    |    |\n| ddd | e  |\n"
+  },
+  "insert row: formulas shift": {
+    "output": "| a | b |\n| ‸  |   |\n| 1 | 2 |\n| 3 | 4 |\n#+TBLFM: @3$2=@1$1::@4$1=@3$1\n",
+    "message": "The formulas in #+TBLFM have been updated"
+  },
+  "insert row: formulas with a rule": {
+    "output": "| a | b |\n|---+---|\n| ‸  |   |\n| 1 | 2 |\n#+TBLFM: @3$2=@1$1::@4$1=@3$1\n",
+    "message": "The formulas in #+TBLFM have been updated"
+  },
+  "insert row below: below a row": {
+    "output": "| a   | bb |\n| ‸    |    |\n| ddd | e  |\n"
+  },
+  "insert row below: below the last row": {
+    "output": "| a   | bb |\n| ddd | e  |\n| ‸    |    |\n"
+  },
+  "insert row below: below a rule": {
+    "output": "| a   | bb |\n|-----+----|\n| ‸    |    |\n| ddd | e  |\n"
+  },
+  "insert row below: no final newline": {
+    "output": "| a   | bb |\n| ddd | e  |\n| ‸    |    |\n"
+  },
+  "insert row below: no final newline, first row": {
+    "output": "| a   | bb |\n| ‸    |    |\n| ddd | e  |\n"
+  },
+  "insert row below: formulas shift": {
+    "output": "| a | b |\n| 1 | 2 |\n| ‸  |   |\n| 3 | 4 |\n#+TBLFM: @2$2=@1$1::@4$1=@2$1\n",
+    "message": "The formulas in #+TBLFM have been updated"
+  },
+  "kill row: first row": {
+    "output": "| d‸dd | e |\n"
+  },
+  "kill row: middle row": {
+    "output": "| a | bb |\n| f | g |‸\n"
+  },
+  "kill row: last row": {
+    "output": "| a | bb ‸|\n"
+  },
+  "kill row: last row before text": {
+    "output": "| a | bb ‸|\nafter\n"
+  },
+  "kill row: only row": {
+    "output": "bef‸ore\nafter\n"
+  },
+  "kill row: only row at the top": {
+    "output": "aft‸er\n"
+  },
+  "kill row: only row of the text": {
+    "output": "‸"
+  },
+  "kill row: a rule": {
+    "output": "| a | bb |\n| ddd |‸ e |\n"
+  },
+  "kill row: cursor in a long row": {
+    "output": "| c | d |‸\n"
+  },
+  "kill row: cursor before the first bar": {
+    "output": "| a | bb |\n‸| f | g |\n"
+  },
+  "kill row: no final newline": {
+    "output": "| a | bb ‸|\n"
+  },
+  "kill row: no final newline, first row": {
+    "output": "| d‸dd | e |"
+  },
+  "kill row: wide characters": {
+    "output": "| xyz | ‸b |\n"
+  },
+  "kill row: formulas shift": {
+    "output": "| a | b |\n| 3‸ | 4 |\n#+TBLFM: @2$2=@INVALID$1::@1$1=0::\n",
+    "message": "The formulas in #+TBLFM have been updated"
+  },
+  "move row up: middle row": {
+    "output": "| ddd | e‸ |\n| a | bb |\n| f | g |\n"
+  },
+  "move row up: first row": {
+    "output": "| a‸ | bb |\n| ddd | e |\n",
+    "error": "Cannot move row further"
+  },
+  "move row up: first row under text": {
+    "output": "text\n| a‸ | bb |\n| ddd | e |\n",
+    "error": "Cannot move row further"
+  },
+  "move row up: over a rule": {
+    "output": "| a | bb |\n| ddd | e‸ |\n|---+----|\n"
+  },
+  "move row up: a rule": {
+    "output": "|---+--‸--|\n| a | bb |\n| ddd | e |\n"
+  },
+  "move row up: to a shorter row": {
+    "output": "| ddd | e | ff‸ |\n| a |\n"
+  },
+  "move row up: no final newline": {
+    "output": "| ddd | e‸ |\n| a | bb |\n"
+  },
+  "move row up: identical rows, no final newline": {
+    "output": "| a | b‸ |\n| a | b |\n"
+  },
+  "move row up: formulas swap": {
+    "output": "| a | b |\n| 3‸ | 4 |\n| 1 | 2 |\n#+TBLFM: @2$2=@3$1::@1$1=0\n",
+    "message": "The formulas in #+TBLFM have been updated"
+  },
+  "move row up: formulas with a rule": {
+    "output": "| a | b |\n| 3‸ | 4 |\n|---+---|\n#+TBLFM: @2$2=@1$1\n"
+  },
+  "move row down: middle row": {
+    "output": "| a | bb |\n| f | g |\n| ddd | e‸ |\n"
+  },
+  "move row down: last row": {
+    "output": "| a | bb |\n| ddd | e‸ |\n",
+    "error": "Cannot move row further"
+  },
+  "move row down: last row before text": {
+    "output": "| a | bb |\n| ddd | e‸ |\ntext\n",
+    "error": "Cannot move row further"
+  },
+  "move row down: over a rule": {
+    "output": "|---+----|\n| a | b‸b |\n| ddd | e |\n"
+  },
+  "move row down: no final newline": {
+    "output": "| ddd | e |\n| a | b‸b |\n"
+  },
+  "move row down: last row, no final newline": {
+    "output": "| a | bb |\n| ddd | e‸ |",
+    "error": "Cannot move row further"
+  },
+  "move row down: formulas swap": {
+    "output": "| a | b |\n| 3 | 4 |\n| 1‸ | 2 |\n#+TBLFM: @2$2=@3$1::@1$1=0\n",
+    "message": "The formulas in #+TBLFM have been updated"
+  },
+  "insert rule: below a row": {
+    "output": "| a | b‸b |\n|---+----|\n| ddd | e |\n"
+  },
+  "insert rule: below the last row": {
+    "output": "| a | bb |\n| ddd | e‸ |\n|-----+---|\n"
+  },
+  "insert rule: below a rule": {
+    "output": "| a | bb |\n|---‸+----|\n|---+----|\n| ddd | e |\n"
+  },
+  "insert rule: unaligned": {
+    "output": "|a|b‸b|\n|-+--|\n|ddd|e|\n"
+  },
+  "insert rule: missing closing bar": {
+    "output": "| a   | ‸bb |\n|-----+----|\n| ddd | e  |\n"
+  },
+  "insert rule: empty fields": {
+    "output": "| a |  | c‸ |\n|---+--+---|\n"
+  },
+  "insert rule: zero-width field": {
+    "output": "|a‸||c|\n|-|+-|\n"
+  },
+  "insert rule: no final newline": {
+    "output": "| a | bb ‸|\n| ddd | e ||-----+---|\n"
+  },
+  "insert rule: no final newline, cursor at end": {
+    "output": "| a | bb |\n| ddd | e |‸\n|-----+---|\n"
+  },
+  "insert rule: no final newline, first row": {
+    "output": "| a | b‸b |\n|---+----|\n| ddd | e |"
+  },
+  "insert rule: indented": {
+    "output": "  | a | b‸b |\n  |---+----|\n  | ddd | e |\n"
+  },
+  "insert rule: wide characters": {
+    "output": "| 日本 | a‸ |\n|------+---|\n"
+  },
+  "insert rule: before the first bar": {
+    "output": "‸| a | bb |\n|---+----|\n"
+  },
+  "insert rule above: above a row": {
+    "output": "| a | bb |\n|-----+---|\n| ddd | e‸ |\n"
+  },
+  "insert rule above: above the first row": {
+    "output": "|---+----|\n| a | b‸b |\n| ddd | e |\n"
+  },
+  "insert rule above: no final newline": {
+    "output": "| a | bb |\n|-----+---|\n| ddd | e‸ |"
+  },
+  "rule and move: mid table": {
+    "output": "| a   | bb |\n|-----+----|\n| ‸ddd | e  |\n"
+  },
+  "rule and move: last row": {
+    "output": "| a   | bb |\n| ddd | e  |\n|-----+----|\n| ‸    |    |\n"
+  },
+  "rule and move: before a rule": {
+    "output": "| a   | bb |\n|-----+----|\n| ‸    |    |\n|-----+----|\n| ddd | e  |\n"
+  },
+  "rule and move: no final newline": {
+    "output": "| a   | bb |   |           |\n| ddd | e  |   | -----+--- |\n| ‸    |    |   |           |\n"
+  },
+  "rule and move: unaligned": {
+    "output": "| a   | bb |\n|-----+----|\n| ‸ddd | e  |\n"
+  },
+  "rule and move: text after the table": {
+    "output": "| a | bb |\n|---+----|\n| ‸  |    |\nafter\n"
+  },
+  "rule and move, same column: mid table": {
+    "output": "| a   | bb |\n|-----+----|\n| ddd | ‸e  |\n"
+  },
+  "rule and move, same column: last row": {
+    "output": "| a   | bb |\n| ddd | e  |\n|-----+----|\n|     | ‸   |\n"
+  },
+  "insert column: in a list item": {
+    "output": "- item\n  | a   | ‸  | bb |\n  | ddd |   | e  |\n"
+  },
+  "delete column: zero-width table": {
+    "output": "| ‸  |\n|   |\n"
+  },
+  "move column left: wide characters": {
+    "output": "| ‸a  | 日本 |\n| yy | x    |\n"
+  },
+  "move column right: on a rule": {
+    "output": "| bb | a |\n|----+---|\n| e  | ‸d |\n"
+  },
+  "move column right: after the last bar": {
+    "output": "| a | bb | c |‸\n| ddd | e | ff |\n",
+    "error": "Not in table data field"
+  },
+  "kill row: in a list item": {
+    "output": "- item\n  | d‸dd | e |\n- next\n"
+  },
+  "kill row: tab indentation": {
+    "output": "\t| d‸dd | e |\n"
+  },
+  "move row up: ragged": {
+    "output": "|ddd|e‸|\n|a|\n"
+  },
+  "move row down: a rule": {
+    "output": "| a | bb |\n| ddd | e |\n|---+--‸--|\n"
+  },
+  "insert row: in a list item": {
+    "output": "- item\n  | ‸  |    |\n  | a | bb |\n- next\n"
+  },
+  "insert row: two formula marks": {
+    "output": "| ‸$ |   |\n| $ | a |\n| * | b |\n"
+  },
+  "insert rule: in a list item": {
+    "output": "- item\n  | a | b‸b |\n  |---+----|\n- next\n"
+  },
+  "insert rule: tab in a field": {
+    "output": "| a\tb | c‸ |\n|----------+---|\n"
+  },
+  "rule and move: on a rule": {
+    "output": "| a   | bb |\n|-----+----|\n|-----+----|\n| ‸ddd | e  |\n"
+  },
+  "rule and move: does not jump over a rule when told": {
+    "output": "| a   | bb |\n|-----+----|\n| ‸    |    |\n|-----+----|\n| ddd | e  |\n"
+  },
+  "rule and move: formulas shift": {
+    "output": "| a | b |\n| 1 | 2 |\n|---+---|\n| ‸  |   |\n#+TBLFM: @2$2=@1$1\n",
+    "message": "The formulas in #+TBLFM have been updated"
+  },
+  "kill row: only row, formulas stay": {
+    "output": "#+T‸BLFM: @1$1=3::@2$1=4\n"
+  },
+  "kill row: only row under a blank line, formulas stay": {
+    "output": "‸\n#+TBLFM: @1$1=3::@2$1=4\n"
+  },
+  "kill row: only row under text": {
+    "output": "tex‸t\n#+TBLFM: @1$1=4\n",
+    "message": "The formulas in #+TBLFM have been updated"
+  },
+  "insert row: line with a tab in a field": {
+    "output": "| ‸          |\n| a\tb |\n| c         |\n"
+  }
+}

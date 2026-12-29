@@ -1,0 +1,22 @@
+#+TITLE: Windows line endings
+#+TODO: TODO WAIT | DONE
+
+* TODO Heading :tag:
+** WAIT [#B] Keyword from this file :x:y:
+SCHEDULED: <2026-12-28 Mon>
+:PROPERTIES:
+:ID: abc
+:END:
+Paragraph line one
+line two
+
+- item
+  continued
+- [X] done
+
+| a | b |
+#+TBLFM: $2=$1
+# comment
+# second line
+: fixed
+: width

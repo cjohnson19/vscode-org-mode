@@ -1,0 +1,149 @@
+{
+  "emphasis": {
+    "html": "<p>\nSome <b>bold</b>, <i>italic</i>, <span class=\"underline\">underline</span>, <del>strike</del>, <code>verbatim</code> and <code>code</code> text.\n</p>\n"
+  },
+  "nested emphasis": {
+    "html": "<p>\nA <b><i>bold italic</i></b> and <span class=\"underline\"><b>underlined bold</b></span> with <b>bold <code>code</code> inside</b>.\n</p>\n"
+  },
+  "emphasis across lines": {
+    "html": "<p>\nA <b>bold that\nspans</b> two lines and <i>italic\ntoo</i>.\n</p>\n"
+  },
+  "emphasis that is not": {
+    "html": "<p>\nA * b * and a/b/c and 2*3*4 and snake<sub>case</sub><sub>name</sub> and <code>a</code> b=.\n</p>\n"
+  },
+  "escaping": {
+    "html": "<p>\nTom &amp; Jerry &lt;tag&gt; \"quoted\" 'single' a &gt; b &lt; c.\n</p>\n"
+  },
+  "verbatim keeps markup": {
+    "html": "<p>\n<code>&lt;b&gt; &amp; *not bold*</code> and <code>a &lt; b</code>.\n</p>\n"
+  },
+  "special strings": {
+    "html": "<p>\nAn en&#x2013;dash, an em&#x2014;dash, ellipsis&#x2026; and a soft&#x00ad;hyphen. Also &#x2013; alone and -&#x2014; four.\n</p>\n"
+  },
+  "entities": {
+    "html": "<p>\n&alpha; &beta;x &rarr; &nbsp; &copy; 2026 &Agrave; &le; &quot; \\unknownthing &pi;r and &alpha;<sub>1</sub>.\n</p>\n"
+  },
+  "subscript and superscript": {
+    "html": "<p>\nH<sub>2O</sub> and x<sup>2</sup> and a<sub>i,j</sub> and e<sup>-x</sup> and x<sub>y</sub><sub>z</sub> and A<sup>*</sup> and a<sub>b</sub><sup>c</sup>.\n</p>\n"
+  },
+  "subscript needs a word before": {
+    "html": "<p>\n_nothing and ^nothing and a _b and (x)<sub>1</sub>.\n</p>\n"
+  },
+  "line breaks": {
+    "html": "<p>\nFirst line<br />\nsecond line <br />\nthird line.\n</p>\n"
+  },
+  "line break not at end": {
+    "html": "<p>\nA \\\\ in the middle.\n</p>\n"
+  },
+  "timestamps": {
+    "html": "<p>\nActive <span class=\"timestamp-wrapper\"><span class=\"timestamp\">&lt;2026-03-04 Wed&gt; </span></span> inactive <span class=\"timestamp-wrapper\"><span class=\"timestamp\">[2026-03-04 Wed 12:30] </span></span> range <span class=\"timestamp-wrapper\"><span class=\"timestamp\">&lt;2026-03-04 Wed&gt;&#x2013;&lt;2026-03-06 Fri&gt; </span></span> time range <span class=\"timestamp-wrapper\"><span class=\"timestamp\">&lt;2026-03-04 Wed 10:00-12:00&gt; </span></span> repeater <span class=\"timestamp-wrapper\"><span class=\"timestamp\">&lt;2026-03-04 Wed +1w&gt;</span></span>.\n</p>\n"
+  },
+  "timestamp alone": {
+    "html": "<p>\n<span class=\"timestamp-wrapper\"><span class=\"timestamp\">&lt;2026-03-04 Wed&gt;</span></span>\n</p>\n"
+  },
+  "timestamps alone on lines": {
+    "html": "<p>\n<span class=\"timestamp-wrapper\"><span class=\"timestamp\">&lt;2026-03-04 Wed&gt;</span></span>\n<span class=\"timestamp-wrapper\"><span class=\"timestamp\">[2026-03-05 Thu]</span></span>\n</p>\n"
+  },
+  "plain links": {
+    "html": "<p>\nSee <a href=\"https://orgmode.org\">https://orgmode.org</a> and <a href=\"http://example.com/a?b=c&amp;d=e\">http://example.com/a?b=c&amp;d=e</a> or <a href=\"mailto:someone@example.org\">mailto:someone@example.org</a> now.\n</p>\n"
+  },
+  "angle links": {
+    "html": "<p>\nSee <a href=\"https://orgmode.org/manual/\">https://orgmode.org/manual/</a> and <a href=\"mailto:a@b.c\">mailto:a@b.c</a>.\n</p>\n"
+  },
+  "bracket links": {
+    "html": "<p>\nA <a href=\"https://orgmode.org\">link <b>with</b> markup</a> and <a href=\"https://orgmode.org\">https://orgmode.org</a> bare.\n</p>\n"
+  },
+  "link with special characters": {
+    "html": "<p>\n<a href=\"https://example.com/a%20b?q=x&amp;y=%22z%22\">desc</a> and <a href=\"https://example.com/%C3%BC\">u</a>.\n</p>\n"
+  },
+  "file links": {
+    "html": "<p>\n<a href=\"notes.html\">notes</a> <a href=\"notes.html\">notes.html</a> <a href=\"file:///abs/path/doc.pdf\">pdf</a> <a href=\"./rel/doc.txt\">./rel/doc.txt</a> <a href=\"other.html#custom\">other</a> <a href=\"a b.txt\">a b.txt</a>.\n</p>\n"
+  },
+  "image links": {
+    "html": "<p>\n<img src=\"img/cat.png\" alt=\"cat.png\" /> and <img src=\"https://example.com/dog.jpg\" alt=\"dog.jpg\" /> and <img src=\"pic.svg\" alt=\"pic.svg\" class=\"org-svg\" />.\n</p>\n"
+  },
+  "image link with description": {
+    "html": "<p>\n<a href=\"img/cat.png\">a cat</a> and <a href=\"https://example.com\"><img src=\"img/cat.png\" alt=\"cat.png\" /></a> and <a href=\"https://example.com\"><img src=\"https://example.com/dog.jpg\" alt=\"dog.jpg\" /></a>.\n</p>\n"
+  },
+  "image alone in paragraph": {
+    "html": "\n<div id=\"orgf81f700\" class=\"figure\">\n<p><img src=\"img/cat.png\" alt=\"cat.png\" />\n</p>\n</div>\n"
+  },
+  "captioned image": {
+    "html": "\n<div id=\"orgb09e408\" class=\"figure\">\n<p><img src=\"img/cat.png\" alt=\"cat.png\" />\n</p>\n<p><span class=\"figure-number\">Figure 1: </span>A cat</p>\n</div>\n\n<p>\nSee <a href=\"#orgb09e408\">1</a>.\n</p>\n"
+  },
+  "image attributes": {
+    "html": "\n<div id=\"orgdedf0d4\" class=\"figure\">\n<p><img src=\"img/cat.png\" alt=\"A &quot;quoted&quot; cat\" width=\"300\" />\n</p>\n</div>\n"
+  },
+  "link attributes": {
+    "html": "<p class=\"external\" target=\"_blank\">\nA <a href=\"https://orgmode.org\" class=\"external\" target=\"_blank\">first</a> and <a href=\"https://example.com\">second</a> link.\n</p>\n"
+  },
+  "targets and fuzzy links": {
+    "html": "<p>\nA <a id=\"org561a6ec\"></a> here. Jump to <a href=\"#org561a6ec\">No description for this link</a> or <a href=\"#org561a6ec\">there</a>.\n</p>\n"
+  },
+  "radio targets": {
+    "html": "<p>\nA <a id=\"org029ba84\">radio word</a> defined. Later <a href=\"#org029ba84\">radio word</a> appears and <a href=\"#org029ba84\">Radio Word</a> too.\n</p>\n"
+  },
+  "mailto and other types": {
+    "html": "<p>\n<a href=\"mailto:me@example.org\">Mail me</a> <a href=\"news:comp.emacs\">news:comp.emacs</a> <a href=\"ftp://ftp.example.org/file\">ftp://ftp.example.org/file</a> <a href=\"https://doi.org/10.1000/182\">https://doi.org/10.1000/182</a> <a href=\"https://doi.org/10.1000/182\">a paper</a>.\n</p>\n"
+  },
+  "footnotes": {
+    "html": "<p>\nText with a note<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup> and another<sup><a id=\"fnr.name\" class=\"footref\" href=\"#fn.name\" role=\"doc-backlink\">2</a></sup>.\n</p>\n<div id=\"footnotes\">\n<h2 class=\"footnotes\">Footnotes: </h2>\n<div id=\"text-footnotes\">\n\n<div class=\"footdef\"><sup><a id=\"fn.1\" class=\"footnum\" href=\"#fnr.1\" role=\"doc-backlink\">1</a></sup> <div class=\"footpara\" role=\"doc-footnote\"><p class=\"footpara\">\nThe first note.\n</p></div></div>\n\n<div class=\"footdef\"><sup><a id=\"fn.name\" class=\"footnum\" href=\"#fnr.name\" role=\"doc-backlink\">2</a></sup> <div class=\"footpara\" role=\"doc-footnote\"><p class=\"footpara\">\nThe named note with <b>bold</b>.\n</p></div></div>\n\n\n</div>\n</div>"
+  },
+  "footnote referenced twice": {
+    "html": "<p>\nOne<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup> two<sup><a id=\"fnr.1.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup> three<sup><a id=\"fnr.1.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup>.\n</p>\n<div id=\"footnotes\">\n<h2 class=\"footnotes\">Footnotes: </h2>\n<div id=\"text-footnotes\">\n\n<div class=\"footdef\"><sup><a id=\"fn.1\" class=\"footnum\" href=\"#fnr.1\" role=\"doc-backlink\">1</a></sup> <div class=\"footpara\" role=\"doc-footnote\"><p class=\"footpara\">\nShared.\n</p></div></div>\n\n\n</div>\n</div>"
+  },
+  "adjacent footnotes": {
+    "html": "<p>\nBoth<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup><sup>, </sup><sup><a id=\"fnr.2\" class=\"footref\" href=\"#fn.2\" role=\"doc-backlink\">2</a></sup> here.\n</p>\n<div id=\"footnotes\">\n<h2 class=\"footnotes\">Footnotes: </h2>\n<div id=\"text-footnotes\">\n\n<div class=\"footdef\"><sup><a id=\"fn.1\" class=\"footnum\" href=\"#fnr.1\" role=\"doc-backlink\">1</a></sup> <div class=\"footpara\" role=\"doc-footnote\"><p class=\"footpara\">\nOne.\n</p></div></div>\n\n<div class=\"footdef\"><sup><a id=\"fn.2\" class=\"footnum\" href=\"#fnr.2\" role=\"doc-backlink\">2</a></sup> <div class=\"footpara\" role=\"doc-footnote\"><p class=\"footpara\">\nTwo.\n</p></div></div>\n\n\n</div>\n</div>"
+  },
+  "inline footnotes": {
+    "html": "<p>\nAn inline<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup> and a labeled<sup><a id=\"fnr.lab\" class=\"footref\" href=\"#fn.lab\" role=\"doc-backlink\">2</a></sup> reused<sup><a id=\"fnr.lab.2\" class=\"footref\" href=\"#fn.lab\" role=\"doc-backlink\">2</a></sup>.\n</p>\n<div id=\"footnotes\">\n<h2 class=\"footnotes\">Footnotes: </h2>\n<div id=\"text-footnotes\">\n\n<div class=\"footdef\"><sup><a id=\"fn.1\" class=\"footnum\" href=\"#fnr.1\" role=\"doc-backlink\">1</a></sup> <div class=\"footpara\" role=\"doc-footnote\"><p class=\"footpara\">anonymous <i>note</i></p></div></div>\n\n<div class=\"footdef\"><sup><a id=\"fn.lab\" class=\"footnum\" href=\"#fnr.lab\" role=\"doc-backlink\">2</a></sup> <div class=\"footpara\" role=\"doc-footnote\"><p class=\"footpara\">labeled note</p></div></div>\n\n\n</div>\n</div>"
+  },
+  "nested footnotes": {
+    "html": "<p>\nOuter<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup> and later<sup><a id=\"fnr.3\" class=\"footref\" href=\"#fn.3\" role=\"doc-backlink\">3</a></sup>.\n</p>\n<div id=\"footnotes\">\n<h2 class=\"footnotes\">Footnotes: </h2>\n<div id=\"text-footnotes\">\n\n<div class=\"footdef\"><sup><a id=\"fn.1\" class=\"footnum\" href=\"#fnr.1\" role=\"doc-backlink\">1</a></sup> <div class=\"footpara\" role=\"doc-footnote\"><p class=\"footpara\">\nHas inner<sup><a id=\"fnr.2\" class=\"footref\" href=\"#fn.2\" role=\"doc-backlink\">2</a></sup> reference.\n</p></div></div>\n\n<div class=\"footdef\"><sup><a id=\"fn.2\" class=\"footnum\" href=\"#fnr.2\" role=\"doc-backlink\">2</a></sup> <div class=\"footpara\" role=\"doc-footnote\"><p class=\"footpara\">\nInner.\n</p></div></div>\n\n<div class=\"footdef\"><sup><a id=\"fn.3\" class=\"footnum\" href=\"#fnr.3\" role=\"doc-backlink\">3</a></sup> <div class=\"footpara\" role=\"doc-footnote\"><p class=\"footpara\">\nLast.\n</p></div></div>\n\n\n</div>\n</div>"
+  },
+  "footnote with several paragraphs": {
+    "html": "<p>\nText<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup>.\n</p>\n<div id=\"footnotes\">\n<h2 class=\"footnotes\">Footnotes: </h2>\n<div id=\"text-footnotes\">\n\n<div class=\"footdef\"><sup><a id=\"fn.1\" class=\"footnum\" href=\"#fnr.1\" role=\"doc-backlink\">1</a></sup> <div class=\"footpara\" role=\"doc-footnote\"><p class=\"footpara\">\nFirst paragraph.\n</p>\n\n<p class=\"footpara\">\nSecond paragraph with a list:\n</p>\n<ul class=\"org-ul\">\n<li>a</li>\n<li>b</li>\n</ul></div></div>\n\n\n</div>\n</div>"
+  },
+  "undefined footnote": {
+    "error": "Definition not found for footnote missing"
+  },
+  "export snippets": {
+    "html": "<p>\nText <span class=\"x\">raw</span> and gone and .\n</p>\n"
+  },
+  "inline source": {
+    "html": "<p>\nCall and .\n</p>\n"
+  },
+  "latex fragments": {
+    "html": "<p>\nInline \\(a < b\\) and \\(c > d\\) and display \\[e = mc^2\\] and \\[x\\] and \\begin{equation}y\\end{equation}.\n</p>\n"
+  },
+  "statistics cookies": {
+    "html": "<p>\nProgress <code>[1/3]</code> and <code>[33%]</code> done.\n</p>\n"
+  },
+  "non-breaking and unicode": {
+    "html": "<p>\nCafé — naïve ☃ 日本語 text.\n</p>\n"
+  },
+  "code with trailing space": {
+    "html": "<p>\nA <code>code</code> , <code>verb</code>.\n</p>\n"
+  },
+  "link then punctuation": {
+    "html": "<p>\nVisit <a href=\"https://orgmode.org\">Org</a>. And (<a href=\"https://orgmode.org\">https://orgmode.org</a>) too.\n</p>\n"
+  },
+  "broken fuzzy link": {
+    "error": "Org export aborted.  Unable to resolve link: \"nowhere\"\nSee ‘org-export-with-broken-links’"
+  },
+  "custom id link without heading": {
+    "error": "Org export aborted.  Unable to resolve link: \"missing\"\nSee ‘org-export-with-broken-links’"
+  },
+  "file link to a heading of another file": {
+    "error": "Org export aborted.  Unable to resolve link: \"No match for fuzzy expression: *Heading\"\nSee ‘org-export-with-broken-links’"
+  },
+  "zero width space escapes": {
+    "html": "<p>\nA <code>nil</code>​s and <b>bold</b>​text and in​<i>word</i>​markup and *​not bold*.\n</p>\n"
+  },
+  "continuation lines after objects": {
+    "html": "<ul class=\"org-ul\">\n<li>Edit <code>local.mk</code> to change the value of <code>LANGUAGES</code>\nto remove \"sh\" and <b>include</b>\n\"shell\".</li>\n<li>plain\n   deeper continuation\nand back</li>\n</ul>\n"
+  },
+  "info links": {
+    "html": "<p>\n<a href=\"https://www.gnu.org/software/emacs/manual/html_mono/org.html#Repeating-commands\">\"Repeating commands\"</a> and <a href=\"https://www.gnu.org/software/emacs/manual/html_mono/elisp.html#Coding-Conventions\">elisp#Coding Conventions</a> and <a href=\"https://www.gnu.org/software/libc/manual/html_mono/libc.html#Top\">libc</a> and <a href=\"mymanual.html#g_t1st-node_003a-a_002fb\">mymanual#1st node: a/b</a> and <a href=\"https://www.gnu.org/software/emacs/manual/html_mono/emacs.html#Top\">emacs#Top</a> and <a href=\"https://www.gnu.org/manual/manual.html#Top\"></a>.\n</p>\n"
+  }
+}

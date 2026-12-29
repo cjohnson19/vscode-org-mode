@@ -1,0 +1,84 @@
+:PROPERTIES:
+:TITLE: file level
+:END:
+
+:DRAWER:
+contents
+:END:
+
+* TODO Planned
+SCHEDULED: <2026-12-28 Mon +1w> DEADLINE: <2026-12-31 Thu -2d>
+:PROPERTIES:
+:CUSTOM_ID: planned
+:Effort:   1:30
+:EMPTY:
+:WITH+: appended
+:END:
+:LOGBOOK:
+CLOCK: [2026-12-27 Sun 10:00]--[2026-12-27 Sun 11:30] =>  1:30
+CLOCK: [2026-12-28 Mon 09:00]
+- Note taken on [2026-12-27 Sun 12:00] \\
+  a note
+:END:
+Body.
+* DONE Closed
+CLOSED: [2026-12-27 Sun 11:30]
+* Drawer directly under the heading
+:PROPERTIES:
+:END:
+* Planning must be on the first line
+
+SCHEDULED: <2026-12-28 Mon>
+* Property drawer must follow directly
+Text first.
+:PROPERTIES:
+:A: 1
+:END:
+* Second planning line is a paragraph
+SCHEDULED: <2026-12-28 Mon>
+DEADLINE: <2026-12-29 Tue>
+* Lowercase keyword
+scheduled: <2026-12-28 Mon>
+* Planning then two property drawers
+DEADLINE: <2026-12-29 Tue>
+:PROPERTIES:
+:A: 1
+:END:
+:PROPERTIES:
+:B: 2
+:END:
+* Malformed property drawer
+:PROPERTIES:
+not a property
+:END:
+* Drawer starting with a blank line
+:NOTES:
+
+text after the blank line
+:END:
+* Unclosed drawer
+:LOGBOOK:
+never closed
+* Clocks
+CLOCK: [2026-12-27 Sun 10:00]--[2026-12-27 Sun 11:30] =>  1:30
+CLOCK: [2026-12-27 Sun 10:00]
+CLOCK: =>  0:15
+CLOCK: [2026-12-27 Sun 10:00]--[2026-12-27 Sun 11:30]
+CLOCK: not a clock
+clock: [2026-12-27 Sun 10:00]
+  CLOCK: [2026-12-27 Sun 10:00]--[2026-12-27 Sun 11:30] => 25:00
+
+* Timestamps in planning
+SCHEDULED: <2026-12-28 Mon 10:00-11:00> DEADLINE: <2026-12-28 Mon>--<2026-12-29 Tue> CLOSED: [2026-12-27 Sun]
+* Planning with no timestamp
+SCHEDULED: tomorrow
+* Drawer names
+:with-dash_and_underscore:
+x
+:END:
+:1:
+numeric
+:end:
+:not a drawer:
+: END :
+:END:

@@ -1,0 +1,42 @@
+* Plain heading
+Body text.
+** TODO Second level with keyword
+*** DONE [#A] Third level with priority :work:home:
+* [#B] Priority without keyword
+* COMMENT Commented subtree
+Hidden from export.
+* TODO [#C] COMMENT Keyword, priority and comment :ARCHIVE:
+* NEXT is not a keyword here
+* TODOx is not a keyword either
+* DONE
+* TODO
+* COMMENT
+* COMMENTS are plain text
+* todo lowercase is plain text
+* [#A]
+* [#AB] Not a priority
+* Priority in the middle [#A] is text
+* Tags need no space before them:tight:
+* Tag characters :a_b:c@d:e#f:g%h:
+* Not tags :a b:
+* Not tags either :a:b
+* Trailing text after tags :a: x
+* Empty tag between :a::b:
+* :onlytags:
+* [1/2] Statistics cookie [50%]
+*bold* is a paragraph, not a heading
+*
+**
+*** Jump down two levels
+** Back up
+***** Five stars
+
+
+* Blank lines above stay with the previous subtree
+
+
+
+* Heading whose subtree is only blank lines
+
+** Child after one blank line
+* Last heading, no newline at end

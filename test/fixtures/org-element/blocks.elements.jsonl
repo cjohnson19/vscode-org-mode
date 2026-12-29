@@ -1,0 +1,51 @@
+{"oracle":"org-element","org":"9.7.11","emacs":"30.2"}
+{"type":"org-data","begin":0,"end":1479,"postAffiliated":0,"contentsBegin":0,"contentsEnd":1479,"postBlank":0}
+{"type":"section","begin":0,"end":1390,"postAffiliated":0,"contentsBegin":0,"contentsEnd":1390,"postBlank":0}
+{"type":"src-block","begin":0,"end":72,"postAffiliated":0,"contentsBegin":null,"contentsEnd":null,"postBlank":1,"language":"python","parameters":":results output :exports both"}
+{"type":"src-block","begin":72,"end":158,"postAffiliated":72,"contentsBegin":null,"contentsEnd":null,"postBlank":1,"language":"emacs-lisp","parameters":":tangle yes"}
+{"type":"src-block","begin":158,"end":193,"postAffiliated":158,"contentsBegin":null,"contentsEnd":null,"postBlank":1,"language":null,"parameters":null}
+{"type":"src-block","begin":193,"end":247,"postAffiliated":193,"contentsBegin":null,"contentsEnd":null,"postBlank":1,"language":"sh","parameters":null}
+{"type":"src-block","begin":247,"end":293,"postAffiliated":247,"contentsBegin":null,"contentsEnd":null,"postBlank":1,"language":"c","parameters":null}
+{"type":"example-block","begin":293,"end":358,"postAffiliated":293,"contentsBegin":null,"contentsEnd":null,"postBlank":1}
+{"type":"export-block","begin":358,"end":403,"postAffiliated":358,"contentsBegin":null,"contentsEnd":null,"postBlank":1,"backend":"HTML"}
+{"type":"export-block","begin":403,"end":443,"postAffiliated":403,"contentsBegin":null,"contentsEnd":null,"postBlank":1,"backend":null}
+{"type":"comment-block","begin":443,"end":482,"postAffiliated":443,"contentsBegin":null,"contentsEnd":null,"postBlank":1}
+{"type":"verse-block","begin":482,"end":543,"postAffiliated":482,"contentsBegin":496,"contentsEnd":530,"postBlank":1}
+{"type":"center-block","begin":543,"end":606,"postAffiliated":543,"contentsBegin":558,"contentsEnd":592,"postBlank":1}
+{"type":"paragraph","begin":558,"end":578,"postAffiliated":558,"contentsBegin":558,"contentsEnd":577,"postBlank":1}
+{"type":"plain-list","begin":578,"end":592,"postAffiliated":578,"contentsBegin":578,"contentsEnd":592,"postBlank":0,"listType":"unordered"}
+{"type":"item","begin":578,"end":592,"postAffiliated":578,"contentsBegin":580,"contentsEnd":592,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":580,"end":592,"postAffiliated":580,"contentsBegin":580,"contentsEnd":592,"postBlank":0}
+{"type":"quote-block","begin":606,"end":685,"postAffiliated":606,"contentsBegin":620,"contentsEnd":672,"postBlank":1}
+{"type":"paragraph","begin":620,"end":637,"postAffiliated":620,"contentsBegin":620,"contentsEnd":637,"postBlank":0}
+{"type":"src-block","begin":637,"end":672,"postAffiliated":637,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"language":"js","parameters":null}
+{"type":"quote-block","begin":685,"end":712,"postAffiliated":685,"contentsBegin":null,"contentsEnd":null,"postBlank":1}
+{"type":"quote-block","begin":712,"end":765,"postAffiliated":712,"contentsBegin":726,"contentsEnd":752,"postBlank":1}
+{"type":"paragraph","begin":726,"end":727,"postAffiliated":726,"contentsBegin":726,"contentsEnd":727,"postBlank":1}
+{"type":"paragraph","begin":727,"end":752,"postAffiliated":727,"contentsBegin":727,"contentsEnd":752,"postBlank":0}
+{"type":"quote-block","begin":765,"end":822,"postAffiliated":765,"contentsBegin":779,"contentsEnd":809,"postBlank":1}
+{"type":"paragraph","begin":779,"end":781,"postAffiliated":779,"contentsBegin":779,"contentsEnd":780,"postBlank":2}
+{"type":"paragraph","begin":781,"end":809,"postAffiliated":781,"contentsBegin":781,"contentsEnd":809,"postBlank":0}
+{"type":"special-block","begin":822,"end":867,"postAffiliated":822,"contentsBegin":838,"contentsEnd":852,"postBlank":1,"blockType":"warning","parameters":null}
+{"type":"paragraph","begin":838,"end":852,"postAffiliated":838,"contentsBegin":838,"contentsEnd":852,"postBlank":0}
+{"type":"special-block","begin":867,"end":952,"postAffiliated":867,"contentsBegin":907,"contentsEnd":937,"postBlank":1,"blockType":"details","parameters":"Click to expand :open t"}
+{"type":"paragraph","begin":907,"end":937,"postAffiliated":907,"contentsBegin":907,"contentsEnd":937,"postBlank":0}
+{"type":"dynamic-block","begin":952,"end":1024,"postAffiliated":952,"contentsBegin":996,"contentsEnd":1016,"postBlank":1,"blockName":"clocktable","arguments":":scope file :maxlevel 2"}
+{"type":"table","begin":996,"end":1016,"postAffiliated":996,"contentsBegin":996,"contentsEnd":1016,"postBlank":0,"tableType":"org","tblfm":[]}
+{"type":"table-row","begin":996,"end":1016,"postAffiliated":996,"contentsBegin":997,"contentsEnd":1015,"postBlank":0,"rowType":"standard"}
+{"type":"dynamic-block","begin":1024,"end":1046,"postAffiliated":1024,"contentsBegin":null,"contentsEnd":null,"postBlank":1,"blockName":"empty","arguments":null}
+{"type":"dynamic-block","begin":1046,"end":1102,"postAffiliated":1046,"contentsBegin":1075,"contentsEnd":1094,"postBlank":1,"blockName":"name","arguments":null}
+{"type":"paragraph","begin":1075,"end":1094,"postAffiliated":1075,"contentsBegin":1075,"contentsEnd":1094,"postBlank":0}
+{"type":"src-block","begin":1102,"end":1212,"postAffiliated":1102,"contentsBegin":null,"contentsEnd":null,"postBlank":1,"language":"python","parameters":null}
+{"type":"paragraph","begin":1212,"end":1225,"postAffiliated":1212,"contentsBegin":1212,"contentsEnd":1224,"postBlank":1}
+{"type":"src-block","begin":1225,"end":1267,"postAffiliated":1225,"contentsBegin":null,"contentsEnd":null,"postBlank":1,"language":"ruby","parameters":null}
+{"type":"paragraph","begin":1267,"end":1272,"postAffiliated":1267,"contentsBegin":1267,"contentsEnd":1272,"postBlank":0}
+{"type":"quote-block","begin":1272,"end":1328,"postAffiliated":1272,"contentsBegin":1286,"contentsEnd":1316,"postBlank":0}
+{"type":"paragraph","begin":1286,"end":1316,"postAffiliated":1286,"contentsBegin":1286,"contentsEnd":1316,"postBlank":0}
+{"type":"paragraph","begin":1328,"end":1390,"postAffiliated":1328,"contentsBegin":1328,"contentsEnd":1389,"postBlank":1}
+{"type":"headline","begin":1390,"end":1435,"postAffiliated":1390,"contentsBegin":1419,"contentsEnd":1435,"postBlank":0,"level":1,"rawValue":"Heading cuts a block short","todoKeyword":null,"todoType":null,"priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"section","begin":1419,"end":1435,"postAffiliated":1419,"contentsBegin":1419,"contentsEnd":1435,"postBlank":0}
+{"type":"paragraph","begin":1419,"end":1435,"postAffiliated":1419,"contentsBegin":1419,"contentsEnd":1435,"postBlank":0}
+{"type":"headline","begin":1435,"end":1479,"postAffiliated":1435,"contentsBegin":1465,"contentsEnd":1479,"postBlank":0,"level":1,"rawValue":"this star line is a heading","todoKeyword":null,"todoType":null,"priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"section","begin":1465,"end":1479,"postAffiliated":1465,"contentsBegin":1465,"contentsEnd":1479,"postBlank":0}
+{"type":"paragraph","begin":1465,"end":1479,"postAffiliated":1465,"contentsBegin":1465,"contentsEnd":1479,"postBlank":0}

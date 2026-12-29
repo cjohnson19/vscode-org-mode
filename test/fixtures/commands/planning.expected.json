@@ -1,0 +1,1361 @@
+{
+  "schedule '': bare heading": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue>\nbody\n",
+    "message": "Scheduled to <2027-01-05 Tue>"
+  },
+  "schedule '+1d': bare heading": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-06 Wed>\nbody\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule ' ++1d': bare heading": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-06 Wed>\nbody\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule 'fri 10:00': bare heading": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-08 Fri 10:00>\nbody\n",
+    "message": "Scheduled to <2027-01-08 Fri 10:00>"
+  },
+  "schedule '2/15 11am-1pm' over the default: bare heading": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-02-15 Mon 11:00-13:00>\nbody\n",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove schedule: bare heading": {
+    "output": "* TODO Task‸\nbody\n",
+    "message": "Entry was not scheduled"
+  },
+  "deadline '': bare heading": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-01-05 Tue>\nbody\n",
+    "message": "Deadline on <2027-01-05 Tue>"
+  },
+  "deadline '+1d': bare heading": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-01-06 Wed>\nbody\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline ' ++1d': bare heading": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-01-06 Wed>\nbody\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline 'fri 10:00': bare heading": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-01-08 Fri 10:00>\nbody\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00>"
+  },
+  "deadline '2/15 11am-1pm' over the default: bare heading": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-02-15 Mon 11:00-13:00>\nbody\n",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove deadline: bare heading": {
+    "output": "* TODO Task‸\nbody\n",
+    "message": "Entry had no deadline to remove"
+  },
+  "schedule '': from the body": {
+    "output": "* Task\nSCHEDULED: <2027-01-05 Tue>\nsome ‸body\n",
+    "message": "Scheduled to <2027-01-05 Tue>"
+  },
+  "schedule '+1d': from the body": {
+    "output": "* Task\nSCHEDULED: <2027-01-06 Wed>\nsome ‸body\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule ' ++1d': from the body": {
+    "output": "* Task\nSCHEDULED: <2027-01-06 Wed>\nsome ‸body\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule 'fri 10:00': from the body": {
+    "output": "* Task\nSCHEDULED: <2027-01-08 Fri 10:00>\nsome ‸body\n",
+    "message": "Scheduled to <2027-01-08 Fri 10:00>"
+  },
+  "schedule '2/15 11am-1pm' over the default: from the body": {
+    "output": "* Task\nSCHEDULED: <2027-02-15 Mon 11:00-13:00>\nsome ‸body\n",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove schedule: from the body": {
+    "output": "* Task\nsome ‸body\n",
+    "message": "Entry was not scheduled"
+  },
+  "deadline '': from the body": {
+    "output": "* Task\nDEADLINE: <2027-01-05 Tue>\nsome ‸body\n",
+    "message": "Deadline on <2027-01-05 Tue>"
+  },
+  "deadline '+1d': from the body": {
+    "output": "* Task\nDEADLINE: <2027-01-06 Wed>\nsome ‸body\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline ' ++1d': from the body": {
+    "output": "* Task\nDEADLINE: <2027-01-06 Wed>\nsome ‸body\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline 'fri 10:00': from the body": {
+    "output": "* Task\nDEADLINE: <2027-01-08 Fri 10:00>\nsome ‸body\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00>"
+  },
+  "deadline '2/15 11am-1pm' over the default: from the body": {
+    "output": "* Task\nDEADLINE: <2027-02-15 Mon 11:00-13:00>\nsome ‸body\n",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove deadline: from the body": {
+    "output": "* Task\nsome ‸body\n",
+    "message": "Entry had no deadline to remove"
+  },
+  "schedule '': last line": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-05 Tue>",
+    "message": "Scheduled to <2027-01-05 Tue>"
+  },
+  "schedule '+1d': last line": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-06 Wed>",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule ' ++1d': last line": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-06 Wed>",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule 'fri 10:00': last line": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-08 Fri 10:00>",
+    "message": "Scheduled to <2027-01-08 Fri 10:00>"
+  },
+  "schedule '2/15 11am-1pm' over the default: last line": {
+    "output": "* Task‸\nSCHEDULED: <2027-02-15 Mon 11:00-13:00>",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove schedule: last line": {
+    "output": "* Task‸",
+    "message": "Entry was not scheduled"
+  },
+  "deadline '': last line": {
+    "output": "* Task‸\nDEADLINE: <2027-01-05 Tue>",
+    "message": "Deadline on <2027-01-05 Tue>"
+  },
+  "deadline '+1d': last line": {
+    "output": "* Task‸\nDEADLINE: <2027-01-06 Wed>",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline ' ++1d': last line": {
+    "output": "* Task‸\nDEADLINE: <2027-01-06 Wed>",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline 'fri 10:00': last line": {
+    "output": "* Task‸\nDEADLINE: <2027-01-08 Fri 10:00>",
+    "message": "Deadline on <2027-01-08 Fri 10:00>"
+  },
+  "deadline '2/15 11am-1pm' over the default: last line": {
+    "output": "* Task‸\nDEADLINE: <2027-02-15 Mon 11:00-13:00>",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove deadline: last line": {
+    "output": "* Task‸",
+    "message": "Entry had no deadline to remove"
+  },
+  "schedule '': heading then end": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-05 Tue>\n",
+    "message": "Scheduled to <2027-01-05 Tue>"
+  },
+  "schedule '+1d': heading then end": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-06 Wed>\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule ' ++1d': heading then end": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-06 Wed>\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule 'fri 10:00': heading then end": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-08 Fri 10:00>\n",
+    "message": "Scheduled to <2027-01-08 Fri 10:00>"
+  },
+  "schedule '2/15 11am-1pm' over the default: heading then end": {
+    "output": "* Task‸\nSCHEDULED: <2027-02-15 Mon 11:00-13:00>\n",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove schedule: heading then end": {
+    "output": "* Task‸\n",
+    "message": "Entry was not scheduled"
+  },
+  "deadline '': heading then end": {
+    "output": "* Task‸\nDEADLINE: <2027-01-05 Tue>\n",
+    "message": "Deadline on <2027-01-05 Tue>"
+  },
+  "deadline '+1d': heading then end": {
+    "output": "* Task‸\nDEADLINE: <2027-01-06 Wed>\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline ' ++1d': heading then end": {
+    "output": "* Task‸\nDEADLINE: <2027-01-06 Wed>\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline 'fri 10:00': heading then end": {
+    "output": "* Task‸\nDEADLINE: <2027-01-08 Fri 10:00>\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00>"
+  },
+  "deadline '2/15 11am-1pm' over the default: heading then end": {
+    "output": "* Task‸\nDEADLINE: <2027-02-15 Mon 11:00-13:00>\n",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove deadline: heading then end": {
+    "output": "* Task‸\n",
+    "message": "Entry had no deadline to remove"
+  },
+  "schedule '': nested entry": {
+    "output": "* A\n** B\nSCHEDULED: <2027-01-05 Tue>\ntext‸\n** C\n",
+    "message": "Scheduled to <2027-01-05 Tue>"
+  },
+  "schedule '+1d': nested entry": {
+    "output": "* A\n** B\nSCHEDULED: <2027-01-06 Wed>\ntext‸\n** C\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule ' ++1d': nested entry": {
+    "output": "* A\n** B\nSCHEDULED: <2027-01-06 Wed>\ntext‸\n** C\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule 'fri 10:00': nested entry": {
+    "output": "* A\n** B\nSCHEDULED: <2027-01-08 Fri 10:00>\ntext‸\n** C\n",
+    "message": "Scheduled to <2027-01-08 Fri 10:00>"
+  },
+  "schedule '2/15 11am-1pm' over the default: nested entry": {
+    "output": "* A\n** B\nSCHEDULED: <2027-02-15 Mon 11:00-13:00>\ntext‸\n** C\n",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove schedule: nested entry": {
+    "output": "* A\n** B\ntext‸\n** C\n",
+    "message": "Entry was not scheduled"
+  },
+  "deadline '': nested entry": {
+    "output": "* A\n** B\nDEADLINE: <2027-01-05 Tue>\ntext‸\n** C\n",
+    "message": "Deadline on <2027-01-05 Tue>"
+  },
+  "deadline '+1d': nested entry": {
+    "output": "* A\n** B\nDEADLINE: <2027-01-06 Wed>\ntext‸\n** C\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline ' ++1d': nested entry": {
+    "output": "* A\n** B\nDEADLINE: <2027-01-06 Wed>\ntext‸\n** C\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline 'fri 10:00': nested entry": {
+    "output": "* A\n** B\nDEADLINE: <2027-01-08 Fri 10:00>\ntext‸\n** C\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00>"
+  },
+  "deadline '2/15 11am-1pm' over the default: nested entry": {
+    "output": "* A\n** B\nDEADLINE: <2027-02-15 Mon 11:00-13:00>\ntext‸\n** C\n",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove deadline: nested entry": {
+    "output": "* A\n** B\ntext‸\n** C\n",
+    "message": "Entry had no deadline to remove"
+  },
+  "schedule '': blank line after heading": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-05 Tue>\n\nbody\n",
+    "message": "Scheduled to <2027-01-05 Tue>"
+  },
+  "schedule '+1d': blank line after heading": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-06 Wed>\n\nbody\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule ' ++1d': blank line after heading": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-06 Wed>\n\nbody\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule 'fri 10:00': blank line after heading": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-08 Fri 10:00>\n\nbody\n",
+    "message": "Scheduled to <2027-01-08 Fri 10:00>"
+  },
+  "schedule '2/15 11am-1pm' over the default: blank line after heading": {
+    "output": "* Task‸\nSCHEDULED: <2027-02-15 Mon 11:00-13:00>\n\nbody\n",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove schedule: blank line after heading": {
+    "output": "* Task‸\n\nbody\n",
+    "message": "Entry was not scheduled"
+  },
+  "deadline '': blank line after heading": {
+    "output": "* Task‸\nDEADLINE: <2027-01-05 Tue>\n\nbody\n",
+    "message": "Deadline on <2027-01-05 Tue>"
+  },
+  "deadline '+1d': blank line after heading": {
+    "output": "* Task‸\nDEADLINE: <2027-01-06 Wed>\n\nbody\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline ' ++1d': blank line after heading": {
+    "output": "* Task‸\nDEADLINE: <2027-01-06 Wed>\n\nbody\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline 'fri 10:00': blank line after heading": {
+    "output": "* Task‸\nDEADLINE: <2027-01-08 Fri 10:00>\n\nbody\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00>"
+  },
+  "deadline '2/15 11am-1pm' over the default: blank line after heading": {
+    "output": "* Task‸\nDEADLINE: <2027-02-15 Mon 11:00-13:00>\n\nbody\n",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove deadline: blank line after heading": {
+    "output": "* Task‸\n\nbody\n",
+    "message": "Entry had no deadline to remove"
+  },
+  "schedule '': property drawer": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-05 Tue>\n:PROPERTIES:\n:ID: 1\n:END:\n",
+    "message": "Scheduled to <2027-01-05 Tue>"
+  },
+  "schedule '+1d': property drawer": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-06 Wed>\n:PROPERTIES:\n:ID: 1\n:END:\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule ' ++1d': property drawer": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-06 Wed>\n:PROPERTIES:\n:ID: 1\n:END:\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule 'fri 10:00': property drawer": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-08 Fri 10:00>\n:PROPERTIES:\n:ID: 1\n:END:\n",
+    "message": "Scheduled to <2027-01-08 Fri 10:00>"
+  },
+  "schedule '2/15 11am-1pm' over the default: property drawer": {
+    "output": "* Task‸\nSCHEDULED: <2027-02-15 Mon 11:00-13:00>\n:PROPERTIES:\n:ID: 1\n:END:\n",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove schedule: property drawer": {
+    "output": "* Task‸\n:PROPERTIES:\n:ID: 1\n:END:\n",
+    "message": "Entry was not scheduled"
+  },
+  "deadline '': property drawer": {
+    "output": "* Task‸\nDEADLINE: <2027-01-05 Tue>\n:PROPERTIES:\n:ID: 1\n:END:\n",
+    "message": "Deadline on <2027-01-05 Tue>"
+  },
+  "deadline '+1d': property drawer": {
+    "output": "* Task‸\nDEADLINE: <2027-01-06 Wed>\n:PROPERTIES:\n:ID: 1\n:END:\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline ' ++1d': property drawer": {
+    "output": "* Task‸\nDEADLINE: <2027-01-06 Wed>\n:PROPERTIES:\n:ID: 1\n:END:\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline 'fri 10:00': property drawer": {
+    "output": "* Task‸\nDEADLINE: <2027-01-08 Fri 10:00>\n:PROPERTIES:\n:ID: 1\n:END:\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00>"
+  },
+  "deadline '2/15 11am-1pm' over the default: property drawer": {
+    "output": "* Task‸\nDEADLINE: <2027-02-15 Mon 11:00-13:00>\n:PROPERTIES:\n:ID: 1\n:END:\n",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove deadline: property drawer": {
+    "output": "* Task‸\n:PROPERTIES:\n:ID: 1\n:END:\n",
+    "message": "Entry had no deadline to remove"
+  },
+  "schedule '': scheduled": {
+    "output": "* Task\nSCHEDULED: <2027-03-10 Wed>\n‸body\n",
+    "message": "Scheduled to <2027-03-10 Wed>"
+  },
+  "schedule '+1d': scheduled": {
+    "output": "* Task\nSCHEDULED: <2027-01-06 Wed>\n‸body\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule ' ++1d': scheduled": {
+    "output": "* Task\nSCHEDULED: <2027-03-11 Thu>\n‸body\n",
+    "message": "Scheduled to <2027-03-11 Thu>"
+  },
+  "schedule 'fri 10:00': scheduled": {
+    "output": "* Task\nSCHEDULED: <2027-01-08 Fri 10:00>\n‸body\n",
+    "message": "Scheduled to <2027-01-08 Fri 10:00>"
+  },
+  "schedule '2/15 11am-1pm' over the default: scheduled": {
+    "output": "* Task\nSCHEDULED: <2027-02-15 Mon 11:00-13:00>\n‸body\n",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove schedule: scheduled": {
+    "output": "* Task\n‸body\n",
+    "message": "Entry is no longer scheduled."
+  },
+  "deadline '': scheduled": {
+    "output": "* Task\nDEADLINE: <2027-01-05 Tue> SCHEDULED: <2027-03-10 Wed>\n‸body\n",
+    "message": "Deadline on <2027-01-05 Tue>"
+  },
+  "deadline '+1d': scheduled": {
+    "output": "* Task\nDEADLINE: <2027-01-06 Wed> SCHEDULED: <2027-03-10 Wed>\n‸body\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline ' ++1d': scheduled": {
+    "output": "* Task\nDEADLINE: <2027-01-06 Wed> SCHEDULED: <2027-03-10 Wed>\n‸body\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline 'fri 10:00': scheduled": {
+    "output": "* Task\nDEADLINE: <2027-01-08 Fri 10:00> SCHEDULED: <2027-03-10 Wed>\n‸body\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00>"
+  },
+  "deadline '2/15 11am-1pm' over the default: scheduled": {
+    "output": "* Task\nDEADLINE: <2027-02-15 Mon 11:00-13:00> SCHEDULED: <2027-03-10 Wed>\n‸body\n",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove deadline: scheduled": {
+    "output": "* Task\nSCHEDULED: <2027-03-10 Wed>\n‸body\n",
+    "message": "Entry had no deadline to remove"
+  },
+  "schedule '': scheduled with time": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-10 Wed 14:30>\n",
+    "message": "Scheduled to <2027-03-10 Wed 14:30>"
+  },
+  "schedule '+1d': scheduled with time": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-10 Wed>\n",
+    "message": "Scheduled to <2027-03-10 Wed>"
+  },
+  "schedule ' ++1d': scheduled with time": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-10 Wed 14:30>\n",
+    "message": "Scheduled to <2027-03-10 Wed 14:30>"
+  },
+  "schedule 'fri 10:00': scheduled with time": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-10 Wed 10:00>\n",
+    "message": "Scheduled to <2027-03-10 Wed 10:00>"
+  },
+  "schedule '2/15 11am-1pm' over the default: scheduled with time": {
+    "output": "* Task‸\nSCHEDULED: <2027-02-15 Mon 11:00-13:00>\n",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove schedule: scheduled with time": {
+    "output": "* Task‸\n",
+    "message": "Entry is no longer scheduled."
+  },
+  "deadline '': scheduled with time": {
+    "output": "* Task‸\nDEADLINE: <2027-01-05 Tue> SCHEDULED: <2027-03-10 Wed 14:30>\n",
+    "message": "Deadline on <2027-01-05 Tue>"
+  },
+  "deadline '+1d': scheduled with time": {
+    "output": "* Task‸\nDEADLINE: <2027-01-06 Wed> SCHEDULED: <2027-03-10 Wed 14:30>\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline ' ++1d': scheduled with time": {
+    "output": "* Task‸\nDEADLINE: <2027-01-06 Wed> SCHEDULED: <2027-03-10 Wed 14:30>\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline 'fri 10:00': scheduled with time": {
+    "output": "* Task‸\nDEADLINE: <2027-01-08 Fri 10:00> SCHEDULED: <2027-03-10 Wed 14:30>\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00>"
+  },
+  "deadline '2/15 11am-1pm' over the default: scheduled with time": {
+    "output": "* Task‸\nDEADLINE: <2027-02-15 Mon 11:00-13:00> SCHEDULED: <2027-03-10 Wed 14:30>\n",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove deadline: scheduled with time": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-10 Wed 14:30>\n",
+    "message": "Entry had no deadline to remove"
+  },
+  "schedule '': scheduled with time range": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-10 Wed 14:30-16:00>\n",
+    "message": "Scheduled to <2027-03-10 Wed 14:30-16:00>"
+  },
+  "schedule '+1d': scheduled with time range": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-10 Wed-16:00>\n",
+    "message": "Scheduled to <2027-03-10 Wed-16:00>"
+  },
+  "schedule ' ++1d': scheduled with time range": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-10 Wed 14:30-16:00>\n",
+    "message": "Scheduled to <2027-03-10 Wed 14:30-16:00>"
+  },
+  "schedule 'fri 10:00': scheduled with time range": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-10 Wed 10:00>\n",
+    "message": "Scheduled to <2027-03-10 Wed 10:00>"
+  },
+  "schedule '2/15 11am-1pm' over the default: scheduled with time range": {
+    "output": "* Task‸\nSCHEDULED: <2027-02-15 Mon 11:00-13:00>\n",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove schedule: scheduled with time range": {
+    "output": "* Task‸\n",
+    "message": "Entry is no longer scheduled."
+  },
+  "deadline '': scheduled with time range": {
+    "output": "* Task‸\nDEADLINE: <2027-01-05 Tue> SCHEDULED: <2027-03-10 Wed 14:30-16:00>\n",
+    "message": "Deadline on <2027-01-05 Tue>"
+  },
+  "deadline '+1d': scheduled with time range": {
+    "output": "* Task‸\nDEADLINE: <2027-01-06 Wed> SCHEDULED: <2027-03-10 Wed 14:30-16:00>\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline ' ++1d': scheduled with time range": {
+    "output": "* Task‸\nDEADLINE: <2027-01-06 Wed> SCHEDULED: <2027-03-10 Wed 14:30-16:00>\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline 'fri 10:00': scheduled with time range": {
+    "output": "* Task‸\nDEADLINE: <2027-01-08 Fri 10:00> SCHEDULED: <2027-03-10 Wed 14:30-16:00>\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00>"
+  },
+  "deadline '2/15 11am-1pm' over the default: scheduled with time range": {
+    "output": "* Task‸\nDEADLINE: <2027-02-15 Mon 11:00-13:00> SCHEDULED: <2027-03-10 Wed 14:30-16:00>\n",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove deadline: scheduled with time range": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-10 Wed 14:30-16:00>\n",
+    "message": "Entry had no deadline to remove"
+  },
+  "schedule '': scheduled with repeater": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-10 Wed +1w>\n",
+    "message": "Scheduled to <2027-03-10 Wed +1w>"
+  },
+  "schedule '+1d': scheduled with repeater": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-06 Wed +1w>\n",
+    "message": "Scheduled to <2027-01-06 Wed +1w>"
+  },
+  "schedule ' ++1d': scheduled with repeater": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-11 Thu +1w>\n",
+    "message": "Scheduled to <2027-03-11 Thu +1w>"
+  },
+  "schedule 'fri 10:00': scheduled with repeater": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-08 Fri 10:00 +1w>\n",
+    "message": "Scheduled to <2027-01-08 Fri 10:00 +1w>"
+  },
+  "schedule '2/15 11am-1pm' over the default: scheduled with repeater": {
+    "output": "* Task‸\nSCHEDULED: <2027-02-15 Mon 11:00-13:00 +1w>\n",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00 +1w>"
+  },
+  "remove schedule: scheduled with repeater": {
+    "output": "* Task‸\n",
+    "message": "Entry is no longer scheduled."
+  },
+  "deadline '': scheduled with repeater": {
+    "output": "* Task‸\nDEADLINE: <2027-01-05 Tue> SCHEDULED: <2027-03-10 Wed +1w>\n",
+    "message": "Deadline on <2027-01-05 Tue>"
+  },
+  "deadline '+1d': scheduled with repeater": {
+    "output": "* Task‸\nDEADLINE: <2027-01-06 Wed> SCHEDULED: <2027-03-10 Wed +1w>\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline ' ++1d': scheduled with repeater": {
+    "output": "* Task‸\nDEADLINE: <2027-01-06 Wed> SCHEDULED: <2027-03-10 Wed +1w>\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline 'fri 10:00': scheduled with repeater": {
+    "output": "* Task‸\nDEADLINE: <2027-01-08 Fri 10:00> SCHEDULED: <2027-03-10 Wed +1w>\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00>"
+  },
+  "deadline '2/15 11am-1pm' over the default: scheduled with repeater": {
+    "output": "* Task‸\nDEADLINE: <2027-02-15 Mon 11:00-13:00> SCHEDULED: <2027-03-10 Wed +1w>\n",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove deadline: scheduled with repeater": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-10 Wed +1w>\n",
+    "message": "Entry had no deadline to remove"
+  },
+  "schedule '': scheduled with catch-up repeater": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-10 Wed 08:00 ++1m>\n",
+    "message": "Scheduled to <2027-03-10 Wed 08:00 ++1m>"
+  },
+  "schedule '+1d': scheduled with catch-up repeater": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-10 Wed ++1m>\n",
+    "message": "Scheduled to <2027-03-10 Wed ++1m>"
+  },
+  "schedule ' ++1d': scheduled with catch-up repeater": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-10 Wed 08:00 ++1m>\n",
+    "message": "Scheduled to <2027-03-10 Wed 08:00 ++1m>"
+  },
+  "schedule 'fri 10:00': scheduled with catch-up repeater": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-10 Wed 10:00 ++1m>\n",
+    "message": "Scheduled to <2027-03-10 Wed 10:00 ++1m>"
+  },
+  "schedule '2/15 11am-1pm' over the default: scheduled with catch-up repeater": {
+    "output": "* Task‸\nSCHEDULED: <2027-02-15 Mon 11:00-13:00 ++1m>\n",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00 ++1m>"
+  },
+  "remove schedule: scheduled with catch-up repeater": {
+    "output": "* Task‸\n",
+    "message": "Entry is no longer scheduled."
+  },
+  "deadline '': scheduled with catch-up repeater": {
+    "output": "* Task‸\nDEADLINE: <2027-01-05 Tue> SCHEDULED: <2027-03-10 Wed 08:00 ++1m>\n",
+    "message": "Deadline on <2027-01-05 Tue>"
+  },
+  "deadline '+1d': scheduled with catch-up repeater": {
+    "output": "* Task‸\nDEADLINE: <2027-01-06 Wed> SCHEDULED: <2027-03-10 Wed 08:00 ++1m>\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline ' ++1d': scheduled with catch-up repeater": {
+    "output": "* Task‸\nDEADLINE: <2027-01-06 Wed> SCHEDULED: <2027-03-10 Wed 08:00 ++1m>\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline 'fri 10:00': scheduled with catch-up repeater": {
+    "output": "* Task‸\nDEADLINE: <2027-01-08 Fri 10:00> SCHEDULED: <2027-03-10 Wed 08:00 ++1m>\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00>"
+  },
+  "deadline '2/15 11am-1pm' over the default: scheduled with catch-up repeater": {
+    "output": "* Task‸\nDEADLINE: <2027-02-15 Mon 11:00-13:00> SCHEDULED: <2027-03-10 Wed 08:00 ++1m>\n",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove deadline: scheduled with catch-up repeater": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-10 Wed 08:00 ++1m>\n",
+    "message": "Entry had no deadline to remove"
+  },
+  "schedule '': scheduled with delay": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-10 Wed -2d>\n",
+    "message": "Scheduled to <2027-03-10 Wed -2d>"
+  },
+  "schedule '+1d': scheduled with delay": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-06 Wed -2d>\n",
+    "message": "Scheduled to <2027-01-06 Wed -2d>"
+  },
+  "schedule ' ++1d': scheduled with delay": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-11 Thu -2d>\n",
+    "message": "Scheduled to <2027-03-11 Thu -2d>"
+  },
+  "schedule 'fri 10:00': scheduled with delay": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-08 Fri 10:00 -2d>\n",
+    "message": "Scheduled to <2027-01-08 Fri 10:00 -2d>"
+  },
+  "schedule '2/15 11am-1pm' over the default: scheduled with delay": {
+    "output": "* Task‸\nSCHEDULED: <2027-02-15 Mon 11:00-13:00 -2d>\n",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00 -2d>"
+  },
+  "remove schedule: scheduled with delay": {
+    "output": "* Task‸\n",
+    "message": "Entry is no longer scheduled."
+  },
+  "deadline '': scheduled with delay": {
+    "output": "* Task‸\nDEADLINE: <2027-01-05 Tue> SCHEDULED: <2027-03-10 Wed -2d>\n",
+    "message": "Deadline on <2027-01-05 Tue>"
+  },
+  "deadline '+1d': scheduled with delay": {
+    "output": "* Task‸\nDEADLINE: <2027-01-06 Wed> SCHEDULED: <2027-03-10 Wed -2d>\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline ' ++1d': scheduled with delay": {
+    "output": "* Task‸\nDEADLINE: <2027-01-06 Wed> SCHEDULED: <2027-03-10 Wed -2d>\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline 'fri 10:00': scheduled with delay": {
+    "output": "* Task‸\nDEADLINE: <2027-01-08 Fri 10:00> SCHEDULED: <2027-03-10 Wed -2d>\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00>"
+  },
+  "deadline '2/15 11am-1pm' over the default: scheduled with delay": {
+    "output": "* Task‸\nDEADLINE: <2027-02-15 Mon 11:00-13:00> SCHEDULED: <2027-03-10 Wed -2d>\n",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove deadline: scheduled with delay": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-10 Wed -2d>\n",
+    "message": "Entry had no deadline to remove"
+  },
+  "schedule '': deadline": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-05 Tue> DEADLINE: <2027-03-12 Fri>\n",
+    "message": "Scheduled to <2027-01-05 Tue>"
+  },
+  "schedule '+1d': deadline": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-03-12 Fri>\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule ' ++1d': deadline": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-03-12 Fri>\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule 'fri 10:00': deadline": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-08 Fri 10:00> DEADLINE: <2027-03-12 Fri>\n",
+    "message": "Scheduled to <2027-01-08 Fri 10:00>"
+  },
+  "schedule '2/15 11am-1pm' over the default: deadline": {
+    "output": "* Task‸\nSCHEDULED: <2027-02-15 Mon 11:00-13:00> DEADLINE: <2027-03-12 Fri>\n",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove schedule: deadline": {
+    "output": "* Task‸\nDEADLINE: <2027-03-12 Fri>\n",
+    "message": "Entry was not scheduled"
+  },
+  "deadline '': deadline": {
+    "output": "* Task‸\nDEADLINE: <2027-03-12 Fri>\n",
+    "message": "Deadline on <2027-03-12 Fri>"
+  },
+  "deadline '+1d': deadline": {
+    "output": "* Task‸\nDEADLINE: <2027-01-06 Wed>\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline ' ++1d': deadline": {
+    "output": "* Task‸\nDEADLINE: <2027-03-13 Sat>\n",
+    "message": "Deadline on <2027-03-13 Sat>"
+  },
+  "deadline 'fri 10:00': deadline": {
+    "output": "* Task‸\nDEADLINE: <2027-01-08 Fri 10:00>\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00>"
+  },
+  "deadline '2/15 11am-1pm' over the default: deadline": {
+    "output": "* Task‸\nDEADLINE: <2027-02-15 Mon 11:00-13:00>\n",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove deadline: deadline": {
+    "output": "* Task‸\n",
+    "message": "Entry no longer has a deadline."
+  },
+  "schedule '': deadline with repeater and warning": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-05 Tue> DEADLINE: <2027-03-12 Fri +1y -3d>\n",
+    "message": "Scheduled to <2027-01-05 Tue>"
+  },
+  "schedule '+1d': deadline with repeater and warning": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-03-12 Fri +1y -3d>\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule ' ++1d': deadline with repeater and warning": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-03-12 Fri +1y -3d>\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule 'fri 10:00': deadline with repeater and warning": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-08 Fri 10:00> DEADLINE: <2027-03-12 Fri +1y -3d>\n",
+    "message": "Scheduled to <2027-01-08 Fri 10:00>"
+  },
+  "schedule '2/15 11am-1pm' over the default: deadline with repeater and warning": {
+    "output": "* Task‸\nSCHEDULED: <2027-02-15 Mon 11:00-13:00> DEADLINE: <2027-03-12 Fri +1y -3d>\n",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove schedule: deadline with repeater and warning": {
+    "output": "* Task‸\nDEADLINE: <2027-03-12 Fri +1y -3d>\n",
+    "message": "Entry was not scheduled"
+  },
+  "deadline '': deadline with repeater and warning": {
+    "output": "* Task‸\nDEADLINE: <2027-03-12 Fri +1y -3d>\n",
+    "message": "Deadline on <2027-03-12 Fri +1y -3d>"
+  },
+  "deadline '+1d': deadline with repeater and warning": {
+    "output": "* Task‸\nDEADLINE: <2027-01-06 Wed +1y -3d>\n",
+    "message": "Deadline on <2027-01-06 Wed +1y -3d>"
+  },
+  "deadline ' ++1d': deadline with repeater and warning": {
+    "output": "* Task‸\nDEADLINE: <2027-03-13 Sat +1y -3d>\n",
+    "message": "Deadline on <2027-03-13 Sat +1y -3d>"
+  },
+  "deadline 'fri 10:00': deadline with repeater and warning": {
+    "output": "* Task‸\nDEADLINE: <2027-01-08 Fri 10:00 +1y -3d>\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00 +1y -3d>"
+  },
+  "deadline '2/15 11am-1pm' over the default: deadline with repeater and warning": {
+    "output": "* Task‸\nDEADLINE: <2027-02-15 Mon 11:00-13:00 +1y -3d>\n",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00 +1y -3d>"
+  },
+  "remove deadline: deadline with repeater and warning": {
+    "output": "* Task‸\n",
+    "message": "Entry no longer has a deadline."
+  },
+  "schedule '': deadline with habit repeater": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-05 Tue> DEADLINE: <2027-03-12 Fri .+2d/4d>\n",
+    "message": "Scheduled to <2027-01-05 Tue>"
+  },
+  "schedule '+1d': deadline with habit repeater": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-03-12 Fri .+2d/4d>\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule ' ++1d': deadline with habit repeater": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-03-12 Fri .+2d/4d>\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule 'fri 10:00': deadline with habit repeater": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-08 Fri 10:00> DEADLINE: <2027-03-12 Fri .+2d/4d>\n",
+    "message": "Scheduled to <2027-01-08 Fri 10:00>"
+  },
+  "schedule '2/15 11am-1pm' over the default: deadline with habit repeater": {
+    "output": "* Task‸\nSCHEDULED: <2027-02-15 Mon 11:00-13:00> DEADLINE: <2027-03-12 Fri .+2d/4d>\n",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove schedule: deadline with habit repeater": {
+    "output": "* Task‸\nDEADLINE: <2027-03-12 Fri .+2d/4d>\n",
+    "message": "Entry was not scheduled"
+  },
+  "deadline '': deadline with habit repeater": {
+    "output": "* Task‸\nDEADLINE: <2027-03-12 Fri .+2d/4d>\n",
+    "message": "Deadline on <2027-03-12 Fri .+2d/4d>"
+  },
+  "deadline '+1d': deadline with habit repeater": {
+    "output": "* Task‸\nDEADLINE: <2027-01-06 Wed .+2d/4d>\n",
+    "message": "Deadline on <2027-01-06 Wed .+2d/4d>"
+  },
+  "deadline ' ++1d': deadline with habit repeater": {
+    "output": "* Task‸\nDEADLINE: <2027-03-13 Sat .+2d/4d>\n",
+    "message": "Deadline on <2027-03-13 Sat .+2d/4d>"
+  },
+  "deadline 'fri 10:00': deadline with habit repeater": {
+    "output": "* Task‸\nDEADLINE: <2027-01-08 Fri 10:00 .+2d/4d>\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00 .+2d/4d>"
+  },
+  "deadline '2/15 11am-1pm' over the default: deadline with habit repeater": {
+    "output": "* Task‸\nDEADLINE: <2027-02-15 Mon 11:00-13:00 .+2d/4d>\n",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00 .+2d/4d>"
+  },
+  "remove deadline: deadline with habit repeater": {
+    "output": "* Task‸\n",
+    "message": "Entry no longer has a deadline."
+  },
+  "schedule '': deadline and scheduled": {
+    "output": "* Task\nSCHEDULED: <2027-03-10 Wed> DEADLINE: <2027-03-12 Fri>\nbo‸dy\n",
+    "message": "Scheduled to <2027-03-10 Wed>"
+  },
+  "schedule '+1d': deadline and scheduled": {
+    "output": "* Task\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-03-12 Fri>\nbo‸dy\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule ' ++1d': deadline and scheduled": {
+    "output": "* Task\nSCHEDULED: <2027-03-11 Thu> DEADLINE: <2027-03-12 Fri>\nbo‸dy\n",
+    "message": "Scheduled to <2027-03-11 Thu>"
+  },
+  "schedule 'fri 10:00': deadline and scheduled": {
+    "output": "* Task\nSCHEDULED: <2027-01-08 Fri 10:00> DEADLINE: <2027-03-12 Fri>\nbo‸dy\n",
+    "message": "Scheduled to <2027-01-08 Fri 10:00>"
+  },
+  "schedule '2/15 11am-1pm' over the default: deadline and scheduled": {
+    "output": "* Task\nSCHEDULED: <2027-02-15 Mon 11:00-13:00> DEADLINE: <2027-03-12 Fri>\nbo‸dy\n",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove schedule: deadline and scheduled": {
+    "output": "* Task\nDEADLINE: <2027-03-12 Fri>\nbo‸dy\n",
+    "message": "Entry is no longer scheduled."
+  },
+  "deadline '': deadline and scheduled": {
+    "output": "* Task\nDEADLINE: <2027-03-12 Fri> SCHEDULED: <2027-03-10 Wed>\nbo‸dy\n",
+    "message": "Deadline on <2027-03-12 Fri>"
+  },
+  "deadline '+1d': deadline and scheduled": {
+    "output": "* Task\nDEADLINE: <2027-01-06 Wed> SCHEDULED: <2027-03-10 Wed>\nbo‸dy\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline ' ++1d': deadline and scheduled": {
+    "output": "* Task\nDEADLINE: <2027-03-13 Sat> SCHEDULED: <2027-03-10 Wed>\nbo‸dy\n",
+    "message": "Deadline on <2027-03-13 Sat>"
+  },
+  "deadline 'fri 10:00': deadline and scheduled": {
+    "output": "* Task\nDEADLINE: <2027-01-08 Fri 10:00> SCHEDULED: <2027-03-10 Wed>\nbo‸dy\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00>"
+  },
+  "deadline '2/15 11am-1pm' over the default: deadline and scheduled": {
+    "output": "* Task\nDEADLINE: <2027-02-15 Mon 11:00-13:00> SCHEDULED: <2027-03-10 Wed>\nbo‸dy\n",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove deadline: deadline and scheduled": {
+    "output": "* Task\nSCHEDULED: <2027-03-10 Wed>\nbo‸dy\n",
+    "message": "Entry no longer has a deadline."
+  },
+  "schedule '': scheduled and deadline": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-10 Wed> DEADLINE: <2027-03-12 Fri>\n",
+    "message": "Scheduled to <2027-03-10 Wed>"
+  },
+  "schedule '+1d': scheduled and deadline": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-03-12 Fri>\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule ' ++1d': scheduled and deadline": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-11 Thu> DEADLINE: <2027-03-12 Fri>\n",
+    "message": "Scheduled to <2027-03-11 Thu>"
+  },
+  "schedule 'fri 10:00': scheduled and deadline": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-08 Fri 10:00> DEADLINE: <2027-03-12 Fri>\n",
+    "message": "Scheduled to <2027-01-08 Fri 10:00>"
+  },
+  "schedule '2/15 11am-1pm' over the default: scheduled and deadline": {
+    "output": "* Task‸\nSCHEDULED: <2027-02-15 Mon 11:00-13:00> DEADLINE: <2027-03-12 Fri>\n",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove schedule: scheduled and deadline": {
+    "output": "* Task‸\nDEADLINE: <2027-03-12 Fri>\n",
+    "message": "Entry is no longer scheduled."
+  },
+  "deadline '': scheduled and deadline": {
+    "output": "* Task‸\nDEADLINE: <2027-03-12 Fri> SCHEDULED: <2027-03-10 Wed>\n",
+    "message": "Deadline on <2027-03-12 Fri>"
+  },
+  "deadline '+1d': scheduled and deadline": {
+    "output": "* Task‸\nDEADLINE: <2027-01-06 Wed> SCHEDULED: <2027-03-10 Wed>\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline ' ++1d': scheduled and deadline": {
+    "output": "* Task‸\nDEADLINE: <2027-03-13 Sat> SCHEDULED: <2027-03-10 Wed>\n",
+    "message": "Deadline on <2027-03-13 Sat>"
+  },
+  "deadline 'fri 10:00': scheduled and deadline": {
+    "output": "* Task‸\nDEADLINE: <2027-01-08 Fri 10:00> SCHEDULED: <2027-03-10 Wed>\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00>"
+  },
+  "deadline '2/15 11am-1pm' over the default: scheduled and deadline": {
+    "output": "* Task‸\nDEADLINE: <2027-02-15 Mon 11:00-13:00> SCHEDULED: <2027-03-10 Wed>\n",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove deadline: scheduled and deadline": {
+    "output": "* Task‸\nSCHEDULED: <2027-03-10 Wed>\n",
+    "message": "Entry no longer has a deadline."
+  },
+  "schedule '': closed": {
+    "output": "* DONE Task‸\nSCHEDULED: <2027-01-05 Tue>\n",
+    "message": "Scheduled to <2027-01-05 Tue>"
+  },
+  "schedule '+1d': closed": {
+    "output": "* DONE Task‸\nSCHEDULED: <2027-01-06 Wed>\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule ' ++1d': closed": {
+    "output": "* DONE Task‸\nSCHEDULED: <2027-01-06 Wed>\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule 'fri 10:00': closed": {
+    "output": "* DONE Task‸\nSCHEDULED: <2027-01-08 Fri 10:00>\n",
+    "message": "Scheduled to <2027-01-08 Fri 10:00>"
+  },
+  "schedule '2/15 11am-1pm' over the default: closed": {
+    "output": "* DONE Task‸\nSCHEDULED: <2027-02-15 Mon 11:00-13:00>\n",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove schedule: closed": {
+    "output": "* DONE Task‸\nCLOSED: [2027-01-04 Mon 10:00]\n",
+    "message": "Entry was not scheduled"
+  },
+  "deadline '': closed": {
+    "output": "* DONE Task‸\nDEADLINE: <2027-01-05 Tue>\n",
+    "message": "Deadline on <2027-01-05 Tue>"
+  },
+  "deadline '+1d': closed": {
+    "output": "* DONE Task‸\nDEADLINE: <2027-01-06 Wed>\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline ' ++1d': closed": {
+    "output": "* DONE Task‸\nDEADLINE: <2027-01-06 Wed>\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline 'fri 10:00': closed": {
+    "output": "* DONE Task‸\nDEADLINE: <2027-01-08 Fri 10:00>\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00>"
+  },
+  "deadline '2/15 11am-1pm' over the default: closed": {
+    "output": "* DONE Task‸\nDEADLINE: <2027-02-15 Mon 11:00-13:00>\n",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove deadline: closed": {
+    "output": "* DONE Task‸\nCLOSED: [2027-01-04 Mon 10:00]\n",
+    "message": "Entry had no deadline to remove"
+  },
+  "schedule '': closed and scheduled": {
+    "output": "* DONE Task‸\nSCHEDULED: <2027-03-10 Wed>\n",
+    "message": "Scheduled to <2027-03-10 Wed>"
+  },
+  "schedule '+1d': closed and scheduled": {
+    "output": "* DONE Task‸\nSCHEDULED: <2027-01-06 Wed>\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule ' ++1d': closed and scheduled": {
+    "output": "* DONE Task‸\nSCHEDULED: <2027-03-11 Thu>\n",
+    "message": "Scheduled to <2027-03-11 Thu>"
+  },
+  "schedule 'fri 10:00': closed and scheduled": {
+    "output": "* DONE Task‸\nSCHEDULED: <2027-01-08 Fri 10:00>\n",
+    "message": "Scheduled to <2027-01-08 Fri 10:00>"
+  },
+  "schedule '2/15 11am-1pm' over the default: closed and scheduled": {
+    "output": "* DONE Task‸\nSCHEDULED: <2027-02-15 Mon 11:00-13:00>\n",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove schedule: closed and scheduled": {
+    "output": "* DONE Task‸\nCLOSED: [2027-01-04 Mon 10:00]\n",
+    "message": "Entry is no longer scheduled."
+  },
+  "deadline '': closed and scheduled": {
+    "output": "* DONE Task‸\nDEADLINE: <2027-01-05 Tue> SCHEDULED: <2027-03-10 Wed>\n",
+    "message": "Deadline on <2027-01-05 Tue>"
+  },
+  "deadline '+1d': closed and scheduled": {
+    "output": "* DONE Task‸\nDEADLINE: <2027-01-06 Wed> SCHEDULED: <2027-03-10 Wed>\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline ' ++1d': closed and scheduled": {
+    "output": "* DONE Task‸\nDEADLINE: <2027-01-06 Wed> SCHEDULED: <2027-03-10 Wed>\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline 'fri 10:00': closed and scheduled": {
+    "output": "* DONE Task‸\nDEADLINE: <2027-01-08 Fri 10:00> SCHEDULED: <2027-03-10 Wed>\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00>"
+  },
+  "deadline '2/15 11am-1pm' over the default: closed and scheduled": {
+    "output": "* DONE Task‸\nDEADLINE: <2027-02-15 Mon 11:00-13:00> SCHEDULED: <2027-03-10 Wed>\n",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove deadline: closed and scheduled": {
+    "output": "* DONE Task‸\nCLOSED: [2027-01-04 Mon 10:00] SCHEDULED: <2027-03-10 Wed>\n",
+    "message": "Entry had no deadline to remove"
+  },
+  "schedule '': closed and deadline": {
+    "output": "* DONE Task‸\nSCHEDULED: <2027-01-05 Tue> DEADLINE: <2027-03-12 Fri>\n",
+    "message": "Scheduled to <2027-01-05 Tue>"
+  },
+  "schedule '+1d': closed and deadline": {
+    "output": "* DONE Task‸\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-03-12 Fri>\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule ' ++1d': closed and deadline": {
+    "output": "* DONE Task‸\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-03-12 Fri>\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule 'fri 10:00': closed and deadline": {
+    "output": "* DONE Task‸\nSCHEDULED: <2027-01-08 Fri 10:00> DEADLINE: <2027-03-12 Fri>\n",
+    "message": "Scheduled to <2027-01-08 Fri 10:00>"
+  },
+  "schedule '2/15 11am-1pm' over the default: closed and deadline": {
+    "output": "* DONE Task‸\nSCHEDULED: <2027-02-15 Mon 11:00-13:00> DEADLINE: <2027-03-12 Fri>\n",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove schedule: closed and deadline": {
+    "output": "* DONE Task‸\nCLOSED: [2027-01-04 Mon 10:00] DEADLINE: <2027-03-12 Fri>\n",
+    "message": "Entry was not scheduled"
+  },
+  "deadline '': closed and deadline": {
+    "output": "* DONE Task‸\nDEADLINE: <2027-03-12 Fri>\n",
+    "message": "Deadline on <2027-03-12 Fri>"
+  },
+  "deadline '+1d': closed and deadline": {
+    "output": "* DONE Task‸\nDEADLINE: <2027-01-06 Wed>\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline ' ++1d': closed and deadline": {
+    "output": "* DONE Task‸\nDEADLINE: <2027-03-13 Sat>\n",
+    "message": "Deadline on <2027-03-13 Sat>"
+  },
+  "deadline 'fri 10:00': closed and deadline": {
+    "output": "* DONE Task‸\nDEADLINE: <2027-01-08 Fri 10:00>\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00>"
+  },
+  "deadline '2/15 11am-1pm' over the default: closed and deadline": {
+    "output": "* DONE Task‸\nDEADLINE: <2027-02-15 Mon 11:00-13:00>\n",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove deadline: closed and deadline": {
+    "output": "* DONE Task‸\nCLOSED: [2027-01-04 Mon 10:00]\n",
+    "message": "Entry no longer has a deadline."
+  },
+  "schedule '': all three": {
+    "output": "* DONE Task‸\nSCHEDULED: <2027-03-10 Wed> DEADLINE: <2027-03-12 Fri>\n",
+    "message": "Scheduled to <2027-03-10 Wed>"
+  },
+  "schedule '+1d': all three": {
+    "output": "* DONE Task‸\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-03-12 Fri>\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule ' ++1d': all three": {
+    "output": "* DONE Task‸\nSCHEDULED: <2027-03-11 Thu> DEADLINE: <2027-03-12 Fri>\n",
+    "message": "Scheduled to <2027-03-11 Thu>"
+  },
+  "schedule 'fri 10:00': all three": {
+    "output": "* DONE Task‸\nSCHEDULED: <2027-01-08 Fri 10:00> DEADLINE: <2027-03-12 Fri>\n",
+    "message": "Scheduled to <2027-01-08 Fri 10:00>"
+  },
+  "schedule '2/15 11am-1pm' over the default: all three": {
+    "output": "* DONE Task‸\nSCHEDULED: <2027-02-15 Mon 11:00-13:00> DEADLINE: <2027-03-12 Fri>\n",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove schedule: all three": {
+    "output": "* DONE Task‸\nCLOSED: [2027-01-04 Mon 10:00] DEADLINE: <2027-03-12 Fri>\n",
+    "message": "Entry is no longer scheduled."
+  },
+  "deadline '': all three": {
+    "output": "* DONE Task‸\nDEADLINE: <2027-03-12 Fri> SCHEDULED: <2027-03-10 Wed>\n",
+    "message": "Deadline on <2027-03-12 Fri>"
+  },
+  "deadline '+1d': all three": {
+    "output": "* DONE Task‸\nDEADLINE: <2027-01-06 Wed> SCHEDULED: <2027-03-10 Wed>\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline ' ++1d': all three": {
+    "output": "* DONE Task‸\nDEADLINE: <2027-03-13 Sat> SCHEDULED: <2027-03-10 Wed>\n",
+    "message": "Deadline on <2027-03-13 Sat>"
+  },
+  "deadline 'fri 10:00': all three": {
+    "output": "* DONE Task‸\nDEADLINE: <2027-01-08 Fri 10:00> SCHEDULED: <2027-03-10 Wed>\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00>"
+  },
+  "deadline '2/15 11am-1pm' over the default: all three": {
+    "output": "* DONE Task‸\nDEADLINE: <2027-02-15 Mon 11:00-13:00> SCHEDULED: <2027-03-10 Wed>\n",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove deadline: all three": {
+    "output": "* DONE Task‸\nCLOSED: [2027-01-04 Mon 10:00]SCHEDULED: <2027-03-10 Wed>\n",
+    "message": "Entry no longer has a deadline."
+  },
+  "schedule '': indented planning": {
+    "output": "* Task‸\n  SCHEDULED: <2027-03-10 Wed>\n  body\n",
+    "message": "Scheduled to <2027-03-10 Wed>"
+  },
+  "schedule '+1d': indented planning": {
+    "output": "* Task‸\n  SCHEDULED: <2027-01-06 Wed>\n  body\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule ' ++1d': indented planning": {
+    "output": "* Task‸\n  SCHEDULED: <2027-03-11 Thu>\n  body\n",
+    "message": "Scheduled to <2027-03-11 Thu>"
+  },
+  "schedule 'fri 10:00': indented planning": {
+    "output": "* Task‸\n  SCHEDULED: <2027-01-08 Fri 10:00>\n  body\n",
+    "message": "Scheduled to <2027-01-08 Fri 10:00>"
+  },
+  "schedule '2/15 11am-1pm' over the default: indented planning": {
+    "output": "* Task‸\n  SCHEDULED: <2027-02-15 Mon 11:00-13:00>\n  body\n",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove schedule: indented planning": {
+    "output": "* Task‸\n  body\n",
+    "message": "Entry is no longer scheduled."
+  },
+  "deadline '': indented planning": {
+    "output": "* Task‸\n  DEADLINE: <2027-01-05 Tue> SCHEDULED: <2027-03-10 Wed>\n  body\n",
+    "message": "Deadline on <2027-01-05 Tue>"
+  },
+  "deadline '+1d': indented planning": {
+    "output": "* Task‸\n  DEADLINE: <2027-01-06 Wed> SCHEDULED: <2027-03-10 Wed>\n  body\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline ' ++1d': indented planning": {
+    "output": "* Task‸\n  DEADLINE: <2027-01-06 Wed> SCHEDULED: <2027-03-10 Wed>\n  body\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline 'fri 10:00': indented planning": {
+    "output": "* Task‸\n  DEADLINE: <2027-01-08 Fri 10:00> SCHEDULED: <2027-03-10 Wed>\n  body\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00>"
+  },
+  "deadline '2/15 11am-1pm' over the default: indented planning": {
+    "output": "* Task‸\n  DEADLINE: <2027-02-15 Mon 11:00-13:00> SCHEDULED: <2027-03-10 Wed>\n  body\n",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove deadline: indented planning": {
+    "output": "* Task‸\n  SCHEDULED: <2027-03-10 Wed>\n  body\n",
+    "message": "Entry had no deadline to remove"
+  },
+  "schedule '': cursor on the planning line": {
+    "output": "* Task\n‸SCHEDULED: <2027-03-10 Wed>\n",
+    "message": "Scheduled to <2027-03-10 Wed>"
+  },
+  "schedule '+1d': cursor on the planning line": {
+    "output": "* Task\n‸SCHEDULED: <2027-01-06 Wed>\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule ' ++1d': cursor on the planning line": {
+    "output": "* Task\n‸SCHEDULED: <2027-03-11 Thu>\n",
+    "message": "Scheduled to <2027-03-11 Thu>"
+  },
+  "schedule 'fri 10:00': cursor on the planning line": {
+    "output": "* Task\n‸SCHEDULED: <2027-01-08 Fri 10:00>\n",
+    "message": "Scheduled to <2027-01-08 Fri 10:00>"
+  },
+  "schedule '2/15 11am-1pm' over the default: cursor on the planning line": {
+    "output": "* Task\n‸SCHEDULED: <2027-02-15 Mon 11:00-13:00>\n",
+    "message": "Scheduled to <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove schedule: cursor on the planning line": {
+    "output": "* Task\n‸",
+    "message": "Entry is no longer scheduled."
+  },
+  "deadline '': cursor on the planning line": {
+    "output": "* Task\nDEADLINE: <2027-01-05 Tue> SCHEDULED: <2027-03-1‸0 Wed>\n",
+    "message": "Deadline on <2027-01-05 Tue>"
+  },
+  "deadline '+1d': cursor on the planning line": {
+    "output": "* Task\nDEADLINE: <2027-01-06 Wed> SCHEDULED: <2027-03-1‸0 Wed>\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline ' ++1d': cursor on the planning line": {
+    "output": "* Task\nDEADLINE: <2027-01-06 Wed> SCHEDULED: <2027-03-1‸0 Wed>\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline 'fri 10:00': cursor on the planning line": {
+    "output": "* Task\nDEADLINE: <2027-01-08 Fri 10:00> SCHEDULED: <2027-03-1‸0 Wed>\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00>"
+  },
+  "deadline '2/15 11am-1pm' over the default: cursor on the planning line": {
+    "output": "* Task\nDEADLINE: <2027-02-15 Mon 11:00-13:00> SCHEDULED: <2027-03-1‸0 Wed>\n",
+    "message": "Deadline on <2027-02-15 Mon 11:00-13:00>"
+  },
+  "remove deadline: cursor on the planning line": {
+    "output": "* Task\nSCHEDULED: <2027-03-1‸0 Wed>\n",
+    "message": "Entry had no deadline to remove"
+  },
+  "schedule '': before the first heading": {
+    "output": "intro‸\n* Task\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "schedule '+1d': before the first heading": {
+    "output": "intro‸\n* Task\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "schedule ' ++1d': before the first heading": {
+    "output": "intro‸\n* Task\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "schedule 'fri 10:00': before the first heading": {
+    "output": "intro‸\n* Task\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "schedule '2/15 11am-1pm' over the default: before the first heading": {
+    "output": "intro‸\n* Task\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "remove schedule: before the first heading": {
+    "output": "intro‸\n* Task\n",
+    "message": "Entry was not scheduled"
+  },
+  "deadline '': before the first heading": {
+    "output": "intro‸\n* Task\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "deadline '+1d': before the first heading": {
+    "output": "intro‸\n* Task\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "deadline ' ++1d': before the first heading": {
+    "output": "intro‸\n* Task\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "deadline 'fri 10:00': before the first heading": {
+    "output": "intro‸\n* Task\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "deadline '2/15 11am-1pm' over the default: before the first heading": {
+    "output": "intro‸\n* Task\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "remove deadline: before the first heading": {
+    "output": "intro‸\n* Task\n",
+    "message": "Entry had no deadline to remove"
+  },
+  "schedule '': no heading": {
+    "output": "just text‸\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "schedule '+1d': no heading": {
+    "output": "just text‸\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "schedule ' ++1d': no heading": {
+    "output": "just text‸\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "schedule 'fri 10:00': no heading": {
+    "output": "just text‸\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "schedule '2/15 11am-1pm' over the default: no heading": {
+    "output": "just text‸\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "remove schedule: no heading": {
+    "output": "just text‸\n",
+    "message": "Entry was not scheduled"
+  },
+  "deadline '': no heading": {
+    "output": "just text‸\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "deadline '+1d': no heading": {
+    "output": "just text‸\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "deadline ' ++1d': no heading": {
+    "output": "just text‸\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "deadline 'fri 10:00': no heading": {
+    "output": "just text‸\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "deadline '2/15 11am-1pm' over the default: no heading": {
+    "output": "just text‸\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "remove deadline: no heading": {
+    "output": "just text‸\n",
+    "message": "Entry had no deadline to remove"
+  },
+  "schedule '3': without prefer-future": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-03 Sun>\n",
+    "message": "Scheduled to <2027-01-03 Sun>"
+  },
+  "schedule '3': with prefer-future": {
+    "output": "* Task‸\nSCHEDULED: <2027-02-03 Wed>\n",
+    "message": "Scheduled to <2027-02-03 Wed>"
+  },
+  "schedule '': rounded current time is not written": {
+    "output": "* Task‸\nSCHEDULED: <2027-01-05 Tue>\n",
+    "message": "Scheduled to <2027-01-05 Tue>"
+  },
+  "schedule '+1d' over the default: two entries selected": {
+    "output": "* A\nSCHEDULED: <2027-01-06 Wed>\n* B\nSCHEDULED: <2027-01-06 Wed +1w>\n‸* C\n",
+    "message": "Scheduled to <2027-01-06 Wed +1w>"
+  },
+  "schedule 'fri 10:00-11:30' over the default: two entries selected": {
+    "output": "* A\nSCHEDULED: <2027-01-08 Fri 10:00-11:30>\n* B\nSCHEDULED: <2027-01-08 Fri 10:00-11:30 +1w>\n‸* C\n",
+    "message": "Scheduled to <2027-01-08 Fri 10:00-11:30 +1w>"
+  },
+  "remove schedule: two entries selected": {
+    "output": "* A\n* B\n‸* C\n",
+    "message": "Entry is no longer scheduled."
+  },
+  "deadline '+1d' over the default: two entries selected": {
+    "output": "* A\nDEADLINE: <2027-01-06 Wed>\n* B\nDEADLINE: <2027-01-06 Wed> SCHEDULED: <2027-03-10 Wed 14:30 +1w>\n‸* C\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline 'fri 10:00-11:30' over the default: two entries selected": {
+    "output": "* A\nDEADLINE: <2027-01-08 Fri 10:00-11:30>\n* B\nDEADLINE: <2027-01-08 Fri 10:00-11:30> SCHEDULED: <2027-03-10 Wed 14:30 +1w>\n‸* C\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00-11:30>"
+  },
+  "remove deadline: two entries selected": {
+    "output": "* A\n* B\nSCHEDULED: <2027-03-10 Wed 14:30 +1w>\n‸* C\n",
+    "message": "Entry had no deadline to remove"
+  },
+  "schedule '+1d' over the default: selection ending inside a heading": {
+    "output": "* A\n** B\nSCHEDULED: <2027-01-06 Wed>\n** C‸ rest\nSCHEDULED: <2027-01-06 Wed>\n* D\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule 'fri 10:00-11:30' over the default: selection ending inside a heading": {
+    "output": "* A\n** B\nSCHEDULED: <2027-01-08 Fri 10:00-11:30>\n** C‸ rest\nSCHEDULED: <2027-01-08 Fri 10:00-11:30>\n* D\n",
+    "message": "Scheduled to <2027-01-08 Fri 10:00-11:30>"
+  },
+  "remove schedule: selection ending inside a heading": {
+    "output": "* A\n** B\n** C‸ rest\n* D\n",
+    "message": "Entry was not scheduled"
+  },
+  "deadline '+1d' over the default: selection ending inside a heading": {
+    "output": "* A\n** B\nDEADLINE: <2027-01-06 Wed>\n** C‸ rest\nDEADLINE: <2027-01-06 Wed>\n* D\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline 'fri 10:00-11:30' over the default: selection ending inside a heading": {
+    "output": "* A\n** B\nDEADLINE: <2027-01-08 Fri 10:00-11:30>\n** C‸ rest\nDEADLINE: <2027-01-08 Fri 10:00-11:30>\n* D\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00-11:30>"
+  },
+  "remove deadline: selection ending inside a heading": {
+    "output": "* A\n** B\n** C‸ rest\n* D\n",
+    "message": "Entry had no deadline to remove"
+  },
+  "schedule '+1d' over the default: selection starting inside a heading": {
+    "output": "* A‸ rest\n** B\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-03-12 Fri>\n** C\nSCHEDULED: <2027-01-06 Wed>\n* D\n",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule 'fri 10:00-11:30' over the default: selection starting inside a heading": {
+    "output": "* A‸ rest\n** B\nSCHEDULED: <2027-01-08 Fri 10:00-11:30> DEADLINE: <2027-03-12 Fri>\n** C\nSCHEDULED: <2027-01-08 Fri 10:00-11:30>\n* D\n",
+    "message": "Scheduled to <2027-01-08 Fri 10:00-11:30>"
+  },
+  "remove schedule: selection starting inside a heading": {
+    "output": "* A‸ rest\n** B\nDEADLINE: <2027-03-12 Fri>\n** C\n* D\n",
+    "message": "Entry was not scheduled"
+  },
+  "deadline '+1d' over the default: selection starting inside a heading": {
+    "output": "* A‸ rest\n** B\nDEADLINE: <2027-01-06 Wed>\n** C\nDEADLINE: <2027-01-06 Wed>\n* D\n",
+    "message": "Deadline on <2027-01-06 Wed>"
+  },
+  "deadline 'fri 10:00-11:30' over the default: selection starting inside a heading": {
+    "output": "* A‸ rest\n** B\nDEADLINE: <2027-01-08 Fri 10:00-11:30>\n** C\nDEADLINE: <2027-01-08 Fri 10:00-11:30>\n* D\n",
+    "message": "Deadline on <2027-01-08 Fri 10:00-11:30>"
+  },
+  "remove deadline: selection starting inside a heading": {
+    "output": "* A‸ rest\n** B\n** C\n* D\n",
+    "message": "Entry had no deadline to remove"
+  },
+  "schedule '+1d' over the default: whole buffer selected": {
+    "output": "* DONE A\nSCHEDULED: <2027-01-06 Wed>\n* B\nSCHEDULED: <2027-01-06 Wed>\nbody\n** C\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-03-12 Fri -2d>\n‸",
+    "message": "Scheduled to <2027-01-06 Wed>"
+  },
+  "schedule 'fri 10:00-11:30' over the default: whole buffer selected": {
+    "output": "* DONE A\nSCHEDULED: <2027-01-08 Fri 10:00-11:30>\n* B\nSCHEDULED: <2027-01-08 Fri 10:00-11:30>\nbody\n** C\nSCHEDULED: <2027-01-08 Fri 10:00-11:30> DEADLINE: <2027-03-12 Fri -2d>\n‸",
+    "message": "Scheduled to <2027-01-08 Fri 10:00-11:30>"
+  },
+  "remove schedule: whole buffer selected": {
+    "output": "* DONE A\nCLOSED: [2027-01-04 Mon 10:00]\n* B\nbody\n** C\nDEADLINE: <2027-03-12 Fri -2d>\n‸",
+    "message": "Entry is no longer scheduled."
+  },
+  "deadline '+1d' over the default: whole buffer selected": {
+    "output": "* DONE A\nDEADLINE: <2027-01-06 Wed>\n* B\nDEADLINE: <2027-01-06 Wed>\nbody\n** C\nDEADLINE: <2027-01-06 Wed -2d> SCHEDULED: <2027-03-10 Wed>\n‸",
+    "message": "Deadline on <2027-01-06 Wed -2d>"
+  },
+  "deadline 'fri 10:00-11:30' over the default: whole buffer selected": {
+    "output": "* DONE A\nDEADLINE: <2027-01-08 Fri 10:00-11:30>\n* B\nDEADLINE: <2027-01-08 Fri 10:00-11:30>\nbody\n** C\nDEADLINE: <2027-01-08 Fri 10:00-11:30 -2d> SCHEDULED: <2027-03-10 Wed>\n‸",
+    "message": "Deadline on <2027-01-08 Fri 10:00-11:30 -2d>"
+  },
+  "remove deadline: whole buffer selected": {
+    "output": "* DONE A\nCLOSED: [2027-01-04 Mon 10:00]\n* B\nbody\n** C\nSCHEDULED: <2027-03-10 Wed>\n‸",
+    "message": "Entry no longer has a deadline."
+  },
+  "schedule '+1d' over the default: selection without a heading": {
+    "output": "* A\nsome bo‸dy\n* B\n"
+  }
+}

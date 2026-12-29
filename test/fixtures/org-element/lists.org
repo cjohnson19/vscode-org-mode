@@ -1,0 +1,77 @@
+- unordered one
+- unordered two
+  continued on a second line
++ plus bullet at the same level
+  * star bullet needs indentation
+  * second star
+
+1. ordered one
+2. ordered two
+   1) nested with parenthesis
+   2) second nested
+3. [@10] counter cookie
+4. [@start:5] older counter syntax
+
+- [ ] unchecked
+- [X] checked
+- [-] partial
+- [x] lowercase is not a checkbox
+- [@3] [X] counter and checkbox
+- [ ]
+- Term :: description
+- Term with :: inside :: last one wins
+- [X] Checked term :: description
+- :: empty term
+- Trailing separator ::
+1. Ordered :: lists have no tags
+
+- item with a paragraph
+
+  second paragraph in the same item
+
+  - nested after a blank line
+- next item
+- item holding a block
+  #+BEGIN_EXAMPLE
+- not an item, this is example text
+  #+END_EXAMPLE
+- item holding a drawer
+  :NOTES:
+- not an item either
+  :END:
+- item ended by less indented text
+back at column zero
+- two blank lines end the list
+
+
+- so this is a new list
+-
+- empty item above
+  - deep
+      - deeper
+    - between
+ - one space
+- back
+
+1. a
+a. alphabetical bullets are off by default
+A) same here
+
+ - indented list
+   text inside
+ text ending the list
+
+- item with a table
+  | a | b |
+#+TBLFM: $2=$1
+- item with a stray end marker
+  :END:
+after the stray marker
+- item with an unclosed block
+  #+BEGIN_SRC
+- so this is an item again
+
+-not an item
+1.not an item
+- last item, then blank lines
+

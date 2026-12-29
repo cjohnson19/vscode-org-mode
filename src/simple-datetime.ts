@@ -1,4 +1,3 @@
-import * as datefns from 'date-fns';
 import * as Utils from './utils';
 
 const weekdayArray = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
@@ -13,43 +12,6 @@ export interface ISimpleDate {
 export interface ISimpleDateTime extends ISimpleDate {
     hours: number;
     minutes: number;
-}
-
-export function parseDate(dateString: string): ISimpleDate {
-    const dateRegExp = /(\d{4})-(\d{1,2})-(\d{1,2})/;
-    const dateResult = dateRegExp.exec(dateString);
-
-    const year = dateResult ? parseInt(dateResult[1], 10) : undefined;
-    const month = dateResult ? parseInt(dateResult[2], 10) : undefined;
-    const day = dateResult ? parseInt(dateResult[3], 10) : undefined;
-
-
-    const weekdayRegExp = /[A-Za-z]{3}/;
-    const weekdayResult = weekdayRegExp.exec(dateString);
-    let weekday;
-    if (weekdayResult) {
-        weekday = weekdayResult[0];
-    }
-
-    return { year, month, day, weekday };
-}
-
-export function isValidSimpleDate(datetime: ISimpleDate): boolean {
-    return Boolean(datetime.year) && Boolean(datetime.month) && Boolean(datetime.day);
-}
-
-export function buildDateString(datetime: ISimpleDate): string {
-    const { year, month, day, weekday } = datetime;
-
-    let dateString = `${year}-${month}-${day}`;
-    if (Utils.getLeftZero()) {
-        dateString = padDate(dateString);
-    }
-    if (weekday) {
-        dateString = `${dateString} ${weekday}`;
-    }
-
-    return `[${dateString}]`;
 }
 
 export function buildDateTimeString(datetime: ISimpleDateTime): string {
@@ -108,26 +70,8 @@ export function dateToSimpleDateTime(dateObject: Date): ISimpleDateTime {
     return simpleDateTime;
 }
 
-export function currentDate(): ISimpleDate {
-    return dateToSimpleDate(new Date());
-}
-
 export function currentDateTime(): ISimpleDateTime {
     return dateToSimpleDateTime(new Date());
-}
-
-export function modifyDate(dateString: string, action: string): string {
-    const oldDate = parseDate(dateString);
-    const initialDateObject = datefns.parse(`${oldDate.year}-${oldDate.month}-${oldDate.day}`);
-
-    const dateObject = (action === "UP") ? datefns.addDays(initialDateObject, 1): datefns.addDays(initialDateObject, -1);
-
-    const newDate = dateToSimpleDate(dateObject);
-    if (!oldDate.weekday) {
-        newDate.weekday = undefined;
-    }
-
-    return buildDateString(newDate);
 }
 
 export function getClockTotal(line) {

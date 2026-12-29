@@ -1,0 +1,246 @@
+{
+  "entry: end of file": {
+    "output": "‸",
+    "message": "captured",
+    "value": "#+TITLE: Inbox\n* Old\nbody\n* TODO \n  note\n"
+  },
+  "entry: end of file without a final newline": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Old\n* New\n"
+  },
+  "entry: blank lines at the end of the file go": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Old\n* New\n"
+  },
+  "entry: empty file": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* New\nbody\n"
+  },
+  "entry: prepend goes before the first heading": {
+    "output": "‸",
+    "message": "captured",
+    "value": "intro\n* New\n* Old\n"
+  },
+  "entry: prepend in a file without headings": {
+    "output": "‸",
+    "message": "captured",
+    "value": "intro\n* New\n"
+  },
+  "entry: last child of a headline": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Tasks\n** One\ntext\n** TODO New\nbody\n* Other\n"
+  },
+  "entry: headline without children": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Tasks\n** New\n* Other\n"
+  },
+  "entry: headline is created when missing": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Other\ntext\n* Tasks\n** New\n"
+  },
+  "entry: headline is found whatever its keyword and tags": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* TODO [#A] Tasks :tag:\n** New\n* Tasks elsewhere\n"
+  },
+  "entry: the parent's statistics cookie is updated": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Tasks [1/2]\n** DONE One\n** TODO New\n"
+  },
+  "entry: headline match ignores case": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Other\n** Tasks\n*** New\n"
+  },
+  "entry: prepend is the first child": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Tasks\nbody\n** New\n** One\n* Other\n"
+  },
+  "entry: prepend under a headline with no child": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Tasks\nbody\n** New\n* Other\n"
+  },
+  "entry: outline path": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Home\n* Projects\n** Work\n** Home\n*** Old\n*** New\n** Garden\n"
+  },
+  "entry: subtree levels follow the target": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* A\n** B\n*** New                                                                 :tag:\n**** Sub\ntext\n***** Subsub\n"
+  },
+  "entry: one empty line around": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Tasks\n** One\n\n** New\n\n* Other\n"
+  },
+  "entry: empty lines before only": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Old\n\n\n* New\n"
+  },
+  "entry: empty lines after only": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Tasks\n** New\n\n* Other\n"
+  },
+  "entry: regexp on a heading": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Top\n** Inbox\n*** Old\n*** New\n* Other\n"
+  },
+  "entry: regexp in body text": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Top\nsome MARK here\n* Other\n* New\n"
+  },
+  "entry: template is not a subtree": {
+    "output": "‸",
+    "error": "Capture template ‘x’: Template is not a valid Org entry or tree"
+  },
+  "entry: two entries in one template": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Tasks\n** One\n** Two\n*** Sub\n"
+  },
+  "item: appended to the list under the headline": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Tasks\n- a\n- b\n- new\n\n* Other\n"
+  },
+  "item: prepended to the list": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Tasks\ntext\n- new\n- a\n- b\n* Other\n"
+  },
+  "item: no list under the headline": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Tasks\ntext\n- new\n* Other\n"
+  },
+  "item: no list, prepend goes after the planning line and drawer": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Tasks\nSCHEDULED: <2027-01-05 Tue>\n:PROPERTIES:\n:A: 1\n:END:\n- new\ntext\n* Other\n"
+  },
+  "item: bullet is added to plain text": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Tasks\n- a\n- new\n  more\n"
+  },
+  "item: indented list": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Tasks\n  - a\n    - nested\n  - b\n  - new\n    more\n"
+  },
+  "item: numbered list continues": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Tasks\n1. a\n2. b\n3. new\n"
+  },
+  "item: prepend to a numbered list": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Tasks\n1. new\n2. a\n3. b\n"
+  },
+  "item: list bullet wins": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Tasks\n+ a\n+ b\n+ new\n"
+  },
+  "item: file target finds the first list": {
+    "output": "‸",
+    "message": "captured",
+    "value": "intro\n\n- a\n- b\n- new\n\ntext\n* H\n- c\n"
+  },
+  "item: file target without a list": {
+    "output": "‸",
+    "message": "captured",
+    "value": "intro\n* H\n- new\n"
+  },
+  "item: file target without a list, prepend": {
+    "output": "‸",
+    "message": "captured",
+    "value": "- new\nintro\n* H\n"
+  },
+  "item: empty line between items": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Tasks\n- a\n- b\n\n- new\n"
+  },
+  "checkitem": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Tasks\n- [X] a\n- [ ] b\n- [ ] new\n"
+  },
+  "table-line: appended to the table": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Log\n| a   |  b |\n|-----+----|\n| x   | 10 |\n| new |  1 |\n\n* Other\n"
+  },
+  "table-line: prepend goes after the first rule": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Log\n| a   |  b |\n|-----+----|\n| new |  1 |\n| x   | 10 |\n"
+  },
+  "table-line: prepend without a rule": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Log\n| new |  1 |\n| x   | 10 |\n"
+  },
+  "table-line: no table yet": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Log\ntext\n|     |   |\n|-----+---|\n| new | 1 |\n* Other\n"
+  },
+  "table-line: file target": {
+    "output": "‸",
+    "message": "captured",
+    "value": "intro\n| a           | b |\n| longer cell | 1 |\n"
+  },
+  "table-line: template is not a table line": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Log\n| a            |\n| Bad template |\n"
+  },
+  "plain: end of file": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Old\nbody\nsome text\nmore\n"
+  },
+  "plain: start of file": {
+    "output": "‸",
+    "message": "captured",
+    "value": "some text\nintro\n* Old\n"
+  },
+  "plain: end of the entry": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Notes\nbody\nsome text\n** Child\n* Other\n"
+  },
+  "plain: prepend goes after the meta data": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Notes\nSCHEDULED: <2027-01-05 Tue>\n:PROPERTIES:\n:A: 1\n:END:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:00]\n:END:\nsome text\nbody\n"
+  },
+  "plain: one empty line around": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Notes\nbody\n\nsome text\n\n* Other\n"
+  },
+  "plain: regexp position": {
+    "output": "‸",
+    "message": "captured",
+    "value": "* Top\nsome MARK\n inserted\n here\n* Other\n"
+  }
+}

@@ -1,0 +1,36 @@
+#+TITLE: Main
+#+FILETAGS: :proj:
+#+TODO: TODO NEXT WAITING | DONE CANCELLED
+
+Intro text <2027-01-05 Tue> before first heading.
+
+* TODO Write report                                                    :work:
+SCHEDULED: <2027-01-05 Tue>
+Some body.
+** NEXT Draft outline
+DEADLINE: <2027-01-07 Thu>
+** DONE Gather data
+CLOSED: [2027-01-04 Mon 10:00] SCHEDULED: <2027-01-03 Sun>
+* Meeting with Ana <2027-01-05 Tue 14:00-15:00>                        :meet:
+* TODO [#A] Pay rent
+DEADLINE: <2027-01-10 Sun -3d>
+* TODO Overdue thing
+SCHEDULED: <2027-01-01 Fri>
+* WAITING Old deadline                                                  :home:
+DEADLINE: <2027-01-02 Sat>
+* TODO Water plants
+SCHEDULED: <2027-01-03 Sun +2d>
+* Standup <2027-01-04 Mon 09:30 +1d>
+* TODO [#C] Far deadline
+DEADLINE: <2027-02-20 Sat>
+* Conference
+<2027-01-06 Wed>--<2027-01-08 Fri>
+* Notes
+  An appointment in body <2027-01-05 Tue 08:15> with text.
+  Inactive [2027-01-05 Tue] should not show.
+* TODO Morning run
+SCHEDULED: <2027-01-05 Tue 06:30>
+* TODO Unscheduled task                                                 :home:
+** TODO Child task
+* DONE Finished deadline
+DEADLINE: <2027-01-05 Tue>

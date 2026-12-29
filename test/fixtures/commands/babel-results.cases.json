@@ -1,0 +1,1029 @@
+[
+ {
+  "name": "scalar below a new keyword",
+  "command": "insertResult",
+  "args": [
+   "hi\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"hi\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "scalar without a final newline",
+  "command": "insertResult",
+  "args": [
+   "hi",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"hi\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "three lines",
+  "command": "insertResult",
+  "args": [
+   "a\nb\nc\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"a\nb\nc\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "lines with a blank one between",
+  "command": "insertResult",
+  "args": [
+   "a\n\nb\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"a\n\nb\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "ten lines make an example block",
+  "command": "insertResult",
+  "args": [
+   "line 0\nline 1\nline 2\nline 3\nline 4\nline 5\nline 6\nline 7\nline 8\nline 9\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"line 0\nline 1\nline 2\nline 3\nline 4\nline 5\nline 6\nline 7\nline 8\nline 9\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "nine lines stay fixed-width",
+  "command": "insertResult",
+  "args": [
+   "line 0\nline 1\nline 2\nline 3\nline 4\nline 5\nline 6\nline 7\nline 8\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"line 0\nline 1\nline 2\nline 3\nline 4\nline 5\nline 6\nline 7\nline 8\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "example block escapes org syntax",
+  "command": "insertResult",
+  "args": [
+   "* star\n#+begin_x\n,* comma\n  * indented\nl0\nl1\nl2\nl3\nl4\nl5\nl6\nl7\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"* star\n#+begin_x\n,* comma\n  * indented\nl0\nl1\nl2\nl3\nl4\nl5\nl6\nl7\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "number",
+  "command": "insertResult",
+  "args": [
+   5,
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result 5 '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "float",
+  "command": "insertResult",
+  "args": [
+   2.5,
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result 2.5 '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "empty string",
+  "command": "insertResult",
+  "args": [
+   "",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "only a newline",
+  "command": "insertResult",
+  "args": [
+   "\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "nil with nothing there",
+  "command": "insertResult",
+  "args": [
+   null,
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result nil '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "nil clears old results",
+  "command": "insertResult",
+  "args": [
+   null,
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result nil '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: old\n\nafter\n"
+ },
+ {
+  "name": "replaces fixed-width",
+  "command": "insertResult",
+  "args": [
+   "new\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"new\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: old 1\n: old 2\n\nafter\n"
+ },
+ {
+  "name": "replaces lowercase keyword",
+  "command": "insertResult",
+  "args": [
+   "new\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"new\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+results:\n: old\n"
+ },
+ {
+  "name": "replaces example block",
+  "command": "insertResult",
+  "args": [
+   "new\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"new\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n#+begin_example\nold\n#+end_example\n\nafter\n"
+ },
+ {
+  "name": "replaces table",
+  "command": "insertResult",
+  "args": [
+   "new\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"new\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n| a | b |\n|---+---|\n| 1 | 2 |\n\nafter\n"
+ },
+ {
+  "name": "replaces drawer",
+  "command": "insertResult",
+  "args": [
+   "new\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"new\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n:results:\nold\n:end:\nafter\n"
+ },
+ {
+  "name": "replaces list",
+  "command": "insertResult",
+  "args": [
+   "new\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"new\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n- a\n- b\n  more\n\nafter\n"
+ },
+ {
+  "name": "replaces link line",
+  "command": "insertResult",
+  "args": [
+   "new\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"new\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n[[file:old.png]]\nafter\n"
+ },
+ {
+  "name": "replaces src block",
+  "command": "insertResult",
+  "args": [
+   "new\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"new\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n#+begin_src org\nold\n#+end_src\n"
+ },
+ {
+  "name": "replaces export block",
+  "command": "insertResult",
+  "args": [
+   "new\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"new\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n#+begin_export html\n<b>old</b>\n#+end_export\n"
+ },
+ {
+  "name": "leaves a paragraph in place",
+  "command": "insertResult",
+  "args": [
+   "new\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"new\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\nold raw text\n\nafter\n"
+ },
+ {
+  "name": "fills an empty keyword",
+  "command": "insertResult",
+  "args": [
+   "new\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"new\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n\nafter\n"
+ },
+ {
+  "name": "keyword on the last line",
+  "command": "insertResult",
+  "args": [
+   "new\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"new\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:",
+  "differs": true
+ },
+ {
+  "name": "results two blank lines down",
+  "command": "insertResult",
+  "args": [
+   "new\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"new\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n\n#+RESULTS:\n: old\n"
+ },
+ {
+  "name": "results right after the block",
+  "command": "insertResult",
+  "args": [
+   "new\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"new\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n#+RESULTS:\n: old\n"
+ },
+ {
+  "name": "append",
+  "command": "insertResult",
+  "args": [
+   "new\n",
+   [
+    "append"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"new\n\" '(\"append\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: old\n\nafter\n"
+ },
+ {
+  "name": "append to nothing",
+  "command": "insertResult",
+  "args": [
+   "new\n",
+   [
+    "append"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"new\n\" '(\"append\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "prepend",
+  "command": "insertResult",
+  "args": [
+   "new\n",
+   [
+    "prepend"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"new\n\" '(\"prepend\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: old\n\nafter\n"
+ },
+ {
+  "name": "silent",
+  "command": "insertResult",
+  "args": [
+   "new\n",
+   [
+    "silent"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"new\n\" '(\"silent\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: old\n"
+ },
+ {
+  "name": "text right after the block",
+  "command": "insertResult",
+  "args": [
+   "hi\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"hi\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\nafter\n"
+ },
+ {
+  "name": "blank line then text",
+  "command": "insertResult",
+  "args": [
+   "hi\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"hi\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\nafter\n"
+ },
+ {
+  "name": "two blank lines then text",
+  "command": "insertResult",
+  "args": [
+   "hi\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"hi\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n\nafter\n"
+ },
+ {
+  "name": "heading after the block",
+  "command": "insertResult",
+  "args": [
+   "hi\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"hi\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n* Next\n"
+ },
+ {
+  "name": "block ends the file without a newline",
+  "command": "insertResult",
+  "args": [
+   "hi\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"hi\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src"
+ },
+ {
+  "name": "block under a heading",
+  "command": "insertResult",
+  "args": [
+   "hi\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"hi\n\" '(\"replace\") info nil (car info)))",
+  "input": "* H\n#+begin_src sh\n‸echo hi\n#+end_src\n** Sub\n"
+ },
+ {
+  "name": "indented block",
+  "command": "insertResult",
+  "args": [
+   "a\nb\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"a\nb\n\" '(\"replace\") info nil (car info)))",
+  "input": "  #+begin_src sh\n  ‸echo hi\n  #+end_src\n"
+ },
+ {
+  "name": "indented block with old results",
+  "command": "insertResult",
+  "args": [
+   "a\nb\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"a\nb\n\" '(\"replace\") info nil (car info)))",
+  "input": "  #+begin_src sh\n  ‸echo hi\n  #+end_src\n\n  #+RESULTS:\n  : old\n"
+ },
+ {
+  "name": "block in a list item",
+  "command": "insertResult",
+  "args": [
+   "a\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"a\n\" '(\"replace\") info nil (car info)))",
+  "input": "- item\n  #+begin_src sh\n  ‸echo hi\n  #+end_src\n- next\n"
+ },
+ {
+  "name": "table",
+  "command": "insertResult",
+  "args": [
+   [
+    [
+     1,
+     2
+    ],
+    [
+     "a",
+     "b"
+    ]
+   ],
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result '((1 2) (\"a\" \"b\")) '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "table with rule",
+  "command": "insertResult",
+  "args": [
+   [
+    [
+     "name",
+     "n"
+    ],
+    {
+     "hline": true
+    },
+    [
+     "a",
+     10
+    ],
+    [
+     "bb",
+     2.5
+    ]
+   ],
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result '((\"name\" \"n\") hline (\"a\" 10) (\"bb\" 2.5)) '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "flat list is one row",
+  "command": "insertResult",
+  "args": [
+   [
+    1,
+    2,
+    3
+   ],
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result '(1 2 3) '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "table replaces table",
+  "command": "insertResult",
+  "args": [
+   [
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result '((1 2)) '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n| old |\n"
+ },
+ {
+  "name": "indented table",
+  "command": "insertResult",
+  "args": [
+   [
+    [
+     1,
+     2
+    ],
+    [
+     30,
+     4
+    ]
+   ],
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result '((1 2) (30 4)) '(\"replace\") info nil (car info)))",
+  "input": "  #+begin_src sh\n  ‸echo hi\n  #+end_src\n"
+ },
+ {
+  "name": "table appended",
+  "command": "insertResult",
+  "args": [
+   [
+    [
+     3,
+     4
+    ]
+   ],
+   [
+    "append"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result '((3 4)) '(\"append\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n| 1 | 2 |\n"
+ },
+ {
+  "name": "table with nil and string numbers",
+  "command": "insertResult",
+  "args": [
+   [
+    [
+     null,
+     "1.50"
+    ],
+    [
+     "x y",
+     -3
+    ]
+   ],
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result '((nil \"1.50\") (\"x y\" -3)) '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "list from a list",
+  "command": "insertResult",
+  "args": [
+   [
+    "a",
+    "b",
+    3
+   ],
+   [
+    "list",
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result '(\"a\" \"b\" 3) '(\"list\" \"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "list from lines",
+  "command": "insertResult",
+  "args": [
+   "a\nb\n",
+   [
+    "list",
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"a\nb\n\" '(\"list\" \"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "list from nested lists",
+  "command": "insertResult",
+  "args": [
+   [
+    [
+     "a",
+     "b"
+    ],
+    [
+     "c"
+    ]
+   ],
+   [
+    "list",
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result '((\"a\" \"b\") (\"c\")) '(\"list\" \"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "file link",
+  "command": "insertResult",
+  "args": [
+   "out.png",
+   [
+    "file",
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"out.png\" '(\"file\" \"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "file link with description",
+  "command": "insertResult",
+  "args": [
+   "out.png",
+   [
+    "file",
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"out.png\" '(\"file\" \"replace\") info nil (car info)))",
+  "input": "#+begin_src sh :file-desc A plot\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "file link described by itself",
+  "command": "insertResult",
+  "args": [
+   "out.png",
+   [
+    "file",
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"out.png\" '(\"file\" \"replace\") info nil (car info)))",
+  "input": "#+begin_src sh :file-desc\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "html",
+  "command": "insertResult",
+  "args": [
+   "<b>x</b>\n",
+   [
+    "html",
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"<b>x</b>\n\" '(\"html\" \"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "latex",
+  "command": "insertResult",
+  "args": [
+   "\\alpha\n",
+   [
+    "latex",
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"\\\\alpha\n\" '(\"latex\" \"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "org",
+  "command": "insertResult",
+  "args": [
+   "* heading\ntext\n",
+   [
+    "org",
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"* heading\ntext\n\" '(\"org\" \"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "org with a table",
+  "command": "insertResult",
+  "args": [
+   "| a | b |\n| 100 | 2 |\n",
+   [
+    "org",
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"| a | b |\n| 100 | 2 |\n\" '(\"org\" \"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "code",
+  "command": "insertResult",
+  "args": [
+   "x = 1\n",
+   [
+    "code",
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"x = 1\n\" '(\"code\" \"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "raw",
+  "command": "insertResult",
+  "args": [
+   "*bold* text\n",
+   [
+    "raw",
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"*bold* text\n\" '(\"raw\" \"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "raw table is aligned",
+  "command": "insertResult",
+  "args": [
+   "| a | b |\n|-\n| 100 | 2 |\n",
+   [
+    "raw",
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"| a | b |\n|-\n| 100 | 2 |\n\" '(\"raw\" \"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "drawer",
+  "command": "insertResult",
+  "args": [
+   "text\n",
+   [
+    "drawer",
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"text\n\" '(\"drawer\" \"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "drawer replaced",
+  "command": "insertResult",
+  "args": [
+   "new\n",
+   [
+    "drawer",
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"new\n\" '(\"drawer\" \"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n:results:\nold\n:end:\n"
+ },
+ {
+  "name": "drawer with a table",
+  "command": "insertResult",
+  "args": [
+   [
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "drawer",
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result '((1 2)) '(\"drawer\" \"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "wrap default",
+  "command": "insertResult",
+  "args": [
+   "text\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"text\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh :wrap\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "wrap quote",
+  "command": "insertResult",
+  "args": [
+   "* text\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"* text\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh :wrap quote\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "wrap src",
+  "command": "insertResult",
+  "args": [
+   "* text\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"* text\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh :wrap src python -n\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "wrap export",
+  "command": "insertResult",
+  "args": [
+   "#+text\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"#+text\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh :wrap export html\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "wrap example",
+  "command": "insertResult",
+  "args": [
+   "text\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"text\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh :wrap example\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "named block",
+  "command": "insertResult",
+  "args": [
+   "hi\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"hi\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+NAME: greet\n#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "named block with results elsewhere",
+  "command": "insertResult",
+  "args": [
+   "hi\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"hi\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+RESULTS: greet\n: old\n\n* Later\n#+NAME: greet\n#+begin_src sh\n‸echo hi\n#+end_src\n\ntext\n"
+ },
+ {
+  "name": "named block ignores anonymous results",
+  "command": "insertResult",
+  "args": [
+   "hi\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"hi\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+NAME: greet\n#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: old\n"
+ },
+ {
+  "name": "results keyword with a name on the next element",
+  "command": "insertResult",
+  "args": [
+   "hi\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"hi\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS: other\n: old\n"
+ },
+ {
+  "name": "cursor after the block",
+  "command": "insertResult",
+  "args": [
+   "hi\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"hi\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\necho hi\n#+end_src\n‸\ntext\n"
+ },
+ {
+  "name": "header and name lines",
+  "command": "insertResult",
+  "args": [
+   "hi\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"hi\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+NAME: n\n#+HEADER: :var x=1\n#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "verbatim text that looks like a table",
+  "command": "insertResult",
+  "args": [
+   "| a | b |\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"| a | b |\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+ },
+ {
+  "name": "lower block threshold from the setting",
+  "command": "insertResult",
+  "args": [
+   "a\nb\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"a\nb\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n",
+  "vars": {
+   "org-babel-min-lines-for-block-output": "2"
+  },
+  "config": {
+   "babel.minLinesForBlockOutput": 2
+  }
+ },
+ {
+  "name": "threshold zero always makes a block",
+  "command": "insertResult",
+  "args": [
+   "a\n",
+   [
+    "replace"
+   ]
+  ],
+  "form": "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result \"a\n\" '(\"replace\") info nil (car info)))",
+  "input": "#+begin_src sh\n‸echo hi\n#+end_src\n",
+  "vars": {
+   "org-babel-min-lines-for-block-output": "0"
+  },
+  "config": {
+   "babel.minLinesForBlockOutput": 0
+  }
+ }
+]

@@ -24,15 +24,6 @@ export function getHeaderPrefix(line: string) {
     }
 }
 
-/**
- * Extract title name from a header line
- * @param line the content of the header line
- * @return the title name
- */
-export function getHeaderTitle(line: string): string {
-    return line.substr(line.indexOf(' ') + 1);
-}
-
 export function getPrefix(line: string) {
     const prefix = line.match(/^\*+|^-\s|^\d+\./);
     if (prefix) {
@@ -43,18 +34,10 @@ export function getPrefix(line: string) {
     }
 }
 
-export function findParentPrefix(document: vscode.TextDocument, pos: vscode.Position) {
-    const thisLinePrefix = getHeaderPrefix(getLine(document, pos));
-    let curLine = pos.line;
-    let curLinePrefix = "";
-
-    while (curLine > 0 && curLinePrefix === thisLinePrefix) {
-        curLine--;
-        const curLineContent = getLine(document, new vscode.Position(curLine, 0));
-        curLinePrefix = getHeaderPrefix(curLineContent);
-    }
-
-    return curLinePrefix;
+/** The header line of the section that holds `line`, or undefined before the first header. */
+export function findSectionHeaderLine(document: vscode.TextDocument, line: number): number | undefined {
+    const linesUpward = Array.from({ length: line + 1 }, (_, i) => line - i);
+    return linesUpward.find((candidate) => getHeaderPrefix(document.lineAt(candidate).text) !== "");
 }
 
 export function findBeginningOfSectionWithHeader(document: vscode.TextDocument, pos: vscode.Position, levelSym: string = "") {
@@ -109,29 +92,17 @@ export function findEndOfSection(document: vscode.TextDocument, pos: vscode.Posi
 
 // TODO: write findEndOfSection
 export function findEndOfContent(document: vscode.TextDocument, pos: vscode.Position, levelSym: string = "") {
-    if (pos.line === document.lineCount - 1) {
-        return new vscode.Position(pos.line, getLine(document, pos).length);
-    }
     let sectionRegex = getSectionRegex(levelSym);
     if (levelSym.startsWith("*")) {      // add an extra star so that content stops at next header of same level
         const numStars = getStarPrefixCount(levelSym) + 1;
         sectionRegex = new RegExp(`\\*{${numStars},}`);
     }
 
-    let curLine = pos.line;
-    let curPos;
-    let curLinePrefix;
+    const linesAfter = Array.from({ length: document.lineCount - pos.line - 1 }, (_, i) => pos.line + 1 + i);
+    const nextSection = linesAfter.find((line) => !inSubsection(getPrefix(document.lineAt(line).text), sectionRegex));
+    const lastLine = (nextSection ?? document.lineCount) - 1;
 
-    do {
-        curLine++;
-        curPos = new vscode.Position(curLine, 0);
-        curLinePrefix = getPrefix(getLine(document, curPos));
-    } while (curLine < document.lineCount - 1 && inSubsection(curLinePrefix, sectionRegex));
-
-
-    return (curLine !== document.lineCount - 1) ? new vscode.Position(curPos.line - 1, getLine(document, new vscode.Position(curPos.line - 1, 0)).length + 1) :
-        new vscode.Position(curPos.line, getLine(document, new vscode.Position(curPos.line, 0)).length + 1);
-
+    return document.lineAt(lastLine).range.end;
 }
 
 export function inSubsection(linePrefix: string, sectionRegex: RegExp) {
@@ -173,36 +144,12 @@ export function getStarPrefixCount(prefix: string) {
     return currentLevel;
 }
 
-export function surroundWithText(textEditor: vscode.TextEditor, edit: vscode.TextEditorEdit, surroundingText: string, errorMessage: string) {
-    const selection = vscode.window.activeTextEditor.selection;
-    if (selection.isEmpty) {
-        vscode.window.showErrorMessage(errorMessage);
-    } else {
-        edit.insert(selection.start, surroundingText);
-        edit.insert(selection.end, surroundingText);
-    }
-}
-
-export function prependTextToLine(textEditor: vscode.TextEditor, edit: vscode.TextEditorEdit, prependingText: string) {
-    const cursorPos = getCursorPosition();
-
-    const insertPos = new vscode.Position(cursorPos.line, 0);
-    edit.insert(insertPos, prependingText);
-}
-
 // pos is a position anywhere on the target line
 export function moveToEndOfLine(editor: vscode.TextEditor, pos: vscode.Position) {
     const curLine = getLine(editor.document, pos);
     const endOfLine = curLine.length;
     const endOfLinePos = new vscode.Position(pos.line, endOfLine);
     editor.selections = [new vscode.Selection(endOfLinePos, endOfLinePos)];
-}
-
-export function getKeywords() {
-    const settings = vscode.workspace.getConfiguration("org");
-    const todoKeywords = settings.get<string[]>("todoKeywords");
-    todoKeywords.push(""); // Since 'nothing' can be a TODO
-    return todoKeywords;
 }
 
 export function getExternalLinkSchemes(): string[] {
@@ -241,31 +188,4 @@ export function getUniq(arr: string[]): string[] {
     });
 
     return uniq;
-}
-
-/**
- * Check if the line is a block end.
- * @param line The textual representation of the line.
- * @return true if the specified line is a block end, false otherwise.
- */
-export function isBlockEndLine(line: string): boolean {
-    return /^\s*#\+END(_|:)/i.test(line);
-}
-
-/**
- * Check if the line is a block start.
- * @param line The textual representation of the line.
- * @return true if the specified line is a block, false otherwise.
- */
-export function isBlockStartLine(line: string): boolean {
-    return /^\s*#\+BEGIN(_|:)/i.test(line);
-}
-
-/**
- * Check if the line is a header.
- * @param line The textual representation of the line.
- * @return true if the specified line is a header, false otherwise.
- */
-export function isHeaderLine(line: string): boolean {
-    return /^\*+ /.test(line);
 }

@@ -1,0 +1,2028 @@
+{
+  "M-RET: ‸* A⏎* B⏎": {
+    "output": "* ‸\n* A\n* B\n"
+  },
+  "M-RET: * A‸⏎* B⏎": {
+    "output": "* A\n* ‸\n* B\n"
+  },
+  "M-RET: * A to‸ split⏎* B⏎": {
+    "output": "* A to\n*  split‸\n* B\n"
+  },
+  "M-RET: * ‸A⏎": {
+    "output": "* \n* A‸\n"
+  },
+  "M-RET: * TODO [#A] Tit‸le here :tag:⏎body⏎* B⏎": {
+    "output": "* TODO [#A] Tit                                                         :tag:\n* le here‸\nbody\n* B\n"
+  },
+  "M-RET: * Title‸ :tag:⏎": {
+    "output": "* Title                                                                 :tag:\n* ‸\n"
+  },
+  "M-RET: * TODO‸ Title⏎": {
+    "output": "* TODO Title\n* ‸\n"
+  },
+  "M-RET: *‸* A⏎* B⏎": {
+    "output": "** A\n** ‸\n* B\n"
+  },
+  "M-RET: * A⏎bo‸dy text⏎* B⏎": {
+    "output": "* A\nbo\n* ‸dy text\n* B\n"
+  },
+  "M-RET: * A⏎‸body text⏎* B⏎": {
+    "output": "* A\n* ‸body text\n* B\n"
+  },
+  "M-RET: * A⏎body text‸⏎* B⏎": {
+    "output": "* A\nbody text\n* ‸\n* B\n"
+  },
+  "M-RET: * A⏎body text‸": {
+    "output": "* A\nbody text\n* ‸"
+  },
+  "M-RET: * A‸": {
+    "output": "* A\n* ‸"
+  },
+  "M-RET: * A⏎‸": {
+    "output": "* A\n* ‸"
+  },
+  "M-RET: ‸": {
+    "output": "* ‸"
+  },
+  "M-RET: intro‸⏎* A⏎": {
+    "output": "intro\n* ‸\n* A\n"
+  },
+  "M-RET: ‸intro⏎* A⏎": {
+    "output": "* ‸intro\n* A\n"
+  },
+  "M-RET: in‸tro⏎": {
+    "output": "in\n* ‸tro\n"
+  },
+  "M-RET: intro‸⏎⏎* A⏎": {
+    "output": "intro\n\n* ‸\n\n* A\n"
+  },
+  "M-RET: * A⏎⏎* B‸⏎⏎* C⏎": {
+    "output": "* A\n\n* B\n\n* ‸\n\n* C\n"
+  },
+  "M-RET: * A⏎⏎* B⏎body‸⏎⏎* C⏎": {
+    "output": "* A\n\n* B\nbody\n\n* ‸\n\n* C\n"
+  },
+  "M-RET: * A⏎⏎‸* B⏎⏎* C⏎": {
+    "output": "* A\n\n* ‸\n\n* B\n\n* C\n"
+  },
+  "M-RET: * A⏎** B⏎text‸⏎** C⏎* D⏎": {
+    "output": "* A\n** B\ntext\n** ‸\n** C\n* D\n"
+  },
+  "M-RET: * A⏎** B⏎*** C‸⏎": {
+    "output": "* A\n** B\n*** C\n*** ‸\n"
+  },
+  "M-RET: * A⏎⏎⏎‸* B⏎": {
+    "output": "* A\n\n\n* ‸\n\n* B\n"
+  },
+  "M-RET: * A⏎⏎** B‸⏎** C⏎": {
+    "output": "* A\n\n** B\n\n** ‸\n\n** C\n"
+  },
+  "M-RET: ⏎* A‸⏎body⏎": {
+    "output": "\n* A\n\n* ‸\nbody\n"
+  },
+  "M-RET: * A‸⏎body⏎⏎": {
+    "output": "* A\n\n* ‸\nbody\n\n"
+  },
+  "M-RET: * A⏎** B⏎** C‸⏎* D⏎": {
+    "output": "* A\n** B\n** C\n** ‸\n* D\n"
+  },
+  "M-RET: ** A‸⏎* B⏎": {
+    "output": "** A\n** ‸\n* B\n"
+  },
+  "M-RET: * A⏎*bold* text‸⏎* B⏎": {
+    "output": "* A\n*bold* text\n* ‸\n* B\n"
+  },
+  "M-RET: * A⏎- item‸⏎* B⏎": {
+    "output": "* A\n- item\n* ‸\n* B\n"
+  },
+  "M-RET: * A :tag:‸⏎* B⏎": {
+    "output": "* A :tag:\n* ‸\n* B\n"
+  },
+  "M-RET: * TODO‸⏎": {
+    "output": "* TODO\n* ‸\n"
+  },
+  "M-RET: * ‸⏎": {
+    "output": "* \n* ‸\n"
+  },
+  "M-RET: * A⏎  indented‸ text⏎": {
+    "output": "* A\n  indented\n* ‸ text\n"
+  },
+  "M-RET: ** A⏎*** B⏎text⏎‸⏎** C⏎": {
+    "output": "** A\n*** B\ntext\n*** ‸\n** C\n"
+  },
+  "M-RET: * A⏎‸⏎⏎* B⏎": {
+    "output": "* A\n\n* ‸\n\n* B\n"
+  },
+  "M-RET: * A⏎⏎‸⏎* B⏎": {
+    "output": "* A\n\n* ‸\n\n* B\n"
+  },
+  "M-RET: * [#A] ti‸tle⏎": {
+    "output": "* [#A] ti\n* tle‸\n"
+  },
+  "M-RET: * COMMENT ti‸tle⏎": {
+    "output": "* COMMENT ti\n* tle‸\n"
+  },
+  "M-RET: * A ‸ B⏎": {
+    "output": "* A \n*  B‸\n"
+  },
+  "M-RET: * A⏎** B⏎⏎** C‸⏎⏎* D⏎": {
+    "output": "* A\n** B\n\n** C\n\n** ‸\n\n* D\n"
+  },
+  "M-RET: text⏎⏎* A‸⏎": {
+    "output": "text\n\n* A\n\n* ‸\n"
+  },
+  "M-RET: #+TITLE: x⏎‸⏎* A⏎": {
+    "output": "#+TITLE: x\n\n* ‸\n\n* A\n"
+  },
+  "C-RET: ‸* A⏎* B⏎": {
+    "output": "* A\n* ‸\n* B\n"
+  },
+  "C-RET: * A‸⏎* B⏎": {
+    "output": "* A\n* ‸\n* B\n"
+  },
+  "C-RET: * A to‸ split⏎* B⏎": {
+    "output": "* A to split\n* ‸\n* B\n"
+  },
+  "C-RET: * ‸A⏎": {
+    "output": "* A\n* ‸\n"
+  },
+  "C-RET: * TODO [#A] Tit‸le here :tag:⏎body⏎* B⏎": {
+    "output": "* TODO [#A] Title here :tag:\nbody\n* ‸\n* B\n"
+  },
+  "C-RET: * Title‸ :tag:⏎": {
+    "output": "* Title :tag:\n* ‸\n"
+  },
+  "C-RET: * TODO‸ Title⏎": {
+    "output": "* TODO Title\n* ‸\n"
+  },
+  "C-RET: *‸* A⏎* B⏎": {
+    "output": "** A\n** ‸\n* B\n"
+  },
+  "C-RET: * A⏎bo‸dy text⏎* B⏎": {
+    "output": "* A\nbody text\n* ‸\n* B\n"
+  },
+  "C-RET: * A⏎‸body text⏎* B⏎": {
+    "output": "* A\nbody text\n* ‸\n* B\n"
+  },
+  "C-RET: * A⏎body text‸⏎* B⏎": {
+    "output": "* A\nbody text\n* ‸\n* B\n"
+  },
+  "C-RET: * A⏎body text‸": {
+    "output": "* A\nbody text\n* ‸\n"
+  },
+  "C-RET: * A‸": {
+    "output": "* A\n* ‸\n"
+  },
+  "C-RET: * A⏎‸": {
+    "output": "* A\n* ‸\n"
+  },
+  "C-RET: ‸": {
+    "output": "* ‸\n"
+  },
+  "C-RET: intro‸⏎* A⏎": {
+    "output": "intro\n* ‸\n\n* A\n"
+  },
+  "C-RET: ‸intro⏎* A⏎": {
+    "output": "intro\n* ‸\n\n* A\n"
+  },
+  "C-RET: in‸tro⏎": {
+    "output": "intro\n* ‸\n"
+  },
+  "C-RET: intro‸⏎⏎* A⏎": {
+    "output": "intro\n\n* ‸\n\n\n* A\n"
+  },
+  "C-RET: * A⏎⏎* B‸⏎⏎* C⏎": {
+    "output": "* A\n\n* B\n\n* ‸\n\n* C\n"
+  },
+  "C-RET: * A⏎⏎* B⏎body‸⏎⏎* C⏎": {
+    "output": "* A\n\n* B\nbody\n\n* ‸\n\n* C\n"
+  },
+  "C-RET: * A⏎⏎‸* B⏎⏎* C⏎": {
+    "output": "* A\n\n* B\n\n* ‸\n\n* C\n"
+  },
+  "C-RET: * A⏎** B⏎text‸⏎** C⏎* D⏎": {
+    "output": "* A\n** B\ntext\n** ‸\n** C\n* D\n"
+  },
+  "C-RET: * A⏎** B⏎*** C‸⏎": {
+    "output": "* A\n** B\n*** C\n*** ‸\n"
+  },
+  "C-RET: * A⏎⏎⏎‸* B⏎": {
+    "output": "* A\n\n\n* B\n\n* ‸\n"
+  },
+  "C-RET: * A⏎⏎** B‸⏎** C⏎": {
+    "output": "* A\n\n** B\n\n** ‸\n\n** C\n"
+  },
+  "C-RET: ⏎* A‸⏎body⏎": {
+    "output": "\n* A\nbody\n\n* ‸\n"
+  },
+  "C-RET: * A‸⏎body⏎⏎": {
+    "output": "* A\nbody\n\n* ‸\n"
+  },
+  "C-RET: * A⏎** B⏎** C‸⏎* D⏎": {
+    "output": "* A\n** B\n** C\n** ‸\n* D\n"
+  },
+  "C-RET: ** A‸⏎* B⏎": {
+    "output": "** A\n** ‸\n* B\n"
+  },
+  "C-RET: * A⏎*bold* text‸⏎* B⏎": {
+    "output": "* A\n*bold* text\n* ‸\n* B\n"
+  },
+  "C-RET: * A⏎- item‸⏎* B⏎": {
+    "output": "* A\n- item\n* ‸\n* B\n"
+  },
+  "C-RET: * A :tag:‸⏎* B⏎": {
+    "output": "* A :tag:\n* ‸\n* B\n"
+  },
+  "C-RET: * TODO‸⏎": {
+    "output": "* TODO\n* ‸\n"
+  },
+  "C-RET: * ‸⏎": {
+    "output": "* \n* ‸\n"
+  },
+  "C-RET: * A⏎  indented‸ text⏎": {
+    "output": "* A\n  indented text\n* ‸\n"
+  },
+  "C-RET: ** A⏎*** B⏎text⏎‸⏎** C⏎": {
+    "output": "** A\n*** B\ntext\n*** ‸\n** C\n"
+  },
+  "C-RET: * A⏎‸⏎⏎* B⏎": {
+    "output": "* A\n\n\n* ‸\n\n* B\n"
+  },
+  "C-RET: * A⏎⏎‸⏎* B⏎": {
+    "output": "* A\n\n\n* ‸\n\n* B\n"
+  },
+  "C-RET: * [#A] ti‸tle⏎": {
+    "output": "* [#A] title\n* ‸\n"
+  },
+  "C-RET: * COMMENT ti‸tle⏎": {
+    "output": "* COMMENT title\n* ‸\n"
+  },
+  "C-RET: * A ‸ B⏎": {
+    "output": "* A  B\n* ‸\n"
+  },
+  "C-RET: * A⏎** B⏎⏎** C‸⏎⏎* D⏎": {
+    "output": "* A\n** B\n\n** C\n\n** ‸\n\n* D\n"
+  },
+  "C-RET: text⏎⏎* A‸⏎": {
+    "output": "text\n\n* A\n\n* ‸\n"
+  },
+  "C-RET: #+TITLE: x⏎‸⏎* A⏎": {
+    "output": "#+TITLE: x\n\n* ‸\n\n\n* A\n"
+  },
+  "C-u C-u M-RET: ‸* A⏎* B⏎": {
+    "output": "* A\n* ‸\n* B\n"
+  },
+  "C-u C-u M-RET: * A‸⏎* B⏎": {
+    "output": "* A\n* ‸\n* B\n"
+  },
+  "C-u C-u M-RET: * A to‸ split⏎* B⏎": {
+    "output": "* A to split\n* ‸\n* B\n"
+  },
+  "C-u C-u M-RET: * ‸A⏎": {
+    "output": "* A\n* ‸\n"
+  },
+  "C-u C-u M-RET: * TODO [#A] Tit‸le here :tag:⏎body⏎* B⏎": {
+    "output": "* TODO [#A] Title here :tag:\nbody\n* ‸\n* B\n"
+  },
+  "C-u C-u M-RET: * Title‸ :tag:⏎": {
+    "output": "* Title :tag:\n* ‸\n"
+  },
+  "C-u C-u M-RET: * TODO‸ Title⏎": {
+    "output": "* TODO Title\n* ‸\n"
+  },
+  "C-u C-u M-RET: *‸* A⏎* B⏎": {
+    "output": "** A\n** ‸\n* B\n"
+  },
+  "C-u C-u M-RET: * A⏎bo‸dy text⏎* B⏎": {
+    "output": "* A\nbody text\n* ‸\n* B\n"
+  },
+  "C-u C-u M-RET: * A⏎‸body text⏎* B⏎": {
+    "output": "* A\nbody text\n* ‸\n* B\n"
+  },
+  "C-u C-u M-RET: * A⏎body text‸⏎* B⏎": {
+    "output": "* A\nbody text\n* ‸\n* B\n"
+  },
+  "C-u C-u M-RET: * A⏎body text‸": {
+    "output": "* A\nbody text\n* ‸\n"
+  },
+  "C-u C-u M-RET: * A‸": {
+    "output": "* A\n* ‸\n"
+  },
+  "C-u C-u M-RET: * A⏎‸": {
+    "output": "* A\n* ‸\n"
+  },
+  "C-u C-u M-RET: ‸": {
+    "output": "* ‸\n"
+  },
+  "C-u C-u M-RET: intro‸⏎* A⏎": {
+    "output": "intro\n* ‸\n\n* A\n"
+  },
+  "C-u C-u M-RET: ‸intro⏎* A⏎": {
+    "output": "intro\n* ‸\n\n* A\n"
+  },
+  "C-u C-u M-RET: in‸tro⏎": {
+    "output": "intro\n* ‸\n"
+  },
+  "C-u C-u M-RET: intro‸⏎⏎* A⏎": {
+    "output": "intro\n\n* ‸\n\n\n* A\n"
+  },
+  "C-u C-u M-RET: * A⏎⏎* B‸⏎⏎* C⏎": {
+    "output": "* A\n\n* B\n\n* ‸\n\n* C\n"
+  },
+  "C-u C-u M-RET: * A⏎⏎* B⏎body‸⏎⏎* C⏎": {
+    "output": "* A\n\n* B\nbody\n\n* ‸\n\n* C\n"
+  },
+  "C-u C-u M-RET: * A⏎⏎‸* B⏎⏎* C⏎": {
+    "output": "* A\n\n* B\n\n* ‸\n\n* C\n"
+  },
+  "C-u C-u M-RET: * A⏎** B⏎text‸⏎** C⏎* D⏎": {
+    "output": "* A\n** B\ntext\n** C\n** ‸\n* D\n"
+  },
+  "C-u C-u M-RET: * A⏎** B⏎*** C‸⏎": {
+    "output": "* A\n** B\n*** C\n*** ‸\n"
+  },
+  "C-u C-u M-RET: * A⏎⏎⏎‸* B⏎": {
+    "output": "* A\n\n\n* B\n\n* ‸\n"
+  },
+  "C-u C-u M-RET: * A⏎⏎** B‸⏎** C⏎": {
+    "output": "* A\n\n** B\n** C\n\n** ‸\n"
+  },
+  "C-u C-u M-RET: ⏎* A‸⏎body⏎": {
+    "output": "\n* A\nbody\n\n* ‸\n"
+  },
+  "C-u C-u M-RET: * A‸⏎body⏎⏎": {
+    "output": "* A\nbody\n\n* ‸\n"
+  },
+  "C-u C-u M-RET: * A⏎** B⏎** C‸⏎* D⏎": {
+    "output": "* A\n** B\n** C\n** ‸\n* D\n"
+  },
+  "C-u C-u M-RET: ** A‸⏎* B⏎": {
+    "output": "** A\n** ‸\n* B\n"
+  },
+  "C-u C-u M-RET: * A⏎*bold* text‸⏎* B⏎": {
+    "output": "* A\n*bold* text\n* ‸\n* B\n"
+  },
+  "C-u C-u M-RET: * A⏎- item‸⏎* B⏎": {
+    "output": "* A\n- item\n* ‸\n* B\n"
+  },
+  "C-u C-u M-RET: * A :tag:‸⏎* B⏎": {
+    "output": "* A :tag:\n* ‸\n* B\n"
+  },
+  "C-u C-u M-RET: * TODO‸⏎": {
+    "output": "* TODO\n* ‸\n"
+  },
+  "C-u C-u M-RET: * ‸⏎": {
+    "output": "* \n* ‸\n"
+  },
+  "C-u C-u M-RET: * A⏎  indented‸ text⏎": {
+    "output": "* A\n  indented text\n* ‸\n"
+  },
+  "C-u C-u M-RET: ** A⏎*** B⏎text⏎‸⏎** C⏎": {
+    "output": "** A\n*** B\ntext\n*** ‸\n** C\n"
+  },
+  "C-u C-u M-RET: * A⏎‸⏎⏎* B⏎": {
+    "output": "* A\n\n\n* ‸\n\n* B\n"
+  },
+  "C-u C-u M-RET: * A⏎⏎‸⏎* B⏎": {
+    "output": "* A\n\n\n* ‸\n\n* B\n"
+  },
+  "C-u C-u M-RET: * [#A] ti‸tle⏎": {
+    "output": "* [#A] title\n* ‸\n"
+  },
+  "C-u C-u M-RET: * COMMENT ti‸tle⏎": {
+    "output": "* COMMENT title\n* ‸\n"
+  },
+  "C-u C-u M-RET: * A ‸ B⏎": {
+    "output": "* A  B\n* ‸\n"
+  },
+  "C-u C-u M-RET: * A⏎** B⏎⏎** C‸⏎⏎* D⏎": {
+    "output": "* A\n** B\n\n** C\n** ‸\n* D\n"
+  },
+  "C-u C-u M-RET: text⏎⏎* A‸⏎": {
+    "output": "text\n\n* A\n\n* ‸\n"
+  },
+  "C-u C-u M-RET: #+TITLE: x⏎‸⏎* A⏎": {
+    "output": "#+TITLE: x\n\n* ‸\n\n\n* A\n"
+  },
+  "M-S-RET: ‸* A⏎* B⏎": {
+    "output": "* TODO ‸\n* A\n* B\n"
+  },
+  "M-S-RET: * A‸⏎* B⏎": {
+    "output": "* A\n* TODO ‸\n* B\n"
+  },
+  "M-S-RET: * A to‸ split⏎* B⏎": {
+    "output": "* A to\n* TODO ‸ split\n* B\n"
+  },
+  "M-S-RET: * ‸A⏎": {
+    "output": "* \n* TODO ‸A\n"
+  },
+  "M-S-RET: * TODO [#A] Tit‸le here :tag:⏎body⏎* B⏎": {
+    "output": "* TODO [#A] Tit                                                         :tag:\n* TODO ‸le here\nbody\n* B\n"
+  },
+  "M-S-RET: * Title‸ :tag:⏎": {
+    "output": "* Title                                                                 :tag:\n* TODO ‸\n"
+  },
+  "M-S-RET: * TODO‸ Title⏎": {
+    "output": "* TODO Title\n* TODO ‸\n"
+  },
+  "M-S-RET: *‸* A⏎* B⏎": {
+    "output": "** A\n** TODO ‸\n* B\n"
+  },
+  "M-S-RET: * A⏎bo‸dy text⏎* B⏎": {
+    "output": "* A\nbo\n* TODO ‸dy text\n* B\n"
+  },
+  "M-S-RET: * A⏎‸body text⏎* B⏎": {
+    "output": "* A\n* TODO ‸body text\n* B\n"
+  },
+  "M-S-RET: * A⏎body text‸⏎* B⏎": {
+    "output": "* A\nbody text\n* TODO ‸\n* B\n"
+  },
+  "M-S-RET: * A⏎body text‸": {
+    "output": "* A\nbody text\n* TODO ‸"
+  },
+  "M-S-RET: * A‸": {
+    "output": "* A\n* TODO ‸"
+  },
+  "M-S-RET: * A⏎‸": {
+    "output": "* A\n* TODO ‸"
+  },
+  "M-S-RET: ‸": {
+    "output": "* TODO ‸"
+  },
+  "M-S-RET: intro‸⏎* A⏎": {
+    "output": "intro\n* TODO ‸\n* A\n"
+  },
+  "M-S-RET: ‸intro⏎* A⏎": {
+    "output": "* TODO ‸intro\n* A\n"
+  },
+  "M-S-RET: in‸tro⏎": {
+    "output": "in\n* TODO ‸tro\n"
+  },
+  "M-S-RET: intro‸⏎⏎* A⏎": {
+    "output": "intro\n\n* TODO ‸\n\n* A\n"
+  },
+  "M-S-RET: * A⏎⏎* B‸⏎⏎* C⏎": {
+    "output": "* A\n\n* B\n\n* TODO ‸\n\n* C\n"
+  },
+  "M-S-RET: * A⏎⏎* B⏎body‸⏎⏎* C⏎": {
+    "output": "* A\n\n* B\nbody\n\n* TODO ‸\n\n* C\n"
+  },
+  "M-S-RET: * A⏎⏎‸* B⏎⏎* C⏎": {
+    "output": "* A\n\n* TODO ‸\n\n* B\n\n* C\n"
+  },
+  "M-S-RET: * A⏎** B⏎text‸⏎** C⏎* D⏎": {
+    "output": "* A\n** B\ntext\n** TODO ‸\n** C\n* D\n"
+  },
+  "M-S-RET: * A⏎** B⏎*** C‸⏎": {
+    "output": "* A\n** B\n*** C\n*** TODO ‸\n"
+  },
+  "M-S-RET: * A⏎⏎⏎‸* B⏎": {
+    "output": "* A\n\n\n* TODO ‸\n\n* B\n"
+  },
+  "M-S-RET: * A⏎⏎** B‸⏎** C⏎": {
+    "output": "* A\n\n** B\n\n** TODO ‸\n\n** C\n"
+  },
+  "M-S-RET: ⏎* A‸⏎body⏎": {
+    "output": "\n* A\n\n* TODO ‸\nbody\n"
+  },
+  "M-S-RET: * A‸⏎body⏎⏎": {
+    "output": "* A\n\n* TODO ‸\nbody\n\n"
+  },
+  "M-S-RET: * A⏎** B⏎** C‸⏎* D⏎": {
+    "output": "* A\n** B\n** C\n** TODO ‸\n* D\n"
+  },
+  "M-S-RET: ** A‸⏎* B⏎": {
+    "output": "** A\n** TODO ‸\n* B\n"
+  },
+  "M-S-RET: * A⏎*bold* text‸⏎* B⏎": {
+    "output": "* A\n*bold* text\n* TODO ‸\n* B\n"
+  },
+  "M-S-RET: * A⏎- item‸⏎* B⏎": {
+    "output": "* A\n- item\n* TODO ‸\n* B\n"
+  },
+  "M-S-RET: * A :tag:‸⏎* B⏎": {
+    "output": "* A :tag:\n* TODO ‸\n* B\n"
+  },
+  "M-S-RET: * TODO‸⏎": {
+    "output": "* TODO\n* TODO ‸\n"
+  },
+  "M-S-RET: * ‸⏎": {
+    "output": "* \n* TODO ‸\n"
+  },
+  "M-S-RET: * A⏎  indented‸ text⏎": {
+    "output": "* A\n  indented\n* TODO ‸ text\n"
+  },
+  "M-S-RET: ** A⏎*** B⏎text⏎‸⏎** C⏎": {
+    "output": "** A\n*** B\ntext\n*** TODO ‸\n** C\n"
+  },
+  "M-S-RET: * A⏎‸⏎⏎* B⏎": {
+    "output": "* A\n\n* TODO ‸\n\n* B\n"
+  },
+  "M-S-RET: * A⏎⏎‸⏎* B⏎": {
+    "output": "* A\n\n* TODO ‸\n\n* B\n"
+  },
+  "M-S-RET: * [#A] ti‸tle⏎": {
+    "output": "* [#A] ti\n* TODO ‸tle\n"
+  },
+  "M-S-RET: * COMMENT ti‸tle⏎": {
+    "output": "* COMMENT ti\n* TODO ‸tle\n"
+  },
+  "M-S-RET: * A ‸ B⏎": {
+    "output": "* A \n* TODO ‸ B\n"
+  },
+  "M-S-RET: * A⏎** B⏎⏎** C‸⏎⏎* D⏎": {
+    "output": "* A\n** B\n\n** C\n\n** TODO ‸\n\n* D\n"
+  },
+  "M-S-RET: text⏎⏎* A‸⏎": {
+    "output": "text\n\n* A\n\n* TODO ‸\n"
+  },
+  "M-S-RET: #+TITLE: x⏎‸⏎* A⏎": {
+    "output": "#+TITLE: x\n\n* TODO ‸\n\n* A\n"
+  },
+  "M-S-RET: * TODO A‸⏎": {
+    "output": "* TODO A\n* TODO ‸\n"
+  },
+  "M-S-RET: * DONE A‸⏎": {
+    "output": "* DONE A\n* TODO ‸\n"
+  },
+  "M-S-RET: * TODO A⏎** B‸⏎": {
+    "output": "* TODO A\n** B\n** TODO ‸\n"
+  },
+  "M-S-RET: * TODO A⏎* B⏎* C‸⏎": {
+    "output": "* TODO A\n* B\n* C\n* TODO ‸\n"
+  },
+  "M-S-RET: * DONE A⏎** DONE B⏎* C‸⏎": {
+    "output": "* DONE A\n** DONE B\n* C\n* TODO ‸\n"
+  },
+  "C-S-RET: ‸* A⏎* B⏎": {
+    "output": "* A\n* TODO ‸\n* B\n"
+  },
+  "C-S-RET: * A‸⏎* B⏎": {
+    "output": "* A\n* TODO ‸\n* B\n"
+  },
+  "C-S-RET: * A to‸ split⏎* B⏎": {
+    "output": "* A to split\n* TODO ‸\n* B\n"
+  },
+  "C-S-RET: * ‸A⏎": {
+    "output": "* A\n* TODO ‸\n"
+  },
+  "C-S-RET: * TODO [#A] Tit‸le here :tag:⏎body⏎* B⏎": {
+    "output": "* TODO [#A] Title here :tag:\nbody\n* TODO ‸\n* B\n"
+  },
+  "C-S-RET: * Title‸ :tag:⏎": {
+    "output": "* Title :tag:\n* TODO ‸\n"
+  },
+  "C-S-RET: * TODO‸ Title⏎": {
+    "output": "* TODO Title\n* TODO ‸\n"
+  },
+  "C-S-RET: *‸* A⏎* B⏎": {
+    "output": "** A\n** TODO ‸\n* B\n"
+  },
+  "C-S-RET: * A⏎bo‸dy text⏎* B⏎": {
+    "output": "* A\nbody text\n* TODO ‸\n* B\n"
+  },
+  "C-S-RET: * A⏎‸body text⏎* B⏎": {
+    "output": "* A\nbody text\n* TODO ‸\n* B\n"
+  },
+  "C-S-RET: * A⏎body text‸⏎* B⏎": {
+    "output": "* A\nbody text\n* TODO ‸\n* B\n"
+  },
+  "C-S-RET: * A⏎body text‸": {
+    "output": "* A\nbody text\n* TODO ‸\n"
+  },
+  "C-S-RET: * A‸": {
+    "output": "* A\n* TODO ‸\n"
+  },
+  "C-S-RET: * A⏎‸": {
+    "output": "* A\n* TODO ‸\n"
+  },
+  "C-S-RET: ‸": {
+    "output": "* TODO ‸\n"
+  },
+  "C-S-RET: intro‸⏎* A⏎": {
+    "output": "intro\n* TODO ‸\n\n* A\n"
+  },
+  "C-S-RET: ‸intro⏎* A⏎": {
+    "output": "intro\n* TODO ‸\n\n* A\n"
+  },
+  "C-S-RET: in‸tro⏎": {
+    "output": "intro\n* TODO ‸\n"
+  },
+  "C-S-RET: intro‸⏎⏎* A⏎": {
+    "output": "intro\n\n* TODO ‸\n\n\n* A\n"
+  },
+  "C-S-RET: * A⏎⏎* B‸⏎⏎* C⏎": {
+    "output": "* A\n\n* B\n\n* TODO ‸\n\n* C\n"
+  },
+  "C-S-RET: * A⏎⏎* B⏎body‸⏎⏎* C⏎": {
+    "output": "* A\n\n* B\nbody\n\n* TODO ‸\n\n* C\n"
+  },
+  "C-S-RET: * A⏎⏎‸* B⏎⏎* C⏎": {
+    "output": "* A\n\n* B\n\n* TODO ‸\n\n* C\n"
+  },
+  "C-S-RET: * A⏎** B⏎text‸⏎** C⏎* D⏎": {
+    "output": "* A\n** B\ntext\n** TODO ‸\n** C\n* D\n"
+  },
+  "C-S-RET: * A⏎** B⏎*** C‸⏎": {
+    "output": "* A\n** B\n*** C\n*** TODO ‸\n"
+  },
+  "C-S-RET: * A⏎⏎⏎‸* B⏎": {
+    "output": "* A\n\n\n* B\n\n* TODO ‸\n"
+  },
+  "C-S-RET: * A⏎⏎** B‸⏎** C⏎": {
+    "output": "* A\n\n** B\n\n** TODO ‸\n\n** C\n"
+  },
+  "C-S-RET: ⏎* A‸⏎body⏎": {
+    "output": "\n* A\nbody\n\n* TODO ‸\n"
+  },
+  "C-S-RET: * A‸⏎body⏎⏎": {
+    "output": "* A\nbody\n\n* TODO ‸\n"
+  },
+  "C-S-RET: * A⏎** B⏎** C‸⏎* D⏎": {
+    "output": "* A\n** B\n** C\n** TODO ‸\n* D\n"
+  },
+  "C-S-RET: ** A‸⏎* B⏎": {
+    "output": "** A\n** TODO ‸\n* B\n"
+  },
+  "C-S-RET: * A⏎*bold* text‸⏎* B⏎": {
+    "output": "* A\n*bold* text\n* TODO ‸\n* B\n"
+  },
+  "C-S-RET: * A⏎- item‸⏎* B⏎": {
+    "output": "* A\n- item\n* TODO ‸\n* B\n"
+  },
+  "C-S-RET: * A :tag:‸⏎* B⏎": {
+    "output": "* A :tag:\n* TODO ‸\n* B\n"
+  },
+  "C-S-RET: * TODO‸⏎": {
+    "output": "* TODO\n* TODO ‸\n"
+  },
+  "C-S-RET: * ‸⏎": {
+    "output": "* \n* TODO ‸\n"
+  },
+  "C-S-RET: * A⏎  indented‸ text⏎": {
+    "output": "* A\n  indented text\n* TODO ‸\n"
+  },
+  "C-S-RET: ** A⏎*** B⏎text⏎‸⏎** C⏎": {
+    "output": "** A\n*** B\ntext\n*** TODO ‸\n** C\n"
+  },
+  "C-S-RET: * A⏎‸⏎⏎* B⏎": {
+    "output": "* A\n\n\n* TODO ‸\n\n* B\n"
+  },
+  "C-S-RET: * A⏎⏎‸⏎* B⏎": {
+    "output": "* A\n\n\n* TODO ‸\n\n* B\n"
+  },
+  "C-S-RET: * [#A] ti‸tle⏎": {
+    "output": "* [#A] title\n* TODO ‸\n"
+  },
+  "C-S-RET: * COMMENT ti‸tle⏎": {
+    "output": "* COMMENT title\n* TODO ‸\n"
+  },
+  "C-S-RET: * A ‸ B⏎": {
+    "output": "* A  B\n* TODO ‸\n"
+  },
+  "C-S-RET: * A⏎** B⏎⏎** C‸⏎⏎* D⏎": {
+    "output": "* A\n** B\n\n** C\n\n** TODO ‸\n\n* D\n"
+  },
+  "C-S-RET: text⏎⏎* A‸⏎": {
+    "output": "text\n\n* A\n\n* TODO ‸\n"
+  },
+  "C-S-RET: #+TITLE: x⏎‸⏎* A⏎": {
+    "output": "#+TITLE: x\n\n* TODO ‸\n\n\n* A\n"
+  },
+  "subheading: ‸* A⏎* B⏎": {
+    "output": "* A\n** ‸\n* B\n"
+  },
+  "subheading: * A‸⏎* B⏎": {
+    "output": "* A\n** ‸\n* B\n"
+  },
+  "subheading: * A to‸ split⏎* B⏎": {
+    "output": "* A to\n**  split‸\n* B\n"
+  },
+  "subheading: * ‸A⏎": {
+    "output": "* \n** A‸\n"
+  },
+  "subheading: * TODO [#A] Tit‸le here :tag:⏎body⏎* B⏎": {
+    "output": "* TODO [#A] Tit                                                         :tag:\n** le here‸\nbody\n* B\n"
+  },
+  "subheading: * Title‸ :tag:⏎": {
+    "output": "* Title                                                                 :tag:\n** ‸\n"
+  },
+  "subheading: * TODO‸ Title⏎": {
+    "output": "* TODO Title\n** ‸\n"
+  },
+  "subheading: *‸* A⏎* B⏎": {
+    "output": "** A\n*** ‸\n* B\n"
+  },
+  "subheading: * A⏎bo‸dy text⏎* B⏎": {
+    "output": "* A\nbo\n** ‸dy text\n* B\n"
+  },
+  "subheading: * A⏎‸body text⏎* B⏎": {
+    "output": "* A\nb\n** ‸ody text\n* B\n"
+  },
+  "subheading: * A⏎body text‸⏎* B⏎": {
+    "output": "* A\nbody text\n** ‸\n* B\n"
+  },
+  "subheading: * A⏎body text‸": {
+    "output": "* A\nbody text\n** ‸"
+  },
+  "subheading: * A‸": {
+    "output": "* A\n** ‸"
+  },
+  "subheading: * A⏎‸": {
+    "output": "* A\n** ‸"
+  },
+  "subheading: ‸": {
+    "output": "** ‸"
+  },
+  "subheading: intro‸⏎* A⏎": {
+    "output": "intro\n** ‸\n* A\n"
+  },
+  "subheading: ‸intro⏎* A⏎": {
+    "output": "i\n** ‸ntro\n* A\n"
+  },
+  "subheading: in‸tro⏎": {
+    "output": "in\n** ‸tro\n"
+  },
+  "subheading: intro‸⏎⏎* A⏎": {
+    "output": "intro\n\n** ‸\n\n* A\n"
+  },
+  "subheading: * A⏎⏎* B‸⏎⏎* C⏎": {
+    "output": "* A\n\n* B\n\n** ‸\n\n* C\n"
+  },
+  "subheading: * A⏎⏎* B⏎body‸⏎⏎* C⏎": {
+    "output": "* A\n\n* B\nbody\n\n** ‸\n\n* C\n"
+  },
+  "subheading: * A⏎⏎‸* B⏎⏎* C⏎": {
+    "output": "* A\n\n* B\n\n** ‸\n\n* C\n"
+  },
+  "subheading: * A⏎** B⏎text‸⏎** C⏎* D⏎": {
+    "output": "* A\n** B\ntext\n*** ‸\n** C\n* D\n"
+  },
+  "subheading: * A⏎** B⏎*** C‸⏎": {
+    "output": "* A\n** B\n*** C\n**** ‸\n"
+  },
+  "subheading: * A⏎⏎⏎‸* B⏎": {
+    "output": "* A\n\n\n* B\n\n** ‸\n"
+  },
+  "subheading: * A⏎⏎** B‸⏎** C⏎": {
+    "output": "* A\n\n** B\n\n*** ‸\n\n** C\n"
+  },
+  "subheading: ⏎* A‸⏎body⏎": {
+    "output": "\n* A\n\n** ‸\nbody\n"
+  },
+  "subheading: * A‸⏎body⏎⏎": {
+    "output": "* A\n\n** ‸\nbody\n\n"
+  },
+  "subheading: * A⏎** B⏎** C‸⏎* D⏎": {
+    "output": "* A\n** B\n** C\n*** ‸\n* D\n"
+  },
+  "subheading: ** A‸⏎* B⏎": {
+    "output": "** A\n*** ‸\n* B\n"
+  },
+  "subheading: * A⏎*bold* text‸⏎* B⏎": {
+    "output": "* A\n*bold* text\n** ‸\n* B\n"
+  },
+  "subheading: * A⏎- item‸⏎* B⏎": {
+    "output": "* A\n- item\n** ‸\n* B\n"
+  },
+  "subheading: * A :tag:‸⏎* B⏎": {
+    "output": "* A :tag:\n** ‸\n* B\n"
+  },
+  "subheading: * TODO‸⏎": {
+    "output": "* TODO\n** ‸\n"
+  },
+  "subheading: * ‸⏎": {
+    "output": "* \n** ‸\n"
+  },
+  "subheading: * A⏎  indented‸ text⏎": {
+    "output": "* A\n  indented\n** ‸ text\n"
+  },
+  "subheading: ** A⏎*** B⏎text⏎‸⏎** C⏎": {
+    "output": "** A\n*** B\ntext\n**** ‸\n** C\n"
+  },
+  "subheading: * A⏎‸⏎⏎* B⏎": {
+    "output": "* A\n\n** ‸\n\n* B\n"
+  },
+  "subheading: * A⏎⏎‸⏎* B⏎": {
+    "output": "* A\n\n** ‸\n\n* B\n"
+  },
+  "subheading: * [#A] ti‸tle⏎": {
+    "output": "* [#A] ti\n** tle‸\n"
+  },
+  "subheading: * COMMENT ti‸tle⏎": {
+    "output": "* COMMENT ti\n** tle‸\n"
+  },
+  "subheading: * A ‸ B⏎": {
+    "output": "* A \n**  B‸\n"
+  },
+  "subheading: * A⏎** B⏎⏎** C‸⏎⏎* D⏎": {
+    "output": "* A\n** B\n\n** C\n\n*** ‸\n\n* D\n"
+  },
+  "subheading: text⏎⏎* A‸⏎": {
+    "output": "text\n\n* A\n\n** ‸\n"
+  },
+  "subheading: #+TITLE: x⏎‸⏎* A⏎": {
+    "output": "#+TITLE: x\n\n** ‸\n\n* A\n"
+  },
+  "todo subheading: ‸* A⏎* B⏎": {
+    "output": "** TODO ‸\n* A\n* B\n"
+  },
+  "todo subheading: * A‸⏎* B⏎": {
+    "output": "* A\n** TODO ‸\n* B\n"
+  },
+  "todo subheading: * A to‸ split⏎* B⏎": {
+    "output": "* A to\n** TODO ‸ split\n* B\n"
+  },
+  "todo subheading: * ‸A⏎": {
+    "output": "* \n** TODO ‸A\n"
+  },
+  "todo subheading: * TODO [#A] Tit‸le here :tag:⏎body⏎* B⏎": {
+    "output": "* TODO [#A] Tit                                                         :tag:\n** TODO ‸le here\nbody\n* B\n"
+  },
+  "todo subheading: * Title‸ :tag:⏎": {
+    "output": "* Title                                                                 :tag:\n** TODO ‸\n"
+  },
+  "todo subheading: * TODO‸ Title⏎": {
+    "output": "* TODO Title\n** TODO ‸\n"
+  },
+  "todo subheading: *‸* A⏎* B⏎": {
+    "output": "** A\n*** TODO ‸\n* B\n"
+  },
+  "todo subheading: * A⏎bo‸dy text⏎* B⏎": {
+    "output": "* A\nbo\n** TODO ‸dy text\n* B\n"
+  },
+  "todo subheading: * A⏎‸body text⏎* B⏎": {
+    "output": "* A\n** TODO ‸body text\n* B\n"
+  },
+  "todo subheading: * A⏎body text‸⏎* B⏎": {
+    "output": "* A\nbody text\n** TODO ‸\n* B\n"
+  },
+  "todo subheading: * A⏎body text‸": {
+    "output": "* A\nbody text\n** TODO ‸"
+  },
+  "todo subheading: * A‸": {
+    "output": "* A\n** TODO ‸"
+  },
+  "todo subheading: * A⏎‸": {
+    "output": "* A\n** TODO ‸"
+  },
+  "todo subheading: ‸": {
+    "output": "** TODO ‸"
+  },
+  "todo subheading: intro‸⏎* A⏎": {
+    "output": "intro\n** TODO ‸\n* A\n"
+  },
+  "todo subheading: ‸intro⏎* A⏎": {
+    "output": "** TODO ‸intro\n* A\n"
+  },
+  "todo subheading: in‸tro⏎": {
+    "output": "in\n** TODO ‸tro\n"
+  },
+  "todo subheading: intro‸⏎⏎* A⏎": {
+    "output": "intro\n\n** TODO ‸\n\n* A\n"
+  },
+  "todo subheading: * A⏎⏎* B‸⏎⏎* C⏎": {
+    "output": "* A\n\n* B\n\n** TODO ‸\n\n* C\n"
+  },
+  "todo subheading: * A⏎⏎* B⏎body‸⏎⏎* C⏎": {
+    "output": "* A\n\n* B\nbody\n\n** TODO ‸\n\n* C\n"
+  },
+  "todo subheading: * A⏎⏎‸* B⏎⏎* C⏎": {
+    "output": "* A\n\n** TODO ‸\n\n* B\n\n* C\n"
+  },
+  "todo subheading: * A⏎** B⏎text‸⏎** C⏎* D⏎": {
+    "output": "* A\n** B\ntext\n*** TODO ‸\n** C\n* D\n"
+  },
+  "todo subheading: * A⏎** B⏎*** C‸⏎": {
+    "output": "* A\n** B\n*** C\n**** TODO ‸\n"
+  },
+  "todo subheading: * A⏎⏎⏎‸* B⏎": {
+    "output": "* A\n\n\n** TODO ‸\n\n* B\n"
+  },
+  "todo subheading: * A⏎⏎** B‸⏎** C⏎": {
+    "output": "* A\n\n** B\n\n*** TODO ‸\n\n** C\n"
+  },
+  "todo subheading: ⏎* A‸⏎body⏎": {
+    "output": "\n* A\n\n** TODO ‸\nbody\n"
+  },
+  "todo subheading: * A‸⏎body⏎⏎": {
+    "output": "* A\n\n** TODO ‸\nbody\n\n"
+  },
+  "todo subheading: * A⏎** B⏎** C‸⏎* D⏎": {
+    "output": "* A\n** B\n** C\n*** TODO ‸\n* D\n"
+  },
+  "todo subheading: ** A‸⏎* B⏎": {
+    "output": "** A\n*** TODO ‸\n* B\n"
+  },
+  "todo subheading: * A⏎*bold* text‸⏎* B⏎": {
+    "output": "* A\n*bold* text\n** TODO ‸\n* B\n"
+  },
+  "todo subheading: * A⏎- item‸⏎* B⏎": {
+    "output": "* A\n- item\n  - [ ] ‸\n* B\n"
+  },
+  "todo subheading: * A :tag:‸⏎* B⏎": {
+    "output": "* A :tag:\n** TODO ‸\n* B\n"
+  },
+  "todo subheading: * TODO‸⏎": {
+    "output": "* TODO\n** TODO ‸\n"
+  },
+  "todo subheading: * ‸⏎": {
+    "output": "* \n** TODO ‸\n"
+  },
+  "todo subheading: * A⏎  indented‸ text⏎": {
+    "output": "* A\n  indented\n** TODO ‸ text\n"
+  },
+  "todo subheading: ** A⏎*** B⏎text⏎‸⏎** C⏎": {
+    "output": "** A\n*** B\ntext\n**** TODO ‸\n** C\n"
+  },
+  "todo subheading: * A⏎‸⏎⏎* B⏎": {
+    "output": "* A\n\n** TODO ‸\n\n* B\n"
+  },
+  "todo subheading: * A⏎⏎‸⏎* B⏎": {
+    "output": "* A\n\n** TODO ‸\n\n* B\n"
+  },
+  "todo subheading: * [#A] ti‸tle⏎": {
+    "output": "* [#A] ti\n** TODO ‸tle\n"
+  },
+  "todo subheading: * COMMENT ti‸tle⏎": {
+    "output": "* COMMENT ti\n** TODO ‸tle\n"
+  },
+  "todo subheading: * A ‸ B⏎": {
+    "output": "* A \n** TODO ‸ B\n"
+  },
+  "todo subheading: * A⏎** B⏎⏎** C‸⏎⏎* D⏎": {
+    "output": "* A\n** B\n\n** C\n\n*** TODO ‸\n\n* D\n"
+  },
+  "todo subheading: text⏎⏎* A‸⏎": {
+    "output": "text\n\n* A\n\n** TODO ‸\n"
+  },
+  "todo subheading: #+TITLE: x⏎‸⏎* A⏎": {
+    "output": "#+TITLE: x\n\n** TODO ‸\n\n* A\n"
+  },
+  "M-RET, blank always: ‸* A⏎* B⏎": {
+    "output": "\n* ‸\n\n* A\n* B\n"
+  },
+  "M-RET, blank always: * A‸⏎* B⏎": {
+    "output": "* A\n\n* ‸\n\n* B\n"
+  },
+  "M-RET, blank always: * A to‸ split⏎* B⏎": {
+    "output": "* A to\n\n*  split‸\n\n* B\n"
+  },
+  "M-RET, blank always: * ‸A⏎": {
+    "output": "* \n\n* A‸\n"
+  },
+  "M-RET, blank always: * TODO [#A] Tit‸le here :tag:⏎body⏎* B⏎": {
+    "output": "* TODO [#A] Tit                                                         :tag:\n\n* le here‸\nbody\n* B\n"
+  },
+  "M-RET, blank always: * Title‸ :tag:⏎": {
+    "output": "* Title                                                                 :tag:\n\n* ‸\n"
+  },
+  "M-RET, blank always: * TODO‸ Title⏎": {
+    "output": "* TODO Title\n\n* ‸\n"
+  },
+  "M-RET, blank always: *‸* A⏎* B⏎": {
+    "output": "** A\n\n** ‸\n\n* B\n"
+  },
+  "M-RET, blank always: * A⏎bo‸dy text⏎* B⏎": {
+    "output": "* A\nbo\n\n* ‸dy text\n\n* B\n"
+  },
+  "M-RET, blank always: * A⏎‸body text⏎* B⏎": {
+    "output": "* A\n\n* ‸body text\n\n* B\n"
+  },
+  "M-RET, blank always: * A⏎body text‸⏎* B⏎": {
+    "output": "* A\nbody text\n\n* ‸\n\n* B\n"
+  },
+  "M-RET, blank always: * A⏎body text‸": {
+    "output": "* A\nbody text\n\n* ‸"
+  },
+  "M-RET, blank always: * A‸": {
+    "output": "* A\n\n* ‸"
+  },
+  "M-RET, blank always: * A⏎‸": {
+    "output": "* A\n\n* ‸"
+  },
+  "M-RET, blank always: ‸": {
+    "output": "\n* ‸"
+  },
+  "M-RET, blank always: intro‸⏎* A⏎": {
+    "output": "intro\n\n* ‸\n\n* A\n"
+  },
+  "M-RET, blank always: ‸intro⏎* A⏎": {
+    "output": "\n* ‸intro\n\n* A\n"
+  },
+  "M-RET, blank always: in‸tro⏎": {
+    "output": "in\n\n* ‸tro\n"
+  },
+  "M-RET, blank always: intro‸⏎⏎* A⏎": {
+    "output": "intro\n\n* ‸\n\n* A\n"
+  },
+  "M-RET, blank always: * A⏎⏎* B‸⏎⏎* C⏎": {
+    "output": "* A\n\n* B\n\n* ‸\n\n* C\n"
+  },
+  "M-RET, blank always: * A⏎⏎* B⏎body‸⏎⏎* C⏎": {
+    "output": "* A\n\n* B\nbody\n\n* ‸\n\n* C\n"
+  },
+  "M-RET, blank always: * A⏎⏎‸* B⏎⏎* C⏎": {
+    "output": "* A\n\n* ‸\n\n* B\n\n* C\n"
+  },
+  "M-RET, blank always: * A⏎** B⏎text‸⏎** C⏎* D⏎": {
+    "output": "* A\n** B\ntext\n\n** ‸\n\n** C\n* D\n"
+  },
+  "M-RET, blank always: * A⏎** B⏎*** C‸⏎": {
+    "output": "* A\n** B\n*** C\n\n*** ‸\n"
+  },
+  "M-RET, blank always: * A⏎⏎⏎‸* B⏎": {
+    "output": "* A\n\n\n* ‸\n\n* B\n"
+  },
+  "M-RET, blank always: * A⏎⏎** B‸⏎** C⏎": {
+    "output": "* A\n\n** B\n\n** ‸\n\n** C\n"
+  },
+  "M-RET, blank always: ⏎* A‸⏎body⏎": {
+    "output": "\n* A\n\n* ‸\nbody\n"
+  },
+  "M-RET, blank always: * A‸⏎body⏎⏎": {
+    "output": "* A\n\n* ‸\nbody\n\n"
+  },
+  "M-RET, blank always: * A⏎** B⏎** C‸⏎* D⏎": {
+    "output": "* A\n** B\n** C\n\n** ‸\n\n* D\n"
+  },
+  "M-RET, blank always: ** A‸⏎* B⏎": {
+    "output": "** A\n\n** ‸\n\n* B\n"
+  },
+  "M-RET, blank always: * A⏎*bold* text‸⏎* B⏎": {
+    "output": "* A\n*bold* text\n\n* ‸\n\n* B\n"
+  },
+  "M-RET, blank always: * A⏎- item‸⏎* B⏎": {
+    "output": "* A\n- item\n\n* ‸\n\n* B\n"
+  },
+  "M-RET, blank always: * A :tag:‸⏎* B⏎": {
+    "output": "* A :tag:\n\n* ‸\n\n* B\n"
+  },
+  "M-RET, blank always: * TODO‸⏎": {
+    "output": "* TODO\n\n* ‸\n"
+  },
+  "M-RET, blank always: * ‸⏎": {
+    "output": "* \n\n* ‸\n"
+  },
+  "M-RET, blank always: * A⏎  indented‸ text⏎": {
+    "output": "* A\n  indented\n\n* ‸ text\n"
+  },
+  "M-RET, blank always: ** A⏎*** B⏎text⏎‸⏎** C⏎": {
+    "output": "** A\n*** B\ntext\n\n*** ‸\n\n** C\n"
+  },
+  "M-RET, blank always: * A⏎‸⏎⏎* B⏎": {
+    "output": "* A\n\n* ‸\n\n* B\n"
+  },
+  "M-RET, blank always: * A⏎⏎‸⏎* B⏎": {
+    "output": "* A\n\n* ‸\n\n* B\n"
+  },
+  "M-RET, blank always: * [#A] ti‸tle⏎": {
+    "output": "* [#A] ti\n\n* tle‸\n"
+  },
+  "M-RET, blank always: * COMMENT ti‸tle⏎": {
+    "output": "* COMMENT ti\n\n* tle‸\n"
+  },
+  "M-RET, blank always: * A ‸ B⏎": {
+    "output": "* A \n\n*  B‸\n"
+  },
+  "M-RET, blank always: * A⏎** B⏎⏎** C‸⏎⏎* D⏎": {
+    "output": "* A\n** B\n\n** C\n\n** ‸\n\n* D\n"
+  },
+  "M-RET, blank always: text⏎⏎* A‸⏎": {
+    "output": "text\n\n* A\n\n* ‸\n"
+  },
+  "M-RET, blank always: #+TITLE: x⏎‸⏎* A⏎": {
+    "output": "#+TITLE: x\n\n* ‸\n\n* A\n"
+  },
+  "C-RET, blank never: ‸* A⏎* B⏎": {
+    "output": "* A\n* ‸\n* B\n"
+  },
+  "C-RET, blank never: * A‸⏎* B⏎": {
+    "output": "* A\n* ‸\n* B\n"
+  },
+  "C-RET, blank never: * A to‸ split⏎* B⏎": {
+    "output": "* A to split\n* ‸\n* B\n"
+  },
+  "C-RET, blank never: * ‸A⏎": {
+    "output": "* A\n* ‸\n"
+  },
+  "C-RET, blank never: * TODO [#A] Tit‸le here :tag:⏎body⏎* B⏎": {
+    "output": "* TODO [#A] Title here :tag:\nbody\n* ‸\n* B\n"
+  },
+  "C-RET, blank never: * Title‸ :tag:⏎": {
+    "output": "* Title :tag:\n* ‸\n"
+  },
+  "C-RET, blank never: * TODO‸ Title⏎": {
+    "output": "* TODO Title\n* ‸\n"
+  },
+  "C-RET, blank never: *‸* A⏎* B⏎": {
+    "output": "** A\n** ‸\n* B\n"
+  },
+  "C-RET, blank never: * A⏎bo‸dy text⏎* B⏎": {
+    "output": "* A\nbody text\n* ‸\n* B\n"
+  },
+  "C-RET, blank never: * A⏎‸body text⏎* B⏎": {
+    "output": "* A\nbody text\n* ‸\n* B\n"
+  },
+  "C-RET, blank never: * A⏎body text‸⏎* B⏎": {
+    "output": "* A\nbody text\n* ‸\n* B\n"
+  },
+  "C-RET, blank never: * A⏎body text‸": {
+    "output": "* A\nbody text\n* ‸\n"
+  },
+  "C-RET, blank never: * A‸": {
+    "output": "* A\n* ‸\n"
+  },
+  "C-RET, blank never: * A⏎‸": {
+    "output": "* A\n* ‸\n"
+  },
+  "C-RET, blank never: ‸": {
+    "output": "* ‸\n"
+  },
+  "C-RET, blank never: intro‸⏎* A⏎": {
+    "output": "intro\n* ‸\n\n* A\n"
+  },
+  "C-RET, blank never: ‸intro⏎* A⏎": {
+    "output": "intro\n* ‸\n\n* A\n"
+  },
+  "C-RET, blank never: in‸tro⏎": {
+    "output": "intro\n* ‸\n"
+  },
+  "C-RET, blank never: intro‸⏎⏎* A⏎": {
+    "output": "intro\n* ‸\n\n* A\n"
+  },
+  "C-RET, blank never: * A⏎⏎* B‸⏎⏎* C⏎": {
+    "output": "* A\n\n* B\n* ‸\n* C\n"
+  },
+  "C-RET, blank never: * A⏎⏎* B⏎body‸⏎⏎* C⏎": {
+    "output": "* A\n\n* B\nbody\n* ‸\n* C\n"
+  },
+  "C-RET, blank never: * A⏎⏎‸* B⏎⏎* C⏎": {
+    "output": "* A\n\n* B\n* ‸\n* C\n"
+  },
+  "C-RET, blank never: * A⏎** B⏎text‸⏎** C⏎* D⏎": {
+    "output": "* A\n** B\ntext\n** ‸\n** C\n* D\n"
+  },
+  "C-RET, blank never: * A⏎** B⏎*** C‸⏎": {
+    "output": "* A\n** B\n*** C\n*** ‸\n"
+  },
+  "C-RET, blank never: * A⏎⏎⏎‸* B⏎": {
+    "output": "* A\n\n\n* B\n* ‸\n"
+  },
+  "C-RET, blank never: * A⏎⏎** B‸⏎** C⏎": {
+    "output": "* A\n\n** B\n** ‸\n** C\n"
+  },
+  "C-RET, blank never: ⏎* A‸⏎body⏎": {
+    "output": "\n* A\nbody\n* ‸\n"
+  },
+  "C-RET, blank never: * A‸⏎body⏎⏎": {
+    "output": "* A\nbody\n* ‸\n"
+  },
+  "C-RET, blank never: * A⏎** B⏎** C‸⏎* D⏎": {
+    "output": "* A\n** B\n** C\n** ‸\n* D\n"
+  },
+  "C-RET, blank never: ** A‸⏎* B⏎": {
+    "output": "** A\n** ‸\n* B\n"
+  },
+  "C-RET, blank never: * A⏎*bold* text‸⏎* B⏎": {
+    "output": "* A\n*bold* text\n* ‸\n* B\n"
+  },
+  "C-RET, blank never: * A⏎- item‸⏎* B⏎": {
+    "output": "* A\n- item\n* ‸\n* B\n"
+  },
+  "C-RET, blank never: * A :tag:‸⏎* B⏎": {
+    "output": "* A :tag:\n* ‸\n* B\n"
+  },
+  "C-RET, blank never: * TODO‸⏎": {
+    "output": "* TODO\n* ‸\n"
+  },
+  "C-RET, blank never: * ‸⏎": {
+    "output": "* \n* ‸\n"
+  },
+  "C-RET, blank never: * A⏎  indented‸ text⏎": {
+    "output": "* A\n  indented text\n* ‸\n"
+  },
+  "C-RET, blank never: ** A⏎*** B⏎text⏎‸⏎** C⏎": {
+    "output": "** A\n*** B\ntext\n*** ‸\n** C\n"
+  },
+  "C-RET, blank never: * A⏎‸⏎⏎* B⏎": {
+    "output": "* A\n* ‸\n* B\n"
+  },
+  "C-RET, blank never: * A⏎⏎‸⏎* B⏎": {
+    "output": "* A\n* ‸\n* B\n"
+  },
+  "C-RET, blank never: * [#A] ti‸tle⏎": {
+    "output": "* [#A] title\n* ‸\n"
+  },
+  "C-RET, blank never: * COMMENT ti‸tle⏎": {
+    "output": "* COMMENT title\n* ‸\n"
+  },
+  "C-RET, blank never: * A ‸ B⏎": {
+    "output": "* A  B\n* ‸\n"
+  },
+  "C-RET, blank never: * A⏎** B⏎⏎** C‸⏎⏎* D⏎": {
+    "output": "* A\n** B\n\n** C\n** ‸\n* D\n"
+  },
+  "C-RET, blank never: text⏎⏎* A‸⏎": {
+    "output": "text\n\n* A\n* ‸\n"
+  },
+  "C-RET, blank never: #+TITLE: x⏎‸⏎* A⏎": {
+    "output": "#+TITLE: x\n* ‸\n\n* A\n"
+  },
+  "custom keywords: #+TODO: NEXT WAIT | DONE⏎* WAIT A‸⏎": {
+    "output": "#+TODO: NEXT WAIT | DONE\n* WAIT A\n* WAIT ‸\n"
+  },
+  "custom keywords: #+TODO: NEXT WAIT | DONE⏎* A‸⏎": {
+    "output": "#+TODO: NEXT WAIT | DONE\n* A\n* NEXT ‸\n"
+  },
+  "custom keywords: #+TODO: NEXT WAIT | DONE⏎* DONE A‸⏎": {
+    "output": "#+TODO: NEXT WAIT | DONE\n* DONE A\n* NEXT ‸\n"
+  },
+  "promote: * A‸⏎": {
+    "output": "* A‸\n",
+    "error": "Cannot promote to level 0.  UNDO to recover if necessary"
+  },
+  "promote: ** A‸⏎": {
+    "output": "* A‸\n"
+  },
+  "promote: ‸** A⏎": {
+    "output": "‸* A\n"
+  },
+  "promote: *‸* A⏎": {
+    "output": "‸* A\n"
+  },
+  "promote: **‸ A⏎": {
+    "output": "‸* A\n"
+  },
+  "promote: ** ‸A⏎": {
+    "output": "* ‸A\n"
+  },
+  "promote: ** TODO‸ A⏎": {
+    "output": "* TODO ‸A\n"
+  },
+  "promote: ** TODO‸⏎": {
+    "output": "* TODO ‸\n"
+  },
+  "promote: ** TODO ‸A⏎": {
+    "output": "* TODO ‸A\n"
+  },
+  "promote: **‸ ⏎": {
+    "output": "‸* \n"
+  },
+  "promote: ** ‸⏎": {
+    "output": "* ‸\n"
+  },
+  "promote: ** A‸ :tag:⏎": {
+    "output": "* A‸                                                                     :tag:\n"
+  },
+  "promote: ** A                                                                    :tag:‸⏎": {
+    "output": "* A                                                                     :tag:‸\n"
+  },
+  "promote: ** A      ‸                                                              :tag:⏎": {
+    "output": "* A‸                                                                     :tag:\n"
+  },
+  "promote: ** A⏎bo‸dy⏎*** B⏎** C⏎": {
+    "output": "** A\nbo‸dy\n* B\n** C\n"
+  },
+  "promote: ‸body⏎** A⏎": {
+    "output": "‸body\n** A\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "promote: ** A⏎*** B⏎‸**** C⏎*** D⏎** E⏎": {
+    "output": "** A\n*** B\n‸*** C\n*** D\n** E\n"
+  },
+  "promote: * A⏎** B‸⏎": {
+    "output": "* A\n* B‸\n"
+  },
+  "promote: ** A⏎*bold* text‸⏎*** B⏎": {
+    "output": "** A\n*bold* text‸\n* B\n"
+  },
+  "promote: *** A‸": {
+    "output": "** A‸"
+  },
+  "promote: * A⏎⁁** B⏎*** C⏎** D‸⏎* E⏎": {
+    "output": "* A\n* B\n** C\n* D‸\n* E\n"
+  },
+  "promote: ** A⏎⁁body⏎*** B⏎*** C⏎te‸xt⏎*** D⏎": {
+    "output": "** A\nbody\n** B\n** C\nte‸xt\n*** D\n"
+  },
+  "promote: ** A⏎*⁁** B⏎*** C⏎*** D‸⏎": {
+    "output": "** A\n*** B\n** C\n** D‸\n"
+  },
+  "promote: ⁁* A⏎** B‸⏎": {
+    "output": "* A\n** B‸\n",
+    "error": "Cannot promote to level 0.  UNDO to recover if necessary"
+  },
+  "promote: ⁁** A⏎* B⏎** C‸⏎": {
+    "output": "* A\n* B\n** C‸\n",
+    "error": "Cannot promote to level 0.  UNDO to recover if necessary"
+  },
+  "promote: ** A⏎** B‸ :t1:t2:⏎": {
+    "output": "** A\n* B‸                                                                   :t1:t2:\n"
+  },
+  "promote: *** TODO [#A] A long title‸                                              :tag:⏎": {
+    "output": "** TODO [#A] A long title‸                                               :tag:\n"
+  },
+  "promote: ** A⏎⁁*** B⏎**** C⏎*** D⏎‸** E⏎": {
+    "output": "** A\n** B\n*** C\n** D\n‸** E\n"
+  },
+  "promote: * A⏎** B⏎*** C‸⏎**** D⏎** E⏎": {
+    "output": "* A\n** B\n** C‸\n**** D\n** E\n"
+  },
+  "promote: ** ‸A⏎*** B⏎⏎*** C⏎": {
+    "output": "* ‸A\n*** B\n\n*** C\n"
+  },
+  "promote: ** A⏎‸": {
+    "output": "* A\n‸"
+  },
+  "promote: ** A⏎*** B⏎‸": {
+    "output": "** A\n** B\n‸"
+  },
+  "promote: ** A⏎body⏎‸": {
+    "output": "** A\nbody\n* ‸"
+  },
+  "promote: ⁁** A⏎*** B⏎‸": {
+    "output": "* A\n** B\n‸"
+  },
+  "promote: ** A⏎⁁*** B⏎**** C‸⏎** D⏎": {
+    "output": "** A\n** B\n*** C‸\n** D\n"
+  },
+  "demote: * A‸⏎": {
+    "output": "** A‸\n"
+  },
+  "demote: ** A‸⏎": {
+    "output": "*** A‸\n"
+  },
+  "demote: ‸** A⏎": {
+    "output": "‸*** A\n"
+  },
+  "demote: *‸* A⏎": {
+    "output": "‸*** A\n"
+  },
+  "demote: **‸ A⏎": {
+    "output": "‸*** A\n"
+  },
+  "demote: ** ‸A⏎": {
+    "output": "*** ‸A\n"
+  },
+  "demote: ** TODO‸ A⏎": {
+    "output": "*** TODO ‸A\n"
+  },
+  "demote: ** TODO‸⏎": {
+    "output": "*** TODO ‸\n"
+  },
+  "demote: ** TODO ‸A⏎": {
+    "output": "*** TODO ‸A\n"
+  },
+  "demote: **‸ ⏎": {
+    "output": "‸*** \n"
+  },
+  "demote: ** ‸⏎": {
+    "output": "*** ‸\n"
+  },
+  "demote: ** A‸ :tag:⏎": {
+    "output": "*** A‸                                                                   :tag:\n"
+  },
+  "demote: ** A                                                                    :tag:‸⏎": {
+    "output": "*** A                                                                   :tag:‸\n"
+  },
+  "demote: ** A      ‸                                                              :tag:⏎": {
+    "output": "*** A‸                                                                   :tag:\n"
+  },
+  "demote: ** A⏎bo‸dy⏎*** B⏎** C⏎": {
+    "output": "** A\nbo‸dy\n*** B\n** C\n"
+  },
+  "demote: ‸body⏎** A⏎": {
+    "output": "‸body\n** A\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "demote: ** A⏎*** B⏎‸**** C⏎*** D⏎** E⏎": {
+    "output": "** A\n*** B\n‸***** C\n*** D\n** E\n"
+  },
+  "demote: * A⏎** B‸⏎": {
+    "output": "* A\n*** B‸\n"
+  },
+  "demote: ** A⏎*bold* text‸⏎*** B⏎": {
+    "output": "** A\n*bold* text‸\n*** B\n"
+  },
+  "demote: *** A‸": {
+    "output": "**** A‸"
+  },
+  "demote: * A⏎⁁** B⏎*** C⏎** D‸⏎* E⏎": {
+    "output": "* A\n*** B\n**** C\n*** D‸\n* E\n"
+  },
+  "demote: ** A⏎⁁body⏎*** B⏎*** C⏎te‸xt⏎*** D⏎": {
+    "output": "** A\nbody\n**** B\n**** C\nte‸xt\n*** D\n"
+  },
+  "demote: ** A⏎*⁁** B⏎*** C⏎*** D‸⏎": {
+    "output": "** A\n*** B\n**** C\n**** D‸\n"
+  },
+  "demote: ⁁* A⏎** B‸⏎": {
+    "output": "** A\n*** B‸\n"
+  },
+  "demote: ⁁** A⏎* B⏎** C‸⏎": {
+    "output": "*** A\n** B\n*** C‸\n"
+  },
+  "demote: ** A⏎** B‸ :t1:t2:⏎": {
+    "output": "** A\n*** B‸                                                                 :t1:t2:\n"
+  },
+  "demote: *** TODO [#A] A long title‸                                              :tag:⏎": {
+    "output": "**** TODO [#A] A long title‸                                             :tag:\n"
+  },
+  "demote: ** A⏎⁁*** B⏎**** C⏎*** D⏎‸** E⏎": {
+    "output": "** A\n**** B\n***** C\n**** D\n‸** E\n"
+  },
+  "demote: * A⏎** B⏎*** C‸⏎**** D⏎** E⏎": {
+    "output": "* A\n** B\n**** C‸\n**** D\n** E\n"
+  },
+  "demote: ** ‸A⏎*** B⏎⏎*** C⏎": {
+    "output": "*** ‸A\n*** B\n\n*** C\n"
+  },
+  "demote: ** A⏎‸": {
+    "output": "*** A\n‸"
+  },
+  "demote: ** A⏎*** B⏎‸": {
+    "output": "** A\n**** B\n‸"
+  },
+  "demote: ** A⏎body⏎‸": {
+    "output": "** A\nbody\n*** ‸"
+  },
+  "demote: ⁁** A⏎*** B⏎‸": {
+    "output": "*** A\n**** B\n‸"
+  },
+  "demote: ** A⏎⁁*** B⏎**** C‸⏎** D⏎": {
+    "output": "** A\n**** B\n***** C‸\n** D\n"
+  },
+  "promote subtree: * A‸⏎": {
+    "output": "* A‸\n",
+    "error": "Cannot promote to level 0.  UNDO to recover if necessary"
+  },
+  "promote subtree: ** A‸⏎": {
+    "output": "* A‸\n"
+  },
+  "promote subtree: ‸** A⏎": {
+    "output": "‸* A\n"
+  },
+  "promote subtree: *‸* A⏎": {
+    "output": "‸* A\n"
+  },
+  "promote subtree: **‸ A⏎": {
+    "output": "‸* A\n"
+  },
+  "promote subtree: ** ‸A⏎": {
+    "output": "* ‸A\n"
+  },
+  "promote subtree: ** TODO‸ A⏎": {
+    "output": "* TODO ‸A\n"
+  },
+  "promote subtree: ** TODO‸⏎": {
+    "output": "* TODO ‸\n"
+  },
+  "promote subtree: ** TODO ‸A⏎": {
+    "output": "* TODO ‸A\n"
+  },
+  "promote subtree: **‸ ⏎": {
+    "output": "‸* \n"
+  },
+  "promote subtree: ** ‸⏎": {
+    "output": "* ‸\n"
+  },
+  "promote subtree: ** A‸ :tag:⏎": {
+    "output": "* A‸                                                                     :tag:\n"
+  },
+  "promote subtree: ** A                                                                    :tag:‸⏎": {
+    "output": "* A                                                                     :tag:‸\n"
+  },
+  "promote subtree: ** A      ‸                                                              :tag:⏎": {
+    "output": "* A‸                                                                     :tag:\n"
+  },
+  "promote subtree: ** A⏎bo‸dy⏎*** B⏎** C⏎": {
+    "output": "* A\nbo‸dy\n** B\n** C\n"
+  },
+  "promote subtree: ‸body⏎** A⏎": {
+    "output": "‸body\n** A\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "promote subtree: ** A⏎*** B⏎‸**** C⏎*** D⏎** E⏎": {
+    "output": "** A\n*** B\n‸*** C\n*** D\n** E\n"
+  },
+  "promote subtree: * A⏎** B‸⏎": {
+    "output": "* A\n* B‸\n"
+  },
+  "promote subtree: ** A⏎*bold* text‸⏎*** B⏎": {
+    "output": "* A\n*bold* text‸\n** B\n"
+  },
+  "promote subtree: *** A‸": {
+    "output": "** A‸"
+  },
+  "promote subtree: * A⏎⁁** B⏎*** C⏎** D‸⏎* E⏎": {
+    "output": "* A\n** B\n*** C\n* D‸\n* E\n"
+  },
+  "promote subtree: ** A⏎⁁body⏎*** B⏎*** C⏎te‸xt⏎*** D⏎": {
+    "output": "** A\nbody\n*** B\n** C\nte‸xt\n*** D\n"
+  },
+  "promote subtree: ** A⏎*⁁** B⏎*** C⏎*** D‸⏎": {
+    "output": "** A\n*** B\n*** C\n** D‸\n"
+  },
+  "promote subtree: ⁁* A⏎** B‸⏎": {
+    "output": "* A\n* B‸\n"
+  },
+  "promote subtree: ⁁** A⏎* B⏎** C‸⏎": {
+    "output": "** A\n* B\n* C‸\n"
+  },
+  "promote subtree: ** A⏎** B‸ :t1:t2:⏎": {
+    "output": "** A\n* B‸                                                                   :t1:t2:\n"
+  },
+  "promote subtree: *** TODO [#A] A long title‸                                              :tag:⏎": {
+    "output": "** TODO [#A] A long title‸                                               :tag:\n"
+  },
+  "promote subtree: ** A⏎⁁*** B⏎**** C⏎*** D⏎‸** E⏎": {
+    "output": "** A\n*** B\n**** C\n*** D\n‸* E\n"
+  },
+  "promote subtree: * A⏎** B⏎*** C‸⏎**** D⏎** E⏎": {
+    "output": "* A\n** B\n** C‸\n*** D\n** E\n"
+  },
+  "promote subtree: ** ‸A⏎*** B⏎⏎*** C⏎": {
+    "output": "* ‸A\n** B\n\n** C\n"
+  },
+  "promote subtree: ** A⏎‸": {
+    "output": "* A\n‸"
+  },
+  "promote subtree: ** A⏎*** B⏎‸": {
+    "output": "** A\n** B\n‸"
+  },
+  "promote subtree: ** A⏎body⏎‸": {
+    "output": "* A\nbody\n‸"
+  },
+  "promote subtree: ⁁** A⏎*** B⏎‸": {
+    "output": "** A\n** B\n‸"
+  },
+  "promote subtree: ** A⏎⁁*** B⏎**** C‸⏎** D⏎": {
+    "output": "** A\n*** B\n*** C‸\n** D\n"
+  },
+  "demote subtree: * A‸⏎": {
+    "output": "** A‸\n"
+  },
+  "demote subtree: ** A‸⏎": {
+    "output": "*** A‸\n"
+  },
+  "demote subtree: ‸** A⏎": {
+    "output": "‸*** A\n"
+  },
+  "demote subtree: *‸* A⏎": {
+    "output": "‸*** A\n"
+  },
+  "demote subtree: **‸ A⏎": {
+    "output": "‸*** A\n"
+  },
+  "demote subtree: ** ‸A⏎": {
+    "output": "*** ‸A\n"
+  },
+  "demote subtree: ** TODO‸ A⏎": {
+    "output": "*** TODO ‸A\n"
+  },
+  "demote subtree: ** TODO‸⏎": {
+    "output": "*** TODO ‸\n"
+  },
+  "demote subtree: ** TODO ‸A⏎": {
+    "output": "*** TODO ‸A\n"
+  },
+  "demote subtree: **‸ ⏎": {
+    "output": "‸*** \n"
+  },
+  "demote subtree: ** ‸⏎": {
+    "output": "*** ‸\n"
+  },
+  "demote subtree: ** A‸ :tag:⏎": {
+    "output": "*** A‸                                                                   :tag:\n"
+  },
+  "demote subtree: ** A                                                                    :tag:‸⏎": {
+    "output": "*** A                                                                   :tag:‸\n"
+  },
+  "demote subtree: ** A      ‸                                                              :tag:⏎": {
+    "output": "*** A‸                                                                   :tag:\n"
+  },
+  "demote subtree: ** A⏎bo‸dy⏎*** B⏎** C⏎": {
+    "output": "*** A\nbo‸dy\n**** B\n** C\n"
+  },
+  "demote subtree: ‸body⏎** A⏎": {
+    "output": "‸body\n** A\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "demote subtree: ** A⏎*** B⏎‸**** C⏎*** D⏎** E⏎": {
+    "output": "** A\n*** B\n‸***** C\n*** D\n** E\n"
+  },
+  "demote subtree: * A⏎** B‸⏎": {
+    "output": "* A\n*** B‸\n"
+  },
+  "demote subtree: ** A⏎*bold* text‸⏎*** B⏎": {
+    "output": "*** A\n*bold* text‸\n**** B\n"
+  },
+  "demote subtree: *** A‸": {
+    "output": "**** A‸"
+  },
+  "demote subtree: * A⏎⁁** B⏎*** C⏎** D‸⏎* E⏎": {
+    "output": "* A\n** B\n*** C\n*** D‸\n* E\n"
+  },
+  "demote subtree: ** A⏎⁁body⏎*** B⏎*** C⏎te‸xt⏎*** D⏎": {
+    "output": "** A\nbody\n*** B\n**** C\nte‸xt\n*** D\n"
+  },
+  "demote subtree: ** A⏎*⁁** B⏎*** C⏎*** D‸⏎": {
+    "output": "** A\n*** B\n*** C\n**** D‸\n"
+  },
+  "demote subtree: ⁁* A⏎** B‸⏎": {
+    "output": "* A\n*** B‸\n"
+  },
+  "demote subtree: ⁁** A⏎* B⏎** C‸⏎": {
+    "output": "** A\n* B\n*** C‸\n"
+  },
+  "demote subtree: ** A⏎** B‸ :t1:t2:⏎": {
+    "output": "** A\n*** B‸                                                                 :t1:t2:\n"
+  },
+  "demote subtree: *** TODO [#A] A long title‸                                              :tag:⏎": {
+    "output": "**** TODO [#A] A long title‸                                             :tag:\n"
+  },
+  "demote subtree: ** A⏎⁁*** B⏎**** C⏎*** D⏎‸** E⏎": {
+    "output": "** A\n*** B\n**** C\n*** D\n‸*** E\n"
+  },
+  "demote subtree: * A⏎** B⏎*** C‸⏎**** D⏎** E⏎": {
+    "output": "* A\n** B\n**** C‸\n***** D\n** E\n"
+  },
+  "demote subtree: ** ‸A⏎*** B⏎⏎*** C⏎": {
+    "output": "*** ‸A\n**** B\n\n**** C\n"
+  },
+  "demote subtree: ** A⏎‸": {
+    "output": "*** A\n‸"
+  },
+  "demote subtree: ** A⏎*** B⏎‸": {
+    "output": "** A\n**** B\n‸"
+  },
+  "demote subtree: ** A⏎body⏎‸": {
+    "output": "*** A\nbody\n‸"
+  },
+  "demote subtree: ⁁** A⏎*** B⏎‸": {
+    "output": "** A\n**** B\n‸"
+  },
+  "demote subtree: ** A⏎⁁*** B⏎**** C‸⏎** D⏎": {
+    "output": "** A\n*** B\n***** C‸\n** D\n"
+  },
+  "move down: * A‸⏎* B⏎": {
+    "output": "* B\n* A‸\n"
+  },
+  "move down: * A⏎* B‸⏎": {
+    "output": "* A\n‸* B\n",
+    "error": "Cannot move past superior level or buffer limit"
+  },
+  "move down: * A⏎* B‸": {
+    "output": "* A\n‸* B",
+    "error": "Cannot move past superior level or buffer limit"
+  },
+  "move down: * A‸⏎* B": {
+    "output": "* B\n* A‸\n"
+  },
+  "move down: * A⏎body a⏎* B⏎bo‸dy b⏎* C⏎": {
+    "output": "* A\nbody a\n* C\n* ‸B\nbody b\n"
+  },
+  "move down: * A⏎⏎* B‸⏎⏎* C⏎": {
+    "output": "* A\n\n* C\n* B‸\n\n"
+  },
+  "move down: * A⏎⏎* B‸⏎* C⏎": {
+    "output": "* A\n\n* C\n* B‸\n"
+  },
+  "move down: * A⏎* B‸⏎⏎* C⏎": {
+    "output": "* A\n* C\n* B‸\n\n"
+  },
+  "move down: * A⏎** B‸⏎*** C⏎** D⏎* E⏎": {
+    "output": "* A\n** D\n** B‸\n*** C\n* E\n"
+  },
+  "move down: * A⏎** B⏎** D‸⏎* E⏎": {
+    "output": "* A\n** B\n‸** D\n* E\n",
+    "error": "Cannot move past superior level or buffer limit"
+  },
+  "move down: * A⏎*** B⏎** C‸⏎** D⏎": {
+    "output": "* A\n*** B\n** D\n** C‸\n"
+  },
+  "move down: * A long heading he‸re⏎* B⏎": {
+    "output": "* B\n* A long heading he‸re\n"
+  },
+  "move down: * A⏎* B⏎and a long body line of te‸xt⏎": {
+    "output": "* A\n‸* B\nand a long body line of text\n",
+    "error": "Cannot move past superior level or buffer limit"
+  },
+  "move down: ‸text⏎* A⏎": {
+    "output": "‸text\n* A\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "move down: * A⏎** B‸⏎* C⏎** D⏎": {
+    "output": "* A\n‸** B\n* C\n** D\n",
+    "error": "Cannot move past superior level or buffer limit"
+  },
+  "move down: * A⏎* B⏎⏎⏎‸* C⏎": {
+    "output": "* A\n* B\n\n\n‸* C\n",
+    "error": "Cannot move past superior level or buffer limit"
+  },
+  "move down: * A⏎** B⏎** C‸⏎*** D⏎** E⏎* F⏎": {
+    "output": "* A\n** B\n** E\n** C‸\n*** D\n* F\n"
+  },
+  "move down: * A‸⏎** A1⏎* B⏎** B1⏎* C⏎": {
+    "output": "* B\n** B1\n* A‸\n** A1\n* C\n"
+  },
+  "move down: * A⏎** A1⏎* B‸⏎** B1⏎* C⏎": {
+    "output": "* A\n** A1\n* C\n* B‸\n** B1\n"
+  },
+  "move down: text⏎* A‸⏎⏎⏎* B⏎": {
+    "output": "text\n* B\n* A‸\n\n\n"
+  },
+  "move down: * A⏎* B‸⏎⏎": {
+    "output": "* A\n‸* B\n\n",
+    "error": "Cannot move past superior level or buffer limit"
+  },
+  "move down: * A⏎* B⏎‸": {
+    "output": "* A\n‸* B\n",
+    "error": "Cannot move past superior level or buffer limit"
+  },
+  "move down: * A⏎* B⏎body⏎‸": {
+    "output": "* A\n‸* B\nbody\n",
+    "error": "Cannot move past superior level or buffer limit"
+  },
+  "move up: * A‸⏎* B⏎": {
+    "output": "‸* A\n* B\n",
+    "error": "Cannot move past superior level or buffer limit"
+  },
+  "move up: * A⏎* B‸⏎": {
+    "output": "* B‸\n* A\n"
+  },
+  "move up: * A⏎* B‸": {
+    "output": "* B‸\n* A\n"
+  },
+  "move up: * A‸⏎* B": {
+    "output": "‸* A\n* B",
+    "error": "Cannot move past superior level or buffer limit"
+  },
+  "move up: * A⏎body a⏎* B⏎bo‸dy b⏎* C⏎": {
+    "output": "* ‸B\nbody b\n* A\nbody a\n* C\n"
+  },
+  "move up: * A⏎⏎* B‸⏎⏎* C⏎": {
+    "output": "* B‸\n\n* A\n\n* C\n"
+  },
+  "move up: * A⏎⏎* B‸⏎* C⏎": {
+    "output": "* B‸\n* A\n\n* C\n"
+  },
+  "move up: * A⏎* B‸⏎⏎* C⏎": {
+    "output": "* B‸\n\n* A\n* C\n"
+  },
+  "move up: * A⏎** B‸⏎*** C⏎** D⏎* E⏎": {
+    "output": "* A\n‸** B\n*** C\n** D\n* E\n",
+    "error": "Cannot move past superior level or buffer limit"
+  },
+  "move up: * A⏎** B⏎** D‸⏎* E⏎": {
+    "output": "* A\n** D‸\n** B\n* E\n"
+  },
+  "move up: * A⏎*** B⏎** C‸⏎** D⏎": {
+    "output": "* A\n*** B\n‸** C\n** D\n",
+    "error": "Cannot move past superior level or buffer limit"
+  },
+  "move up: * A long heading he‸re⏎* B⏎": {
+    "output": "‸* A long heading here\n* B\n",
+    "error": "Cannot move past superior level or buffer limit"
+  },
+  "move up: * A⏎* B⏎and a long body line of te‸xt⏎": {
+    "output": "* B‸\nand a long body line of text\n* A\n"
+  },
+  "move up: ‸text⏎* A⏎": {
+    "output": "‸text\n* A\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "move up: * A⏎** B‸⏎* C⏎** D⏎": {
+    "output": "* A\n‸** B\n* C\n** D\n",
+    "error": "Cannot move past superior level or buffer limit"
+  },
+  "move up: * A⏎* B⏎⏎⏎‸* C⏎": {
+    "output": "* A\n‸* C\n* B\n\n\n"
+  },
+  "move up: * A⏎** B⏎** C‸⏎*** D⏎** E⏎* F⏎": {
+    "output": "* A\n** C‸\n*** D\n** B\n** E\n* F\n"
+  },
+  "move up: * A‸⏎** A1⏎* B⏎** B1⏎* C⏎": {
+    "output": "‸* A\n** A1\n* B\n** B1\n* C\n",
+    "error": "Cannot move past superior level or buffer limit"
+  },
+  "move up: * A⏎** A1⏎* B‸⏎** B1⏎* C⏎": {
+    "output": "* B‸\n** B1\n* A\n** A1\n* C\n"
+  },
+  "move up: text⏎* A‸⏎⏎⏎* B⏎": {
+    "output": "text\n‸* A\n\n\n* B\n",
+    "error": "Cannot move past superior level or buffer limit"
+  },
+  "move up: * A⏎* B‸⏎⏎": {
+    "output": "* B‸\n\n* A\n"
+  },
+  "move up: * A⏎* B⏎‸": {
+    "output": "‸* B\n* A\n"
+  },
+  "move up: * A⏎* B⏎body⏎‸": {
+    "output": "‸* B\nbody\n* A\n"
+  },
+  "next heading: ‸intro⏎* A⏎** B⏎text⏎** C⏎* D⏎": {
+    "output": "intro\n‸* A\n** B\ntext\n** C\n* D\n"
+  },
+  "next heading: intro⏎‸* A⏎** B⏎text⏎** C⏎* D⏎": {
+    "output": "intro\n* A\n‸** B\ntext\n** C\n* D\n"
+  },
+  "next heading: intro⏎* A‸⏎** B⏎text⏎** C⏎* D⏎": {
+    "output": "intro\n* A\n‸** B\ntext\n** C\n* D\n"
+  },
+  "next heading: intro⏎* A⏎** B⏎te‸xt⏎** C⏎* D⏎": {
+    "output": "intro\n* A\n** B\ntext\n‸** C\n* D\n"
+  },
+  "next heading: intro⏎* A⏎** B⏎text⏎** C‸⏎* D⏎": {
+    "output": "intro\n* A\n** B\ntext\n** C\n‸* D\n"
+  },
+  "next heading: intro⏎* A⏎** B⏎text⏎** C⏎* D‸⏎": {
+    "output": "intro\n* A\n** B\ntext\n** C\n* D\n‸"
+  },
+  "next heading: intro⏎* A⏎** B⏎text⏎** C⏎* D⏎‸": {
+    "output": "intro\n* A\n** B\ntext\n** C\n* D\n‸"
+  },
+  "next heading: * A⏎*** B‸⏎** C⏎": {
+    "output": "* A\n*** B\n‸** C\n"
+  },
+  "next heading: * A⏎*** B⏎** C‸⏎": {
+    "output": "* A\n*** B\n** C\n‸"
+  },
+  "next heading: no headings‸⏎": {
+    "output": "no headings\n‸"
+  },
+  "next heading: * A⏎** B⏎*** C‸⏎** D⏎*** E⏎* F⏎": {
+    "output": "* A\n** B\n*** C\n‸** D\n*** E\n* F\n"
+  },
+  "next heading: * A⏎** B⏎*** C⏎** D⏎*** E‸⏎* F⏎": {
+    "output": "* A\n** B\n*** C\n** D\n*** E\n‸* F\n"
+  },
+  "next heading: * A⏎⏎* B‸⏎": {
+    "output": "* A\n\n* B\n‸"
+  },
+  "previous heading: ‸intro⏎* A⏎** B⏎text⏎** C⏎* D⏎": {
+    "output": "‸intro\n* A\n** B\ntext\n** C\n* D\n"
+  },
+  "previous heading: intro⏎‸* A⏎** B⏎text⏎** C⏎* D⏎": {
+    "output": "‸intro\n* A\n** B\ntext\n** C\n* D\n"
+  },
+  "previous heading: intro⏎* A‸⏎** B⏎text⏎** C⏎* D⏎": {
+    "output": "‸intro\n* A\n** B\ntext\n** C\n* D\n"
+  },
+  "previous heading: intro⏎* A⏎** B⏎te‸xt⏎** C⏎* D⏎": {
+    "output": "intro\n* A\n‸** B\ntext\n** C\n* D\n"
+  },
+  "previous heading: intro⏎* A⏎** B⏎text⏎** C‸⏎* D⏎": {
+    "output": "intro\n* A\n‸** B\ntext\n** C\n* D\n"
+  },
+  "previous heading: intro⏎* A⏎** B⏎text⏎** C⏎* D‸⏎": {
+    "output": "intro\n* A\n** B\ntext\n‸** C\n* D\n"
+  },
+  "previous heading: intro⏎* A⏎** B⏎text⏎** C⏎* D⏎‸": {
+    "output": "intro\n* A\n** B\ntext\n** C\n‸* D\n"
+  },
+  "previous heading: * A⏎*** B‸⏎** C⏎": {
+    "output": "‸* A\n*** B\n** C\n"
+  },
+  "previous heading: * A⏎*** B⏎** C‸⏎": {
+    "output": "* A\n‸*** B\n** C\n"
+  },
+  "previous heading: no headings‸⏎": {
+    "output": "‸no headings\n"
+  },
+  "previous heading: * A⏎** B⏎*** C‸⏎** D⏎*** E⏎* F⏎": {
+    "output": "* A\n‸** B\n*** C\n** D\n*** E\n* F\n"
+  },
+  "previous heading: * A⏎** B⏎*** C⏎** D⏎*** E‸⏎* F⏎": {
+    "output": "* A\n** B\n*** C\n‸** D\n*** E\n* F\n"
+  },
+  "previous heading: * A⏎⏎* B‸⏎": {
+    "output": "‸* A\n\n* B\n"
+  },
+  "forward same level: ‸intro⏎* A⏎** B⏎text⏎** C⏎* D⏎": {
+    "output": "intro\n‸* A\n** B\ntext\n** C\n* D\n"
+  },
+  "forward same level: intro⏎‸* A⏎** B⏎text⏎** C⏎* D⏎": {
+    "output": "intro\n* A\n** B\ntext\n** C\n‸* D\n"
+  },
+  "forward same level: intro⏎* A‸⏎** B⏎text⏎** C⏎* D⏎": {
+    "output": "intro\n* A\n** B\ntext\n** C\n‸* D\n"
+  },
+  "forward same level: intro⏎* A⏎** B⏎te‸xt⏎** C⏎* D⏎": {
+    "output": "intro\n* A\n** B\ntext\n‸** C\n* D\n"
+  },
+  "forward same level: intro⏎* A⏎** B⏎text⏎** C‸⏎* D⏎": {
+    "output": "intro\n* A\n** B\ntext\n‸** C\n* D\n"
+  },
+  "forward same level: intro⏎* A⏎** B⏎text⏎** C⏎* D‸⏎": {
+    "output": "intro\n* A\n** B\ntext\n** C\n‸* D\n"
+  },
+  "forward same level: intro⏎* A⏎** B⏎text⏎** C⏎* D⏎‸": {
+    "output": "intro\n* A\n** B\ntext\n** C\n‸* D\n"
+  },
+  "forward same level: * A⏎*** B‸⏎** C⏎": {
+    "output": "* A\n‸*** B\n** C\n"
+  },
+  "forward same level: * A⏎*** B⏎** C‸⏎": {
+    "output": "* A\n*** B\n‸** C\n"
+  },
+  "forward same level: no headings‸⏎": {
+    "output": "no headings\n‸"
+  },
+  "forward same level: * A⏎** B⏎*** C‸⏎** D⏎*** E⏎* F⏎": {
+    "output": "* A\n** B\n‸*** C\n** D\n*** E\n* F\n"
+  },
+  "forward same level: * A⏎** B⏎*** C⏎** D⏎*** E‸⏎* F⏎": {
+    "output": "* A\n** B\n*** C\n** D\n‸*** E\n* F\n"
+  },
+  "forward same level: * A⏎⏎* B‸⏎": {
+    "output": "* A\n\n‸* B\n"
+  },
+  "backward same level: ‸intro⏎* A⏎** B⏎text⏎** C⏎* D⏎": {
+    "output": "‸intro\n* A\n** B\ntext\n** C\n* D\n"
+  },
+  "backward same level: intro⏎‸* A⏎** B⏎text⏎** C⏎* D⏎": {
+    "output": "intro\n‸* A\n** B\ntext\n** C\n* D\n"
+  },
+  "backward same level: intro⏎* A‸⏎** B⏎text⏎** C⏎* D⏎": {
+    "output": "intro\n‸* A\n** B\ntext\n** C\n* D\n"
+  },
+  "backward same level: intro⏎* A⏎** B⏎te‸xt⏎** C⏎* D⏎": {
+    "output": "intro\n* A\n‸** B\ntext\n** C\n* D\n"
+  },
+  "backward same level: intro⏎* A⏎** B⏎text⏎** C‸⏎* D⏎": {
+    "output": "intro\n* A\n‸** B\ntext\n** C\n* D\n"
+  },
+  "backward same level: intro⏎* A⏎** B⏎text⏎** C⏎* D‸⏎": {
+    "output": "intro\n‸* A\n** B\ntext\n** C\n* D\n"
+  },
+  "backward same level: intro⏎* A⏎** B⏎text⏎** C⏎* D⏎‸": {
+    "output": "intro\n‸* A\n** B\ntext\n** C\n* D\n"
+  },
+  "backward same level: * A⏎*** B‸⏎** C⏎": {
+    "output": "* A\n‸*** B\n** C\n"
+  },
+  "backward same level: * A⏎*** B⏎** C‸⏎": {
+    "output": "* A\n*** B\n‸** C\n"
+  },
+  "backward same level: no headings‸⏎": {
+    "output": "‸no headings\n"
+  },
+  "backward same level: * A⏎** B⏎*** C‸⏎** D⏎*** E⏎* F⏎": {
+    "output": "* A\n** B\n‸*** C\n** D\n*** E\n* F\n"
+  },
+  "backward same level: * A⏎** B⏎*** C⏎** D⏎*** E‸⏎* F⏎": {
+    "output": "* A\n** B\n*** C\n** D\n‸*** E\n* F\n"
+  },
+  "backward same level: * A⏎⏎* B‸⏎": {
+    "output": "‸* A\n\n* B\n"
+  },
+  "up heading: ‸intro⏎* A⏎** B⏎text⏎** C⏎* D⏎": {
+    "output": "‸intro\n* A\n** B\ntext\n** C\n* D\n",
+    "error": "Before first heading"
+  },
+  "up heading: intro⏎‸* A⏎** B⏎text⏎** C⏎* D⏎": {
+    "output": "intro\n‸* A\n** B\ntext\n** C\n* D\n",
+    "error": "Already at top level of the outline"
+  },
+  "up heading: intro⏎* A‸⏎** B⏎text⏎** C⏎* D⏎": {
+    "output": "intro\n‸* A\n** B\ntext\n** C\n* D\n",
+    "error": "Already at top level of the outline"
+  },
+  "up heading: intro⏎* A⏎** B⏎te‸xt⏎** C⏎* D⏎": {
+    "output": "intro\n‸* A\n** B\ntext\n** C\n* D\n"
+  },
+  "up heading: intro⏎* A⏎** B⏎text⏎** C‸⏎* D⏎": {
+    "output": "intro\n‸* A\n** B\ntext\n** C\n* D\n"
+  },
+  "up heading: intro⏎* A⏎** B⏎text⏎** C⏎* D‸⏎": {
+    "output": "intro\n* A\n** B\ntext\n** C\n‸* D\n",
+    "error": "Already at top level of the outline"
+  },
+  "up heading: intro⏎* A⏎** B⏎text⏎** C⏎* D⏎‸": {
+    "output": "intro\n* A\n** B\ntext\n** C\n‸* D\n",
+    "error": "Already at top level of the outline"
+  },
+  "up heading: * A⏎*** B‸⏎** C⏎": {
+    "output": "‸* A\n*** B\n** C\n"
+  },
+  "up heading: * A⏎*** B⏎** C‸⏎": {
+    "output": "‸* A\n*** B\n** C\n"
+  },
+  "up heading: no headings‸⏎": {
+    "output": "‸no headings\n",
+    "error": "Before first heading"
+  },
+  "up heading: * A⏎** B⏎*** C‸⏎** D⏎*** E⏎* F⏎": {
+    "output": "* A\n‸** B\n*** C\n** D\n*** E\n* F\n"
+  },
+  "up heading: * A⏎** B⏎*** C⏎** D⏎*** E‸⏎* F⏎": {
+    "output": "* A\n** B\n*** C\n‸** D\n*** E\n* F\n"
+  },
+  "up heading: * A⏎⏎* B‸⏎": {
+    "output": "* A\n\n‸* B\n",
+    "error": "Already at top level of the outline"
+  }
+}

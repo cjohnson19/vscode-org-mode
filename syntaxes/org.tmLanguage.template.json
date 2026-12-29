@@ -1,67 +1,229 @@
 {
     "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
     "name": "Org Markup",
+    "scopeName": "source.org",
     "patterns": [
         {
-            "name": "markup.heading.org",
-            "begin": "^\\s*[*]{1}\\s+",
-            "end": "$",
-            "patterns": [
-                {
-                    "include": "#header-matches"
-                }
-            ]
+            "include": "#headings"
         },
         {
-            "name": "entity.name.type.org",
-            "begin": "^\\s*[*]{2}\\s+",
-            "end": "$",
-            "patterns": [
-                {
-                    "include": "#header-matches"
-                }
-            ]
-        },
-        {
-            "name": "entity.name.function.org",
-            "begin": "^\\s*[*]{3}\\s+",
-            "end": "$",
-            "patterns": [
-                {
-                    "include": "#header-matches"
-                }
-            ]
-        },
-        {
-            "name": "entity.other.attribute-name.org",
-            "begin": "^\\s*[*]{4}\\s+",
-            "end": "$",
-            "patterns": [
-                {
-                    "include": "#header-matches"
-                }
-            ]
-        },
-        {
-            "include": "#common"
-        },
-        {
-            "include": "#src-blocks"
-        },
-        {
-            "include": "#blocks"
+            "include": "#elements"
         }
     ],
     "repository": {
+        "headings": {
+            "patterns": "// Dynamically Generated"
+        },
         "src-blocks": {
             "patterns": "// Dynamically Generated"
+        },
+        "export-blocks": {
+            "patterns": "// Dynamically Generated"
+        },
+        "emphasis": {
+            "patterns": "// Dynamically Generated"
+        },
+        "verbatim": {
+            "patterns": "// Dynamically Generated"
+        },
+        "plain-links": {
+            "patterns": "// Dynamically Generated"
+        },
+        "elements": {
+            "patterns": [
+                {
+                    "include": "#src-blocks"
+                },
+                {
+                    "include": "#export-blocks"
+                },
+                {
+                    "include": "#blocks"
+                },
+                {
+                    "include": "#dynamic-block"
+                },
+                {
+                    "include": "#latex-environment"
+                },
+                {
+                    "include": "#property-drawer"
+                },
+                {
+                    "include": "#drawer"
+                },
+                {
+                    "include": "#keyword"
+                },
+                {
+                    "include": "#comment"
+                },
+                {
+                    "include": "#fixed-width"
+                },
+                {
+                    "include": "#planning"
+                },
+                {
+                    "include": "#clock"
+                },
+                {
+                    "include": "#table"
+                },
+                {
+                    "include": "#horizontal-rule"
+                },
+                {
+                    "include": "#list-item"
+                },
+                {
+                    "include": "#footnote-definition"
+                },
+                {
+                    "include": "#inline"
+                }
+            ]
+        },
+        "inline": {
+            "patterns": [
+                {
+                    "include": "#inline-objects"
+                },
+                {
+                    "include": "#emphasis"
+                }
+            ]
+        },
+        "inline-objects": {
+            "patterns": [
+                {
+                    "include": "#timestamp"
+                },
+                {
+                    "include": "#link"
+                },
+                {
+                    "include": "#plain-links"
+                },
+                {
+                    "include": "#footnote-reference"
+                },
+                {
+                    "include": "#statistics-cookie"
+                },
+                {
+                    "include": "#target"
+                },
+                {
+                    "include": "#macro"
+                },
+                {
+                    "include": "#export-snippet"
+                },
+                {
+                    "include": "#inline-src"
+                },
+                {
+                    "include": "#verbatim"
+                }
+            ]
         },
         "blocks": {
             "patterns": [
                 {
-                    "name": "meta.block.${2:/downcase}",
-                    "begin": "(?i)(?:^|\\G)(?:\\s*)(#\\+BEGIN_(\\w+))\\b\\s*(.*)$",
-                    "end": "(?i)(?:^|\\G)(?:\\s*)(#\\+END_\\2)\\s*$",
+                    "name": "meta.block.example.org",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_EXAMPLE)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_EXAMPLE)[ \\t]*$|(?=^\\*+ )",
+                    "beginCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        },
+                        "2": {
+                            "name": "string.other.header-args.org"
+                        }
+                    },
+                    "endCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        }
+                    },
+                    "contentName": "markup.raw.block.org",
+                    "patterns": [
+                        {
+                            "include": "#comma-escape"
+                        }
+                    ]
+                },
+                {
+                    "name": "meta.block.comment.org",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_COMMENT)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_COMMENT)[ \\t]*$|(?=^\\*+ )",
+                    "beginCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        },
+                        "2": {
+                            "name": "string.other.header-args.org"
+                        }
+                    },
+                    "endCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        }
+                    },
+                    "contentName": "comment.block.org"
+                },
+                {
+                    "name": "meta.block.verse.org",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_VERSE)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_VERSE)[ \\t]*$|(?=^\\*+ )",
+                    "beginCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        },
+                        "2": {
+                            "name": "string.other.header-args.org"
+                        }
+                    },
+                    "endCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        }
+                    },
+                    "patterns": [
+                        {
+                            "include": "#inline"
+                        }
+                    ]
+                },
+                {
+                    "name": "meta.block.quote.org",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_QUOTE)(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_QUOTE)[ \\t]*$|(?=^\\*+ )",
+                    "beginCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        },
+                        "2": {
+                            "name": "string.other.header-args.org"
+                        }
+                    },
+                    "endCaptures": {
+                        "1": {
+                            "name": "keyword.control.block.org"
+                        }
+                    },
+                    "contentName": "markup.quote.org",
+                    "patterns": [
+                        {
+                            "include": "#elements"
+                        }
+                    ]
+                },
+                {
+                    "name": "meta.block.${2:/downcase}.org",
+                    "begin": "(?i)^[ \\t]*(#\\+BEGIN_(\\S+))(?=[ \\t]|$)[ \\t]*(.*)$",
+                    "end": "(?i)^[ \\t]*(#\\+END_\\2)[ \\t]*$|(?=^\\*+ )",
                     "beginCaptures": {
                         "1": {
                             "name": "keyword.control.block.org"
@@ -77,206 +239,524 @@
                     },
                     "patterns": [
                         {
-                            "include": "#common"
+                            "include": "#elements"
                         }
                     ]
                 }
             ]
         },
-        "common": {
-            "patterns": [
-                {
-                    "include": "#timestamp"
+        "comma-escape": {
+            "match": "^[ \\t]*(,)(?=,*(?:\\*|#\\+))",
+            "captures": {
+                "1": {
+                    "name": "constant.character.escape.org"
+                }
+            }
+        },
+        "dynamic-block": {
+            "name": "meta.block.dynamic.org",
+            "begin": "(?i)^[ \\t]*(#\\+BEGIN:)[ \\t]*(\\S+)?[ \\t]*(.*)$",
+            "end": "(?i)^[ \\t]*(#\\+END:?)[ \\t]*$|(?=^\\*+ )",
+            "beginCaptures": {
+                "1": {
+                    "name": "keyword.control.block.org"
                 },
-                {
-                    "include": "#link"
+                "2": {
+                    "name": "entity.name.function.dynamic-block.org"
                 },
+                "3": {
+                    "name": "string.other.header-args.org"
+                }
+            },
+            "endCaptures": {
+                "1": {
+                    "name": "keyword.control.block.org"
+                }
+            },
+            "patterns": [
                 {
-                    "include": "#bold"
+                    "include": "#elements"
+                }
+            ]
+        },
+        "latex-environment": {
+            "name": "meta.environment.latex.org",
+            "begin": "^[ \\t]*(\\\\begin\\{([A-Za-z0-9*]+)\\})",
+            "end": "(\\\\end\\{\\2\\})|(?=^\\*+ )",
+            "beginCaptures": {
+                "1": {
+                    "name": "support.function.be.latex.org"
+                }
+            },
+            "endCaptures": {
+                "1": {
+                    "name": "support.function.be.latex.org"
+                }
+            },
+            "contentName": "meta.embedded.block.latex",
+            "patterns": [
+                {
+                    "include": "text.tex.latex"
+                }
+            ]
+        },
+        "property-drawer": {
+            "name": "meta.drawer.properties.org",
+            "begin": "(?i)^[ \\t]*((:)PROPERTIES(:))[ \\t]*$",
+            "end": "(?i)^[ \\t]*((:)END(:))[ \\t]*$|(?=^\\*+ )",
+            "beginCaptures": {
+                "1": {
+                    "name": "entity.name.tag.drawer.org"
                 },
-                {
-                    "include": "#italic"
+                "2": {
+                    "name": "punctuation.definition.drawer.org"
                 },
-                {
-                    "include": "#underline"
+                "3": {
+                    "name": "punctuation.definition.drawer.org"
+                }
+            },
+            "endCaptures": {
+                "1": {
+                    "name": "entity.name.tag.drawer.org"
                 },
-                {
-                    "include": "#literal"
+                "2": {
+                    "name": "punctuation.definition.drawer.org"
                 },
-                {
-                    "include": "#code"
-                },
-                {
-                    "include": "#verbatim"
-                },
-                {
-                    "include": "#comment"
-                },
-                {
-                    "include": "#keywords"
+                "3": {
+                    "name": "punctuation.definition.drawer.org"
                 }
-            ]
-        },
-        "header-matches": {
+            },
             "patterns": [
                 {
-                    "include": "#common"
-                },
-                {
-                    "include": "#todo"
-                },
-                {
-                    "include": "#done"
-                },
-                {
-                    "include": "#userKeywords"
-                }
-            ]
-        },
-        "timestamp": {
-            "patterns": [
-                {
-                    "name": "variable.org",
-                    "match": "\\[\\d{4}-\\d{1,2}-\\d{1,2}(?: \\w{3})?\\]"
-                }
-            ]
-        },
-        "link": {
-            "patterns": [
-                {
-                    "name": "meta.link.inline.org",
-                    "match": "(\\[\\[)([^\\[\\]]+)(\\])(?:(\\[)([^\\[\\]]+)(\\]))?(\\])",
-                    "captures": {
-                        "1": {
-                            "name": "punctuation.definition.string.begin.org"
-                        },
-                        "2": {
-                            "name": "markup.underline.link.org"
-                        },
-                        "3": {
-                            "name": "punctuation.definition.string.end.org"
-                        },
-                        "4": {
-                            "name": "punctuation.definition.string.begin.org"
-                        },
-                        "5": {
-                            "name": "string.other.link.title.org"
-                        },
-                        "6": {
-                            "name": "punctuation.definition.string.end.org"
-                        },
-                        "7": {
-                            "name": "punctuation.definition.string.end.org"
-                        },
-                        "8": {
-                            "name": "punctuation.definition.string.end.org"
-                        }
-                    }
-                }
-            ]
-        },
-        "todo": {
-            "patterns": [
-                {
-                    "name": "invalid.illegal.org",
-                    "match": "\\bTODO\\b"
-                }
-            ]
-        },
-        "done": {
-            "patterns": [
-                {
-                    "name": "keyword.control.org",
-                    "match": "\\bDONE\\b"
-                }
-            ]
-        },
-        "userKeywords": {
-            "patterns": [
-                {
-                    "name": "string.quoted.double.org",
-                    "match": "\\b([A-Z]{3,})\\b"
-                }
-            ]
-        },
-        "bold": {
-            "patterns": [
-                {
-                    "name": "markup.bold.org",
-                    "match": "(^|\\s)\\*[^\\s](.*?[^\\s])?\\*($|\\W)"
-                }
-            ]
-        },
-        "italic": {
-            "patterns": [
-                {
-                    "name": "markup.italic.org",
-                    "match": "(^|\\s)\/[^\\s](.*?[^\\s])?\/($|\\W)"
-                }
-            ]
-        },
-        "underline": {
-            "patterns": [
-                {
-                    "name": "markup.underline.org",
-                    "match": "(^|\\s)\\_[^\\s](.*?[^\\s])?\\_($|\\W)"
-                }
-            ]
-        },
-        "literal": {
-            "patterns": [
-                {
-                    "name": "markup.italic.org",
-                    "match": "^:.+"
-                }
-            ]
-        },
-        "code": {
-            "patterns": [
-                {
-                    "name": "variable.org",
-                    "match": "(^|\\s)\\~[^\\s](.*?[^\\s])?\\~($|\\W)"
-                }
-            ]
-        },
-        "verbatim": {
-            "patterns": [
-                {
-                    "name": "variable.org",
-                    "match": "(^|\\s)\\=[^\\s](.*?[^\\s])?\\=($|\\W)"
-                }
-            ]
-        },
-        "comment": {
-            "patterns": [
-                {
-                    "match": "(^|\\s)(#)\\s(.*)$",
-                    "captures": {
-                        "2": {
-                            "name": "punctuation.definition.comment"
-                        },
-                        "3": {
-                            "name": "comment.line"
-                        }
-                    }
-                }
-            ]
-        },
-        "keywords": {
-            "patterns": [
-                {
-                    "match": "^(#\\+\\w+:)\\s(.*)$",
+                    "name": "meta.property.org",
+                    "match": "^[ \\t]*((:)\\S+?(:))(?:[ \\t]+(.*?))?[ \\t]*$",
                     "captures": {
                         "1": {
                             "name": "support.type.property-name.org"
                         },
                         "2": {
-                            "name": "meta.structure.dictionary.value.org"
+                            "name": "punctuation.definition.property.org"
+                        },
+                        "3": {
+                            "name": "punctuation.definition.property.org"
+                        },
+                        "4": {
+                            "name": "string.unquoted.property-value.org"
                         }
                     }
                 }
             ]
+        },
+        "drawer": {
+            "name": "meta.drawer.org",
+            "begin": "(?i)^[ \\t]*((:)(?!END:)(?:[-_]|\\w)+(:))[ \\t]*$",
+            "end": "(?i)^[ \\t]*((:)END(:))[ \\t]*$|(?=^\\*+ )",
+            "beginCaptures": {
+                "1": {
+                    "name": "entity.name.tag.drawer.org"
+                },
+                "2": {
+                    "name": "punctuation.definition.drawer.org"
+                },
+                "3": {
+                    "name": "punctuation.definition.drawer.org"
+                }
+            },
+            "endCaptures": {
+                "1": {
+                    "name": "entity.name.tag.drawer.org"
+                },
+                "2": {
+                    "name": "punctuation.definition.drawer.org"
+                },
+                "3": {
+                    "name": "punctuation.definition.drawer.org"
+                }
+            },
+            "patterns": [
+                {
+                    "include": "#elements"
+                }
+            ]
+        },
+        "keyword": {
+            "patterns": [
+                {
+                    "name": "meta.keyword.title.org",
+                    "match": "(?i)^[ \\t]*(#\\+TITLE:)[ \\t]*(.*?)[ \\t]*$",
+                    "captures": {
+                        "1": {
+                            "name": "keyword.other.meta.org"
+                        },
+                        "2": {
+                            "name": "markup.heading.title.org"
+                        }
+                    }
+                },
+                {
+                    "name": "meta.keyword.document-info.org",
+                    "match": "(?i)^[ \\t]*(#\\+(?:SUBTITLE|AUTHOR|EMAIL|DATE):)[ \\t]*(.*?)[ \\t]*$",
+                    "captures": {
+                        "1": {
+                            "name": "keyword.other.meta.org"
+                        },
+                        "2": {
+                            "name": "string.unquoted.document-info.org"
+                        }
+                    }
+                },
+                {
+                    "name": "meta.keyword.tblfm.org",
+                    "match": "(?i)^[ \\t]*(#\\+TBLFM:)[ \\t]*(.*?)[ \\t]*$",
+                    "captures": {
+                        "1": {
+                            "name": "keyword.other.meta.org"
+                        },
+                        "2": {
+                            "name": "string.other.formula.org"
+                        }
+                    }
+                },
+                {
+                    "name": "meta.keyword.caption.org",
+                    "match": "(?i)^[ \\t]*(#\\+CAPTION)(\\[[^\\]]*\\])?(:)[ \\t]*(.*?)[ \\t]*$",
+                    "captures": {
+                        "1": {
+                            "name": "keyword.other.meta.org"
+                        },
+                        "2": {
+                            "name": "variable.parameter.optional.org"
+                        },
+                        "3": {
+                            "name": "keyword.other.meta.org"
+                        },
+                        "4": {
+                            "patterns": [
+                                {
+                                    "include": "#inline"
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "meta.keyword.org",
+                    "match": "^[ \\t]*(#\\+[^\\s:\\[]+)(\\[[^\\]]*\\])?(:)[ \\t]*(.*?)[ \\t]*$",
+                    "captures": {
+                        "1": {
+                            "name": "keyword.other.meta.org"
+                        },
+                        "2": {
+                            "name": "variable.parameter.optional.org"
+                        },
+                        "3": {
+                            "name": "keyword.other.meta.org"
+                        },
+                        "4": {
+                            "name": "string.unquoted.meta.org"
+                        }
+                    }
+                }
+            ]
+        },
+        "comment": {
+            "name": "comment.line.number-sign.org",
+            "match": "^[ \\t]*(#)(?: .*)?$",
+            "captures": {
+                "1": {
+                    "name": "punctuation.definition.comment.org"
+                }
+            }
+        },
+        "fixed-width": {
+            "name": "markup.inline.raw.fixed-width.org",
+            "match": "^[ \\t]*(:)(?: .*)?$",
+            "captures": {
+                "1": {
+                    "name": "punctuation.definition.raw.org"
+                }
+            }
+        },
+        "planning": {
+            "name": "meta.planning.org",
+            "begin": "^[ \\t]*(?=(?:SCHEDULED|DEADLINE|CLOSED):)",
+            "end": "$",
+            "patterns": [
+                {
+                    "name": "keyword.other.planning.org",
+                    "match": "\\b(?:SCHEDULED|DEADLINE|CLOSED):"
+                },
+                {
+                    "include": "#timestamp"
+                }
+            ]
+        },
+        "clock": {
+            "name": "meta.clock.org",
+            "begin": "^[ \\t]*(CLOCK:)",
+            "end": "$",
+            "beginCaptures": {
+                "1": {
+                    "name": "keyword.other.clock.org"
+                }
+            },
+            "patterns": [
+                {
+                    "include": "#timestamp"
+                },
+                {
+                    "match": "(=>)[ \\t]+(\\d+:\\d\\d)",
+                    "captures": {
+                        "1": {
+                            "name": "keyword.operator.duration.org"
+                        },
+                        "2": {
+                            "name": "constant.numeric.duration.org"
+                        }
+                    }
+                }
+            ]
+        },
+        "table": {
+            "patterns": [
+                {
+                    "name": "markup.table.org",
+                    "match": "^[ \\t]*(\\|-.*)$",
+                    "captures": {
+                        "1": {
+                            "name": "punctuation.definition.table.rule.org"
+                        }
+                    }
+                },
+                {
+                    "name": "markup.table.org",
+                    "begin": "^[ \\t]*(?=\\|)",
+                    "end": "$",
+                    "patterns": [
+                        {
+                            "match": "(?<=\\|)[ \\t]*(<(?:[lrc]\\d*|\\d+)>)[ \\t]*(?=\\||$)",
+                            "captures": {
+                                "1": {
+                                    "name": "constant.language.cookie.org"
+                                }
+                            }
+                        },
+                        {
+                            "match": "(?<=\\|)[ \\t]*(:?=[^|\\n]*)",
+                            "captures": {
+                                "1": {
+                                    "name": "string.other.formula.org"
+                                }
+                            }
+                        },
+                        {
+                            "name": "punctuation.separator.table.org",
+                            "match": "\\|"
+                        },
+                        {
+                            "match": "[^|]+",
+                            "captures": {
+                                "0": {
+                                    "patterns": [
+                                        {
+                                            "include": "#inline"
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "markup.table.table-el.org",
+                    "match": "^[ \\t]*(\\+(?:-+\\+)+)[ \\t]*$",
+                    "captures": {
+                        "1": {
+                            "name": "punctuation.definition.table.rule.org"
+                        }
+                    }
+                }
+            ]
+        },
+        "horizontal-rule": {
+            "name": "meta.separator.org",
+            "match": "^[ \\t]*-{5,}[ \\t]*$"
+        },
+        "list-item": {
+            "patterns": [
+                {
+                    "name": "markup.list.unnumbered.org",
+                    "match": "^[ \\t]*([-+]|(?<=[ \\t])\\*)(?=[ \\t]|$)(?:[ \\t]+(\\[@(?:start:)?(?:\\d+|[A-Za-z])\\]))?(?:[ \\t]+(?:(\\[ \\])|(\\[X\\])|(\\[-\\]))(?=[ \\t]|$))?(?:[ \\t]+(\\S.*?)[ \\t]+(::)(?=[ \\t]|$))?",
+                    "captures": {
+                        "1": {
+                            "name": "punctuation.definition.list.begin.org"
+                        },
+                        "2": {
+                            "name": "constant.numeric.counter.org"
+                        },
+                        "3": {
+                            "name": "constant.language.checkbox.unchecked.org"
+                        },
+                        "4": {
+                            "name": "constant.language.checkbox.checked.org"
+                        },
+                        "5": {
+                            "name": "constant.language.checkbox.partial.org"
+                        },
+                        "6": {
+                            "name": "markup.bold.term.org",
+                            "patterns": [
+                                {
+                                    "include": "#inline"
+                                }
+                            ]
+                        },
+                        "7": {
+                            "name": "punctuation.separator.term.org"
+                        }
+                    }
+                },
+                {
+                    "name": "markup.list.numbered.org",
+                    "match": "^[ \\t]*(\\d+[.)])(?=[ \\t]|$)(?:[ \\t]+(\\[@(?:start:)?(?:\\d+|[A-Za-z])\\]))?(?:[ \\t]+(?:(\\[ \\])|(\\[X\\])|(\\[-\\]))(?=[ \\t]|$))?",
+                    "captures": {
+                        "1": {
+                            "name": "punctuation.definition.list.begin.org"
+                        },
+                        "2": {
+                            "name": "constant.numeric.counter.org"
+                        },
+                        "3": {
+                            "name": "constant.language.checkbox.unchecked.org"
+                        },
+                        "4": {
+                            "name": "constant.language.checkbox.checked.org"
+                        },
+                        "5": {
+                            "name": "constant.language.checkbox.partial.org"
+                        }
+                    }
+                }
+            ]
+        },
+        "footnote-definition": {
+            "name": "markup.underline.link.footnote.org",
+            "match": "^\\[fn:(?:[-_]|\\w)+\\]"
+        },
+        "footnote-reference": {
+            "name": "markup.underline.link.footnote.org",
+            "match": "\\[fn:(?:[-_]|\\w)+\\]|\\[fn:(?:[-_]|\\w)*:"
+        },
+        "timestamp": {
+            "patterns": [
+                {
+                    "name": "meta.timestamp.range.org",
+                    "match": "([<\\[]\\d{4}-\\d{2}-\\d{2} ?[^\\]\\r\\n>]*?[\\]>])(--?-?)([<\\[]\\d{4}-\\d{2}-\\d{2} ?[^\\]\\r\\n>]*?[\\]>])",
+                    "captures": {
+                        "1": {
+                            "patterns": [
+                                {
+                                    "include": "#timestamp-single"
+                                }
+                            ]
+                        },
+                        "2": {
+                            "name": "punctuation.separator.range.org"
+                        },
+                        "3": {
+                            "patterns": [
+                                {
+                                    "include": "#timestamp-single"
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "include": "#timestamp-single"
+                },
+                {
+                    "name": "constant.numeric.timestamp.sexp.org",
+                    "match": "<%%\\([^>\\n]+\\)[^\\n>]*>"
+                }
+            ]
+        },
+        "timestamp-single": {
+            "patterns": [
+                {
+                    "name": "constant.numeric.timestamp.active.org",
+                    "match": "<\\d{4}-\\d{2}-\\d{2} ?[^\\]\\r\\n>]*?>"
+                },
+                {
+                    "name": "constant.numeric.timestamp.inactive.org",
+                    "match": "\\[\\d{4}-\\d{2}-\\d{2} ?[^\\]\\r\\n>]*?\\]"
+                }
+            ]
+        },
+        "link": {
+            "name": "meta.link.org",
+            "match": "(\\[\\[)((?:[^\\]\\[\\\\]|\\\\(?:\\\\\\\\)*[\\]\\[]|\\\\+[^\\]\\[])+)(?:(\\]\\[)(.+?))?(\\]\\])",
+            "captures": {
+                "1": {
+                    "name": "punctuation.definition.link.begin.org"
+                },
+                "2": {
+                    "name": "markup.underline.link.org"
+                },
+                "3": {
+                    "name": "punctuation.separator.link.org"
+                },
+                "4": {
+                    "name": "string.other.link.title.org",
+                    "patterns": [
+                        {
+                            "include": "#verbatim"
+                        },
+                        {
+                            "include": "#emphasis"
+                        }
+                    ]
+                },
+                "5": {
+                    "name": "punctuation.definition.link.end.org"
+                }
+            }
+        },
+        "statistics-cookie": {
+            "patterns": [
+                {
+                    "name": "constant.numeric.statistics.done.org",
+                    "match": "\\[100%\\]|\\[(\\d+)/\\1\\]"
+                },
+                {
+                    "name": "constant.numeric.statistics.todo.org",
+                    "match": "\\[\\d*%\\]|\\[\\d*/\\d*\\]"
+                }
+            ]
+        },
+        "target": {
+            "patterns": [
+                {
+                    "name": "entity.name.label.radio-target.org",
+                    "match": "<<<(?:[^<>\\s][^<>\\n]*[^<>\\s]|[^<>\\s])>>>"
+                },
+                {
+                    "name": "entity.name.label.target.org",
+                    "match": "<<(?:[^<>\\s][^<>\\n]*[^<>\\s]|[^<>\\s])>>"
+                }
+            ]
+        },
+        "macro": {
+            "name": "support.function.macro.org",
+            "match": "\\{\\{\\{[A-Za-z][-\\w]*(?:\\(.*?\\))?\\}\\}\\}"
+        },
+        "export-snippet": {
+            "name": "markup.inline.raw.export-snippet.org",
+            "match": "@@[-\\w]+:.*?@@"
+        },
+        "inline-src": {
+            "name": "markup.inline.raw.src.org",
+            "match": "\\bsrc_[^\\s\\[{]+(?:\\[[^\\]\\n]*\\])?\\{[^}\\n]*\\}"
         }
-    },
-    "scopeName": "source.org"
+    }
 }

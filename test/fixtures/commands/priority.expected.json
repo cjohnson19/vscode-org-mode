@@ -1,0 +1,166 @@
+{
+  "set: on a plain heading": {
+    "output": "* [#A] Tit‸le\n",
+    "message": "Priority of current item set to A"
+  },
+  "set: after the keyword": {
+    "output": "* TODO [#B] Tit‸le\n",
+    "message": "Priority of current item set to B"
+  },
+  "set: replaces the cookie": {
+    "output": "* TODO [#C] Tit‸le\n",
+    "message": "Priority of current item set to C"
+  },
+  "set: lower case": {
+    "output": "* [#A] Tit‸le\n",
+    "message": "Priority of current item set to A"
+  },
+  "set: out of range": {
+    "output": "* Tit‸le\n",
+    "error": "Priority must be between ‘A’ and ‘C’"
+  },
+  "set: from the body": {
+    "output": "* [#A] Title\nbody‸\n",
+    "message": "Priority of current item set to A"
+  },
+  "set: nested entry": {
+    "output": "* A\n** [#A] B\ntext‸\n** C\n",
+    "message": "Priority of current item set to A"
+  },
+  "set: before the first heading": {
+    "output": "intro‸\n* A\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "set: realigns tags": {
+    "output": "* TODO [#A] Title‸                                                       :a:b:\n",
+    "message": "Priority of current item set to A"
+  },
+  "set: cursor at title start": {
+    "output": "* ‸[#A] Title\n",
+    "message": "Priority of current item set to A"
+  },
+  "set: cursor at line start": {
+    "output": "‸* [#A] Title\n",
+    "message": "Priority of current item set to A"
+  },
+  "set: cursor after keyword": {
+    "output": "* TODO‸ [#A] Title\n",
+    "message": "Priority of current item set to A"
+  },
+  "set: cursor before title after keyword": {
+    "output": "* TODO [#A] ‸Title\n",
+    "message": "Priority of current item set to A"
+  },
+  "set: empty title": {
+    "output": "* ‸[#A] \n",
+    "message": "Priority of current item set to A"
+  },
+  "set: keyword and empty title": {
+    "output": "* TODO‸ [#A]\n",
+    "message": "Priority of current item set to A"
+  },
+  "set: no trailing newline": {
+    "output": "* [#A] Tit‸le",
+    "message": "Priority of current item set to A"
+  },
+  "set: commented heading": {
+    "output": "* [#A] COMMENT Tit‸le\n",
+    "message": "Priority of current item set to A"
+  },
+  "remove: cookie": {
+    "output": "* TODO Tit‸le\n",
+    "message": "Priority removed"
+  },
+  "remove: cookie without keyword": {
+    "output": "* Tit‸le\n",
+    "message": "Priority removed"
+  },
+  "remove: no cookie": {
+    "output": "* Tit‸le\n",
+    "error": "No priority cookie found in line"
+  },
+  "remove: realigns tags": {
+    "output": "* Title‸                                                                 :a:b:\n",
+    "message": "Priority removed"
+  },
+  "up: from none starts at the default": {
+    "output": "* [#B] Tit‸le\n",
+    "message": "Priority of current item set to B"
+  },
+  "up: B to A": {
+    "output": "* [#A] Tit‸le\n",
+    "message": "Priority of current item set to A"
+  },
+  "up: C to B": {
+    "output": "* TODO [#B] Tit‸le\n",
+    "message": "Priority of current item set to B"
+  },
+  "up: past the highest removes": {
+    "output": "* Tit‸le\n",
+    "message": "Priority removed"
+  },
+  "up: repeated from none wraps to lowest": {
+    "output": "* [#C] Tit‸le\n",
+    "message": "Priority of current item set to C"
+  },
+  "up: from the body": {
+    "output": "* [#A] Title\nbody‸\n",
+    "message": "Priority of current item set to A"
+  },
+  "down: from none starts at the default": {
+    "output": "* [#B] Tit‸le\n",
+    "message": "Priority of current item set to B"
+  },
+  "down: B to C": {
+    "output": "* [#C] Tit‸le\n",
+    "message": "Priority of current item set to C"
+  },
+  "down: past the lowest removes": {
+    "output": "* Tit‸le\n",
+    "message": "Priority removed"
+  },
+  "down: repeated from none wraps to highest": {
+    "output": "* [#A] Tit‸le\n",
+    "message": "Priority of current item set to A"
+  },
+  "file range: set E": {
+    "output": "#+PRIORITIES: A E C\n* [#E] Tit‸le\n",
+    "message": "Priority of current item set to E"
+  },
+  "file range: default is C": {
+    "output": "#+PRIORITIES: A E C\n* [#C] Tit‸le\n",
+    "message": "Priority of current item set to C"
+  },
+  "file range: down to E then off": {
+    "output": "#+PRIORITIES: A E C\n* Tit‸le\n",
+    "message": "Priority removed"
+  },
+  "file range: out of range": {
+    "output": "#+PRIORITIES: A E C\n* Tit‸le\n",
+    "error": "Priority must be between ‘A’ and ‘E’"
+  },
+  "numbers: default": {
+    "output": "#+PRIORITIES: 1 5 3\n* [#3] Tit‸le\n",
+    "message": "Priority of current item set to 3"
+  },
+  "numbers: up": {
+    "output": "#+PRIORITIES: 1 5 3\n* [#2] Tit‸le\n",
+    "message": "Priority of current item set to 2"
+  },
+  "numbers: set": {
+    "output": "#+PRIORITIES: 1 5 3\n* [#4] Tit‸le\n",
+    "message": "Priority of current item set to 4"
+  },
+  "numbers: past the highest removes": {
+    "output": "#+PRIORITIES: 1 5 3\n* Tit‸le\n",
+    "message": "Priority removed"
+  },
+  "configured: default": {
+    "output": "* [#C] Tit‸le\n",
+    "message": "Priority of current item set to C"
+  },
+  "configured: lowest": {
+    "output": "* [#D] Tit‸le\n",
+    "message": "Priority of current item set to D"
+  }
+}

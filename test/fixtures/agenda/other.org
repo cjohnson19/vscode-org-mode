@@ -1,0 +1,13 @@
+#+CATEGORY: Errands
+* TODO Buy milk                                                       :shop:
+SCHEDULED: <2027-01-05 Tue 17:00>
+* TODO Call plumber
+:PROPERTIES:
+:CATEGORY: House
+:Effort:   0:30
+:END:
+DEADLINE: <2027-01-06 Wed 12:00>
+* Birthday party
+<2027-01-09 Sat 18:00>
+* TODO Yearly review
+SCHEDULED: <2026-01-05 Mon +1y>

@@ -1,0 +1,86 @@
+{"oracle":"org-element","org":"9.7.11","emacs":"30.2"}
+{"type":"org-data","begin":0,"end":1633,"postAffiliated":0,"contentsBegin":0,"contentsEnd":1633,"postBlank":0}
+{"type":"section","begin":0,"end":64,"postAffiliated":0,"contentsBegin":0,"contentsEnd":64,"postBlank":0}
+{"type":"property-drawer","begin":0,"end":39,"postAffiliated":0,"contentsBegin":13,"contentsEnd":32,"postBlank":1}
+{"type":"node-property","begin":13,"end":32,"postAffiliated":13,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"key":"TITLE","value":"file level"}
+{"type":"drawer","begin":39,"end":64,"postAffiliated":39,"contentsBegin":48,"contentsEnd":57,"postBlank":1,"name":"DRAWER"}
+{"type":"paragraph","begin":48,"end":57,"postAffiliated":48,"contentsBegin":48,"contentsEnd":57,"postBlank":0}
+{"type":"headline","begin":64,"end":388,"postAffiliated":64,"contentsBegin":79,"contentsEnd":388,"postBlank":0,"level":1,"rawValue":"Planned","todoKeyword":"TODO","todoType":"todo","priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"section","begin":79,"end":388,"postAffiliated":79,"contentsBegin":79,"contentsEnd":388,"postBlank":0}
+{"type":"planning","begin":79,"end":142,"postAffiliated":79,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"scheduled":"<2026-12-28 Mon +1w>","deadline":"<2026-12-31 Thu -2d>","closed":null}
+{"type":"property-drawer","begin":142,"end":222,"postAffiliated":142,"contentsBegin":155,"contentsEnd":216,"postBlank":0}
+{"type":"node-property","begin":155,"end":175,"postAffiliated":155,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"key":"CUSTOM_ID","value":"planned"}
+{"type":"node-property","begin":175,"end":191,"postAffiliated":175,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"key":"Effort","value":"1:30"}
+{"type":"node-property","begin":191,"end":199,"postAffiliated":191,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"key":"EMPTY","value":""}
+{"type":"node-property","begin":199,"end":216,"postAffiliated":199,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"key":"WITH+","value":"appended"}
+{"type":"drawer","begin":222,"end":382,"postAffiliated":222,"contentsBegin":232,"contentsEnd":376,"postBlank":0,"name":"LOGBOOK"}
+{"type":"clock","begin":232,"end":295,"postAffiliated":232,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"value":"[2026-12-27 Sun 10:00]--[2026-12-27 Sun 11:30]","duration":"1:30","status":"closed"}
+{"type":"clock","begin":295,"end":325,"postAffiliated":295,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"value":"[2026-12-28 Mon 09:00]","duration":null,"status":"running"}
+{"type":"plain-list","begin":325,"end":376,"postAffiliated":325,"contentsBegin":325,"contentsEnd":376,"postBlank":0,"listType":"unordered"}
+{"type":"item","begin":325,"end":376,"postAffiliated":325,"contentsBegin":327,"contentsEnd":376,"postBlank":0,"bullet":"- ","checkbox":null,"counter":null,"tag":null}
+{"type":"paragraph","begin":327,"end":376,"postAffiliated":327,"contentsBegin":327,"contentsEnd":376,"postBlank":0}
+{"type":"paragraph","begin":382,"end":388,"postAffiliated":382,"contentsBegin":382,"contentsEnd":388,"postBlank":0}
+{"type":"headline","begin":388,"end":433,"postAffiliated":388,"contentsBegin":402,"contentsEnd":433,"postBlank":0,"level":1,"rawValue":"Closed","todoKeyword":"DONE","todoType":"done","priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"section","begin":402,"end":433,"postAffiliated":402,"contentsBegin":402,"contentsEnd":433,"postBlank":0}
+{"type":"planning","begin":402,"end":433,"postAffiliated":402,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"scheduled":null,"deadline":null,"closed":"[2026-12-27 Sun 11:30]"}
+{"type":"headline","begin":433,"end":488,"postAffiliated":433,"contentsBegin":469,"contentsEnd":488,"postBlank":0,"level":1,"rawValue":"Drawer directly under the heading","todoKeyword":null,"todoType":null,"priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"section","begin":469,"end":488,"postAffiliated":469,"contentsBegin":469,"contentsEnd":488,"postBlank":0}
+{"type":"property-drawer","begin":469,"end":488,"postAffiliated":469,"contentsBegin":null,"contentsEnd":null,"postBlank":0}
+{"type":"headline","begin":488,"end":554,"postAffiliated":488,"contentsBegin":526,"contentsEnd":554,"postBlank":0,"level":1,"rawValue":"Planning must be on the first line","todoKeyword":null,"todoType":null,"priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"section","begin":526,"end":554,"postAffiliated":526,"contentsBegin":526,"contentsEnd":554,"postBlank":0}
+{"type":"paragraph","begin":526,"end":554,"postAffiliated":526,"contentsBegin":526,"contentsEnd":554,"postBlank":0}
+{"type":"headline","begin":554,"end":630,"postAffiliated":554,"contentsBegin":593,"contentsEnd":630,"postBlank":0,"level":1,"rawValue":"Property drawer must follow directly","todoKeyword":null,"todoType":null,"priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"section","begin":593,"end":630,"postAffiliated":593,"contentsBegin":593,"contentsEnd":630,"postBlank":0}
+{"type":"paragraph","begin":593,"end":605,"postAffiliated":593,"contentsBegin":593,"contentsEnd":605,"postBlank":0}
+{"type":"drawer","begin":605,"end":630,"postAffiliated":605,"contentsBegin":618,"contentsEnd":624,"postBlank":0,"name":"PROPERTIES"}
+{"type":"paragraph","begin":618,"end":624,"postAffiliated":618,"contentsBegin":618,"contentsEnd":624,"postBlank":0}
+{"type":"headline","begin":630,"end":723,"postAffiliated":630,"contentsBegin":668,"contentsEnd":723,"postBlank":0,"level":1,"rawValue":"Second planning line is a paragraph","todoKeyword":null,"todoType":null,"priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"section","begin":668,"end":723,"postAffiliated":668,"contentsBegin":668,"contentsEnd":723,"postBlank":0}
+{"type":"planning","begin":668,"end":696,"postAffiliated":668,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"scheduled":"<2026-12-28 Mon>","deadline":null,"closed":null}
+{"type":"paragraph","begin":696,"end":723,"postAffiliated":696,"contentsBegin":696,"contentsEnd":723,"postBlank":0}
+{"type":"headline","begin":723,"end":771,"postAffiliated":723,"contentsBegin":743,"contentsEnd":771,"postBlank":0,"level":1,"rawValue":"Lowercase keyword","todoKeyword":null,"todoType":null,"priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"section","begin":743,"end":771,"postAffiliated":743,"contentsBegin":743,"contentsEnd":771,"postBlank":0}
+{"type":"planning","begin":743,"end":771,"postAffiliated":743,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"scheduled":null,"deadline":null,"closed":null}
+{"type":"headline","begin":771,"end":885,"postAffiliated":771,"contentsBegin":808,"contentsEnd":885,"postBlank":0,"level":1,"rawValue":"Planning then two property drawers","todoKeyword":null,"todoType":null,"priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"section","begin":808,"end":885,"postAffiliated":808,"contentsBegin":808,"contentsEnd":885,"postBlank":0}
+{"type":"planning","begin":808,"end":835,"postAffiliated":808,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"scheduled":null,"deadline":"<2026-12-29 Tue>","closed":null}
+{"type":"property-drawer","begin":835,"end":860,"postAffiliated":835,"contentsBegin":848,"contentsEnd":854,"postBlank":0}
+{"type":"node-property","begin":848,"end":854,"postAffiliated":848,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"key":"A","value":"1"}
+{"type":"drawer","begin":860,"end":885,"postAffiliated":860,"contentsBegin":873,"contentsEnd":879,"postBlank":0,"name":"PROPERTIES"}
+{"type":"paragraph","begin":873,"end":879,"postAffiliated":873,"contentsBegin":873,"contentsEnd":879,"postBlank":0}
+{"type":"headline","begin":885,"end":947,"postAffiliated":885,"contentsBegin":913,"contentsEnd":947,"postBlank":0,"level":1,"rawValue":"Malformed property drawer","todoKeyword":null,"todoType":null,"priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"section","begin":913,"end":947,"postAffiliated":913,"contentsBegin":913,"contentsEnd":947,"postBlank":0}
+{"type":"drawer","begin":913,"end":947,"postAffiliated":913,"contentsBegin":926,"contentsEnd":941,"postBlank":0,"name":"PROPERTIES"}
+{"type":"paragraph","begin":926,"end":941,"postAffiliated":926,"contentsBegin":926,"contentsEnd":941,"postBlank":0}
+{"type":"headline","begin":947,"end":1024,"postAffiliated":947,"contentsBegin":983,"contentsEnd":1024,"postBlank":0,"level":1,"rawValue":"Drawer starting with a blank line","todoKeyword":null,"todoType":null,"priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"section","begin":983,"end":1024,"postAffiliated":983,"contentsBegin":983,"contentsEnd":1024,"postBlank":0}
+{"type":"drawer","begin":983,"end":1024,"postAffiliated":983,"contentsBegin":991,"contentsEnd":1018,"postBlank":0,"name":"NOTES"}
+{"type":"paragraph","begin":991,"end":992,"postAffiliated":991,"contentsBegin":991,"contentsEnd":992,"postBlank":1}
+{"type":"paragraph","begin":992,"end":1018,"postAffiliated":992,"contentsBegin":992,"contentsEnd":1018,"postBlank":0}
+{"type":"headline","begin":1024,"end":1065,"postAffiliated":1024,"contentsBegin":1042,"contentsEnd":1065,"postBlank":0,"level":1,"rawValue":"Unclosed drawer","todoKeyword":null,"todoType":null,"priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"section","begin":1042,"end":1065,"postAffiliated":1042,"contentsBegin":1042,"contentsEnd":1065,"postBlank":0}
+{"type":"paragraph","begin":1042,"end":1065,"postAffiliated":1042,"contentsBegin":1042,"contentsEnd":1065,"postBlank":0}
+{"type":"headline","begin":1065,"end":1352,"postAffiliated":1065,"contentsBegin":1074,"contentsEnd":1352,"postBlank":0,"level":1,"rawValue":"Clocks","todoKeyword":null,"todoType":null,"priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"section","begin":1074,"end":1352,"postAffiliated":1074,"contentsBegin":1074,"contentsEnd":1352,"postBlank":0}
+{"type":"clock","begin":1074,"end":1137,"postAffiliated":1074,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"value":"[2026-12-27 Sun 10:00]--[2026-12-27 Sun 11:30]","duration":"1:30","status":"closed"}
+{"type":"clock","begin":1137,"end":1167,"postAffiliated":1137,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"value":"[2026-12-27 Sun 10:00]","duration":null,"status":"running"}
+{"type":"clock","begin":1167,"end":1183,"postAffiliated":1167,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"value":null,"duration":"0:15","status":"closed"}
+{"type":"clock","begin":1183,"end":1237,"postAffiliated":1183,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"value":"[2026-12-27 Sun 10:00]--[2026-12-27 Sun 11:30]","duration":null,"status":"running"}
+{"type":"paragraph","begin":1237,"end":1256,"postAffiliated":1237,"contentsBegin":1237,"contentsEnd":1256,"postBlank":0}
+{"type":"clock","begin":1256,"end":1286,"postAffiliated":1256,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"value":"[2026-12-27 Sun 10:00]","duration":null,"status":"running"}
+{"type":"clock","begin":1286,"end":1352,"postAffiliated":1286,"contentsBegin":null,"contentsEnd":null,"postBlank":1,"value":"[2026-12-27 Sun 10:00]--[2026-12-27 Sun 11:30]","duration":"25:00","status":"closed"}
+{"type":"headline","begin":1352,"end":1487,"postAffiliated":1352,"contentsBegin":1377,"contentsEnd":1487,"postBlank":0,"level":1,"rawValue":"Timestamps in planning","todoKeyword":null,"todoType":null,"priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"section","begin":1377,"end":1487,"postAffiliated":1377,"contentsBegin":1377,"contentsEnd":1487,"postBlank":0}
+{"type":"planning","begin":1377,"end":1487,"postAffiliated":1377,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"scheduled":"<2026-12-28 Mon 10:00-11:00>","deadline":"<2026-12-28 Mon>--<2026-12-29 Tue>","closed":"[2026-12-27 Sun]"}
+{"type":"headline","begin":1487,"end":1536,"postAffiliated":1487,"contentsBegin":1516,"contentsEnd":1536,"postBlank":0,"level":1,"rawValue":"Planning with no timestamp","todoKeyword":null,"todoType":null,"priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"section","begin":1516,"end":1536,"postAffiliated":1516,"contentsBegin":1516,"contentsEnd":1536,"postBlank":0}
+{"type":"planning","begin":1516,"end":1536,"postAffiliated":1516,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"scheduled":null,"deadline":null,"closed":null}
+{"type":"headline","begin":1536,"end":1633,"postAffiliated":1536,"contentsBegin":1551,"contentsEnd":1633,"postBlank":0,"level":1,"rawValue":"Drawer names","todoKeyword":null,"todoType":null,"priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"section","begin":1551,"end":1633,"postAffiliated":1551,"contentsBegin":1551,"contentsEnd":1633,"postBlank":0}
+{"type":"drawer","begin":1551,"end":1586,"postAffiliated":1551,"contentsBegin":1578,"contentsEnd":1580,"postBlank":0,"name":"with-dash_and_underscore"}
+{"type":"paragraph","begin":1578,"end":1580,"postAffiliated":1578,"contentsBegin":1578,"contentsEnd":1580,"postBlank":0}
+{"type":"drawer","begin":1586,"end":1604,"postAffiliated":1586,"contentsBegin":1590,"contentsEnd":1598,"postBlank":0,"name":"1"}
+{"type":"paragraph","begin":1590,"end":1598,"postAffiliated":1590,"contentsBegin":1590,"contentsEnd":1598,"postBlank":0}
+{"type":"paragraph","begin":1604,"end":1619,"postAffiliated":1604,"contentsBegin":1604,"contentsEnd":1619,"postBlank":0}
+{"type":"fixed-width","begin":1619,"end":1627,"postAffiliated":1619,"contentsBegin":null,"contentsEnd":null,"postBlank":1,"value":"END :"}
+{"type":"paragraph","begin":1627,"end":1633,"postAffiliated":1627,"contentsBegin":1627,"contentsEnd":1633,"postBlank":0}

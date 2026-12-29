@@ -1,0 +1,271 @@
+[
+  {
+    "name": "new archive file",
+    "command": "archive",
+    "input": "* Project :work:\n** TODO ‸Task :urgent:\nbody\n** Other\n",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "form": "(let* ((dir (make-temp-file \"oracle-archive\" t)) (archive (expand-file-name \"notes.org_archive\" dir))) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-archive-location (concat archive \"::\" \"\"))) (org-archive-subtree) (message \"archived\") (replace-regexp-in-string (regexp-quote dir) \"DIR\" (with-current-buffer (find-buffer-visiting archive) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer))))) (set-buffer-modified-p nil) (setq buffer-file-name nil) (delete-directory dir t)))",
+    "archive": null,
+    "heading": ""
+  },
+  {
+    "name": "new archive file: top-level entry",
+    "command": "archive",
+    "input": "* ‸Task\nbody\n\n* Other\n",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "form": "(let* ((dir (make-temp-file \"oracle-archive\" t)) (archive (expand-file-name \"notes.org_archive\" dir))) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-archive-location (concat archive \"::\" \"\"))) (org-archive-subtree) (message \"archived\") (replace-regexp-in-string (regexp-quote dir) \"DIR\" (with-current-buffer (find-buffer-visiting archive) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer))))) (set-buffer-modified-p nil) (setq buffer-file-name nil) (delete-directory dir t)))",
+    "archive": null,
+    "heading": ""
+  },
+  {
+    "name": "existing archive file",
+    "command": "archive",
+    "input": "* ‸Task\nbody\n* Other\n",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "form": "(let* ((dir (make-temp-file \"oracle-archive\" t)) (archive (expand-file-name \"notes.org_archive\" dir))) (with-temp-file archive (insert \"\nArchived entries from file /tmp/oracle/notes.org\n\n\n* Old\n\")) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-archive-location (concat archive \"::\" \"\"))) (org-archive-subtree) (message \"archived\") (replace-regexp-in-string (regexp-quote dir) \"DIR\" (with-current-buffer (find-buffer-visiting archive) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer))))) (set-buffer-modified-p nil) (setq buffer-file-name nil) (delete-directory dir t)))",
+    "archive": "\nArchived entries from file /tmp/oracle/notes.org\n\n\n* Old\n",
+    "heading": ""
+  },
+  {
+    "name": "existing archive file without a final newline",
+    "command": "archive",
+    "input": "* ‸Task\n",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "form": "(let* ((dir (make-temp-file \"oracle-archive\" t)) (archive (expand-file-name \"notes.org_archive\" dir))) (with-temp-file archive (insert \"* Old\")) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-archive-location (concat archive \"::\" \"\"))) (org-archive-subtree) (message \"archived\") (replace-regexp-in-string (regexp-quote dir) \"DIR\" (with-current-buffer (find-buffer-visiting archive) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer))))) (set-buffer-modified-p nil) (setq buffer-file-name nil) (delete-directory dir t)))",
+    "archive": "* Old",
+    "heading": ""
+  },
+  {
+    "name": "empty archive file",
+    "command": "archive",
+    "input": "* ‸Task\n",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "form": "(let* ((dir (make-temp-file \"oracle-archive\" t)) (archive (expand-file-name \"notes.org_archive\" dir))) (with-temp-file archive (insert \"\")) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-archive-location (concat archive \"::\" \"\"))) (org-archive-subtree) (message \"archived\") (replace-regexp-in-string (regexp-quote dir) \"DIR\" (with-current-buffer (find-buffer-visiting archive) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer))))) (set-buffer-modified-p nil) (setq buffer-file-name nil) (delete-directory dir t)))",
+    "archive": "",
+    "heading": ""
+  },
+  {
+    "name": "deep entry comes up to level 1",
+    "command": "archive",
+    "input": "* A\n** B\n*** ‸Task :x:\n**** Sub                                                                 :y:\ntext\n",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "form": "(let* ((dir (make-temp-file \"oracle-archive\" t)) (archive (expand-file-name \"notes.org_archive\" dir))) (with-temp-file archive (insert \"* Old\n\")) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-archive-location (concat archive \"::\" \"\"))) (org-archive-subtree) (message \"archived\") (replace-regexp-in-string (regexp-quote dir) \"DIR\" (with-current-buffer (find-buffer-visiting archive) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer))))) (set-buffer-modified-p nil) (setq buffer-file-name nil) (delete-directory dir t)))",
+    "archive": "* Old\n",
+    "heading": ""
+  },
+  {
+    "name": "entry with planning and properties",
+    "command": "archive",
+    "input": "* DONE ‸Task\nCLOSED: [2027-01-04 Mon 10:00]\n:PROPERTIES:\n:CUSTOM_ID: t1\n:END:\nbody\n",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "form": "(let* ((dir (make-temp-file \"oracle-archive\" t)) (archive (expand-file-name \"notes.org_archive\" dir))) (with-temp-file archive (insert \"* Old\n\")) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-archive-location (concat archive \"::\" \"\"))) (org-archive-subtree) (message \"archived\") (replace-regexp-in-string (regexp-quote dir) \"DIR\" (with-current-buffer (find-buffer-visiting archive) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer))))) (set-buffer-modified-p nil) (setq buffer-file-name nil) (delete-directory dir t)))",
+    "archive": "* Old\n",
+    "heading": ""
+  },
+  {
+    "name": "cursor in the body, blank lines after",
+    "command": "archive",
+    "input": "* Task\nbo‸dy\n\n\n* Other\n",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "form": "(let* ((dir (make-temp-file \"oracle-archive\" t)) (archive (expand-file-name \"notes.org_archive\" dir))) (with-temp-file archive (insert \"* Old\n\")) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-archive-location (concat archive \"::\" \"\"))) (org-archive-subtree) (message \"archived\") (replace-regexp-in-string (regexp-quote dir) \"DIR\" (with-current-buffer (find-buffer-visiting archive) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer))))) (set-buffer-modified-p nil) (setq buffer-file-name nil) (delete-directory dir t)))",
+    "archive": "* Old\n",
+    "heading": ""
+  },
+  {
+    "name": "last entry without a final newline",
+    "command": "archive",
+    "input": "* Other\n* ‸Task\nbody",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "form": "(let* ((dir (make-temp-file \"oracle-archive\" t)) (archive (expand-file-name \"notes.org_archive\" dir))) (with-temp-file archive (insert \"* Old\n\")) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-archive-location (concat archive \"::\" \"\"))) (org-archive-subtree) (message \"archived\") (replace-regexp-in-string (regexp-quote dir) \"DIR\" (with-current-buffer (find-buffer-visiting archive) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer))))) (set-buffer-modified-p nil) (setq buffer-file-name nil) (delete-directory dir t)))",
+    "archive": "* Old\n",
+    "heading": ""
+  },
+  {
+    "name": "file tags and category",
+    "command": "archive",
+    "input": "#+FILETAGS: :ft:\n#+CATEGORY: Cat\n* P :p:\n** ‸Task\n",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "form": "(let* ((dir (make-temp-file \"oracle-archive\" t)) (archive (expand-file-name \"notes.org_archive\" dir))) (with-temp-file archive (insert \"* Old\n\")) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-archive-location (concat archive \"::\" \"\"))) (org-archive-subtree) (message \"archived\") (replace-regexp-in-string (regexp-quote dir) \"DIR\" (with-current-buffer (find-buffer-visiting archive) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer))))) (set-buffer-modified-p nil) (setq buffer-file-name nil) (delete-directory dir t)))",
+    "archive": "* Old\n",
+    "heading": ""
+  },
+  {
+    "name": "category property is inherited",
+    "command": "archive",
+    "input": "* P\n:PROPERTIES:\n:CATEGORY: Prop\n:END:\n** ‸Task\n",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "form": "(let* ((dir (make-temp-file \"oracle-archive\" t)) (archive (expand-file-name \"notes.org_archive\" dir))) (with-temp-file archive (insert \"* Old\n\")) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-archive-location (concat archive \"::\" \"\"))) (org-archive-subtree) (message \"archived\") (replace-regexp-in-string (regexp-quote dir) \"DIR\" (with-current-buffer (find-buffer-visiting archive) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer))))) (set-buffer-modified-p nil) (setq buffer-file-name nil) (delete-directory dir t)))",
+    "archive": "* Old\n",
+    "heading": ""
+  },
+  {
+    "name": "under a heading that is not there",
+    "command": "archive",
+    "input": "* ‸Task\nbody\n",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "form": "(let* ((dir (make-temp-file \"oracle-archive\" t)) (archive (expand-file-name \"notes.org_archive\" dir))) (with-temp-file archive (insert \"* Old\ntext\n\")) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-archive-location (concat archive \"::\" \"* Archived\"))) (org-archive-subtree) (message \"archived\") (replace-regexp-in-string (regexp-quote dir) \"DIR\" (with-current-buffer (find-buffer-visiting archive) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer))))) (set-buffer-modified-p nil) (setq buffer-file-name nil) (delete-directory dir t)))",
+    "archive": "* Old\ntext\n",
+    "heading": "* Archived"
+  },
+  {
+    "name": "under a heading that is there",
+    "command": "archive",
+    "input": "* ‸Task\nbody\n",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "form": "(let* ((dir (make-temp-file \"oracle-archive\" t)) (archive (expand-file-name \"notes.org_archive\" dir))) (with-temp-file archive (insert \"* Archived\n** Earlier\ntext\n\n\n* Later\n\")) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-archive-location (concat archive \"::\" \"* Archived\"))) (org-archive-subtree) (message \"archived\") (replace-regexp-in-string (regexp-quote dir) \"DIR\" (with-current-buffer (find-buffer-visiting archive) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer))))) (set-buffer-modified-p nil) (setq buffer-file-name nil) (delete-directory dir t)))",
+    "archive": "* Archived\n** Earlier\ntext\n\n\n* Later\n",
+    "heading": "* Archived"
+  },
+  {
+    "name": "under a heading with tags",
+    "command": "archive",
+    "input": "* ‸Task\n",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "form": "(let* ((dir (make-temp-file \"oracle-archive\" t)) (archive (expand-file-name \"notes.org_archive\" dir))) (with-temp-file archive (insert \"* Archived :ARCHIVE:\n\")) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-archive-location (concat archive \"::\" \"* Archived\"))) (org-archive-subtree) (message \"archived\") (replace-regexp-in-string (regexp-quote dir) \"DIR\" (with-current-buffer (find-buffer-visiting archive) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer))))) (set-buffer-modified-p nil) (setq buffer-file-name nil) (delete-directory dir t)))",
+    "archive": "* Archived :ARCHIVE:\n",
+    "heading": "* Archived"
+  },
+  {
+    "name": "under a level 2 heading in a new file",
+    "command": "archive",
+    "input": "* ‸Task\n** Sub\n",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "form": "(let* ((dir (make-temp-file \"oracle-archive\" t)) (archive (expand-file-name \"notes.org_archive\" dir))) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-archive-location (concat archive \"::\" \"** Deep\"))) (org-archive-subtree) (message \"archived\") (replace-regexp-in-string (regexp-quote dir) \"DIR\" (with-current-buffer (find-buffer-visiting archive) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer))))) (set-buffer-modified-p nil) (setq buffer-file-name nil) (delete-directory dir t)))",
+    "archive": null,
+    "heading": "** Deep"
+  },
+  {
+    "name": "same file under a heading",
+    "command": "archive",
+    "input": "* P :p:\n** ‸Task\nbody\n* Other\n",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t",
+      "org-archive-location": "\"::* Archived Tasks\""
+    },
+    "form": "(progn (make-directory \"/tmp/oracle\" t) (write-region \"\" nil \"/tmp/oracle/notes.org\") (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (progn (org-archive-subtree) (message \"archived\")) (set-buffer-modified-p nil) (setq buffer-file-name nil) (delete-directory \"/tmp/oracle\" t)))",
+    "location": "::* Archived Tasks"
+  },
+  {
+    "name": "same file, heading exists",
+    "command": "archive",
+    "input": "* Archived Tasks\n** Earlier\n* P :p:\n** TODO ‸Task :own:\nbody\n* Other\n",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t",
+      "org-archive-location": "\"::* Archived Tasks\""
+    },
+    "form": "(progn (make-directory \"/tmp/oracle\" t) (write-region \"\" nil \"/tmp/oracle/notes.org\") (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (progn (org-archive-subtree) (message \"archived\")) (set-buffer-modified-p nil) (setq buffer-file-name nil) (delete-directory \"/tmp/oracle\" t)))",
+    "location": "::* Archived Tasks"
+  },
+  {
+    "name": "same file, entry is last",
+    "command": "archive",
+    "input": "* P\n** ‸Task\nbody",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t",
+      "org-archive-location": "\"::* Archived Tasks\""
+    },
+    "form": "(progn (make-directory \"/tmp/oracle\" t) (write-region \"\" nil \"/tmp/oracle/notes.org\") (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (progn (org-archive-subtree) (message \"archived\")) (set-buffer-modified-p nil) (setq buffer-file-name nil) (delete-directory \"/tmp/oracle\" t)))",
+    "location": "::* Archived Tasks"
+  },
+  {
+    "name": "#+ARCHIVE keyword names a heading in the file",
+    "command": "archive",
+    "input": "#+ARCHIVE: ::* Done\n* ‸Task\n* Other\n",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (make-directory \"/tmp/oracle\" t) (write-region \"\" nil \"/tmp/oracle/notes.org\") (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (progn (org-archive-subtree) (message \"archived\")) (set-buffer-modified-p nil) (setq buffer-file-name nil) (delete-directory \"/tmp/oracle\" t)))"
+  },
+  {
+    "name": "ARCHIVE property is inherited",
+    "command": "archive",
+    "input": "* P\n:PROPERTIES:\n:ARCHIVE: ::* Shelf\n:END:\n** ‸Task\n* Other\n",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "form": "(progn (make-directory \"/tmp/oracle\" t) (write-region \"\" nil \"/tmp/oracle/notes.org\") (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (progn (org-archive-subtree) (message \"archived\")) (set-buffer-modified-p nil) (setq buffer-file-name nil) (delete-directory \"/tmp/oracle\" t)))"
+  },
+  {
+    "name": "before the first heading",
+    "command": "archive",
+    "input": "‸intro\n* Task\n",
+    "time": "2027-01-05 09:05",
+    "vars": {
+      "org-bookmark-names-plist": "nil",
+      "org-element-use-cache": "t"
+    },
+    "form": "(let* ((dir (make-temp-file \"oracle-archive\" t)) (archive (expand-file-name \"notes.org_archive\" dir))) (with-temp-file archive (insert \"* Old\n\")) (setq buffer-file-name \"/tmp/oracle/notes.org\") (unwind-protect (let ((org-archive-location (concat archive \"::\" \"\"))) (org-archive-subtree) (message \"archived\") (replace-regexp-in-string (regexp-quote dir) \"DIR\" (with-current-buffer (find-buffer-visiting archive) (prog1 (buffer-substring-no-properties (point-min) (point-max)) (set-buffer-modified-p nil) (kill-buffer))))) (set-buffer-modified-p nil) (setq buffer-file-name nil) (delete-directory dir t)))",
+    "archive": "* Old\n",
+    "heading": ""
+  }
+]

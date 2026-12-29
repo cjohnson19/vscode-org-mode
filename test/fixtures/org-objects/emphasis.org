@@ -1,0 +1,11 @@
+Plain *bold* /italic/ _underline_ +strike+ ~code~ =verbatim= text.
+*bold at start* and at end *bold*
+Nested */bold italic/* and /_italic underline_/ and *bold ~code~ inside*.
+Not bold: a*b*c, * spaced *, *unclosed, word*, *a *b.
+Punctuation: (*paren*), "*quote*", '*apos*', {*brace*}, -*dash*-, *a*, *b*; *c*: *d*! *e*? *f*.
+Multi *line
+bold* here. /a/b/ =a=b= ~a~b~ +a+b+
+**double** ***triple*** *a**b* =*not bold*= ~/not italic/~
+*bold* *again*, /it/ /again/ _under_score_ and snake_case_name.
+=verb with *stars* and /slashes/= ~code with =equals=~
++strike+ +not strike +, a + b + c, 1+2+3

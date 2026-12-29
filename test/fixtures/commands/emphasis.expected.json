@@ -1,0 +1,111 @@
+{
+  "word in a sentence": {
+    "output": "Some *text*‸ here\n"
+  },
+  "point before mark": {
+    "output": "Some *text*‸ here\n"
+  },
+  "swap the marker": {
+    "output": "Some /text/‸ here\n"
+  },
+  "same marker again": {
+    "output": "Some *text*‸ here\n"
+  },
+  "remove the marker": {
+    "output": "Some text‸ here\n"
+  },
+  "remove where there is none": {
+    "output": "Some text‸ here\n"
+  },
+  "nested markers": {
+    "output": "Some _text_‸ here\n"
+  },
+  "verbatim": {
+    "output": "Some =text=‸ here\n"
+  },
+  "code": {
+    "output": "Some ~text~‸ here\n"
+  },
+  "strike-through": {
+    "output": "Some +text+‸ here\n"
+  },
+  "part of a word": {
+    "output": "so ~me te~‸ xt\n"
+  },
+  "before punctuation": {
+    "output": "*word*‸, next\n"
+  },
+  "inside parentheses": {
+    "output": "(*word*‸)\n"
+  },
+  "after a quote": {
+    "output": "\"*word*‸\"\n"
+  },
+  "after a letter": {
+    "output": "a *word*‸ b\n"
+  },
+  "before a letter": {
+    "output": "a *word*‸ b\n"
+  },
+  "one character": {
+    "output": "a *b*‸ c\n"
+  },
+  "a lone marker": {
+    "output": "a /*/‸ c\n"
+  },
+  "two markers": {
+    "output": "a //‸ c\n"
+  },
+  "at the start of the file": {
+    "output": "*word*‸ b\n"
+  },
+  "at the end of the file": {
+    "output": "a *word*‸"
+  },
+  "across lines": {
+    "output": "a *one\ntwo*‸ b\n"
+  },
+  "whole line": {
+    "output": "a\n*word*‸\nb\n"
+  },
+  "no selection inside a word": {
+    "output": "ab *‸* cd\n"
+  },
+  "no selection at the start of a line": {
+    "output": "*‸* text\n"
+  },
+  "no selection after a space": {
+    "output": "text *‸*\n"
+  },
+  "no selection at the end of the file": {
+    "output": "text *‸*"
+  },
+  "no selection on an empty line": {
+    "output": "a\n*‸*\nb\n"
+  },
+  "no selection between spaces": {
+    "output": "a /‸/ b\n"
+  },
+  "no selection, remove": {
+    "output": "ab ‸ cd\n"
+  },
+  "unknown marker": {
+    "output": "Some text‸ here\n",
+    "error": "No such emphasis marker: \"x\""
+  },
+  "before a bracket": {
+    "output": "*word*‸[1]\n"
+  },
+  "before a backslash": {
+    "output": "*word*‸\\\\\n"
+  },
+  "after a dash": {
+    "output": "a-*word*‸-b\n"
+  },
+  "after a brace": {
+    "output": "{*word*‸}\n"
+  },
+  "after a tab": {
+    "output": "a\t*word*‸\tb\n"
+  }
+}

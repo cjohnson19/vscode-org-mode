@@ -1,0 +1,45 @@
+{"oracle":"org-objects","org":"9.7.11","emacs":"30.2"}
+{"type":"timestamp","begin":11,"end":28,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"timestampType":"active","rangeType":null,"rawValue":"<2027-01-05 Tue>"}
+{"type":"timestamp","begin":28,"end":51,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"timestampType":"inactive","rangeType":null,"rawValue":"[2027-01-05 Tue 10:00]"}
+{"type":"timestamp","begin":51,"end":80,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"timestampType":"active-range","rangeType":"timerange","rawValue":"<2027-01-05 Tue 10:00-11:00>"}
+{"type":"timestamp","begin":80,"end":114,"postBlank":0,"contentsBegin":null,"contentsEnd":null,"timestampType":"active-range","rangeType":"daterange","rawValue":"<2027-01-05 Tue>--<2027-01-07 Thu>"}
+{"type":"timestamp","begin":123,"end":144,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"timestampType":"active","rangeType":null,"rawValue":"<2027-01-05 Tue +1w>"}
+{"type":"timestamp","begin":149,"end":170,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"timestampType":"active","rangeType":null,"rawValue":"<2027-01-05 Tue -2d>"}
+{"type":"timestamp","begin":170,"end":205,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"timestampType":"inactive-range","rangeType":"daterange","rawValue":"[2027-01-05 Tue]--[2027-01-06 Wed]"}
+{"type":"timestamp","begin":205,"end":229,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"timestampType":"diary","rangeType":null,"rawValue":"<%%(diary-float t 4 2)>"}
+{"type":"footnote-reference","begin":250,"end":257,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"label":"1","referenceType":"standard"}
+{"type":"footnote-reference","begin":260,"end":270,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"label":"name","referenceType":"standard"}
+{"type":"footnote-reference","begin":276,"end":300,"postBlank":1,"contentsBegin":281,"contentsEnd":298,"label":null,"referenceType":"inline"}
+{"type":"bold","begin":285,"end":294,"postBlank":1,"contentsBegin":286,"contentsEnd":292}
+{"type":"footnote-reference","begin":312,"end":343,"postBlank":1,"contentsBegin":320,"contentsEnd":341,"label":"lbl","referenceType":"inline"}
+{"type":"statistics-cookie","begin":370,"end":376,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"value":"[1/3]"}
+{"type":"statistics-cookie","begin":376,"end":382,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"value":"[50%]"}
+{"type":"statistics-cookie","begin":382,"end":386,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"value":"[/]"}
+{"type":"statistics-cookie","begin":386,"end":390,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"value":"[%]"}
+{"type":"statistics-cookie","begin":390,"end":395,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"value":"[1/]"}
+{"type":"statistics-cookie","begin":395,"end":400,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"value":"[/3]"}
+{"type":"target","begin":420,"end":431,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"value":"target"}
+{"type":"radio-target","begin":431,"end":450,"postBlank":1,"contentsBegin":434,"contentsEnd":446,"value":"radio target"}
+{"type":"target","begin":466,"end":473,"postBlank":0,"contentsBegin":null,"contentsEnd":null,"value":"a b"}
+{"type":"macro","begin":482,"end":494,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"key":"title","value":"{{{title}}}","args":[]}
+{"type":"macro","begin":494,"end":518,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"key":"macro","value":"{{{macro(arg1, arg2)}}}","args":["arg1"," arg2"]}
+{"type":"macro","begin":518,"end":534,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"key":"m","value":"{{{m(a\\,b,c)}}}","args":["a,b","c"]}
+{"type":"macro","begin":555,"end":575,"postBlank":0,"contentsBegin":null,"contentsEnd":null,"key":"date","value":"{{{date(%Y-%m-%d)}}}","args":["%Y-%m-%d"]}
+{"type":"export-snippet","begin":586,"end":606,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"backEnd":"html","value":"<b>raw</b>"}
+{"type":"export-snippet","begin":606,"end":623,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"backEnd":"latex","value":"\\LaTeX"}
+{"type":"export-snippet","begin":629,"end":636,"postBlank":0,"contentsBegin":null,"contentsEnd":null,"backEnd":"x","value":"y"}
+{"type":"inline-src-block","begin":645,"end":666,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"language":"python","parameters":null,"value":"print(1)"}
+{"type":"inline-src-block","begin":666,"end":699,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"language":"sh","parameters":":results output","value":"echo hi"}
+{"type":"inline-babel-call","begin":699,"end":712,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"call":"fn","insideHeader":null,"arguments":"x=1","endHeader":null,"value":"call_fn(x=1)"}
+{"type":"inline-babel-call","begin":712,"end":735,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"call":"fn","insideHeader":":a b","arguments":"y","endHeader":":c d","value":"call_fn[:a b](y)[:c d]"}
+{"type":"subscript","begin":739,"end":742,"postBlank":0,"contentsBegin":740,"contentsEnd":742,"useBrackets":false}
+{"type":"latex-fragment","begin":752,"end":756,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"value":"$x$"}
+{"type":"latex-fragment","begin":756,"end":766,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"value":"$$y = 1$$"}
+{"type":"latex-fragment","begin":766,"end":776,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"value":"\\(a + b\\)"}
+{"type":"latex-fragment","begin":776,"end":782,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"value":"\\[c\\]"}
+{"type":"latex-fragment","begin":798,"end":801,"postBlank":0,"contentsBegin":null,"contentsEnd":null,"value":"$x$"}
+{"type":"latex-fragment","begin":817,"end":827,"postBlank":1,"contentsBegin":null,"contentsEnd":null,"value":"\\foo{bar}"}
+{"type":"latex-fragment","begin":827,"end":836,"postBlank":0,"contentsBegin":null,"contentsEnd":null,"value":"\\begin{x}"}
+{"type":"line-break","begin":847,"end":850,"postBlank":0,"contentsBegin":null,"contentsEnd":null}
+{"type":"line-break","begin":859,"end":864,"postBlank":0,"contentsBegin":null,"contentsEnd":null}
+{"type":"link","begin":884,"end":897,"postBlank":1,"contentsBegin":884,"contentsEnd":896,"linkType":"radio","path":"radio target","format":"plain","rawLink":"radio target","application":null,"searchOption":null}

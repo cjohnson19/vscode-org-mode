@@ -1,0 +1,106 @@
+#+CATEGORY: First
+#+CATEGORY: Edge
+# A comment with <2027-01-05 Tue> before the first heading.
+
+* Lunch 12:30 with Sam <2027-01-05 Tue>
+* Dentist 2pm <2027-01-05 Tue>
+* Call 9am-10am sharp <2027-01-05 Tue>                              :phone:
+* <2027-01-05 Tue 11:15> Stamp first
+* Two stamps <2027-01-05 Tue 13:00> and <2027-01-05 Tue 13:45>
+* TODO Timed deadline
+DEADLINE: <2027-01-05 Tue 16:30>
+* TODO Timed deadline tomorrow
+DEADLINE: <2027-01-06 Wed 16:30>
+* TODO Deadline no warning
+DEADLINE: <2027-01-07 Thu -0d>
+* TODO Deadline short warning
+DEADLINE: <2027-01-07 Thu -2d>
+* TODO Deadline long warning
+DEADLINE: <2027-02-15 Mon -6w>
+* TODO Weekly deadline
+DEADLINE: <2026-12-28 Mon +1w>
+* TODO Delayed schedule
+SCHEDULED: <2027-01-04 Mon -2d>
+* TODO Delayed schedule later
+SCHEDULED: <2027-01-01 Fri -2d>
+* TODO Scheduled range of hours
+SCHEDULED: <2027-01-05 Tue 10:00-11:30>
+* TODO Both planned
+DEADLINE: <2027-01-08 Fri> SCHEDULED: <2027-01-05 Tue>
+* DONE Done with stamp <2027-01-05 Tue>
+* DONE Done scheduled today
+SCHEDULED: <2027-01-05 Tue>
+* DONE Done deadline before
+DEADLINE: <2027-01-04 Mon>
+* Monthly review <2026-11-05 Thu +1m>
+* Catch up <2026-12-29 Tue ++1w>
+* Stretch <2027-01-01 Fri .+2d>
+* Anniversary <2020-01-05 Sun +1y>
+* Month end <2026-10-31 Sat +1m>
+* Shift work
+  <2027-01-05 Tue 22:00>--<2027-01-06 Wed 06:00>
+* Same day block <2027-01-05 Tue 15:00>--<2027-01-05 Tue 15:40>
+* Retreat <2027-01-04 Mon>--<2027-01-06 Wed>                         :away:
+* Triple dash range
+  <2027-01-05 Tue>---<2027-01-06 Wed>
+* Mixed range
+  <2027-01-05 Tue>--[2027-01-06 Wed]
+* Inactive range
+  [2027-01-05 Tue]--[2027-01-06 Wed]
+* COMMENT Commented entry <2027-01-05 Tue>
+SCHEDULED: <2027-01-05 Tue>
+** TODO Child of commented
+DEADLINE: <2027-01-05 Tue>
+* Archived parent                                                 :ARCHIVE:
+** TODO Child of archived <2027-01-05 Tue>
+SCHEDULED: <2027-01-05 Tue>
+* Blocks
+#+begin_src org
+In source <2027-01-05 Tue 01:00>
+#+end_src
+#+begin_example
+In example <2027-01-05 Tue 02:00>
+#+end_example
+#+begin_quote
+In quote <2027-01-05 Tue 03:00>
+#+end_quote
+: fixed width <2027-01-05 Tue 04:00>
+# comment line <2027-01-05 Tue 05:00>
+#+begin_verse
+In verse <2027-01-05 Tue 05:30>
+#+end_verse
+#+NAME: <2027-01-05 Tue 05:45>
+| Table | <2027-01-05 Tue 07:00> |
+- item with stamp <2027-01-05 Tue 07:30>
+  - nested item <2027-01-05 Tue 07:40>
+:LOGBOOK:
+In drawer <2027-01-05 Tue 07:50>
+CLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 08:30] =>  0:30
+:END:
+Code =<2027-01-05 Tue 20:10>= and verbatim ~<2027-01-05 Tue 20:20>~ and plain <2027-01-05 Tue 20:30>.
+[fn:1] Footnote <2027-01-05 Tue 21:00>
+* Properties
+:PROPERTIES:
+:WHEN:     <2027-01-05 Tue 21:30>
+:END:
+* TODO [#A] Top priority scheduled
+SCHEDULED: <2027-01-05 Tue>
+* TODO [#C] Low priority scheduled
+SCHEDULED: <2027-01-05 Tue>
+* TODO [#A] Top priority deadline
+DEADLINE: <2027-01-06 Wed>
+* Heading with trailing stamp tags <2027-01-05 Tue>                    :x:y:
+** Child inherits <2027-01-05 Tue 23:10>                               :x:z:
+* TODO   Spaced   keyword <2027-01-05 Tue>
+* Late night <2027-01-05 Tue 23:59>
+* Planning not first
+Text first.
+SCHEDULED: <2027-01-05 Tue>
+* TODO Inactive planning
+SCHEDULED: [2027-01-05 Tue]
+* A category that is long
+:PROPERTIES:
+:CATEGORY: LongCategoryName
+:END:
+<2027-01-05 Tue 19:00>
+** Inherits category <2027-01-05 Tue>

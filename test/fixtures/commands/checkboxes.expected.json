@@ -1,0 +1,234 @@
+{
+  "single: check": {
+    "output": "- [X] one‸\n"
+  },
+  "single: uncheck": {
+    "output": "- [ ] one‸\n"
+  },
+  "single: partial becomes checked": {
+    "output": "- [X] one‸\n"
+  },
+  "single: item without a box": {
+    "output": "- one‸\n"
+  },
+  "single: cursor at line start": {
+    "output": "‸- [X] one\n"
+  },
+  "single: cursor before the box": {
+    "output": "- ‸[X] one\n"
+  },
+  "single: cursor after the box": {
+    "output": "- [X] ‸one\n"
+  },
+  "single: ordered item": {
+    "output": "1. [X] one‸\n2. [ ] two\n"
+  },
+  "single: plus bullet": {
+    "output": "+ [X] one‸\n"
+  },
+  "single: indented star bullet": {
+    "output": "  * [X] one‸\n"
+  },
+  "single: with a counter": {
+    "output": "- [@5] [X] one‸\n"
+  },
+  "single: description item": {
+    "output": "- [X] term :: text‸\n"
+  },
+  "single: second item": {
+    "output": "- [ ] one\n- [X] two‸\n- [ ] three\n"
+  },
+  "single: on a continuation line": {
+    "output": "- [ ] one\n  more‸ text\n",
+    "error": "Not at an item or heading, and no active region"
+  },
+  "single: on plain text": {
+    "output": "text‸\n- [ ] one\n",
+    "error": "Not at an item or heading, and no active region"
+  },
+  "single: no trailing newline": {
+    "output": "- [X] one‸"
+  },
+  "single: inside a quote block": {
+    "output": "#+begin_quote\n- [X] one‸\n#+end_quote\n"
+  },
+  "single: under a heading": {
+    "output": "* H\n- [X] one‸\n* I\n- [ ] two\n"
+  },
+  "presence: add a box": {
+    "output": "- [ ] one‸\n"
+  },
+  "presence: remove a box": {
+    "output": "- one‸\n"
+  },
+  "presence: add after a counter": {
+    "output": "- [@5][ ] one‸\n"
+  },
+  "presence: remove after a counter": {
+    "output": "- [@5] one‸\n"
+  },
+  "presence: add to an ordered item": {
+    "output": "1. [ ] one‸\n"
+  },
+  "presence: add to an empty item": {
+    "output": "- ‸[ ] \n"
+  },
+  "presence: remove with extra spaces": {
+    "output": "- one‸\n"
+  },
+  "presence: cursor after the bullet": {
+    "output": "- ‸[ ] one\n"
+  },
+  "partial: set": {
+    "output": "- [-] one‸\n"
+  },
+  "partial: on a checked box": {
+    "output": "- [-] one‸\n"
+  },
+  "partial: item without a box": {
+    "output": "- one‸\n"
+  },
+  "parents: one child checked": {
+    "output": "- [-] parent\n  - [X] a‸\n  - [ ] b\n"
+  },
+  "parents: last child checked": {
+    "output": "- [X] parent\n  - [X] a\n  - [X] b‸\n"
+  },
+  "parents: child unchecked": {
+    "output": "- [-] parent\n  - [ ] a‸\n  - [X] b\n"
+  },
+  "parents: all children unchecked": {
+    "output": "- [ ] parent\n  - [ ] a‸\n  - [ ] b\n"
+  },
+  "parents: toggling a parent with open children": {
+    "output": "- [ ] parent‸\n  - [ ] a\n  - [ ] b\n"
+  },
+  "parents: toggling a parent with done children": {
+    "output": "- [X] parent‸\n  - [X] a\n  - [X] b\n"
+  },
+  "parents: parent without a box": {
+    "output": "- parent\n  - [X] a‸\n  - [ ] b\n"
+  },
+  "parents: three levels": {
+    "output": "- [-] top\n  - [X] mid\n    - [X] leaf‸\n  - [ ] other\n"
+  },
+  "parents: three levels all done": {
+    "output": "- [X] top\n  - [X] mid\n    - [X] leaf1\n    - [X] leaf2‸\n  - [X] other\n"
+  },
+  "parents: unboxed child ignored": {
+    "output": "- [X] parent\n  - plain\n  - [X] a‸\n"
+  },
+  "parents: wrong parent box is repaired": {
+    "output": "- [ ] parent\n  - [ ] a\n  - [ ] b\n- [X] other‸\n"
+  },
+  "parents: children with partial": {
+    "output": "- [-] parent\n  - [-] a\n    - [X] a1\n    - [ ] a2\n  - [X] b‸\n"
+  },
+  "cookies: on the parent item": {
+    "output": "- [-] parent [1/2]\n  - [X] a‸\n  - [ ] b\n"
+  },
+  "cookies: percent on the parent item": {
+    "output": "- [-] parent [33%]\n  - [X] a‸\n  - [ ] b\n  - [ ] c\n"
+  },
+  "cookies: empty cookies": {
+    "output": "- [-] parent [1/2] [50%]\n  - [X] a‸\n  - [ ] b\n"
+  },
+  "cookies: on the heading": {
+    "output": "* Tasks [1/2]\n- [X] a‸\n- [ ] b\n"
+  },
+  "cookies: heading counts top-level items only": {
+    "output": "* Tasks [0/2]\n- [-] a\n  - [X] a1‸\n  - [ ] a2\n- [ ] b\n"
+  },
+  "cookies: heading and item": {
+    "output": "* Tasks [1/2] [50%]\n- [-] a [1/2]\n  - [X] a1‸\n  - [ ] a2\n- [X] b\n"
+  },
+  "cookies: recursive": {
+    "output": "* Tasks [1/4]\n:PROPERTIES:\n:COOKIE_DATA: checkbox recursive\n:END:\n- [-] a\n  - [X] a1‸\n  - [ ] a2\n- [ ] b\n"
+  },
+  "cookies: todo cookie data is left alone": {
+    "output": "* Tasks [0/0]\n:PROPERTIES:\n:COOKIE_DATA: todo\n:END:\n- [X] a‸\n"
+  },
+  "cookies: in a paragraph of the entry": {
+    "output": "* Tasks\nProgress: [2/2]\n\n- [X] a‸\n- [X] b\n"
+  },
+  "cookies: before the first heading": {
+    "output": "Progress [1/2]\n- [X] a‸\n- [ ] b\n"
+  },
+  "cookies: two lists in one entry": {
+    "output": "* Tasks [2/3]\n- [X] a‸\n\ntext\n\n- [X] b\n- [ ] c\n"
+  },
+  "cookies: heading with tags": {
+    "output": "* Tasks [10/10]                                                         :tag:\n- [X] 1\n- [X] 2\n- [X] 3\n- [X] 4\n- [X] 5\n- [X] 6\n- [X] 7\n- [X] 8\n- [X] 9\n- [X] 10‸\n"
+  },
+  "cookies: parent heading is not counted": {
+    "output": "* Top [0/0]\n** Tasks [1/1]\n- [X] a‸\n"
+  },
+  "cookies: cookie in a source block": {
+    "output": "* Tasks\n#+begin_src text\n[0/0]\n#+end_src\n- [X] a‸\n"
+  },
+  "cookies: item cookie deeper": {
+    "output": "- [-] a [0/2]\n  - [-] a1 [1/2]\n    - [X] x‸\n    - [ ] y\n  - [ ] a2\n"
+  },
+  "cookies: percent rounds down": {
+    "output": "- [-] p [33%]\n  - [X] a‸\n  - [ ] b\n  - [ ] c\n"
+  },
+  "cookies: unchecked again": {
+    "output": "* Tasks [1/2] [50%]\n- [ ] a‸\n- [X] b\n"
+  },
+  "cookies: not hierarchical counts every level": {
+    "output": "* T [1/5]\n- [-] a [1/3]\n  - [X] a1‸\n  - [ ] a2\n    - [ ] deep\n- [ ] b\n"
+  },
+  "heading: checks every box": {
+    "output": "* Tasks‸\n- [X] a\n- [X] b\n  - [X] b1\n"
+  },
+  "heading: unchecks when the first is checked": {
+    "output": "* Tasks‸ [0/2]\n- [ ] a\n- [ ] b\n"
+  },
+  "heading: after planning and drawer": {
+    "output": "* Tasks‸\nSCHEDULED: <2027-01-06 Wed>\n:PROPERTIES:\n:K: 1\n:END:\n- [X] a\n- [X] b\n"
+  },
+  "heading: subheading items untouched": {
+    "output": "* Tasks‸\n- [X] a\n** Sub\n- [ ] b\n"
+  },
+  "heading: no items": {
+    "output": "* Tasks‸\ntext\n** Sub\n- [ ] b\n",
+    "error": "No item in subtree"
+  },
+  "heading: adds boxes": {
+    "output": "* Tasks‸\n- [ ] a\n- [ ] b\n"
+  },
+  "heading: unboxed items stay": {
+    "output": "* Tasks‸\n- [X] a\n- b\n"
+  },
+  "region: all items": {
+    "output": "- [X] a\n- [X] b\n- [X] c\n‸"
+  },
+  "region: part of a list": {
+    "output": "- [ ] a\n- [X] b\n- [X] c‸\n- [ ] d\n"
+  },
+  "region: first item checked": {
+    "output": "- [ ] a\n- [ ] b\n‸"
+  },
+  "region: starts mid-item": {
+    "output": "- [ ] a\n- [X] b\n- [X] c‸\n"
+  },
+  "region: two lists": {
+    "output": "- [X] a\n\ntext\n\n- [X] b\n‸"
+  },
+  "region: adds boxes": {
+    "output": "- [ ] a\n- [ ] b\n‸"
+  },
+  "region: removes boxes": {
+    "output": "- a\n- b\n- c\n‸"
+  },
+  "region: no item": {
+    "output": "text\nmore‸\n- [ ] a\n",
+    "error": "No item in region"
+  },
+  "region: with parents": {
+    "output": "- [X] p [2/2]\n  - [X] a\n  - [X] b\n‸"
+  },
+  "region: across headings": {
+    "output": "* A [0/1]\n- [X] a\n* B [1/1]\n- [X] b\n‸"
+  }
+}

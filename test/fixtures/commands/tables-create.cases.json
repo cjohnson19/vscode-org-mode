@@ -1,0 +1,425 @@
+[
+ {
+  "name": "create: on an empty line",
+  "command": "createTable",
+  "form": "(org-table-create \"5x2\")",
+  "input": "‸\n",
+  "args": [
+   "5x2"
+  ]
+ },
+ {
+  "name": "create: in an empty text",
+  "command": "createTable",
+  "form": "(org-table-create \"5x2\")",
+  "input": "‸",
+  "args": [
+   "5x2"
+  ]
+ },
+ {
+  "name": "create: at the end without a newline",
+  "command": "createTable",
+  "form": "(org-table-create \"5x2\")",
+  "input": "text\n‸",
+  "args": [
+   "5x2"
+  ]
+ },
+ {
+  "name": "create: on a blank indented line",
+  "command": "createTable",
+  "form": "(org-table-create \"5x2\")",
+  "input": "text\n   ‸\nmore\n",
+  "args": [
+   "5x2"
+  ]
+ },
+ {
+  "name": "create: in the middle of a blank line",
+  "command": "createTable",
+  "form": "(org-table-create \"5x2\")",
+  "input": "  ‸  \n",
+  "args": [
+   "5x2"
+  ]
+ },
+ {
+  "name": "create: after text on a line",
+  "command": "createTable",
+  "form": "(org-table-create \"5x2\")",
+  "input": "some text‸\nmore\n",
+  "args": [
+   "5x2"
+  ],
+  "differs": true
+ },
+ {
+  "name": "create: in the middle of text",
+  "command": "createTable",
+  "form": "(org-table-create \"5x2\")",
+  "input": "some‸ text\nmore\n",
+  "args": [
+   "5x2"
+  ],
+  "differs": true
+ },
+ {
+  "name": "create: one row",
+  "command": "createTable",
+  "form": "(org-table-create \"3x1\")",
+  "input": "‸\n",
+  "args": [
+   "3x1"
+  ]
+ },
+ {
+  "name": "create: three rows",
+  "command": "createTable",
+  "form": "(org-table-create \"2x3\")",
+  "input": "‸\n",
+  "args": [
+   "2x3"
+  ]
+ },
+ {
+  "name": "create: one cell",
+  "command": "createTable",
+  "form": "(org-table-create \"1x1\")",
+  "input": "‸\n",
+  "args": [
+   "1x1"
+  ]
+ },
+ {
+  "name": "create: spaces in the size",
+  "command": "createTable",
+  "form": "(org-table-create \"3 x 2\")",
+  "input": "‸\n",
+  "args": [
+   "3 x 2"
+  ]
+ },
+ {
+  "name": "create: under a table",
+  "command": "createTable",
+  "form": "(org-table-create \"2x2\")",
+  "input": "| a |\n‸\n",
+  "args": [
+   "2x2"
+  ]
+ },
+ {
+  "name": "create: above a table",
+  "command": "createTable",
+  "form": "(org-table-create \"2x2\")",
+  "input": "‸\n| a |\n",
+  "args": [
+   "2x2"
+  ]
+ },
+ {
+  "name": "create: between text",
+  "command": "createTable",
+  "form": "(org-table-create \"2x2\")",
+  "input": "before\n‸\nafter\n",
+  "args": [
+   "2x2"
+  ]
+ },
+ {
+  "name": "create: under a heading",
+  "command": "createTable",
+  "form": "(org-table-create \"2x2\")",
+  "input": "* H\n‸\n",
+  "args": [
+   "2x2"
+  ]
+ },
+ {
+  "name": "convert: spaces",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁a b c\nd e f\n‸",
+  "args": []
+ },
+ {
+  "name": "convert: region ends mid line",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁a b c\nd e‸ f\n",
+  "args": []
+ },
+ {
+  "name": "convert: region starts mid line",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "a ⁁b c\nd e f‸\n",
+  "args": []
+ },
+ {
+  "name": "convert: no final newline",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁a b c\nd e f‸",
+  "args": []
+ },
+ {
+  "name": "convert: point before mark",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "‸a b c\nd e f\n⁁",
+  "args": []
+ },
+ {
+  "name": "convert: several spaces",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁a  b   c\nd e f‸\n",
+  "args": []
+ },
+ {
+  "name": "convert: leading and trailing spaces",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁  a b c  \n d e f‸\n",
+  "args": []
+ },
+ {
+  "name": "convert: tabs",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁a\tb c\td\ne\tf\tg‸\n",
+  "args": []
+ },
+ {
+  "name": "convert: tab in only one line",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁a\tb c\nd e f‸\n",
+  "args": []
+ },
+ {
+  "name": "convert: commas",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁a,b c,d\ne, f ,g‸\n",
+  "args": []
+ },
+ {
+  "name": "convert: comma in only one line",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁a,b c\nd e f‸\n",
+  "args": []
+ },
+ {
+  "name": "convert: quoted csv",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁\"a, b\",c\n\"d \"\"e\"\"\", f‸\n",
+  "args": []
+ },
+ {
+  "name": "convert: csv with empty fields",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁a,,c\n,e,‸\n",
+  "args": []
+ },
+ {
+  "name": "convert: csv with spaces around",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁ a , b \n c , d ‸\n",
+  "args": []
+ },
+ {
+  "name": "convert: empty line inside",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁a b\n\nc d‸\n",
+  "args": []
+ },
+ {
+  "name": "convert: single line",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁a b c‸\n",
+  "args": []
+ },
+ {
+  "name": "convert: single word",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁abc‸\n",
+  "args": []
+ },
+ {
+  "name": "convert: numbers",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁name 1\nother 22‸\n",
+  "args": []
+ },
+ {
+  "name": "convert: text around",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "before\n⁁a b\nc d‸\nafter\n",
+  "args": []
+ },
+ {
+  "name": "convert: under a table",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "| x | y |\n⁁a b\nc d‸\n",
+  "args": []
+ },
+ {
+  "name": "convert: indented",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁  a b\n  c d‸\n",
+  "args": []
+ },
+ {
+  "name": "convert: forced comma",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) '(4))",
+  "input": "⁁a b,c d\ne f,g h‸\n",
+  "args": [
+   "comma"
+  ]
+ },
+ {
+  "name": "convert: forced tab",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) '(16))",
+  "input": "⁁a b\tc,d\ne f\tg,h‸\n",
+  "args": [
+   "tab"
+  ]
+ },
+ {
+  "name": "convert: two or more spaces",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) 2)",
+  "input": "⁁a b  c d\ne f   g h‸\n",
+  "args": [
+   {
+    "spaces": 2
+   }
+  ]
+ },
+ {
+  "name": "convert: regexp separator",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) \";\")",
+  "input": "⁁a;b;c\nd;e;f‸\n",
+  "args": [
+   {
+    "regexp": ";"
+   }
+  ]
+ },
+ {
+  "name": "convert: tab and space mix",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) 1)",
+  "input": "⁁a \t b c\nd\te f‸\n",
+  "args": [
+   {
+    "spaces": 1
+   }
+  ]
+ },
+ {
+  "name": "create: on a blank line under an indented table",
+  "command": "createTable",
+  "form": "(org-table-create \"2x2\")",
+  "input": "  | a |\n  ‸\n",
+  "args": [
+   "2x2"
+  ]
+ },
+ {
+  "name": "create: many columns",
+  "command": "createTable",
+  "form": "(org-table-create \"12x1\")",
+  "input": "‸\n",
+  "args": [
+   "12x1"
+  ]
+ },
+ {
+  "name": "convert: above a table",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁a b\nc d‸\n| x | y |\n",
+  "args": []
+ },
+ {
+  "name": "convert: csv matching its aligned form, no final newline",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁a,b\nc,d‸",
+  "args": []
+ },
+ {
+  "name": "convert: region of one empty line",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "x\n⁁\n‸y\n",
+  "args": []
+ },
+ {
+  "name": "convert: tabs with empty fields",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁a\t\tc\n\tb\t‸\n",
+  "args": []
+ },
+ {
+  "name": "convert: leading tab",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁\ta\tb\n\tc\td‸\n",
+  "args": []
+ },
+ {
+  "name": "convert: quotes without commas",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁\"a b\" c\n\"d e\" f‸\n",
+  "args": []
+ },
+ {
+  "name": "convert: csv with an unclosed quote",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁\"a,b\nc,d‸\n",
+  "args": []
+ },
+ {
+  "name": "convert: csv with an empty last line",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁a,b\nc,d\n\n‸",
+  "args": []
+ },
+ {
+  "name": "convert: csv with an empty line inside",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁a,b\n\nc,d‸\n",
+  "args": []
+ },
+ {
+  "name": "convert: spaces with an empty last line",
+  "command": "convertRegion",
+  "form": "(org-table-convert-region (region-beginning) (region-end) nil)",
+  "input": "⁁a b\nc d\n\n‸",
+  "args": []
+ }
+]

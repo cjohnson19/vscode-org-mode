@@ -1,0 +1,492 @@
+[
+ {
+  "name": "child: OWN",
+  "command": "get",
+  "args": [
+   "OWN",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"OWN\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "child: own",
+  "command": "get",
+  "args": [
+   "own",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"own\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "child: SHARED",
+  "command": "get",
+  "args": [
+   "SHARED",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"SHARED\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "child: ACC",
+  "command": "get",
+  "args": [
+   "ACC",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"ACC\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "child: EMPTY",
+  "command": "get",
+  "args": [
+   "EMPTY",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"EMPTY\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "child: NILLED",
+  "command": "get",
+  "args": [
+   "NILLED",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"NILLED\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "child: MISSING",
+  "command": "get",
+  "args": [
+   "MISSING",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"MISSING\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "child: GLOBAL",
+  "command": "get",
+  "args": [
+   "GLOBAL",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"GLOBAL\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "child: LIST_ALL",
+  "command": "get",
+  "args": [
+   "LIST_ALL",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"LIST_ALL\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "child: ITEM",
+  "command": "get",
+  "args": [
+   "ITEM",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"ITEM\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "child: TODO",
+  "command": "get",
+  "args": [
+   "TODO",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"TODO\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "child: PRIORITY",
+  "command": "get",
+  "args": [
+   "PRIORITY",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"PRIORITY\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "child: TAGS",
+  "command": "get",
+  "args": [
+   "TAGS",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"TAGS\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "child: ALLTAGS",
+  "command": "get",
+  "args": [
+   "ALLTAGS",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"ALLTAGS\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "child: CLOSED",
+  "command": "get",
+  "args": [
+   "CLOSED",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"CLOSED\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "child: SCHEDULED",
+  "command": "get",
+  "args": [
+   "SCHEDULED",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"SCHEDULED\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "child: DEADLINE",
+  "command": "get",
+  "args": [
+   "DEADLINE",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"DEADLINE\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "child: CATEGORY",
+  "command": "get",
+  "args": [
+   "CATEGORY",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"CATEGORY\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "child inherits: OWN",
+  "command": "get",
+  "args": [
+   "OWN",
+   true
+  ],
+  "form": "(or (org-entry-get nil \"OWN\" t) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "child inherits: SHARED",
+  "command": "get",
+  "args": [
+   "SHARED",
+   true
+  ],
+  "form": "(or (org-entry-get nil \"SHARED\" t) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "child inherits: ACC",
+  "command": "get",
+  "args": [
+   "ACC",
+   true
+  ],
+  "form": "(or (org-entry-get nil \"ACC\" t) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "child inherits: MISSING",
+  "command": "get",
+  "args": [
+   "MISSING",
+   true
+  ],
+  "form": "(or (org-entry-get nil \"MISSING\" t) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "child inherits: GLOBAL",
+  "command": "get",
+  "args": [
+   "GLOBAL",
+   true
+  ],
+  "form": "(or (org-entry-get nil \"GLOBAL\" t) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "child inherits: NILLED",
+  "command": "get",
+  "args": [
+   "NILLED",
+   true
+  ],
+  "form": "(or (org-entry-get nil \"NILLED\" t) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n"
+ },
+ {
+  "name": "parent: ITEM",
+  "command": "get",
+  "args": [
+   "ITEM",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"ITEM\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n"
+ },
+ {
+  "name": "parent: TODO",
+  "command": "get",
+  "args": [
+   "TODO",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"TODO\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n"
+ },
+ {
+  "name": "parent: PRIORITY",
+  "command": "get",
+  "args": [
+   "PRIORITY",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"PRIORITY\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n"
+ },
+ {
+  "name": "parent: TAGS",
+  "command": "get",
+  "args": [
+   "TAGS",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"TAGS\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n"
+ },
+ {
+  "name": "parent: ALLTAGS",
+  "command": "get",
+  "args": [
+   "ALLTAGS",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"ALLTAGS\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n"
+ },
+ {
+  "name": "parent: SCHEDULED",
+  "command": "get",
+  "args": [
+   "SCHEDULED",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"SCHEDULED\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n"
+ },
+ {
+  "name": "parent: DEADLINE",
+  "command": "get",
+  "args": [
+   "DEADLINE",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"DEADLINE\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n"
+ },
+ {
+  "name": "parent: CLOSED",
+  "command": "get",
+  "args": [
+   "CLOSED",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"CLOSED\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n"
+ },
+ {
+  "name": "parent: TIMESTAMP",
+  "command": "get",
+  "args": [
+   "TIMESTAMP",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"TIMESTAMP\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n"
+ },
+ {
+  "name": "parent: TIMESTAMP_IA",
+  "command": "get",
+  "args": [
+   "TIMESTAMP_IA",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"TIMESTAMP_IA\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n"
+ },
+ {
+  "name": "parent: ACC",
+  "command": "get",
+  "args": [
+   "ACC",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"ACC\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n"
+ },
+ {
+  "name": "parent: CATEGORY",
+  "command": "get",
+  "args": [
+   "CATEGORY",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"CATEGORY\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n"
+ },
+ {
+  "name": "plain: TODO",
+  "command": "get",
+  "args": [
+   "TODO",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"TODO\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body‸\n"
+ },
+ {
+  "name": "plain: PRIORITY",
+  "command": "get",
+  "args": [
+   "PRIORITY",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"PRIORITY\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body‸\n"
+ },
+ {
+  "name": "plain: TAGS",
+  "command": "get",
+  "args": [
+   "TAGS",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"TAGS\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body‸\n"
+ },
+ {
+  "name": "plain: ALLTAGS",
+  "command": "get",
+  "args": [
+   "ALLTAGS",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"ALLTAGS\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body‸\n"
+ },
+ {
+  "name": "plain: CATEGORY",
+  "command": "get",
+  "args": [
+   "CATEGORY",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"CATEGORY\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body‸\n"
+ },
+ {
+  "name": "plain: OWN",
+  "command": "get",
+  "args": [
+   "OWN",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"OWN\" nil) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body‸\n"
+ },
+ {
+  "name": "plain inherits: OWN",
+  "command": "get",
+  "args": [
+   "OWN",
+   true
+  ],
+  "form": "(or (org-entry-get nil \"OWN\" t) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body‸\n"
+ },
+ {
+  "name": "plain inherits: ACC",
+  "command": "get",
+  "args": [
+   "ACC",
+   true
+  ],
+  "form": "(or (org-entry-get nil \"ACC\" t) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body‸\n"
+ },
+ {
+  "name": "plain inherits: GLOBAL",
+  "command": "get",
+  "args": [
+   "GLOBAL",
+   true
+  ],
+  "form": "(or (org-entry-get nil \"GLOBAL\" t) \"<nil>\")",
+  "input": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body‸\n"
+ },
+ {
+  "name": "file level: own",
+  "command": "get",
+  "args": [
+   "FILEPROP",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"FILEPROP\" nil) \"<nil>\")",
+  "input": ":PROPERTIES:\n:FILEPROP: top\n:ACC: file\n:END:\nintro‸\n* A\n:PROPERTIES:\n:ACC+: entry\n:END:\n"
+ },
+ {
+  "name": "file level: inherited by entry",
+  "command": "get",
+  "args": [
+   "FILEPROP",
+   true
+  ],
+  "form": "(or (org-entry-get nil \"FILEPROP\" t) \"<nil>\")",
+  "input": ":PROPERTIES:\n:FILEPROP: top\n:ACC: file\n:END:\nintro\n* A‸\n:PROPERTIES:\n:ACC+: entry\n:END:\n"
+ },
+ {
+  "name": "file level: accumulates",
+  "command": "get",
+  "args": [
+   "ACC",
+   true
+  ],
+  "form": "(or (org-entry-get nil \"ACC\" t) \"<nil>\")",
+  "input": ":PROPERTIES:\n:FILEPROP: top\n:ACC: file\n:END:\nintro\n* A‸\n:PROPERTIES:\n:ACC+: entry\n:END:\n"
+ },
+ {
+  "name": "file level: not inherited without asking",
+  "command": "get",
+  "args": [
+   "FILEPROP",
+   false
+  ],
+  "form": "(or (org-entry-get nil \"FILEPROP\" nil) \"<nil>\")",
+  "input": ":PROPERTIES:\n:FILEPROP: top\n:ACC: file\n:END:\nintro\n* A‸\n:PROPERTIES:\n:ACC+: entry\n:END:\n"
+ }
+]

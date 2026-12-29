@@ -1,0 +1,138 @@
+{
+  "on a heading": {
+    "output": "* Top\n** He‸ading\nbody\n",
+    "value": "[[file:/tmp/oracle/notes.org::*Heading][Heading]]"
+  },
+  "in the body of an entry": {
+    "output": "* Top\n** Heading\nbo‸dy\n",
+    "value": "[[file:/tmp/oracle/notes.org::*Heading][Heading]]"
+  },
+  "keyword, priority, tags and cookies are left out": {
+    "output": "* TODO [#A] Buy   milk [1/2] [50%] :shop:home:\n‸body\n",
+    "value": "[[file:/tmp/oracle/notes.org::*Buy milk][Buy milk]]"
+  },
+  "a commented heading": {
+    "output": "* COMMENT Hidden‸ notes\n",
+    "value": "[[file:/tmp/oracle/notes.org::*Hidden notes][Hidden notes]]"
+  },
+  "a heading with a link in it": {
+    "output": "* See [[https://example.com][the site]] ‸now\n",
+    "value": "[[file:/tmp/oracle/notes.org::*See \\[\\[https://example.com\\]\\[the site\\]\\] now][See the site now]]"
+  },
+  "a heading with brackets": {
+    "output": "* Draft [v2] and a\\‸\n",
+    "value": "[[file:/tmp/oracle/notes.org::*Draft \\[v2\\] and a\\\\][Draft [v2] and a\\]]"
+  },
+  "a heading with a custom id": {
+    "output": "* Heading\n:PROPERTIES:\n:CUSTOM_ID: here\n:END:\nbo‸dy\n",
+    "value": "[[file:/tmp/oracle/notes.org::#here][Heading]]"
+  },
+  "a line before the first heading": {
+    "output": "#+TITLE: Notes\nsome   intro ‸text\n* Heading\n",
+    "value": "[[file:/tmp/oracle/notes.org::some intro text]]"
+  },
+  "a blank line before the first heading": {
+    "output": "‸\nintro\n* Heading\n",
+    "value": "[[file:/tmp/oracle/notes.org]]"
+  },
+  "a comment line before the first heading": {
+    "output": "# remember ‸this\n* Heading\n",
+    "value": "[[file:/tmp/oracle/notes.org::remember this]]"
+  },
+  "a parenthesized line before the first heading": {
+    "output": "  (an aside) ‸\n* Heading\n",
+    "value": "[[file:/tmp/oracle/notes.org::an aside]]"
+  },
+  "on a target": {
+    "output": "* Heading\nsome <<my tar‸get>> here\n",
+    "value": "[[file:/tmp/oracle/notes.org::my target]]"
+  },
+  "next to a target is not on it": {
+    "output": "* Heading\nsome <<my target>> he‸re\n",
+    "value": "[[file:/tmp/oracle/notes.org::*Heading][Heading]]"
+  },
+  "on the name of an element": {
+    "output": "* Heading\n#+NAME: sa‸les\n| a | b |\n",
+    "value": "[[file:/tmp/oracle/notes.org::sales][sales]]"
+  },
+  "in a table with a name": {
+    "output": "* Heading\n#+NAME: sales\n| a‸ | b |\n",
+    "value": "[[file:/tmp/oracle/notes.org::*Heading][Heading]]"
+  },
+  "in a source block with a name": {
+    "output": "* Heading\n#+NAME: setup\n#+BEGIN_SRC sh\necho‸ hi\n#+END_SRC\n",
+    "value": "[[file:/tmp/oracle/notes.org::setup][setup]]"
+  },
+  "in a paragraph with a name": {
+    "output": "* Heading\n#+NAME: intro\nsome ‸text\n",
+    "value": "[[file:/tmp/oracle/notes.org::intro][intro]]"
+  },
+  "a named element before the first heading": {
+    "output": "#+NAME: intro\nsome ‸text\n* Heading\n",
+    "value": "[[file:/tmp/oracle/notes.org::intro][intro]]"
+  },
+  "a region": {
+    "output": "* Heading\nsome chosen   words‸ here\n",
+    "value": "[[file:/tmp/oracle/notes.org::chosen words]]"
+  },
+  "a region over lines": {
+    "output": "* Heading\none\ntwo‸\n",
+    "value": "[[file:/tmp/oracle/notes.org::one\ntwo]]"
+  },
+  "a region with search syntax": {
+    "output": "* Heading\n* (starred)‸\n",
+    "value": "[[file:/tmp/oracle/notes.org::starred]]"
+  },
+  "an id is used when the entry has one": {
+    "output": "* Top\n** Heading\n:PROPERTIES:\n:ID: abc-123\n:END:\nbo‸dy\n",
+    "value": "[[id:abc-123][Heading]]"
+  },
+  "an id is ignored unless asked for": {
+    "output": "* Heading\n:PROPERTIES:\n:ID: abc-123\n:END:\nbo‸dy\n",
+    "value": "[[file:/tmp/oracle/notes.org::*Heading][Heading]]"
+  },
+  "a parent's id does not count": {
+    "output": "* Top\n:PROPERTIES:\n:ID: abc-123\n:END:\n** Child\nbo‸dy\n",
+    "value": "[[file:/tmp/oracle/notes.org::*Child][Child]]"
+  },
+  "no id on the entry": {
+    "output": "* Heading\nbo‸dy\n",
+    "value": "[[file:/tmp/oracle/notes.org::*Heading][Heading]]"
+  },
+  "an id with a named element": {
+    "output": "* Heading\n:PROPERTIES:\n:ID: abc-123\n:END:\n#+NAME: setup\n#+BEGIN_SRC sh\necho‸ hi\n#+END_SRC\n",
+    "value": "[[id:abc-123::setup][setup]]"
+  },
+  "an id with a region": {
+    "output": "* Heading\n:PROPERTIES:\n:ID: abc-123\n:END:\nsome chosen words‸ here\n",
+    "value": "[[id:abc-123::chosen words]]"
+  },
+  "an id with a custom id": {
+    "output": "* Heading\n:PROPERTIES:\n:ID: abc-123\n:CUSTOM_ID: here\n:END:\nbo‸dy\n",
+    "value": "[[id:abc-123][Heading]]"
+  },
+  "an id on a heading with a keyword and tags": {
+    "output": "* TODO [#B] Heading [1/2] :tag:\n:PROPERTIES:\n:ID: abc-123\n:END:\n‸\n",
+    "value": "[[id:abc-123][Heading [1/2]​]]"
+  },
+  "the id of the file": {
+    "output": ":PROPERTIES:\n:ID: file-id\n:END:\n#+TITLE: My notes\nin‸tro\n* Heading\n",
+    "value": "[[id:file-id::intro]]"
+  },
+  "the id of a file without a title": {
+    "output": ":PROPERTIES:\n:ID: file-id\n:END:\n‸\n* Heading\n",
+    "value": "[[id:file-id][notes.org]]"
+  },
+  "a file that is not Org": {
+    "output": "function f() {\n    return   ‸1;\n}\n",
+    "value": "[[file:/tmp/oracle/code.js::return 1;]]"
+  },
+  "a blank line in a file that is not Org": {
+    "output": "function f() {\n‸\n}\n",
+    "value": "[[file:/tmp/oracle/code.js]]"
+  },
+  "a region in a file that is not Org": {
+    "output": "function f()‸ {\n}\n",
+    "value": "[[file:/tmp/oracle/code.js::f()]]"
+  }
+}

@@ -1,0 +1,101 @@
+import json, sys
+
+HL = {"hline": True}
+
+def lisp(v):
+    if v is None: return "nil"
+    if isinstance(v, bool): raise ValueError
+    if isinstance(v, (int, float)): return repr(v)
+    if isinstance(v, str): return '"' + v.replace("\\", "\\\\").replace('"', '\\"') + '"'
+    if isinstance(v, dict): return "hline"
+    return "(" + " ".join(lisp(x) for x in v) + ")"
+
+def quoted(v):
+    return ("'" + lisp(v)) if isinstance(v, (list, dict)) else lisp(v)
+
+B = "#+begin_src sh\n‸echo hi\n#+end_src\n"
+cases = []
+def case(name, value, params, input=B, **extra):
+    form = "(let ((info (org-babel-get-src-block-info))) (org-babel-insert-result %s '(%s) info nil (car info)))" % (quoted(value), " ".join('"%s"' % p for p in params))
+    cases.append(dict(name=name, command="insertResult", args=[value, params], form=form, input=input, **extra))
+
+R = ["replace"]
+case("scalar below a new keyword", "hi\n", R)
+case("scalar without a final newline", "hi", R)
+case("three lines", "a\nb\nc\n", R)
+case("lines with a blank one between", "a\n\nb\n", R)
+case("ten lines make an example block", "".join("line %d\n" % i for i in range(10)), R)
+case("nine lines stay fixed-width", "".join("line %d\n" % i for i in range(9)), R)
+case("example block escapes org syntax", "* star\n#+begin_x\n,* comma\n  * indented\n" + "".join("l%d\n" % i for i in range(8)), R)
+case("number", 5, R)
+case("float", 2.5, R)
+case("empty string", "", R)
+case("only a newline", "\n", R)
+case("nil with nothing there", None, R)
+case("nil clears old results", None, R, input=B + "\n#+RESULTS:\n: old\n\nafter\n")
+case("replaces fixed-width", "new\n", R, input=B + "\n#+RESULTS:\n: old 1\n: old 2\n\nafter\n")
+case("replaces lowercase keyword", "new\n", R, input=B + "\n#+results:\n: old\n")
+case("replaces example block", "new\n", R, input=B + "\n#+RESULTS:\n#+begin_example\nold\n#+end_example\n\nafter\n")
+case("replaces table", "new\n", R, input=B + "\n#+RESULTS:\n| a | b |\n|---+---|\n| 1 | 2 |\n\nafter\n")
+case("replaces drawer", "new\n", R, input=B + "\n#+RESULTS:\n:results:\nold\n:end:\nafter\n")
+case("replaces list", "new\n", R, input=B + "\n#+RESULTS:\n- a\n- b\n  more\n\nafter\n")
+case("replaces link line", "new\n", R, input=B + "\n#+RESULTS:\n[[file:old.png]]\nafter\n")
+case("replaces src block", "new\n", R, input=B + "\n#+RESULTS:\n#+begin_src org\nold\n#+end_src\n")
+case("replaces export block", "new\n", R, input=B + "\n#+RESULTS:\n#+begin_export html\n<b>old</b>\n#+end_export\n")
+case("leaves a paragraph in place", "new\n", R, input=B + "\n#+RESULTS:\nold raw text\n\nafter\n")
+case("fills an empty keyword", "new\n", R, input=B + "\n#+RESULTS:\n\nafter\n")
+case("keyword on the last line", "new\n", R, input=B + "\n#+RESULTS:", differs=True)
+case("results two blank lines down", "new\n", R, input=B + "\n\n#+RESULTS:\n: old\n")
+case("results right after the block", "new\n", R, input=B + "#+RESULTS:\n: old\n")
+case("append", "new\n", ["append"], input=B + "\n#+RESULTS:\n: old\n\nafter\n")
+case("append to nothing", "new\n", ["append"])
+case("prepend", "new\n", ["prepend"], input=B + "\n#+RESULTS:\n: old\n\nafter\n")
+case("silent", "new\n", ["silent"], input=B + "\n#+RESULTS:\n: old\n")
+case("text right after the block", "hi\n", R, input=B + "after\n")
+case("blank line then text", "hi\n", R, input=B + "\nafter\n")
+case("two blank lines then text", "hi\n", R, input=B + "\n\nafter\n")
+case("heading after the block", "hi\n", R, input=B + "* Next\n")
+case("block ends the file without a newline", "hi\n", R, input="#+begin_src sh\n‸echo hi\n#+end_src")
+case("block under a heading", "hi\n", R, input="* H\n" + B + "** Sub\n")
+case("indented block", "a\nb\n", R, input="  #+begin_src sh\n  ‸echo hi\n  #+end_src\n")
+case("indented block with old results", "a\nb\n", R, input="  #+begin_src sh\n  ‸echo hi\n  #+end_src\n\n  #+RESULTS:\n  : old\n")
+case("block in a list item", "a\n", R, input="- item\n  #+begin_src sh\n  ‸echo hi\n  #+end_src\n- next\n")
+case("table", [[1, 2], ["a", "b"]], R)
+case("table with rule", [["name", "n"], HL, ["a", 10], ["bb", 2.5]], R)
+case("flat list is one row", [1, 2, 3], R)
+case("table replaces table", [[1, 2]], R, input=B + "\n#+RESULTS:\n| old |\n")
+case("indented table", [[1, 2], [30, 4]], R, input="  #+begin_src sh\n  ‸echo hi\n  #+end_src\n")
+case("table appended", [[3, 4]], ["append"], input=B + "\n#+RESULTS:\n| 1 | 2 |\n")
+case("table with nil and string numbers", [[None, "1.50"], ["x y", -3]], R)
+case("list from a list", ["a", "b", 3], ["list", "replace"])
+case("list from lines", "a\nb\n", ["list", "replace"])
+case("list from nested lists", [["a", "b"], ["c"]], ["list", "replace"])
+case("file link", "out.png", ["file", "replace"])
+case("file link with description", "out.png", ["file", "replace"], input="#+begin_src sh :file-desc A plot\n‸echo hi\n#+end_src\n")
+case("file link described by itself", "out.png", ["file", "replace"], input="#+begin_src sh :file-desc\n‸echo hi\n#+end_src\n")
+case("html", "<b>x</b>\n", ["html", "replace"])
+case("latex", "\\alpha\n", ["latex", "replace"])
+case("org", "* heading\ntext\n", ["org", "replace"])
+case("org with a table", "| a | b |\n| 100 | 2 |\n", ["org", "replace"])
+case("code", "x = 1\n", ["code", "replace"])
+case("raw", "*bold* text\n", ["raw", "replace"])
+case("raw table is aligned", "| a | b |\n|-\n| 100 | 2 |\n", ["raw", "replace"])
+case("drawer", "text\n", ["drawer", "replace"])
+case("drawer replaced", "new\n", ["drawer", "replace"], input=B + "\n#+RESULTS:\n:results:\nold\n:end:\n")
+case("drawer with a table", [[1, 2]], ["drawer", "replace"])
+case("wrap default", "text\n", R, input="#+begin_src sh :wrap\n‸echo hi\n#+end_src\n")
+case("wrap quote", "* text\n", R, input="#+begin_src sh :wrap quote\n‸echo hi\n#+end_src\n")
+case("wrap src", "* text\n", R, input="#+begin_src sh :wrap src python -n\n‸echo hi\n#+end_src\n")
+case("wrap export", "#+text\n", R, input="#+begin_src sh :wrap export html\n‸echo hi\n#+end_src\n")
+case("wrap example", "text\n", R, input="#+begin_src sh :wrap example\n‸echo hi\n#+end_src\n")
+case("named block", "hi\n", R, input="#+NAME: greet\n" + B)
+case("named block with results elsewhere", "hi\n", R, input="#+RESULTS: greet\n: old\n\n* Later\n#+NAME: greet\n" + B + "\ntext\n")
+case("named block ignores anonymous results", "hi\n", R, input="#+NAME: greet\n" + B + "\n#+RESULTS:\n: old\n")
+case("results keyword with a name on the next element", "hi\n", R, input=B + "\n#+RESULTS: other\n: old\n")
+case("cursor after the block", "hi\n", R, input="#+begin_src sh\necho hi\n#+end_src\n‸\ntext\n")
+case("header and name lines", "hi\n", R, input="#+NAME: n\n#+HEADER: :var x=1\n#+begin_src sh\n‸echo hi\n#+end_src\n")
+case("verbatim text that looks like a table", "| a | b |\n", R)
+case("lower block threshold from the setting", "a\nb\n", R, vars={"org-babel-min-lines-for-block-output": "2"}, config={"babel.minLinesForBlockOutput": 2})
+case("threshold zero always makes a block", "a\n", R, vars={"org-babel-min-lines-for-block-output": "0"}, config={"babel.minLinesForBlockOutput": 0})
+
+json.dump(cases, sys.stdout, ensure_ascii=False, indent=1)

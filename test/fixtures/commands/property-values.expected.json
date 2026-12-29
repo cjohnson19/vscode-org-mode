@@ -1,0 +1,198 @@
+{
+  "child: OWN": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": "child"
+  },
+  "child: own": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": "child"
+  },
+  "child: SHARED": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": "<nil>"
+  },
+  "child: ACC": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": "more again"
+  },
+  "child: EMPTY": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": ""
+  },
+  "child: NILLED": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": "<nil>"
+  },
+  "child: MISSING": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": "<nil>"
+  },
+  "child: GLOBAL": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": "<nil>"
+  },
+  "child: LIST_ALL": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": "<nil>"
+  },
+  "child: ITEM": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": "Child title"
+  },
+  "child: TODO": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": "DONE"
+  },
+  "child: PRIORITY": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": "B"
+  },
+  "child: TAGS": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": ":c:"
+  },
+  "child: ALLTAGS": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": ":ft:p1:p2:c:"
+  },
+  "child: CLOSED": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": "[2027-01-05 Tue 09:05]"
+  },
+  "child: SCHEDULED": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": "<nil>"
+  },
+  "child: DEADLINE": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": "<nil>"
+  },
+  "child: CATEGORY": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": "cat"
+  },
+  "child inherits: OWN": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": "child"
+  },
+  "child inherits: SHARED": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": "from parent"
+  },
+  "child inherits: ACC": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": "base more again"
+  },
+  "child inherits: MISSING": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": "<nil>"
+  },
+  "child inherits: GLOBAL": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": "from keyword"
+  },
+  "child inherits: NILLED": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body‸\n** Plain\nplain body\n",
+    "value": "<nil>"
+  },
+  "parent: ITEM": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n",
+    "value": "Parent title"
+  },
+  "parent: TODO": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n",
+    "value": "TODO"
+  },
+  "parent: PRIORITY": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n",
+    "value": "A"
+  },
+  "parent: TAGS": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n",
+    "value": ":p1:p2:"
+  },
+  "parent: ALLTAGS": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n",
+    "value": ":ft:p1:p2:"
+  },
+  "parent: SCHEDULED": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n",
+    "value": "<2027-01-06 Wed>"
+  },
+  "parent: DEADLINE": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n",
+    "value": "<2027-01-08 Fri>"
+  },
+  "parent: CLOSED": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n",
+    "value": "<nil>"
+  },
+  "parent: TIMESTAMP": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n",
+    "value": "<2027-02-01 Mon>"
+  },
+  "parent: TIMESTAMP_IA": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n",
+    "value": "[2027-02-02 Tue]"
+  },
+  "parent: ACC": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n",
+    "value": "base"
+  },
+  "parent: CATEGORY": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome‸ text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body\n",
+    "value": "cat"
+  },
+  "plain: TODO": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body‸\n",
+    "value": "<nil>"
+  },
+  "plain: PRIORITY": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body‸\n",
+    "value": "B"
+  },
+  "plain: TAGS": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body‸\n",
+    "value": "<nil>"
+  },
+  "plain: ALLTAGS": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body‸\n",
+    "value": ":ft:p1:p2:"
+  },
+  "plain: CATEGORY": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body‸\n",
+    "value": "cat"
+  },
+  "plain: OWN": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body‸\n",
+    "value": "<nil>"
+  },
+  "plain inherits: OWN": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body‸\n",
+    "value": "parent"
+  },
+  "plain inherits: ACC": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body‸\n",
+    "value": "base"
+  },
+  "plain inherits: GLOBAL": {
+    "output": "#+PROPERTY: GLOBAL from keyword\n#+PROPERTY: LIST_ALL a b \"c d\"\n#+FILETAGS: :ft:\n* TODO [#A] Parent title :p1:p2:\nSCHEDULED: <2027-01-06 Wed> DEADLINE: <2027-01-08 Fri>\n:PROPERTIES:\n:OWN: parent\n:SHARED: from parent\n:ACC: base\n:CATEGORY: cat\n:END:\nSome text <2027-02-01 Mon> and [2027-02-02 Tue].\n** DONE Child title :c:\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:OWN: child\n:ACC+: more\n:ACC+: again\n:EMPTY:\n:NILLED: nil\n:END:\nchild body\n** Plain\nplain body‸\n",
+    "value": "from keyword"
+  },
+  "file level: own": {
+    "output": ":PROPERTIES:\n:FILEPROP: top\n:ACC: file\n:END:\nintro‸\n* A\n:PROPERTIES:\n:ACC+: entry\n:END:\n",
+    "value": "top"
+  },
+  "file level: inherited by entry": {
+    "output": ":PROPERTIES:\n:FILEPROP: top\n:ACC: file\n:END:\nintro\n* A‸\n:PROPERTIES:\n:ACC+: entry\n:END:\n",
+    "value": "top"
+  },
+  "file level: accumulates": {
+    "output": ":PROPERTIES:\n:FILEPROP: top\n:ACC: file\n:END:\nintro\n* A‸\n:PROPERTIES:\n:ACC+: entry\n:END:\n",
+    "value": "file entry"
+  },
+  "file level: not inherited without asking": {
+    "output": ":PROPERTIES:\n:FILEPROP: top\n:ACC: file\n:END:\nintro\n* A‸\n:PROPERTIES:\n:ACC+: entry\n:END:\n",
+    "value": "<nil>"
+  }
+}

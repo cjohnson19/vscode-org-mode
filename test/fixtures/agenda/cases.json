@@ -1,0 +1,1180 @@
+[
+ {
+  "name": "day",
+  "files": [
+   "main.org",
+   "other.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil nil 'day)",
+  "view": {
+   "type": "agenda",
+   "span": "day"
+  }
+ },
+ {
+  "name": "week",
+  "files": [
+   "main.org",
+   "other.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil nil 'week)",
+  "view": {
+   "type": "agenda",
+   "span": "week"
+  }
+ },
+ {
+  "name": "day: edge cases",
+  "files": [
+   "edge.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil nil 'day)",
+  "view": {
+   "type": "agenda",
+   "span": "day"
+  }
+ },
+ {
+  "name": "week: edge cases",
+  "files": [
+   "edge.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil nil 'week)",
+  "view": {
+   "type": "agenda",
+   "span": "week"
+  }
+ },
+ {
+  "name": "day: all files",
+  "files": [
+   "main.org",
+   "other.org",
+   "edge.org",
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil nil 'day)",
+  "view": {
+   "type": "agenda",
+   "span": "day"
+  }
+ },
+ {
+  "name": "day: yesterday",
+  "files": [
+   "main.org",
+   "other.org",
+   "edge.org",
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil \"2027-01-04\" 'day)",
+  "view": {
+   "type": "agenda",
+   "span": "day",
+   "start": "2027-01-04"
+  }
+ },
+ {
+  "name": "day: tomorrow",
+  "files": [
+   "main.org",
+   "other.org",
+   "edge.org",
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil \"2027-01-06\" 'day)",
+  "view": {
+   "type": "agenda",
+   "span": "day",
+   "start": "2027-01-06"
+  }
+ },
+ {
+  "name": "day: far future",
+  "files": [
+   "main.org",
+   "other.org",
+   "edge.org",
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil \"2027-02-15\" 'day)",
+  "view": {
+   "type": "agenda",
+   "span": "day",
+   "start": "2027-02-15"
+  }
+ },
+ {
+  "name": "day: nothing timed",
+  "files": [
+   "other.org"
+  ],
+  "time": "2027-01-07 23:30",
+  "form": "(org-agenda-list nil \"2027-01-07\" 'day)",
+  "view": {
+   "type": "agenda",
+   "span": "day",
+   "start": "2027-01-07"
+  }
+ },
+ {
+  "name": "day: late evening",
+  "files": [
+   "main.org",
+   "other.org",
+   "edge.org",
+   "props.org"
+  ],
+  "time": "2027-01-05 23:45",
+  "form": "(org-agenda-list nil nil 'day)",
+  "view": {
+   "type": "agenda",
+   "span": "day"
+  }
+ },
+ {
+  "name": "day: early morning",
+  "files": [
+   "main.org",
+   "other.org",
+   "edge.org",
+   "props.org"
+  ],
+  "time": "2027-01-05 00:05",
+  "form": "(org-agenda-list nil nil 'day)",
+  "view": {
+   "type": "agenda",
+   "span": "day"
+  }
+ },
+ {
+  "name": "week: next week",
+  "files": [
+   "main.org",
+   "other.org",
+   "edge.org",
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil \"2027-01-13\" 'week)",
+  "view": {
+   "type": "agenda",
+   "span": "week",
+   "start": "2027-01-13"
+  }
+ },
+ {
+  "name": "week: last week",
+  "files": [
+   "main.org",
+   "other.org",
+   "edge.org",
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil \"2026-12-30\" 'week)",
+  "view": {
+   "type": "agenda",
+   "span": "week",
+   "start": "2026-12-30"
+  }
+ },
+ {
+  "name": "fortnight",
+  "files": [
+   "main.org",
+   "other.org",
+   "edge.org",
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil nil 'fortnight)",
+  "view": {
+   "type": "agenda",
+   "span": "fortnight"
+  }
+ },
+ {
+  "name": "month",
+  "files": [
+   "main.org",
+   "other.org",
+   "edge.org",
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil \"2027-01-01\" 'month)",
+  "view": {
+   "type": "agenda",
+   "span": "month",
+   "start": "2027-01-01"
+  }
+ },
+ {
+  "name": "month: february",
+  "files": [
+   "main.org",
+   "other.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil \"2027-02-01\" 'month)",
+  "view": {
+   "type": "agenda",
+   "span": "month",
+   "start": "2027-02-01"
+  }
+ },
+ {
+  "name": "three days",
+  "files": [
+   "main.org",
+   "other.org",
+   "edge.org",
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil nil 3)",
+  "view": {
+   "type": "agenda",
+   "span": 3
+  }
+ },
+ {
+  "name": "ten days from a date",
+  "files": [
+   "main.org",
+   "other.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil \"2026-12-28\" 10)",
+  "view": {
+   "type": "agenda",
+   "span": 10,
+   "start": "2026-12-28"
+  }
+ },
+ {
+  "name": "year",
+  "files": [
+   "other.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil \"2027-01-01\" 'year)",
+  "view": {
+   "type": "agenda",
+   "span": "year",
+   "start": "2027-01-01"
+  }
+ },
+ {
+  "name": "week: starts on sunday",
+  "files": [
+   "main.org",
+   "other.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil nil 'week)",
+  "view": {
+   "type": "agenda",
+   "span": "week"
+  },
+  "vars": {
+   "org-agenda-start-on-weekday": "0"
+  },
+  "options": {
+   "startOnWeekday": 0
+  }
+ },
+ {
+  "name": "week: starts on the day asked",
+  "files": [
+   "main.org",
+   "other.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil nil 'week)",
+  "view": {
+   "type": "agenda",
+   "span": "week"
+  },
+  "vars": {
+   "org-agenda-start-on-weekday": "nil"
+  },
+  "options": {
+   "startOnWeekday": null
+  }
+ },
+ {
+  "name": "week: only days with entries",
+  "files": [
+   "other.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil nil 'week)",
+  "view": {
+   "type": "agenda",
+   "span": "week"
+  },
+  "vars": {
+   "org-agenda-show-all-dates": "nil"
+  },
+  "options": {
+   "showAllDates": false
+  }
+ },
+ {
+  "name": "day: no time grid",
+  "files": [
+   "main.org",
+   "other.org",
+   "edge.org",
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil nil 'day)",
+  "view": {
+   "type": "agenda",
+   "span": "day"
+  },
+  "vars": {
+   "org-agenda-use-time-grid": "nil"
+  },
+  "options": {
+   "useTimeGrid": false
+  }
+ },
+ {
+  "name": "day: warning days 3",
+  "files": [
+   "main.org",
+   "other.org",
+   "edge.org",
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil nil 'day)",
+  "view": {
+   "type": "agenda",
+   "span": "day"
+  },
+  "vars": {
+   "org-deadline-warning-days": "3"
+  },
+  "options": {
+   "deadlineWarningDays": 3
+  }
+ },
+ {
+  "name": "day: warning days 0",
+  "files": [
+   "main.org",
+   "other.org",
+   "edge.org",
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil nil 'day)",
+  "view": {
+   "type": "agenda",
+   "span": "day"
+  },
+  "vars": {
+   "org-deadline-warning-days": "0"
+  },
+  "options": {
+   "deadlineWarningDays": 0
+  }
+ },
+ {
+  "name": "day: skip done",
+  "files": [
+   "main.org",
+   "other.org",
+   "edge.org",
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil nil 'day)",
+  "view": {
+   "type": "agenda",
+   "span": "day"
+  },
+  "vars": {
+   "org-agenda-skip-scheduled-if-done": "t",
+   "org-agenda-skip-deadline-if-done": "t",
+   "org-agenda-skip-timestamp-if-done": "t"
+  },
+  "options": {
+   "skipScheduledIfDone": true,
+   "skipDeadlineIfDone": true,
+   "skipTimestampIfDone": true
+  }
+ },
+ {
+  "name": "day: tags column 60",
+  "files": [
+   "main.org",
+   "other.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil nil 'day)",
+  "view": {
+   "type": "agenda",
+   "span": "day"
+  },
+  "vars": {
+   "org-agenda-tags-column": "60"
+  },
+  "options": {
+   "tagsColumn": 60
+  }
+ },
+ {
+  "name": "day: tags column -100",
+  "files": [
+   "main.org",
+   "other.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil nil 'day)",
+  "view": {
+   "type": "agenda",
+   "span": "day"
+  },
+  "vars": {
+   "org-agenda-tags-column": "-100"
+  },
+  "options": {
+   "tagsColumn": -100
+  }
+ },
+ {
+  "name": "todo list",
+  "files": [
+   "main.org",
+   "other.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-todo-list)",
+  "view": {
+   "type": "todo"
+  }
+ },
+ {
+  "name": "todo list: all files",
+  "files": [
+   "main.org",
+   "other.org",
+   "edge.org",
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-todo-list)",
+  "view": {
+   "type": "todo"
+  }
+ },
+ {
+  "name": "todo list: one keyword",
+  "files": [
+   "main.org",
+   "other.org",
+   "edge.org",
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-todo-list \"NEXT\")",
+  "view": {
+   "type": "todo",
+   "keywords": "NEXT"
+  }
+ },
+ {
+  "name": "todo list: two keywords",
+  "files": [
+   "main.org",
+   "other.org",
+   "edge.org",
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-todo-list \"NEXT|DONE\")",
+  "view": {
+   "type": "todo",
+   "keywords": "NEXT|DONE"
+  }
+ },
+ {
+  "name": "match tag",
+  "files": [
+   "main.org",
+   "other.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"+home\")",
+  "view": {
+   "type": "tags",
+   "match": "+home",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match todo only",
+  "files": [
+   "main.org",
+   "other.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view t \"proj\")",
+  "view": {
+   "type": "tags",
+   "match": "proj",
+   "todoOnly": true
+  }
+ },
+ {
+  "name": "match: and",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"+work+design\")",
+  "view": {
+   "type": "tags",
+   "match": "+work+design",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: implicit and with minus",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"work-docs\")",
+  "view": {
+   "type": "tags",
+   "match": "work-docs",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: or",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"design|repair\")",
+  "view": {
+   "type": "tags",
+   "match": "design|repair",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: ampersand",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"work&api\")",
+  "view": {
+   "type": "tags",
+   "match": "work&api",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: file tag",
+  "files": [
+   "main.org",
+   "other.org",
+   "edge.org",
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"file\")",
+  "view": {
+   "type": "tags",
+   "match": "file",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: tag with at sign",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"@idea\")",
+  "view": {
+   "type": "tags",
+   "match": "@idea",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: tag regexp",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"{^re}\")",
+  "view": {
+   "type": "tags",
+   "match": "{^re}",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: todo part",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"work/NEXT\")",
+  "view": {
+   "type": "tags",
+   "match": "work/NEXT",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: todo alternatives",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"work/NEXT|DONE\")",
+  "view": {
+   "type": "tags",
+   "match": "work/NEXT|DONE",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: todo negated",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"work/-DONE-CANCELLED\")",
+  "view": {
+   "type": "tags",
+   "match": "work/-DONE-CANCELLED",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: only unfinished",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"work/!\")",
+  "view": {
+   "type": "tags",
+   "match": "work/!",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: unfinished keyword",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"/!TODO\")",
+  "view": {
+   "type": "tags",
+   "match": "/!TODO",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: todo property",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"TODO=\\\"NEXT\\\"\")",
+  "view": {
+   "type": "tags",
+   "match": "TODO=\"NEXT\"",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: todo regexp",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"TODO={^[TN]}\")",
+  "view": {
+   "type": "tags",
+   "match": "TODO={^[TN]}",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: string property",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"Owner=\\\"ana\\\"\")",
+  "view": {
+   "type": "tags",
+   "match": "Owner=\"ana\"",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: string property unequal",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"+work+Owner<>\\\"ana\\\"\")",
+  "view": {
+   "type": "tags",
+   "match": "+work+Owner<>\"ana\"",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: string property unequal starred",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"+work+Owner<>*\\\"ana\\\"\")",
+  "view": {
+   "type": "tags",
+   "match": "+work+Owner<>*\"ana\"",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: property regexp",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"Owner={ana}\")",
+  "view": {
+   "type": "tags",
+   "match": "Owner={ana}",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: number property",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"Estimate>5\")",
+  "view": {
+   "type": "tags",
+   "match": "Estimate>5",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: number at most",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"Estimate<=8\")",
+  "view": {
+   "type": "tags",
+   "match": "Estimate<=8",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: number at most starred",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"Estimate<=*8\")",
+  "view": {
+   "type": "tags",
+   "match": "Estimate<=*8",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: level",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"LEVEL=3\")",
+  "view": {
+   "type": "tags",
+   "match": "LEVEL=3",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: level range",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"LEVEL>1+LEVEL<3-work\")",
+  "view": {
+   "type": "tags",
+   "match": "LEVEL>1+LEVEL<3-work",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: priority",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"PRIORITY=\\\"A\\\"\")",
+  "view": {
+   "type": "tags",
+   "match": "PRIORITY=\"A\"",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: default priority",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"PRIORITY=\\\"C\\\"+work\")",
+  "view": {
+   "type": "tags",
+   "match": "PRIORITY=\"C\"+work",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: category",
+  "files": [
+   "main.org",
+   "other.org",
+   "edge.org",
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"CATEGORY=\\\"Proj\\\"\")",
+  "view": {
+   "type": "tags",
+   "match": "CATEGORY=\"Proj\"",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: scheduled before",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"SCHEDULED<\\\"<2027-02-01>\\\"\")",
+  "view": {
+   "type": "tags",
+   "match": "SCHEDULED<\"<2027-02-01>\"",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: scheduled relative",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"SCHEDULED<=\\\"<today>\\\"\")",
+  "view": {
+   "type": "tags",
+   "match": "SCHEDULED<=\"<today>\"",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: deadline within",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"DEADLINE<\\\"<+3w>\\\"\")",
+  "view": {
+   "type": "tags",
+   "match": "DEADLINE<\"<+3w>\"",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: closed after",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"CLOSED>=\\\"<2027-01-01>\\\"\")",
+  "view": {
+   "type": "tags",
+   "match": "CLOSED>=\"<2027-01-01>\"",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: timestamp",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"TIMESTAMP>\\\"<now>\\\"\")",
+  "view": {
+   "type": "tags",
+   "match": "TIMESTAMP>\"<now>\"",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: item regexp",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"ITEM={door\\\\|fence}\")",
+  "view": {
+   "type": "tags",
+   "match": "ITEM={door\\|fence}",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: tags and property and todo",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"+repair-outside+Owner={Ana}/TODO\")",
+  "view": {
+   "type": "tags",
+   "match": "+repair-outside+Owner={Ana}/TODO",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: todo only with tag",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view t \"repair\")",
+  "view": {
+   "type": "tags",
+   "match": "repair",
+   "todoOnly": true
+  }
+ },
+ {
+  "name": "match: nothing",
+  "files": [
+   "props.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"nosuchtag\")",
+  "view": {
+   "type": "tags",
+   "match": "nosuchtag",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "day: times and repeaters",
+  "files": [
+   "times.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil nil 'day)",
+  "view": {
+   "type": "agenda",
+   "span": "day"
+  }
+ },
+ {
+  "name": "week: times and repeaters",
+  "files": [
+   "times.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil nil 'week)",
+  "view": {
+   "type": "agenda",
+   "span": "week"
+  }
+ },
+ {
+  "name": "fortnight: times and repeaters",
+  "files": [
+   "times.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil \"2027-01-11\" 'fortnight)",
+  "view": {
+   "type": "agenda",
+   "span": "fortnight",
+   "start": "2027-01-11"
+  }
+ },
+ {
+  "name": "day: leap day in a common year",
+  "files": [
+   "times.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil \"2027-03-01\" 3)",
+  "view": {
+   "type": "agenda",
+   "span": 3,
+   "start": "2027-03-01"
+  }
+ },
+ {
+  "name": "day: leap day in a leap year",
+  "files": [
+   "times.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil \"2028-02-28\" 3)",
+  "view": {
+   "type": "agenda",
+   "span": 3,
+   "start": "2028-02-28"
+  }
+ },
+ {
+  "name": "day: before everything",
+  "files": [
+   "times.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-agenda-list nil \"2026-11-30\" 'day)",
+  "view": {
+   "type": "agenda",
+   "span": "day",
+   "start": "2026-11-30"
+  }
+ },
+ {
+  "name": "day: sunday afternoon",
+  "files": [
+   "times.org"
+  ],
+  "time": "2027-01-10 15:20",
+  "form": "(org-agenda-list nil nil 'day)",
+  "view": {
+   "type": "agenda",
+   "span": "day"
+  }
+ },
+ {
+  "name": "todo list: times and numeric priorities",
+  "files": [
+   "times.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-todo-list)",
+  "view": {
+   "type": "todo"
+  }
+ },
+ {
+  "name": "todo list: done keyword",
+  "files": [
+   "times.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-todo-list \"DROPPED\")",
+  "view": {
+   "type": "todo",
+   "keywords": "DROPPED"
+  }
+ },
+ {
+  "name": "match: inherited and local duplicates",
+  "files": [
+   "times.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"p\")",
+  "view": {
+   "type": "tags",
+   "match": "p",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: numeric priority",
+  "files": [
+   "times.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"PRIORITY=\\\"1\\\"\")",
+  "view": {
+   "type": "tags",
+   "match": "PRIORITY=\"1\"",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: two file tags",
+  "files": [
+   "times.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"t+u-food\")",
+  "view": {
+   "type": "tags",
+   "match": "t+u-food",
+   "todoOnly": false
+  }
+ },
+ {
+  "name": "match: scheduled today or later",
+  "files": [
+   "times.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view t \"SCHEDULED>=\\\"<today>\\\"\")",
+  "view": {
+   "type": "tags",
+   "match": "SCHEDULED>=\"<today>\"",
+   "todoOnly": true
+  }
+ },
+ {
+  "name": "match: alltags",
+  "files": [
+   "times.org"
+  ],
+  "time": "2027-01-05 09:05",
+  "form": "(org-tags-view nil \"ALLTAGS={:c:}\")",
+  "view": {
+   "type": "tags",
+   "match": "ALLTAGS={:c:}",
+   "todoOnly": false
+  }
+ }
+]

@@ -1,0 +1,113 @@
+#+BEGIN_SRC python :results output :exports both
+print("hi")
+#+END_SRC
+
+#+begin_src emacs-lisp -n 20 -r :tangle yes
+(message "lowercase keywords")
+#+end_src
+
+#+BEGIN_SRC
+no language
+#+END_SRC
+
+#+BEGIN_SRC sh -i
+switch but no parameters
+#+END_SRC
+
+  #+BEGIN_SRC c
+  indented block
+  #+END_SRC
+
+#+BEGIN_EXAMPLE -n
+: not fixed width
+- not a list
+#+END_EXAMPLE
+
+#+BEGIN_EXPORT html
+<b>raw</b>
+#+END_EXPORT
+
+#+BEGIN_EXPORT
+no backend
+#+END_EXPORT
+
+#+BEGIN_COMMENT
+ignored
+#+END_COMMENT
+
+#+BEGIN_VERSE
+  verse keeps
+    its indentation
+#+END_VERSE
+
+#+BEGIN_CENTER
+centered paragraph
+
+- with a list
+#+END_CENTER
+
+#+BEGIN_QUOTE
+quoted paragraph
+#+BEGIN_SRC js
+nested();
+#+END_SRC
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+
+starts with a blank line
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+
+
+starts with two blank lines
+#+END_QUOTE
+
+#+BEGIN_warning
+special block
+#+END_warning
+
+#+BEGIN_details Click to expand :open t
+special block with parameters
+#+END_details
+
+#+BEGIN: clocktable :scope file :maxlevel 2
+| Headline | Time |
+#+END:
+
+#+BEGIN: empty
+#+END
+
+#+BEGIN: name-with-dash :x 1
+dash ends the name
+#+END:
+
+#+BEGIN_SRC python
+never closed, so this is a paragraph
+
+#+BEGIN_QUOTE
+closed by the wrong keyword
+#+END_SRC
+
+#+END_QUOTE
+
+#+BEGIN_SRC ruby
+#+END_EXAMPLE
+#+END_SRC
+
+text
+#+BEGIN_QUOTE
+block right after a paragraph
+#+END_QUOTE
+text
+#+BEGIN_QUOTE
+unclosed block does not end the paragraph
+
+* Heading cuts a block short
+#+BEGIN_EXAMPLE
+* this star line is a heading
+#+END_EXAMPLE

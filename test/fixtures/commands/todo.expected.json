@@ -1,0 +1,433 @@
+{
+  "cycle: none to TODO": {
+    "output": "* TODO Tit‸le\n",
+    "message": "TODO state changed to TODO"
+  },
+  "cycle: TODO to DONE": {
+    "output": "* DONE Tit‸le\n",
+    "message": "TODO state changed to DONE"
+  },
+  "cycle: DONE to none": {
+    "output": "* Tit‸le\n",
+    "message": "TODO state changed to "
+  },
+  "cycle: from the body": {
+    "output": "* DONE Title\nbody ‸text\n",
+    "message": "TODO state changed to DONE"
+  },
+  "cycle: nested entry from its body": {
+    "output": "* A\n** DONE B\ntext‸\n** C\n",
+    "message": "TODO state changed to DONE"
+  },
+  "cycle: before the first heading": {
+    "output": "intro‸\n* A\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "cycle: no trailing newline": {
+    "output": "* DONE A‸",
+    "message": "TODO state changed to DONE"
+  },
+  "cycle: last line of file from body": {
+    "output": "* DONE A\nbody‸",
+    "message": "TODO state changed to DONE"
+  },
+  "cycle: keeps priority": {
+    "output": "* DONE [#A] Tit‸le\n",
+    "message": "TODO state changed to DONE"
+  },
+  "cycle: adds before priority": {
+    "output": "* TODO [#B] Tit‸le\n",
+    "message": "TODO state changed to TODO"
+  },
+  "cycle: realigns tags": {
+    "output": "* DONE Title‸                                                            :a:b:\n",
+    "message": "TODO state changed to DONE"
+  },
+  "cycle: tags already aligned": {
+    "output": "* DONE Title                                                            :a:b:\n‸body\n",
+    "message": "TODO state changed to DONE"
+  },
+  "cycle: removing realigns tags": {
+    "output": "* Title                                                                 :a:b:\n‸body\n",
+    "message": "TODO state changed to "
+  },
+  "cycle: commented heading": {
+    "output": "* TODO COMMENT Tit‸le\n",
+    "message": "TODO state changed to TODO"
+  },
+  "cycle: commented heading with keyword": {
+    "output": "* DONE COMMENT Tit‸le\n",
+    "message": "TODO state changed to DONE"
+  },
+  "cycle: deep heading": {
+    "output": "**** DONE Deep‸\n",
+    "message": "TODO state changed to DONE"
+  },
+  "cycle: extra spaces around keyword": {
+    "output": "* DONE Tit‸le\n",
+    "message": "TODO state changed to DONE"
+  },
+  "empty: add keyword": {
+    "output": "* TODO ‸\n",
+    "message": "TODO state changed to TODO"
+  },
+  "empty: TODO to DONE": {
+    "output": "* DONE ‸\n",
+    "message": "TODO state changed to DONE"
+  },
+  "empty: TODO with trailing space": {
+    "output": "* DONE ‸\n",
+    "message": "TODO state changed to DONE"
+  },
+  "empty: DONE to none": {
+    "output": "* ‸\n",
+    "message": "TODO state changed to "
+  },
+  "empty: only tags": {
+    "output": "* DONE‸                                                                    :a:\n",
+    "message": "TODO state changed to DONE"
+  },
+  "cursor: at line start": {
+    "output": "‸* DONE Title\n",
+    "message": "TODO state changed to DONE"
+  },
+  "cursor: inside stars": {
+    "output": "*‸* DONE Title\n",
+    "message": "TODO state changed to DONE"
+  },
+  "cursor: after stars": {
+    "output": "* DONE ‸Title\n",
+    "message": "TODO state changed to DONE"
+  },
+  "cursor: before keyword": {
+    "output": "* DONE ‸Title\n",
+    "message": "TODO state changed to DONE"
+  },
+  "cursor: inside keyword": {
+    "output": "* DONE ‸Title\n",
+    "message": "TODO state changed to DONE"
+  },
+  "cursor: after keyword": {
+    "output": "* DONE ‸Title\n",
+    "message": "TODO state changed to DONE"
+  },
+  "cursor: at title start": {
+    "output": "* DONE ‸Title\n",
+    "message": "TODO state changed to DONE"
+  },
+  "cursor: one into title": {
+    "output": "* DONE T‸itle\n",
+    "message": "TODO state changed to DONE"
+  },
+  "cursor: at title start without keyword": {
+    "output": "* TODO ‸Title\n",
+    "message": "TODO state changed to TODO"
+  },
+  "cursor: one into title without keyword": {
+    "output": "* TODO T‸itle\n",
+    "message": "TODO state changed to TODO"
+  },
+  "cursor: removing with cursor on keyword": {
+    "output": "* ‸Title\n",
+    "message": "TODO state changed to "
+  },
+  "cursor: removing with cursor in title": {
+    "output": "* Ti‸tle\n",
+    "message": "TODO state changed to "
+  },
+  "cursor: end of line": {
+    "output": "* DONE Title‸\n",
+    "message": "TODO state changed to DONE"
+  },
+  "right: none to first": {
+    "output": "* TODO Tit‸le\n",
+    "message": "TODO state changed to TODO"
+  },
+  "right: last to none": {
+    "output": "* Tit‸le\n",
+    "message": "TODO state changed to "
+  },
+  "left: none to last": {
+    "output": "* DONE Tit‸le\n",
+    "message": "TODO state changed to DONE"
+  },
+  "left: first to none": {
+    "output": "* Tit‸le\n",
+    "message": "TODO state changed to "
+  },
+  "left: DONE to TODO": {
+    "output": "* TODO Tit‸le\n",
+    "message": "TODO state changed to TODO"
+  },
+  "set: done": {
+    "output": "* DONE Tit‸le\n",
+    "message": "TODO state changed to DONE"
+  },
+  "set: none": {
+    "output": "* Tit‸le\n",
+    "message": "TODO state changed to "
+  },
+  "set: named keyword": {
+    "output": "* DONE Tit‸le\n",
+    "message": "TODO state changed to DONE"
+  },
+  "set: same keyword": {
+    "output": "* TODO Tit‸le\n",
+    "message": "TODO state was already TODO"
+  },
+  "set: empty string": {
+    "output": "* Tit‸le\n",
+    "message": "TODO state changed to "
+  },
+  "set: unknown keyword": {
+    "output": "* TODO Tit‸le\n",
+    "error": "State ‘NOPE’ not valid in this file"
+  },
+  "set: by number": {
+    "output": "* DONE Tit‸le\n",
+    "message": "TODO state changed to DONE"
+  },
+  "file keywords: cycle within sequence": {
+    "output": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* NEXT Tit‸le\n",
+    "message": "TODO state changed to NEXT"
+  },
+  "file keywords: NEXT to DONE": {
+    "output": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* DONE Tit‸le\n",
+    "message": "TODO state changed to DONE"
+  },
+  "file keywords: first done to second done": {
+    "output": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* CANCELED Tit‸le\n",
+    "message": "TODO state changed to CANCELED"
+  },
+  "file keywords: final done to none": {
+    "output": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* Tit‸le\n",
+    "message": "TODO state changed to "
+  },
+  "file keywords: second sequence": {
+    "output": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* FIXED Tit‸le\n",
+    "message": "TODO state changed to FIXED"
+  },
+  "file keywords: second sequence done to none": {
+    "output": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* Tit‸le\n",
+    "message": "TODO state changed to "
+  },
+  "file keywords: right crosses sequences": {
+    "output": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* BUG Tit‸le\n",
+    "message": "TODO state changed to BUG"
+  },
+  "file keywords: left crosses sequences": {
+    "output": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* CANCELED Tit‸le\n",
+    "message": "TODO state changed to CANCELED"
+  },
+  "file keywords: done word of the sequence": {
+    "output": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* FIXED Tit‸le\n",
+    "message": "TODO state changed to FIXED"
+  },
+  "file keywords: next set": {
+    "output": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* BUG Tit‸le\n",
+    "message": "Keyword-Set 2/2: BUG FIXED"
+  },
+  "file keywords: next set wraps": {
+    "output": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* TODO Tit‸le\n",
+    "message": "Keyword-Set 1/2: TODO NEXT DONE CANCELED"
+  },
+  "file keywords: next set from none": {
+    "output": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* TODO Tit‸le\n",
+    "message": "Keyword-Set 1/2: TODO NEXT DONE CANCELED"
+  },
+  "file keywords: previous set": {
+    "output": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* BUG Tit‸le\n",
+    "message": "Keyword-Set 2/2: BUG FIXED"
+  },
+  "file keywords: default word is not a keyword": {
+    "output": "#+SEQ_TODO: OPEN WAITING | FINISHED\n* OPEN TODO Tit‸le\n",
+    "message": "TODO state changed to OPEN"
+  },
+  "file keywords: no bar": {
+    "output": "#+TODO: A B C\n* C Tit‸le\n",
+    "message": "TODO state changed to C"
+  },
+  "file keywords: fast keys in the line": {
+    "output": "#+TODO: TODO(t) WAIT(w) | DONE(d)\n* WAIT Tit‸le\n",
+    "message": "TODO state changed to WAIT"
+  },
+  "types: none to first type": {
+    "output": "#+TYP_TODO: Fred Sara | DONE\n* Fred Tit‸le\n",
+    "message": "TODO state changed to Fred"
+  },
+  "types: type to done": {
+    "output": "#+TYP_TODO: Fred Sara | DONE\n* DONE Tit‸le\n",
+    "message": "TODO state changed to DONE"
+  },
+  "types: repeated command walks types": {
+    "output": "#+TYP_TODO: Fred Sara | DONE\n* Sara Tit‸le\n",
+    "message": "TODO state changed to Sara"
+  },
+  "types: done to none": {
+    "output": "#+TYP_TODO: Fred Sara | DONE\n* Tit‸le\n",
+    "message": "TODO state changed to "
+  },
+  "configured: NEXT to DONE": {
+    "output": "* DONE Tit‸le\n",
+    "message": "TODO state changed to DONE"
+  },
+  "configured: DONE to CANCELED": {
+    "output": "* CANCELED Tit‸le\n",
+    "message": "TODO state changed to CANCELED"
+  },
+  "configured: CANCELED to none": {
+    "output": "* Tit‸le\n",
+    "message": "TODO state changed to "
+  },
+  "closed: added when done": {
+    "output": "* DONE Tit‸le\nCLOSED: [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "TODO state changed to DONE"
+  },
+  "closed: added on the last line": {
+    "output": "* DONE Tit‸le\nCLOSED: [2027-01-05 Tue 09:05]",
+    "message": "TODO state changed to DONE"
+  },
+  "closed: added beside SCHEDULED": {
+    "output": "* DONE Tit‸le\nCLOSED: [2027-01-05 Tue 09:05] SCHEDULED: <2027-01-06 Wed>\nbody\n",
+    "message": "TODO state changed to DONE"
+  },
+  "closed: added before a drawer": {
+    "output": "* DONE Tit‸le\nCLOSED: [2027-01-05 Tue 09:05]\n:PROPERTIES:\n:K: 1\n:END:\n",
+    "message": "TODO state changed to DONE"
+  },
+  "closed: replaced when done again": {
+    "output": "* DONE Tit‸le\nCLOSED: [2027-01-05 Tue 09:05]\n",
+    "message": "TODO state changed to DONE"
+  },
+  "closed: removed when reopened": {
+    "output": "* TODO Tit‸le\nbody\n",
+    "message": "TODO state changed to TODO"
+  },
+  "closed: removed with the keyword": {
+    "output": "* Tit‸le\nbody\n",
+    "message": "TODO state changed to "
+  },
+  "closed: removed beside DEADLINE": {
+    "output": "* Tit‸le\nDEADLINE: <2027-01-08 Fri>\n",
+    "message": "TODO state changed to "
+  },
+  "closed: done to done keeps stamp": {
+    "output": "#+TODO: TODO NEXT | DONE CANCELED\n#+TODO: BUG | FIXED\n* CANCELED Tit‸le\nCLOSED: [2026-12-01 Tue 08:00]\n",
+    "message": "TODO state changed to CANCELED"
+  },
+  "closed: none to done": {
+    "output": "* DONE Tit‸le\nCLOSED: [2027-01-05 Tue 09:05]\n",
+    "message": "TODO state changed to DONE"
+  },
+  "closed: from the body": {
+    "output": "* DONE Title\nCLOSED: [2027-01-05 Tue 09:05]\nbody‸\n",
+    "message": "TODO state changed to DONE"
+  },
+  "closed: startup keyword": {
+    "output": "#+STARTUP: logdone\n* DONE Tit‸le\nCLOSED: [2027-01-05 Tue 09:05]\n",
+    "message": "TODO state changed to DONE"
+  },
+  "closed: startup keyword turns it off": {
+    "output": "#+STARTUP: nologdone\n* DONE Tit‸le\n",
+    "message": "TODO state changed to DONE"
+  },
+  "closed: note setting still stamps": {
+    "output": "* DONE Tit‸le\nCLOSED: [2027-01-05 Tue 09:05]\n",
+    "message": "TODO state changed to DONE"
+  },
+  "closed: kept without logging": {
+    "output": "* TODO Tit‸le\nCLOSED: [2026-12-01 Tue 08:00]\n",
+    "message": "TODO state changed to TODO"
+  },
+  "closed: not added without logging": {
+    "output": "* DONE Tit‸le\n",
+    "message": "TODO state changed to DONE"
+  },
+  "stats: parent fraction": {
+    "output": "* Parent [1/2]\n** DONE A‸\n** TODO B\n",
+    "message": "TODO state changed to DONE"
+  },
+  "stats: parent percent": {
+    "output": "* Parent [33%]\n** DONE A‸\n** TODO B\n** TODO C\n",
+    "message": "TODO state changed to DONE"
+  },
+  "stats: both cookies": {
+    "output": "* Parent [2/2] [100%]\n** DONE A‸\n** DONE B\n",
+    "message": "TODO state changed to DONE"
+  },
+  "stats: back to not done": {
+    "output": "* Parent [1/2]\n** TODO A‸\n** DONE B\n",
+    "message": "TODO state changed to TODO"
+  },
+  "stats: keyword removed": {
+    "output": "* Parent [0/1]\n** A‸\n** TODO B\n",
+    "message": "TODO state changed to "
+  },
+  "stats: keyword added": {
+    "output": "* Parent [0/2]\n** TODO A‸\n** TODO B\n",
+    "message": "TODO state changed to TODO"
+  },
+  "stats: parent with tags": {
+    "output": "* Parent [10/10]                                                        :tag:\n** DONE 1\n** DONE 2\n** DONE 3\n** DONE 4\n** DONE 5\n** DONE 6\n** DONE 7\n** DONE 8\n** DONE 9\n** DONE 10‸\n",
+    "message": "TODO state changed to DONE"
+  },
+  "stats: only direct children count": {
+    "output": "* Parent [1/2]\n** DONE A‸\n*** TODO A1\n** TODO B\n",
+    "message": "TODO state changed to DONE"
+  },
+  "stats: grandparent left alone": {
+    "output": "* Top [0/1]\n** TODO Parent [1/1]\n*** DONE A‸\n",
+    "message": "TODO state changed to DONE"
+  },
+  "stats: recursive property": {
+    "output": "* Top [1/3]\n:PROPERTIES:\n:COOKIE_DATA: todo recursive\n:END:\n** TODO Parent [1/2]\n*** DONE A‸\n*** TODO B\n",
+    "message": "TODO state changed to DONE"
+  },
+  "stats: checkbox cookie data": {
+    "output": "* Parent [0/1]\n:PROPERTIES:\n:COOKIE_DATA: checkbox\n:END:\n** DONE A‸\n",
+    "message": "TODO state changed to DONE"
+  },
+  "stats: no cookie": {
+    "output": "* Parent\n** DONE A‸\n",
+    "message": "TODO state changed to DONE"
+  },
+  "stats: with closed": {
+    "output": "* Parent [1/1]\n** DONE A‸\nCLOSED: [2027-01-05 Tue 09:05]\n",
+    "message": "TODO state changed to DONE"
+  },
+  "stats: not hierarchical counts the subtree": {
+    "output": "* Top [1/4]\n** TODO Parent [1/2]\n*** DONE A‸\n*** TODO B\n** TODO C\n",
+    "message": "TODO state changed to DONE"
+  },
+  "stats: skipped level": {
+    "output": "* Parent [1/2]\n*** DONE A‸\n*** TODO B\n",
+    "message": "TODO state changed to DONE"
+  },
+  "region: every heading": {
+    "output": "* DONE A\n* TODO B\n** DONE C\ntext\n‸* D\n",
+    "message": "TODO state changed to DONE"
+  },
+  "region: starts mid-line": {
+    "output": "* TODO A\n* DONE B\n* DONE C‸\n",
+    "message": "TODO state changed to DONE"
+  },
+  "region: ends in a body": {
+    "output": "* A\n** DONE B\ntext\n** DONE C\nmore‸ text\n** TODO D\n",
+    "message": "TODO state changed to DONE"
+  },
+  "region: set done": {
+    "output": "* DONE A\n* DONE B\n‸* C\n",
+    "message": "TODO state changed to DONE"
+  },
+  "region: parent and children": {
+    "output": "* DONE Parent [2/2]\n** DONE A\n** DONE B\n‸",
+    "message": "TODO state changed to DONE"
+  },
+  "region: closed for each": {
+    "output": "* DONE A\nCLOSED: [2027-01-05 Tue 09:05]\n* DONE B\nCLOSED: [2027-01-05 Tue 09:05]\n‸",
+    "message": "TODO state changed to DONE"
+  },
+  "region: no heading inside": {
+    "output": "* A\ntext\nmore‸\n"
+  }
+}

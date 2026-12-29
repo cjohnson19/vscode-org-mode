@@ -1,0 +1,165 @@
+{
+  "template: src in an empty buffer": {
+    "output": "#+begin_src ‸\n#+end_src\n"
+  },
+  "template: src on an empty line": {
+    "output": "text\n#+begin_src ‸\n#+end_src\nmore\n"
+  },
+  "template: example": {
+    "output": "text\n#+begin_example\n‸#+end_example\nmore\n"
+  },
+  "template: quote at the end without a newline": {
+    "output": "text\n#+begin_quote\n‸#+end_quote\n"
+  },
+  "template: in the middle of a line": {
+    "output": "some \n#+begin_src ‸\n#+end_src\ntext here\n"
+  },
+  "template: at the start of a line with text": {
+    "output": "#+begin_quote\n‸#+end_quote\ntext here\nnext\n"
+  },
+  "template: at the end of a line": {
+    "output": "text here\n#+begin_center\n‸#+end_center\nnext\n"
+  },
+  "template: in indentation": {
+    "output": "    #+begin_src ‸\n    #+end_src\n    indented text\n"
+  },
+  "template: on an indented line": {
+    "output": "    indented\n    #+begin_example\n    ‸#+end_example\n text\n"
+  },
+  "template: deeply indented blank line": {
+    "output": "- item\n          #+begin_src ‸\n          #+end_src\n"
+  },
+  "template: upper case": {
+    "output": "#+BEGIN_SRC ‸\n#+END_SRC\n"
+  },
+  "template: upper case export": {
+    "output": "#+BEGIN_EXPORT html\n‸#+END_EXPORT\n"
+  },
+  "template: export html": {
+    "output": "#+begin_export html\n‸#+end_export\n"
+  },
+  "template: export": {
+    "output": "#+begin_export ‸\n#+end_export\n"
+  },
+  "template: comment": {
+    "output": "#+begin_comment\n‸#+end_comment\n"
+  },
+  "template: verse": {
+    "output": "#+begin_verse\n‸#+end_verse\n"
+  },
+  "template: custom type": {
+    "output": "#+begin_theorem\n‸#+end_theorem\n"
+  },
+  "template: wraps the selection": {
+    "output": "#+begin_src ‸\nline one\nline two\n#+end_src\nafter\n"
+  },
+  "template: wraps a selection made backwards": {
+    "output": "#+begin_quote\n‸line one\nline two\n#+end_quote\nafter\n"
+  },
+  "template: selection ending mid-line": {
+    "output": "#+begin_quote\n‸line one\nline two\n#+end_quote\nafter\n"
+  },
+  "template: selection starting mid-line": {
+    "output": "line \n#+begin_quote\n‸one\nline two\n#+end_quote\nafter\n"
+  },
+  "template: selection escapes org syntax in src": {
+    "output": "#+begin_src ‸\n,* heading\n,#+key: v\ntext\n#+end_src\n"
+  },
+  "template: selection is not escaped in quote": {
+    "output": "#+begin_quote\n‸* heading\ntext\n#+end_quote\n"
+  },
+  "template: selection escaped in example": {
+    "output": "#+begin_example\n‸,,* already\n,* heading\n#+end_example\n"
+  },
+  "template: selection with trailing blank lines": {
+    "output": "#+begin_example\n‸one\n#+end_example\n\n\nafter\n"
+  },
+  "template: indented selection": {
+    "output": "    #+begin_src ‸\n    one\n    two\n    #+end_src\nafter\n"
+  },
+  "template: selection to the end without newline": {
+    "output": "#+begin_example\n‸one\ntwo\n#+end_example\n"
+  },
+  "template: whitespace on the rest of the line": {
+    "output": "   #+begin_quote\n   ‸#+end_quote\nnext\n"
+  },
+  "demarcate: wraps a selection": {
+    "output": "#+begin_src python‸\nx = 1\ny = 2\n#+end_src\nafter\n"
+  },
+  "demarcate: empty block at point": {
+    "output": "text\n#+begin_src python‸\n#+end_src\n\nafter\n"
+  },
+  "demarcate: mid-line": {
+    "output": "some ‸\n#+begin_src sh\n#+end_src\ntext\n"
+  },
+  "demarcate: selection without final newline": {
+    "output": "pre\n#+begin_src python‸\nx = 1\n#+end_src\n\nafter\n"
+  },
+  "demarcate: blank line after a block reuses its language": {
+    "output": "#+begin_src ruby\nputs 1\n#+end_src\n\n#+begin_src ruby‸\n#+end_src\n\ntext\n"
+  },
+  "demarcate: splits at the cursor": {
+    "output": "#+begin_src python\n  a = 1\n#+end_src\n\n‸#+begin_src python\n  b = 2\n#+end_src\n",
+    "message": "Block at point indented"
+  },
+  "demarcate: splits mid-line": {
+    "output": "#+begin_src python\n  a = 1\n  b =\n#+end_src\n\n‸#+begin_src python\n  2\n#+end_src\n",
+    "message": "Block at point indented"
+  },
+  "demarcate: splits a block with header and name": {
+    "output": "#+name: blk\n#+header: :var x=1\n#+begin_src python -n :results output\n  a = 1\n#+end_src\n\n#+header: :var x=1\n‸#+begin_src python -n :results output\n  b = 2\n  c = 3\n#+end_src\n\ntext\n",
+    "message": "Block at point indented"
+  },
+  "demarcate: splits around a selection": {
+    "output": "#+begin_src sh\n  one\n#+end_src\n\n#+begin_src sh\n  two\n#+end_src\n\n‸#+begin_src sh\n  three\n#+end_src\n",
+    "message": "Block at point indented"
+  },
+  "demarcate: upper-case block": {
+    "output": "#+begin_src python\n  a = 1\n#+end_src\n\n‸#+begin_src python\n  b = 2\n#+end_src\n",
+    "message": "Block at point indented"
+  },
+  "demarcate: indented block in a list": {
+    "output": "- item\n#+begin_src python\n  a = 1\n#+end_src\n\n‸#+begin_src python\n  b = 2\n#+end_src\n- next\n",
+    "message": "Block at point indented"
+  },
+  "demarcate: cursor on the begin line": {
+    "output": "#+begin_src python‸\na = 1\n#+end_src\n",
+    "error": "Select within the source block body to split it"
+  },
+  "demarcate: cursor at the start of the body": {
+    "output": "#+begin_src python\n#+end_src\n\n‸#+begin_src python\n  a = 1\n#+end_src\n",
+    "message": "Block at point indented"
+  },
+  "demarcate: escaped lines": {
+    "output": "#+begin_src org\n  ,,* one\n#+end_src\n\n‸#+begin_src org\n  ,,* two\n#+end_src\n",
+    "message": "Block at point indented"
+  },
+  "demarcate: two blank lines after": {
+    "output": "#+begin_src python\n  a\n#+end_src\n\n‸#+begin_src python\n  b\n#+end_src\n\n\ntext\n",
+    "message": "Block at point indented"
+  },
+  "remove result: fixed-width": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\nafter\n"
+  },
+  "remove result: nothing to remove": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\nafter\n"
+  },
+  "remove result: several blank lines before": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\nafter\n"
+  },
+  "remove result: table at the end": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n"
+  },
+  "remove result: named": {
+    "output": "#+NAME: n\n#+begin_src sh\n‸echo hi\n#+end_src\n\ntext\n\nafter\n"
+  },
+  "remove result: drawer": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\nafter\n"
+  },
+  "remove result: empty keyword": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\nafter\n"
+  },
+  "remove result: cursor outside a block": {
+    "output": "‸text\n"
+  }
+}

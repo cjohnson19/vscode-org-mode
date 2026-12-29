@@ -1,0 +1,359 @@
+{
+  "sh: one line": {
+    "output": "#+begin_src sh\n‸echo hello\n#+end_src\n\n#+RESULTS:\n: hello\n",
+    "value": "hello"
+  },
+  "sh: one word": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: hi\n",
+    "value": "hi"
+  },
+  "sh: several lines": {
+    "output": "#+begin_src sh\n‸echo one\necho two words\necho three\n#+end_src\n\n#+RESULTS:\n| one   |       |\n| two   | words |\n| three |       |\n"
+  },
+  "sh: columns become a table": {
+    "output": "#+begin_src sh\n‸echo a 1\necho b 2\n#+end_src\n\n#+RESULTS:\n| a | 1 |\n| b | 2 |\n"
+  },
+  "sh: output keeps the text": {
+    "output": "#+begin_src sh :results output\n‸echo a 1\necho b 2\n#+end_src\n\n#+RESULTS:\n: a 1\n: b 2\n",
+    "value": "a 1\nb 2\n"
+  },
+  "sh: verbatim": {
+    "output": "#+begin_src sh :results verbatim\n‸echo a 1\necho b 2\n#+end_src\n\n#+RESULTS:\n: a 1\n: b 2\n",
+    "value": "a 1\nb 2\n"
+  },
+  "sh: number": {
+    "output": "#+begin_src sh\n‸echo 42\n#+end_src\n\n#+RESULTS:\n: 42\n"
+  },
+  "sh: no output": {
+    "output": "#+begin_src sh\n‸true\n#+end_src\n\n#+RESULTS:\n"
+  },
+  "sh: no output, output type": {
+    "output": "#+begin_src sh :results output\n‸true\n#+end_src\n\n#+RESULTS:\n",
+    "value": ""
+  },
+  "sh: value is the exit status": {
+    "output": "#+begin_src sh :results value\n‸echo hi; false\n#+end_src\n\n#+RESULTS:\n: 1\n"
+  },
+  "sh: twelve lines make an example block": {
+    "output": "#+begin_src sh :results output\n‸for i in 1 2 3 4 5 6 7 8 9 10 11 12; do echo \"line $i here\"; done\n#+end_src\n\n#+RESULTS:\n#+begin_example\nline 1 here\nline 2 here\nline 3 here\nline 4 here\nline 5 here\nline 6 here\nline 7 here\nline 8 here\nline 9 here\nline 10 here\nline 11 here\nline 12 here\n#+end_example\n",
+    "value": "line 1 here\nline 2 here\nline 3 here\nline 4 here\nline 5 here\nline 6 here\nline 7 here\nline 8 here\nline 9 here\nline 10 here\nline 11 here\nline 12 here\n"
+  },
+  "sh: replaces earlier results": {
+    "output": "#+begin_src sh\n‸echo new\n#+end_src\n\n#+RESULTS:\n: new\n\nafter\n",
+    "value": "new"
+  },
+  "sh: append": {
+    "output": "#+begin_src sh :results append\n‸echo new\n#+end_src\n\n#+RESULTS:\n: old\n: new\n\nafter\n",
+    "value": "new"
+  },
+  "sh: prepend": {
+    "output": "#+begin_src sh :results prepend\n‸echo new\n#+end_src\n\n#+RESULTS:\n: new\n: old\n\nafter\n",
+    "value": "new"
+  },
+  "sh: silent": {
+    "output": "#+begin_src sh :results silent\n‸echo new\n#+end_src\n\n#+RESULTS:\n: old\n",
+    "message": "\"new\"",
+    "value": "new"
+  },
+  "sh: none": {
+    "output": "#+begin_src sh :results none\n‸echo new\n#+end_src\n\n#+RESULTS:\n: old\n",
+    "value": "new"
+  },
+  "sh: raw": {
+    "output": "#+begin_src sh :results raw\n‸echo '*bold* and | a | b |'\n#+end_src\n\n#+RESULTS:\n*bold* and | a | b |\n",
+    "value": "*bold* and | a | b |\n"
+  },
+  "sh: drawer": {
+    "output": "#+begin_src sh :results drawer\n‸echo text\n#+end_src\n\n#+RESULTS:\n:results:\ntext\n:end:\n",
+    "value": "text\n"
+  },
+  "sh: org": {
+    "output": "#+begin_src sh :results org\n‸echo '* heading'\n#+end_src\n\n#+RESULTS:\n#+begin_src org\n,* heading\n#+end_src\n",
+    "value": "* heading\n"
+  },
+  "sh: html": {
+    "output": "#+begin_src sh :results html\n‸echo '<b>x</b>'\n#+end_src\n\n#+RESULTS:\n#+begin_export html\n<b>x</b>\n#+end_export\n",
+    "value": "<b>x</b>\n"
+  },
+  "sh: latex": {
+    "output": "#+begin_src sh :results latex\n‸echo '\\alpha'\n#+end_src\n\n#+RESULTS:\n#+begin_export latex\n\u0007lpha\n#+end_export\n",
+    "value": "\u0007lpha"
+  },
+  "sh: code": {
+    "output": "#+begin_src sh :results code\n‸echo 'x=1'\n#+end_src\n\n#+RESULTS:\n#+begin_src sh\nx=1\n#+end_src\n",
+    "value": "x=1\n"
+  },
+  "sh: list": {
+    "output": "#+begin_src sh :results list\n‸echo one\necho two\n#+end_src\n\n#+RESULTS:\n- one\n- two\n"
+  },
+  "sh: output list": {
+    "output": "#+begin_src sh :results output list\n‸echo one\necho two\n#+end_src\n\n#+RESULTS:\n: - one\n: - two\n",
+    "value": "one\ntwo\n"
+  },
+  "sh: table from one line": {
+    "output": "#+begin_src sh :results table\n‸echo a b c\n#+end_src\n\n#+RESULTS:\n| a b c |\n"
+  },
+  "sh: wrap": {
+    "output": "#+begin_src sh :wrap quote\n‸echo text\n#+end_src\n\n#+RESULTS:\n#+begin_quote\ntext\n#+end_quote\n",
+    "value": "text"
+  },
+  "sh: named block": {
+    "output": "#+NAME: greet\n#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS: greet\n: hi\n",
+    "value": "hi"
+  },
+  "sh: variables": {
+    "output": "#+begin_src sh :var x=5 y=\"two words\"\n‸echo \"$x and $y\"\n#+end_src\n\n#+RESULTS:\n: 5 and two words\n",
+    "value": "5 and two words"
+  },
+  "sh: variable with a quote": {
+    "output": "#+begin_src sh :var x=\"it's\"\n‸echo \"$x\"\n#+end_src\n\n#+RESULTS:\n: it's\n",
+    "value": "it's"
+  },
+  "sh: table variable": {
+    "output": "#+NAME: data\n| a | 1 |\n| b | 2 |\n\n#+begin_src sh :var data=data\n‸echo \"$data\"\n#+end_src\n\n#+RESULTS:\n| a | 1 |\n| b | 2 |\n"
+  },
+  "sh: table variable with a header": {
+    "output": "#+NAME: data\n| k | v |\n|---+---|\n| a | 1 |\n| b | 2 |\n\n#+begin_src sh :var data=data\n‸echo \"$data\"\n#+end_src\n\n#+RESULTS:\n| a | 1 |\n| b | 2 |\n"
+  },
+  "sh: list literal": {
+    "output": "#+begin_src sh :var xs='(1 2 3)\n‸echo \"$xs\"\n#+end_src\n\n#+RESULTS:\n| 1 |\n| 2 |\n| 3 |\n"
+  },
+  "bash: array variable": {
+    "output": "#+begin_src bash :var xs='(1 2 3)\n‸echo \"${xs[1]} of ${#xs[@]}\"\n#+end_src\n\n#+RESULTS:\n: 2 of 3\n",
+    "value": "2 of 3"
+  },
+  "bash: associative array": {
+    "output": "#+NAME: data\n| a | 1 |\n| b | 2 |\n\n#+begin_src bash :var data=data\n‸echo \"${data[a]} ${data[b]}\"\n#+end_src\n\n#+RESULTS:\n: 2 2\n",
+    "message": "Babel evaluation exited with code 0",
+    "value": "2 2"
+  },
+  "sh: cmdline": {
+    "output": "#+begin_src sh :cmdline one two\n‸echo \"$1-$2\"\n#+end_src\n\n#+RESULTS:\n: one-two\n",
+    "value": "one-two"
+  },
+  "sh: stdin": {
+    "output": "#+NAME: input\n: fed in\n\n#+begin_src sh :stdin input\n‸cat\n#+end_src\n\n#+RESULTS:\n: fed in\n",
+    "value": "fed in"
+  },
+  "sh: shebang": {
+    "output": "#+begin_src sh :shebang #!/bin/sh\n‸echo \"ran as $0\" | sed 's|.*/||; s|[-0-9A-Za-z]*$||'\n#+end_src\n\n#+RESULTS:\n",
+    "value": ""
+  },
+  "sh: prologue and epilogue": {
+    "output": "#+begin_src sh :prologue \"echo one\" :epilogue \"echo three\" :results output\n‸echo two\n#+end_src\n\n#+RESULTS:\n: one\n: two\n: three\n",
+    "value": "one\ntwo\nthree\n"
+  },
+  "sh: noweb": {
+    "output": "#+NAME: setup\n#+begin_src sh\nv=42\n#+end_src\n\n#+begin_src sh :noweb yes\n‸<<setup>>\necho $v\n#+end_src\n\n#+RESULTS:\n: 42\n",
+    "message": "Could not read ‘org-id-locations’ from ~/.config/emacs/.org-id-locations, setting it to nil"
+  },
+  "sh: noweb off": {
+    "output": "#+NAME: setup\n#+begin_src sh\nv=42\n#+end_src\n\n#+begin_src sh\n‸echo '<<setup>>'\n#+end_src\n\n#+RESULTS:\n: <<setup>>\n",
+    "value": "<<setup>>"
+  },
+  "sh: indented block": {
+    "output": "- item\n  #+begin_src sh\n  ‸echo one\n  echo two\n  #+end_src\n\n  #+RESULTS:\n  | one |\n  | two |\n\n- next\n"
+  },
+  "sh: failing command keeps its output": {
+    "output": "#+begin_src sh\n‸echo before\nexit 3\n#+end_src\n\n#+RESULTS:\n: before\n",
+    "message": "Babel evaluation exited with code 3",
+    "value": "before"
+  },
+  "sh: tabs": {
+    "output": "#+begin_src sh\n‸printf 'a\\tb c\\n1\\t2\\n'\n#+end_src\n\n#+RESULTS:\n| a | b c |\n| 1 |   2 |\n"
+  },
+  "sh: commas": {
+    "output": "#+begin_src sh\n‸echo a,b\necho 1,2\n#+end_src\n\n#+RESULTS:\n| a | b |\n| 1 | 2 |\n"
+  },
+  "sh: file result": {
+    "output": "#+begin_src sh :results file link :file out.txt\n‸echo ignored\n#+end_src\n\n#+RESULTS:\n[[file:out.txt]]\n",
+    "value": "out.txt"
+  },
+  "sh: header line": {
+    "output": "#+HEADER: :results output\n#+begin_src sh\n‸echo a b\necho c d\n#+end_src\n\n#+RESULTS:\n: a b\n: c d\n",
+    "value": "a b\nc d\n"
+  },
+  "sh: property": {
+    "output": "#+PROPERTY: header-args:sh :results verbatim\n\n#+begin_src sh\n‸echo a b\necho c d\n#+end_src\n\n#+RESULTS:\n: a b\n: c d\n",
+    "value": "a b\nc d\n"
+  },
+  "sh: trailing and leading blank lines": {
+    "output": "#+begin_src sh\n‸\necho x\n\n\n#+end_src\n\n#+RESULTS:\n: x\n",
+    "value": "x"
+  },
+  "sh: hlines kept": {
+    "output": "#+NAME: data\n| k | v |\n|---+---|\n| a | 1 |\n| b | 2 |\n\n#+begin_src sh :var data=data :hlines yes :colnames no\n‸echo \"$data\"\n#+end_src\n\n#+RESULTS:\n| k     | v |\n| hline |   |\n| a     | 1 |\n| b     | 2 |\n"
+  },
+  "python: number": {
+    "output": "#+begin_src python\n‸return 1 + 1\n#+end_src\n\n#+RESULTS:\n: 2\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "python: string": {
+    "output": "#+begin_src python\n‸return 'hello world'\n#+end_src\n\n#+RESULTS:\n: hello world\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "hello world"
+  },
+  "python: no return": {
+    "output": "#+begin_src python\n‸x = 1\n#+end_src\n\n#+RESULTS:\n: None\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "None"
+  },
+  "python: list is a row": {
+    "output": "#+begin_src python\n‸return [1, 2, 3]\n#+end_src\n\n#+RESULTS:\n| 1 | 2 | 3 |\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "python: list of lists is a table": {
+    "output": "#+begin_src python\n‸return [['a', 1], ['b', 2.5]]\n#+end_src\n\n#+RESULTS:\n| a |   1 |\n| b | 2.5 |\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "python: None among rows is a rule": {
+    "output": "#+begin_src python\n‸return [['k', 'v'], None, ['a', 1]]\n#+end_src\n\n#+RESULTS:\n| k | v |\n|---+---|\n| a | 1 |\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "python: tuple": {
+    "output": "#+begin_src python\n‸return (1, 'two')\n#+end_src\n\n#+RESULTS:\n| 1 | two |\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "python: dict stays text": {
+    "output": "#+begin_src python\n‸return {'a': 1}\n#+end_src\n\n#+RESULTS:\n: {'a': 1}\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "{'a': 1}"
+  },
+  "python: verbatim list": {
+    "output": "#+begin_src python :results verbatim\n‸return [1, 2]\n#+end_src\n\n#+RESULTS:\n: [1, 2]\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "[1, 2]"
+  },
+  "python: output": {
+    "output": "#+begin_src python :results output\n‸print('one')\nprint('two')\n#+end_src\n\n#+RESULTS:\n: one\n: two\n",
+    "value": "one\ntwo\n"
+  },
+  "python: output table": {
+    "output": "#+begin_src python :results output table\n‸print([1, 2])\n#+end_src\n\n#+RESULTS:\n: [1 (\\, 2)]\n"
+  },
+  "python: variables": {
+    "output": "#+begin_src python :var x=21 y=\"s\"\n‸return x * 2, y\n#+end_src\n\n#+RESULTS:\n| 42 | s |\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "python: table variable": {
+    "output": "#+NAME: data\n| a | 1 |\n| b | 2 |\n\n#+begin_src python :var data=data\n‸return [[r[0].upper(), r[1] * 10] for r in data]\n#+end_src\n\n#+RESULTS:\n| A | 10 |\n| B | 20 |\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "python: colnames yes": {
+    "output": "#+NAME: data\n| k | v |\n|---+---|\n| a | 1 |\n| b | 2 |\n\n#+begin_src python :var data=data :colnames yes\n‸return [[r[0], r[1] + 1] for r in data]\n#+end_src\n\n#+RESULTS:\n| k | v |\n|---+---|\n| a | 2 |\n| b | 3 |\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "python: header taken off": {
+    "output": "#+NAME: data\n| k | v |\n|---+---|\n| a | 1 |\n| b | 2 |\n\n#+begin_src python :var data=data\n‸return data\n#+end_src\n\n#+RESULTS:\n| a | 1 |\n| b | 2 |\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "python: nested function and blank lines": {
+    "output": "#+begin_src python\n‸def f(n):\n    if n < 2:\n        return 1\n\n    return n * f(n - 1)\n\nreturn f(5)\n#+end_src\n\n#+RESULTS:\n: 120\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "python: multi-line string": {
+    "output": "#+begin_src python\n‸s = \"\"\"one\ntwo\"\"\"\nreturn len(s)\n#+end_src\n\n#+RESULTS:\n: 7\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "python: return header": {
+    "output": "#+begin_src python :return x\n‸x = 7\n#+end_src\n\n#+RESULTS:\n: 7\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "python: preamble": {
+    "output": "#+begin_src python :preamble \"import sys\"\n‸return sys.version_info[0]\n#+end_src\n\n#+RESULTS:\n: 3\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "python: list result": {
+    "output": "#+begin_src python :results list\n‸return ['a', 'b']\n#+end_src\n\n#+RESULTS:\n- a\n- b\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "python: dict as list": {
+    "output": "#+begin_src python :results list\n‸return {'a': 1, 'b': 2}\n#+end_src\n\n#+RESULTS:\n- a :: 1\n- b :: 2\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "python: table with scalar": {
+    "output": "#+begin_src python :results table\n‸return 5\n#+end_src\n\n#+RESULTS:\n| 5 |\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "python: pp": {
+    "output": "#+begin_src python :results pp\n‸return {'a': [1, 2]}\n#+end_src\n\n#+RESULTS:\n: {'a': [1, 2]}\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "{'a': [1, 2]}"
+  },
+  "python: string that looks quoted": {
+    "output": "#+begin_src python\n‸return \"it's\"\n#+end_src\n\n#+RESULTS:\n: it's\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "it's"
+  },
+  "python: float": {
+    "output": "#+begin_src python\n‸return 2.50\n#+end_src\n\n#+RESULTS:\n: 2.5\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "python: boolean": {
+    "output": "#+begin_src python\n‸return [True, None]\n#+end_src\n\n#+RESULTS:\n| True | hline |\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "python: multi-line string value": {
+    "output": "#+begin_src python\n‸return 'one\\ntwo'\n#+end_src\n\n#+RESULTS:\n: one\n: two\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "one\ntwo"
+  },
+  "python: list variable": {
+    "output": "#+NAME: items\n- one\n- two\n\n#+begin_src python :var items=items\n‸return items\n#+end_src\n\n#+RESULTS:\n| one | two |\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "python: indented block": {
+    "output": "  #+begin_src python\n  ‸x = [1,\n       2]\n  return x\n  #+end_src\n\n  #+RESULTS:\n  | 1 | 2 |\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "python: raw table": {
+    "output": "#+begin_src python :results raw\n‸return '| a | b |\\n| 100 | 2 |'\n#+end_src\n\n#+RESULTS:\n|   a | b |\n| 100 | 2 |\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "| a | b |\n| 100 | 2 |"
+  },
+  "python: file": {
+    "output": "#+begin_src python :results file link :file plot.png\n‸return 'ignored'\n#+end_src\n\n#+RESULTS:\n[[file:plot.png]]\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "plot.png"
+  },
+  "js: number": {
+    "output": "#+begin_src js\n‸return 1 + 1;\n#+end_src\n\n#+RESULTS:\n: 2\n"
+  },
+  "js: array": {
+    "output": "#+begin_src js\n‸return [1, 2, 3];\n#+end_src\n\n#+RESULTS:\n| 1 | 2 | 3 |\n"
+  },
+  "js: nested array": {
+    "output": "#+begin_src js\n‸return [[1, 'a'], [2, 'b']];\n#+end_src\n\n#+RESULTS:\n| 1 | a |\n| 2 | b |\n"
+  },
+  "js: string": {
+    "output": "#+begin_src js\n‸return 'hello';\n#+end_src\n\n#+RESULTS:\n: hello\n"
+  },
+  "js: two words": {
+    "output": "#+begin_src js\n‸return 'hello world';\n#+end_src\n\n#+RESULTS:\n: hello\n"
+  },
+  "js: object": {
+    "output": "#+begin_src js\n‸return {a: 1};\n#+end_src\n\n#+RESULTS:\n: { a: 1 }\n",
+    "value": "{ a: 1 }"
+  },
+  "js: nothing returned": {
+    "output": "#+begin_src js\n‸var x = 1;\n#+end_src\n\n#+RESULTS:\n: undefined\n",
+    "value": "undefined"
+  },
+  "js: output": {
+    "output": "#+begin_src js :results output\n‸console.log('one');\nconsole.log('two');\n#+end_src\n\n#+RESULTS:\n: one\n: two\n",
+    "value": "one\ntwo\n"
+  },
+  "js: variables": {
+    "output": "#+begin_src js :var x=40 y=\"ab\"\n‸return x + y.length;\n#+end_src\n\n#+RESULTS:\n: 42\n"
+  },
+  "js: table variable": {
+    "output": "#+NAME: data\n| a | 1 |\n| b | 2 |\n\n#+begin_src js :var data=data\n‸return data.map(r => r[1] * 2);\n#+end_src\n\n#+RESULTS:\n| 2 | 4 |\n"
+  },
+  "js: trailing comment": {
+    "output": "#+begin_src js\n‸return 3; // done\n#+end_src\n\n#+RESULTS:\n: 3\n"
+  },
+  "js: verbatim": {
+    "output": "#+begin_src js :results verbatim\n‸return [1, 2];\n#+end_src\n\n#+RESULTS:\n: [ 1, 2 ]\n",
+    "value": "[ 1, 2 ]"
+  }
+}

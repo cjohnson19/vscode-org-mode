@@ -262,6 +262,13 @@ suite("optionRange", () => {
     assert.strictEqual(range!.start.line, 1);
   });
 
+  test("headline matches past a keyword the file itself declares", async () => {
+    const doc = await openOrgDoc("#+TODO: OPEN | FIXED\n* OPEN Bug\n");
+    const range = optionRange(doc, { kind: "headline", headline: "Bug" });
+    assert.ok(range, "expected headline match");
+    assert.strictEqual(range!.start.line, 1);
+  });
+
   test("headline match is case-insensitive", async () => {
     const doc = await openOrgDoc("* Hello World\n");
     const range = optionRange(doc, {

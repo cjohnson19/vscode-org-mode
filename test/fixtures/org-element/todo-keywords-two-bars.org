@@ -1,0 +1,4 @@
+#+TODO: TODO | |
+
+* TODO stays active: the second bar counts as a done state that nothing matches
+* | is not a keyword

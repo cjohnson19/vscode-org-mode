@@ -1,0 +1,62 @@
+{
+  "simple macro": {
+    "html": "<p>\nHello, World! and Hello, Org!.\n</p>\n"
+  },
+  "macro arguments": {
+    "html": "<p>\n(a| b|) (a, b| c|) (||) (x | y | z)\n</p>\n"
+  },
+  "macro expanding to markup": {
+    "html": "<p>\nPress <kbd>C-c C-e</kbd> to <b>export</b>.\n</p>\n"
+  },
+  "nested macros": {
+    "html": "<p>\n&lt;[x]&gt;\n</p>\n"
+  },
+  "builtin title author email": {
+    "html": "<p>\nThe Title by Jane Doe (jane@example.org).\n</p>\n"
+  },
+  "date macro": {
+    "html": "<p>\nOn <span class=\"timestamp-wrapper\"><span class=\"timestamp\">&lt;2026-03-04 Wed&gt; </span></span> or 2026 or 04 March 2026.\n</p>\n"
+  },
+  "date macro plain text": {
+    "html": "<p>\nOn Some day and Some day.\n</p>\n"
+  },
+  "time macro": {
+    "html": "<p>\nNow 2026-12-28 10:00 and Monday 28 Dec 26.\n</p>\n"
+  },
+  "keyword macro": {
+    "html": "<p>\none two Sub []\n</p>\n"
+  },
+  "property macro": {
+    "html": "<div id=\"table-of-contents\" role=\"doc-toc\">\n<h2>Table of Contents</h2>\n<div id=\"text-table-of-contents\" role=\"doc-toc\">\n<ul>\n<li><a href=\"#orgefa766b\">1. Heading</a>\n<ul>\n<li><a href=\"#org1598989\">1.1. Child</a></li>\n</ul>\n</li>\n</ul>\n</div>\n</div>\n<div id=\"outline-container-orgefa766b\" class=\"outline-2\">\n<h2 id=\"orgefa766b\"><span class=\"section-number-2\">1.</span> Heading</h2>\n<div class=\"outline-text-2\" id=\"text-1\">\n<p>\nVersion 1.2 and [].\n</p>\n</div>\n<div id=\"outline-container-org1598989\" class=\"outline-3\">\n<h3 id=\"org1598989\"><span class=\"section-number-3\">1.1.</span> Child</h3>\n<div class=\"outline-text-3\" id=\"text-1-1\">\n<p>\nNo inheritance: [] but 1.2.\n</p>\n</div>\n</div>\n</div>\n"
+  },
+  "counter macro": {
+    "html": "<p>\n1 2 1 3 2 2 10 11 1 2\n</p>\n"
+  },
+  "macro in heading and table and list": {
+    "html": "<div id=\"table-of-contents\" role=\"doc-toc\">\n<h2>Table of Contents</h2>\n<div id=\"text-table-of-contents\" role=\"doc-toc\">\n<ul>\n<li><a href=\"#org049bca7\">1. Version 9.7</a></li>\n</ul>\n</div>\n</div>\n<div id=\"outline-container-org049bca7\" class=\"outline-2\">\n<h2 id=\"org049bca7\"><span class=\"section-number-2\">1.</span> Version 9.7</h2>\n<div class=\"outline-text-2\" id=\"text-1\">\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-left\" />\n\n<col  class=\"org-right\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">Org</td>\n<td class=\"org-right\">9.7</td>\n</tr>\n</tbody>\n</table>\n<dl class=\"org-dl\">\n<dt>item 9.7</dt><dd>desc 9.7</dd>\n</dl>\n</div>\n</div>\n"
+  },
+  "macro not expanded in code": {
+    "html": "<p>\nIn <code>{{{v}}}</code> and <code>{{{v}}}</code> and:\n</p>\n<div class=\"org-src-container\">\n<pre class=\"src src-org\">{{{v}}}\n</pre>\n</div>\n<pre class=\"example\">\n{{{v}}}\n</pre>\n"
+  },
+  "macro in title keyword": {
+    "html": "<p>\nOrg 9.7\n</p>\n"
+  },
+  "undefined macro": {
+    "error": "Undefined Org macro: nope; aborting"
+  },
+  "macro keeps trailing space": {
+    "html": "<p>\nword word  end.\n</p>\n"
+  },
+  "first definition wins": {
+    "html": "<p>\nfirst\n</p>\n"
+  },
+  "macro in caption": {
+    "html": "<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n<caption class=\"t-above\"><span class=\"table-number\">Table 1:</span> Org 9.7</caption>\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">a</td>\n</tr>\n</tbody>\n</table>\n"
+  },
+  "macro with newline argument": {
+    "html": "<p>\none and  two\n</p>\n"
+  },
+  "results macro left alone": {
+    "html": "<p>\nA <code>42</code> here.\n</p>\n"
+  }
+}

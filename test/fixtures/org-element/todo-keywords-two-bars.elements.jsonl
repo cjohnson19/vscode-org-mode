@@ -1,0 +1,6 @@
+{"oracle":"org-element","org":"9.7.11","emacs":"30.2"}
+{"type":"org-data","begin":0,"end":119,"postAffiliated":0,"contentsBegin":0,"contentsEnd":119,"postBlank":0}
+{"type":"section","begin":0,"end":18,"postAffiliated":0,"contentsBegin":0,"contentsEnd":18,"postBlank":0}
+{"type":"keyword","begin":0,"end":18,"postAffiliated":0,"contentsBegin":null,"contentsEnd":null,"postBlank":1,"key":"TODO","value":"TODO | |"}
+{"type":"headline","begin":18,"end":98,"postAffiliated":18,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"level":1,"rawValue":"stays active: the second bar counts as a done state that nothing matches","todoKeyword":"TODO","todoType":"todo","priority":null,"tags":[],"commented":false,"archived":false}
+{"type":"headline","begin":98,"end":119,"postAffiliated":98,"contentsBegin":null,"contentsEnd":null,"postBlank":0,"level":1,"rawValue":"| is not a keyword","todoKeyword":null,"todoType":null,"priority":null,"tags":[],"commented":false,"archived":false}

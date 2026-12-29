@@ -1,0 +1,235 @@
+{
+  "scalar below a new keyword": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: hi\n"
+  },
+  "scalar without a final newline": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: hi\n"
+  },
+  "three lines": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: a\n: b\n: c\n"
+  },
+  "lines with a blank one between": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: a\n: \n: b\n"
+  },
+  "ten lines make an example block": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n#+begin_example\nline 0\nline 1\nline 2\nline 3\nline 4\nline 5\nline 6\nline 7\nline 8\nline 9\n#+end_example\n"
+  },
+  "nine lines stay fixed-width": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: line 0\n: line 1\n: line 2\n: line 3\n: line 4\n: line 5\n: line 6\n: line 7\n: line 8\n"
+  },
+  "example block escapes org syntax": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n#+begin_example\n,* star\n,#+begin_x\n,,* comma\n  ,* indented\nl0\nl1\nl2\nl3\nl4\nl5\nl6\nl7\n#+end_example\n"
+  },
+  "number": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: 5\n"
+  },
+  "float": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: 2.5\n"
+  },
+  "empty string": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n"
+  },
+  "only a newline": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: \n"
+  },
+  "nil with nothing there": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n"
+  },
+  "nil clears old results": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n\nafter\n"
+  },
+  "replaces fixed-width": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: new\n\nafter\n"
+  },
+  "replaces lowercase keyword": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+results:\n: new\n"
+  },
+  "replaces example block": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: new\n\nafter\n"
+  },
+  "replaces table": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: new\n\nafter\n"
+  },
+  "replaces drawer": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: new\nafter\n"
+  },
+  "replaces list": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: new\n\nafter\n"
+  },
+  "replaces link line": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: new\nafter\n"
+  },
+  "replaces src block": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: new\n"
+  },
+  "replaces export block": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: new\n"
+  },
+  "leaves a paragraph in place": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: new\nold raw text\n\nafter\n"
+  },
+  "fills an empty keyword": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: new\n\nafter\n"
+  },
+  "keyword on the last line": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n: #+RESULTS:new\n"
+  },
+  "results two blank lines down": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n\n#+RESULTS:\n: new\n"
+  },
+  "results right after the block": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n#+RESULTS:\n: new\n"
+  },
+  "append": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: old\n: new\n\nafter\n"
+  },
+  "append to nothing": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: new\n"
+  },
+  "prepend": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: new\n: old\n\nafter\n"
+  },
+  "silent": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: old\n",
+    "message": "\"new\n\"",
+    "value": "new\n"
+  },
+  "text right after the block": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: hi\n\nafter\n"
+  },
+  "blank line then text": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: hi\n\nafter\n"
+  },
+  "two blank lines then text": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: hi\n\n\nafter\n"
+  },
+  "heading after the block": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: hi\n\n* Next\n"
+  },
+  "block ends the file without a newline": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: hi\n"
+  },
+  "block under a heading": {
+    "output": "* H\n#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: hi\n\n** Sub\n"
+  },
+  "indented block": {
+    "output": "  #+begin_src sh\n  ‸echo hi\n  #+end_src\n\n  #+RESULTS:\n  : a\n  : b\n"
+  },
+  "indented block with old results": {
+    "output": "  #+begin_src sh\n  ‸echo hi\n  #+end_src\n\n  #+RESULTS:\n  : a\n  : b\n"
+  },
+  "block in a list item": {
+    "output": "- item\n  #+begin_src sh\n  ‸echo hi\n  #+end_src\n\n  #+RESULTS:\n  : a\n\n- next\n"
+  },
+  "table": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n| 1 | 2 |\n| a | b |\n"
+  },
+  "table with rule": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n| name |   n |\n|------+-----|\n| a    |  10 |\n| bb   | 2.5 |\n"
+  },
+  "flat list is one row": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n| 1 | 2 | 3 |\n"
+  },
+  "table replaces table": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n| 1 | 2 |\n"
+  },
+  "indented table": {
+    "output": "  #+begin_src sh\n  ‸echo hi\n  #+end_src\n\n  #+RESULTS:\n  |  1 | 2 |\n  | 30 | 4 |\n"
+  },
+  "table appended": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n| 1 | 2 |\n| 3 | 4 |\n"
+  },
+  "table with nil and string numbers": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n| nil | 1.50 |\n| x y |   -3 |\n"
+  },
+  "list from a list": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n- a\n- b\n- 3\n"
+  },
+  "list from lines": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: - a\n: - b\n"
+  },
+  "list from nested lists": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n- a\n  b\n- c\n"
+  },
+  "file link": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n[[file:out.png]]\n"
+  },
+  "file link with description": {
+    "output": "#+begin_src sh :file-desc A plot\n‸echo hi\n#+end_src\n\n#+RESULTS:\n[[file:out.png][A plot]]\n"
+  },
+  "file link described by itself": {
+    "output": "#+begin_src sh :file-desc\n‸echo hi\n#+end_src\n\n#+RESULTS:\n[[file:out.png][out.png]]\n"
+  },
+  "html": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n#+begin_export html\n<b>x</b>\n#+end_export\n"
+  },
+  "latex": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n#+begin_export latex\n\\alpha\n#+end_export\n"
+  },
+  "org": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n#+begin_src org\n,* heading\ntext\n#+end_src\n"
+  },
+  "org with a table": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n#+begin_src org\n|   a | b |\n| 100 | 2 |\n#+end_src\n"
+  },
+  "code": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n#+begin_src sh\nx = 1\n#+end_src\n"
+  },
+  "raw": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n*bold* text\n"
+  },
+  "raw table is aligned": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n|   a | b |\n|-----+---|\n| 100 | 2 |\n"
+  },
+  "drawer": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n:results:\ntext\n:end:\n"
+  },
+  "drawer replaced": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n:results:\nnew\n:end:\n"
+  },
+  "drawer with a table": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n:results:\n| 1 | 2 |\n:end:\n"
+  },
+  "wrap default": {
+    "output": "#+begin_src sh :wrap\n‸echo hi\n#+end_src\n\n#+RESULTS:\n#+begin_results\ntext\n#+end_results\n"
+  },
+  "wrap quote": {
+    "output": "#+begin_src sh :wrap quote\n‸echo hi\n#+end_src\n\n#+RESULTS:\n#+begin_quote\n* text\n#+end_quote\n"
+  },
+  "wrap src": {
+    "output": "#+begin_src sh :wrap src python -n\n‸echo hi\n#+end_src\n\n#+RESULTS:\n#+begin_src python -n\n,* text\n#+end_src\n"
+  },
+  "wrap export": {
+    "output": "#+begin_src sh :wrap export html\n‸echo hi\n#+end_src\n\n#+RESULTS:\n#+begin_export html\n,#+text\n#+end_export\n"
+  },
+  "wrap example": {
+    "output": "#+begin_src sh :wrap example\n‸echo hi\n#+end_src\n\n#+RESULTS:\n#+begin_example\ntext\n#+end_example\n"
+  },
+  "named block": {
+    "output": "#+NAME: greet\n#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS: greet\n: hi\n"
+  },
+  "named block with results elsewhere": {
+    "output": "#+RESULTS: greet\n: hi\n\n* Later\n#+NAME: greet\n#+begin_src sh\n‸echo hi\n#+end_src\n\ntext\n"
+  },
+  "named block ignores anonymous results": {
+    "output": "#+NAME: greet\n#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS: greet\n: hi\n\n#+RESULTS:\n: old\n"
+  },
+  "results keyword with a name on the next element": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: hi\n\n#+RESULTS: other\n: old\n"
+  },
+  "cursor after the block": {
+    "output": "#+begin_src sh\necho hi\n#+end_src\n‸\n#+RESULTS:\n: hi\n\ntext\n"
+  },
+  "header and name lines": {
+    "output": "#+NAME: n\n#+HEADER: :var x=1\n#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS: n\n: hi\n"
+  },
+  "verbatim text that looks like a table": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n: | a | b |\n"
+  },
+  "lower block threshold from the setting": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n#+begin_example\na\nb\n#+end_example\n"
+  },
+  "threshold zero always makes a block": {
+    "output": "#+begin_src sh\n‸echo hi\n#+end_src\n\n#+RESULTS:\n#+begin_example\na\n#+end_example\n"
+  }
+}

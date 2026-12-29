@@ -1,0 +1,346 @@
+{
+  "M-RET: item": {
+    "output": "- a\n- b\n- ‸\n"
+  },
+  "M-RET: item body line": {
+    "output": "- a\n  more\n- ‸\n- b\n"
+  },
+  "M-RET: numbered item": {
+    "output": "1. a\n2. ‸\n3. b\n"
+  },
+  "M-RET: heading": {
+    "output": "* A\n** B\n** ‸\n"
+  },
+  "M-RET: heading with body": {
+    "output": "* A\n* ‸\nbody\n* B\n"
+  },
+  "M-RET: body text": {
+    "output": "* A\nbody\n* ‸\n"
+  },
+  "M-S-RET: checkbox item": {
+    "output": "- [X] a\n- [ ] ‸\n"
+  },
+  "M-S-RET: plain item": {
+    "output": "- a\n- [ ] ‸\n"
+  },
+  "M-S-RET: heading": {
+    "output": "* TODO a\n* TODO ‸\n"
+  },
+  "M-S-RET: heading without keyword": {
+    "output": "* A\n** b\n** TODO ‸\n"
+  },
+  "M-S-RET: done heading": {
+    "output": "* DONE a\n* TODO ‸\n"
+  },
+  "M-S-RET: heading under a counting parent": {
+    "output": "* P [0/2]\n** TODO a\n** TODO ‸\n"
+  },
+  "M-S-RET: heading under a percent parent": {
+    "output": "* P [33%]\n** DONE a\n** TODO b\n** TODO ‸\n"
+  },
+  "M-S-RET: item under a counting heading": {
+    "output": "* P [1/2]\n- [X] a\n- [ ] ‸\n"
+  },
+  "M-S-RET: item under a counting item": {
+    "output": "- [ ] p [0/2]\n  - [ ] a\n  - [ ] ‸\n"
+  },
+  "M-LEFT: table": {
+    "output": "| ‸b | a | c |\n| 2 | 1 | 3 |\n"
+  },
+  "M-LEFT: heading": {
+    "output": "* A\n* B‸\n*** C\n"
+  },
+  "M-LEFT: top heading": {
+    "output": "* A‸\n",
+    "error": "Cannot promote to level 0.  UNDO to recover if necessary"
+  },
+  "M-LEFT: item": {
+    "output": "- a\n- b‸\n"
+  },
+  "M-LEFT: item out of a counting item": {
+    "output": "- [ ] a [0/1]\n  - [ ] b\n- [ ] c‸\n"
+  },
+  "M-LEFT: table inside an item": {
+    "output": "- a\n  - b\n    | ‸y | x |\n"
+  },
+  "M-RIGHT: table": {
+    "output": "| b | ‸a | c |\n| 2 | 1 | 3 |\n"
+  },
+  "M-RIGHT: heading": {
+    "output": "* A\n*** B‸\n*** C\n"
+  },
+  "M-RIGHT: item": {
+    "output": "- a\n  - b‸\n"
+  },
+  "M-RIGHT: item into a counting item": {
+    "output": "- [-] a [1/2]\n  - [ ] b\n  - [X] c‸\n"
+  },
+  "M-RIGHT: item under a counting heading": {
+    "output": "* P [1/1]\n- [X] a\n  - [X] b‸\n"
+  },
+  "M-RIGHT: first item": {
+    "output": "- a‸\n- b\n",
+    "error": "At first item: use S-M-<left/right> to move the whole list"
+  },
+  "M-UP: table": {
+    "output": "| 1‸ | 2 |\n| a | b |\n"
+  },
+  "M-UP: heading": {
+    "output": "* B‸\nbody b\n* A\nbody a\n"
+  },
+  "M-UP: first heading": {
+    "output": "‸* A\n* B\n",
+    "error": "Cannot move past superior level or buffer limit"
+  },
+  "M-UP: item": {
+    "output": "- b‸\n  more\n- a\n"
+  },
+  "M-UP: numbered item": {
+    "output": "1. b‸\n2. a\n"
+  },
+  "M-DOWN: table": {
+    "output": "| 1 | 2 |\n| a‸ | b |\n"
+  },
+  "M-DOWN: heading": {
+    "output": "* B\n* A‸\n** A1\n"
+  },
+  "M-DOWN: item": {
+    "output": "- b\n- a‸\n"
+  },
+  "M-DOWN: last item": {
+    "output": "- a\n- b‸\n",
+    "error": "Cannot move this item further down"
+  },
+  "M-S-LEFT: table": {
+    "output": "| a | ‸c |\n| 1 | 3 |\n"
+  },
+  "M-S-LEFT: heading": {
+    "output": "* A\n* B‸\n** C\n"
+  },
+  "M-S-LEFT: item": {
+    "output": "- a\n- b‸\n  - c\n"
+  },
+  "M-S-RIGHT: table": {
+    "output": "| a | ‸  | b |\n| 1 |   | 2 |\n"
+  },
+  "M-S-RIGHT: heading": {
+    "output": "* A\n*** B‸\n**** C\n"
+  },
+  "M-S-RIGHT: item": {
+    "output": "- a\n  - b‸\n    - c\n"
+  },
+  "M-S-UP: table": {
+    "output": "| a | b |\n| 3‸ | 4 |\n"
+  },
+  "M-S-DOWN: table": {
+    "output": "| a | b |\n| ‸  |   |\n| 1 | 2 |\n"
+  },
+  "S-UP: timestamp day": {
+    "output": "<2026-12-2‸9 Tue>\n"
+  },
+  "S-UP: timestamp month": {
+    "output": "<2027-0‸1-28 Thu>\n"
+  },
+  "S-UP: timestamp time": {
+    "output": "<2026-12-28 Mon 10:0‸5>\n"
+  },
+  "S-UP: inactive timestamp": {
+    "output": "[2026-12-2‸9 Tue]\n"
+  },
+  "S-UP: timestamp in a heading": {
+    "output": "* TODO [#B] call <2026-12-2‸9 Tue>\n"
+  },
+  "S-UP: planning line": {
+    "output": "* A\nSCHEDULED: <2026-12-2‸9 Tue>\n"
+  },
+  "S-UP: heading with a priority": {
+    "output": "* TODO [#A] A‸\n",
+    "message": "Priority of current item set to A"
+  },
+  "S-UP: heading without a priority": {
+    "output": "* [#B] A‸\n",
+    "message": "Priority of current item set to B"
+  },
+  "S-UP: heading at the highest priority": {
+    "output": "* A‸\n",
+    "message": "Priority removed"
+  },
+  "S-UP: item, shift select off": {
+    "output": "‸- a\n- b\n"
+  },
+  "S-UP: first item, shift select off": {
+    "output": "‸- a\n- b\n",
+    "error": "On first item"
+  },
+  "S-UP: timestamp, shift select always": {
+    "output": "<2026-12-2‸9 Tue>\n"
+  },
+  "S-UP: heading, shift select on": {
+    "output": "* [#A] A‸\n",
+    "message": "Priority of current item set to A"
+  },
+  "S-DOWN: timestamp day": {
+    "output": "<2026-12-2‸7 Sun>\n"
+  },
+  "S-DOWN: timestamp year": {
+    "output": "<202‸5-12-28 Sun>\n"
+  },
+  "S-DOWN: heading with a priority": {
+    "output": "* [#C] A‸\n",
+    "message": "Priority of current item set to C"
+  },
+  "S-DOWN: heading without a priority": {
+    "output": "* TODO [#B] A‸\n",
+    "message": "Priority of current item set to B"
+  },
+  "S-DOWN: heading at the lowest priority": {
+    "output": "* A‸\n",
+    "message": "Priority removed"
+  },
+  "S-DOWN: item, shift select off": {
+    "output": "- a\n‸- b\n"
+  },
+  "S-LEFT: timestamp": {
+    "output": "<2026-12-2‸7 Sun>\n"
+  },
+  "S-LEFT: timestamp in a heading": {
+    "output": "* TODO call <2026-12-2‸7 Sun>\n"
+  },
+  "S-LEFT: todo heading": {
+    "output": "* A‸\n",
+    "message": "TODO state changed to "
+  },
+  "S-LEFT: done heading": {
+    "output": "* TODO A‸\n",
+    "message": "TODO state changed to TODO"
+  },
+  "S-LEFT: plain heading": {
+    "output": "* DONE A‸\n",
+    "message": "TODO state changed to DONE"
+  },
+  "S-LEFT: timestamp, shift select always": {
+    "output": "[2025-12-3‸1 Wed]\n"
+  },
+  "S-RIGHT: timestamp": {
+    "output": "<2027-01-0‸1 Fri>\n"
+  },
+  "S-RIGHT: timestamp in a heading": {
+    "output": "* TODO call <2026-12-2‸9 Tue>\n"
+  },
+  "S-RIGHT: todo heading": {
+    "output": "* DONE A‸\n",
+    "message": "TODO state changed to DONE"
+  },
+  "S-RIGHT: done heading": {
+    "output": "* A‸\n",
+    "message": "TODO state changed to "
+  },
+  "S-RIGHT: plain heading": {
+    "output": "* TODO A‸\n",
+    "message": "TODO state changed to TODO"
+  },
+  "S-RIGHT: heading with tags": {
+    "output": "* TODO A‸                                                                  :x:\n",
+    "message": "TODO state changed to TODO"
+  },
+  "S-RIGHT: heading under a counting parent": {
+    "output": "* P [1/1]\n** DONE A‸\n",
+    "message": "TODO state changed to DONE"
+  },
+  "S-RIGHT: heading, shift select on": {
+    "output": "* DONE A‸\n",
+    "message": "TODO state changed to DONE"
+  },
+  "C-c C-c: unchecked box": {
+    "output": "- [X] a‸\n"
+  },
+  "C-c C-c: checked box": {
+    "output": "- [ ] a‸\n"
+  },
+  "C-c C-c: box under a counting heading": {
+    "output": "* P [1/2]\n- [X] a‸\n- [ ] b\n"
+  },
+  "C-c C-c: box under a counting item": {
+    "output": "- [X] p [1/1]\n  - [X] a‸\n"
+  },
+  "C-c C-c: item without a box repairs numbering": {
+    "output": "1. a\n2. b‸\n"
+  },
+  "C-c C-c: item without a box repairs bullets": {
+    "output": "- a\n- b‸\n"
+  },
+  "C-c C-c: item without a box refreshes the count": {
+    "output": "* P [0/1]\n- [ ] a\n- b‸\n"
+  },
+  "C-c C-c: second line of an item": {
+    "output": "- [ ] a\n  more‸\n",
+    "error": "‘C-c C-c’ can do nothing useful here"
+  },
+  "C-c C-c: cookie on a heading": {
+    "output": "* P [1/2]‸\n** TODO a\n** DONE b\n"
+  },
+  "C-c C-c: cookie on an item": {
+    "output": "- [ ] p [1/1]‸\n  - [X] a\n"
+  },
+  "C-c C-c: cookie that is right on a heading": {
+    "output": "* P [1/‸2]\n** TODO a\n** DONE b\n"
+  },
+  "C-c C-c: cookie that is right on an item": {
+    "output": "- [X] p [1/1]‸\n  - [X] a\n"
+  },
+  "C-c C-c: cookie counting boxes on a heading": {
+    "output": "* P [1/2]‸ more\n- [ ] a\n- [X] b\n"
+  },
+  "C-c C-c: cookie counting boxes that is right": {
+    "output": "* P [1/2]‸ more\n- [ ] a\n- [X] b\n"
+  },
+  "C-c C-c: start of a cookie": {
+    "output": "* P ‸[0/1]\n** TODO a\n"
+  },
+  "C-c C-c: start of a box cookie": {
+    "output": "* P ‸[0/1]\n- [ ] a\n"
+  },
+  "C-c C-c: percent cookie": {
+    "output": "* P [100%]‸ more\n** DONE a\n"
+  },
+  "C-c C-c: second of two cookies": {
+    "output": "* P [1/2] [50%]‸\n** DONE a\n** TODO b\n"
+  },
+  "C-c C-c: table": {
+    "output": "| a   | b |\n| ‸ccc | d |\n"
+  },
+  "C-c C-c: table in an item": {
+    "output": "- a\n  | x    | y |\n  | ‸long | z |\n"
+  },
+  "C-c C-c: timestamp with the wrong day": {
+    "output": "<2026-12-28 Mon‸>\n"
+  },
+  "C-c C-c: timestamp in a table": {
+    "output": "| <2026-12-28 Mon‸> | b |\n| c | d |\n"
+  },
+  "C-c C-c: timestamp in a box item": {
+    "output": "- [ ] a <2026-12-28 Mon‸>\n"
+  },
+  "C-c C-c: timestamp in a heading": {
+    "output": "* TODO a <2026-12-28 Mon‸>\n"
+  },
+  "C-c C-c: paragraph": {
+    "output": "just text‸\n",
+    "error": "‘C-c C-c’ can do nothing useful here"
+  },
+  "TAB: table": {
+    "output": "| a   | ‸b |\n| ccc | d |\n"
+  },
+  "TAB: last field": {
+    "output": "| a | b |\n| ‸  |   |\n"
+  },
+  "S-TAB: table": {
+    "output": "| ‸a   | b |\n| ccc | d |\n"
+  },
+  "RET: table": {
+    "output": "| a   | b |\n| ‸ccc | d |\n"
+  },
+  "RET: last row": {
+    "output": "| a | b |\n|   | ‸  |\n"
+  }
+}

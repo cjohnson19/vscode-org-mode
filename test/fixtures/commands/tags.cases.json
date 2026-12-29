@@ -1,0 +1,214 @@
+[
+ {
+  "name": "set: on a plain heading",
+  "command": "setTags",
+  "args": [
+   [
+    "a",
+    "b"
+   ]
+  ],
+  "form": "(save-excursion (org-back-to-heading) (org-set-tags '(\"a\" \"b\")))",
+  "input": "* Tit‸le\n"
+ },
+ {
+  "name": "set: from the body",
+  "command": "setTags",
+  "args": [
+   [
+    "a"
+   ]
+  ],
+  "form": "(save-excursion (org-back-to-heading) (org-set-tags '(\"a\")))",
+  "input": "* Title\nbody‸\n"
+ },
+ {
+  "name": "set: nested entry",
+  "command": "setTags",
+  "args": [
+   [
+    "x"
+   ]
+  ],
+  "form": "(save-excursion (org-back-to-heading) (org-set-tags '(\"x\")))",
+  "input": "* A\n** B\ntext‸\n** C\n"
+ },
+ {
+  "name": "set: replaces tags",
+  "command": "setTags",
+  "args": [
+   [
+    "c"
+   ]
+  ],
+  "form": "(save-excursion (org-back-to-heading) (org-set-tags '(\"c\")))",
+  "input": "* TODO [#A] Title                                                       :a:b:\n‸body\n"
+ },
+ {
+  "name": "set: removes tags",
+  "command": "setTags",
+  "args": [
+   []
+  ],
+  "form": "(save-excursion (org-back-to-heading) (org-set-tags nil))",
+  "input": "* Title‸                                                                :a:b:\n"
+ },
+ {
+  "name": "set: cursor at end of line",
+  "command": "setTags",
+  "args": [
+   [
+    "a"
+   ]
+  ],
+  "form": "(save-excursion (org-back-to-heading) (org-set-tags '(\"a\")))",
+  "input": "* Title‸\n"
+ },
+ {
+  "name": "set: cursor in tags",
+  "command": "setTags",
+  "args": [
+   [
+    "a",
+    "b",
+    "c"
+   ]
+  ],
+  "form": "(save-excursion (org-back-to-heading) (org-set-tags '(\"a\" \"b\" \"c\")))",
+  "input": "* Title                                                                :a‸:b:\n",
+  "cursor": false
+ },
+ {
+  "name": "set: long title pushes tags out",
+  "command": "setTags",
+  "args": [
+   [
+    "tag"
+   ]
+  ],
+  "form": "(save-excursion (org-back-to-heading) (org-set-tags '(\"tag\")))",
+  "input": "* A very long title that runs all the way out to the column where tags go and past‸\n"
+ },
+ {
+  "name": "set: no trailing newline",
+  "command": "setTags",
+  "args": [
+   [
+    "a"
+   ]
+  ],
+  "form": "(save-excursion (org-back-to-heading) (org-set-tags '(\"a\")))",
+  "input": "* Tit‸le"
+ },
+ {
+  "name": "set: before the first heading",
+  "command": "setTags",
+  "args": [
+   [
+    "a"
+   ]
+  ],
+  "form": "(save-excursion (org-back-to-heading) (org-set-tags '(\"a\")))",
+  "input": "intro‸\n* A\n"
+ },
+ {
+  "name": "set: special characters",
+  "command": "setTags",
+  "args": [
+   [
+    "@home",
+    "a_b",
+    "x#1",
+    "50%"
+   ]
+  ],
+  "form": "(save-excursion (org-back-to-heading) (org-set-tags '(\"@home\" \"a_b\" \"x#1\" \"50%\")))",
+  "input": "* Tit‸le\n"
+ },
+ {
+  "name": "set: empty title",
+  "command": "setTags",
+  "args": [
+   [
+    "a"
+   ]
+  ],
+  "form": "(save-excursion (org-back-to-heading) (org-set-tags '(\"a\")))",
+  "input": "* ‸\n",
+  "cursor": false
+ },
+ {
+  "name": "set: commented heading",
+  "command": "setTags",
+  "args": [
+   [
+    "a"
+   ]
+  ],
+  "form": "(save-excursion (org-back-to-heading) (org-set-tags '(\"a\")))",
+  "input": "* COMMENT Tit‸le\n"
+ },
+ {
+  "name": "region: every heading",
+  "command": "setTags",
+  "args": [
+   [
+    "x"
+   ]
+  ],
+  "form": "(org-map-entries (lambda () (org-set-tags '(\"x\"))) nil 'region)",
+  "input": "⁁* A\n** B :old:\ntext\n‸* C\n"
+ },
+ {
+  "name": "configured column",
+  "command": "setTags",
+  "args": [
+   [
+    "a"
+   ]
+  ],
+  "form": "(save-excursion (org-back-to-heading) (org-set-tags '(\"a\")))",
+  "input": "* Tit‸le\n",
+  "vars": {
+   "org-tags-column": "-40"
+  },
+  "config": {
+   "tagsColumn": -40
+  }
+ },
+ {
+  "name": "positive column",
+  "command": "setTags",
+  "args": [
+   [
+    "a"
+   ]
+  ],
+  "form": "(save-excursion (org-back-to-heading) (org-set-tags '(\"a\")))",
+  "input": "* Tit‸le\n",
+  "vars": {
+   "org-tags-column": "30"
+  },
+  "config": {
+   "tagsColumn": 30
+  }
+ },
+ {
+  "name": "zero column",
+  "command": "setTags",
+  "args": [
+   [
+    "a",
+    "b"
+   ]
+  ],
+  "form": "(save-excursion (org-back-to-heading) (org-set-tags '(\"a\" \"b\")))",
+  "input": "* Tit‸le\n",
+  "vars": {
+   "org-tags-column": "0"
+  },
+  "config": {
+   "tagsColumn": 0
+  }
+ }
+]

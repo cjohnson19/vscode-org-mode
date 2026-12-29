@@ -1,0 +1,7 @@
+x^2 and y_i and H_{2}O and e^{i\pi} and a^(n+1) and z_*.
+Not scripts: _lead and ^lead, a _ b, a ^ b.
+a_b_c, x^+2, x^-1, x_1.5, x_{a{b}c}, x_{a{b{c}d}e}, x_{a{b{c{d}}}}
+\alpha \beta{} \gamma, \Delta\epsilon \nbsp{}x \unknownentity \there4 \sup2 \frac12
+\alpha2 \alphax \alpha.\ \_ \_  x \- \to \rarr \copy \amp \lt \gt
+Entities at end \alpha
+\alpha

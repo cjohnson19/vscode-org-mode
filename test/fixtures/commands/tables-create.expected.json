@@ -1,0 +1,161 @@
+{
+  "create: on an empty line": {
+    "output": "‸|   |   |   |   |   |\n|---+---+---+---+---|\n|   |   |   |   |   |\n\n"
+  },
+  "create: in an empty text": {
+    "output": "‸|   |   |   |   |   |\n|---+---+---+---+---|\n|   |   |   |   |   |\n"
+  },
+  "create: at the end without a newline": {
+    "output": "text\n‸|   |   |   |   |   |\n|---+---+---+---+---|\n|   |   |   |   |   |\n"
+  },
+  "create: on a blank indented line": {
+    "output": "text\n‸   |   |   |   |   |   |\n   |---+---+---+---+---|\n   |   |   |   |   |   |\n   \nmore\n"
+  },
+  "create: in the middle of a blank line": {
+    "output": "‸  |   |   |   |   |   |\n  |---+---+---+---+---|\n  |   |   |   |   |   |\n    \n"
+  },
+  "create: after text on a line": {
+    "output": "‸some text\n|---+---+---+---+---|\n|   |   |   |   |   |\n|   |   |   |   |   |\n\nmore\n"
+  },
+  "create: in the middle of text": {
+    "output": "‸some\n|---+---+---+---+---|\n|   |   |   |   |   |\n|   |   |   |   |   |\n text\nmore\n"
+  },
+  "create: one row": {
+    "output": "‸|   |   |   |\n\n"
+  },
+  "create: three rows": {
+    "output": "‸|   |   |\n|---+---|\n|   |   |\n|   |   |\n\n"
+  },
+  "create: one cell": {
+    "output": "‸|   |\n\n"
+  },
+  "create: spaces in the size": {
+    "output": "‸|   |   |   |\n|---+---+---|\n|   |   |   |\n\n"
+  },
+  "create: under a table": {
+    "output": "| a |   |\n‸|   |   |\n|---+---|\n|   |   |\n\n"
+  },
+  "create: above a table": {
+    "output": "‸|   |   |\n|---+---|\n|   |   |\n\n| a |\n"
+  },
+  "create: between text": {
+    "output": "before\n‸|   |   |\n|---+---|\n|   |   |\n\nafter\n"
+  },
+  "create: under a heading": {
+    "output": "* H\n‸|   |   |\n|---+---|\n|   |   |\n\n"
+  },
+  "convert: spaces": {
+    "output": "| ‸a | b | c |\n| d | e | f |\n"
+  },
+  "convert: region ends mid line": {
+    "output": "| ‸a | b | c |\n| d | e | f |\n"
+  },
+  "convert: region starts mid line": {
+    "output": "| ‸a | b | c |\n| d | e | f |\n"
+  },
+  "convert: no final newline": {
+    "output": "| ‸a | b | c |\n| d | e | f |\n"
+  },
+  "convert: point before mark": {
+    "output": "| ‸a | b | c |\n| d | e | f |\n"
+  },
+  "convert: several spaces": {
+    "output": "| ‸a | b | c |\n| d | e | f |\n"
+  },
+  "convert: leading and trailing spaces": {
+    "output": "‸| a | b | c |\n| d | e | f |\n"
+  },
+  "convert: tabs": {
+    "output": "| ‸a | b c | d |\n| e | f   | g |\n"
+  },
+  "convert: tab in only one line": {
+    "output": "| ‸a | b | c |\n| d | e | f |\n"
+  },
+  "convert: commas": {
+    "output": "‸| a | b c | d |\n| e | f   | g |\n"
+  },
+  "convert: comma in only one line": {
+    "output": "| ‸a,b | c |   |\n| d   | e | f |\n"
+  },
+  "convert: quoted csv": {
+    "output": "‸| a, b  | c |\n| d \"e\" | f |\n"
+  },
+  "convert: csv with empty fields": {
+    "output": "‸| a |   | c |\n|   | e |   |\n"
+  },
+  "convert: csv with spaces around": {
+    "output": "‸| a | b |\n| c | d |\n"
+  },
+  "convert: empty line inside": {
+    "output": "| ‸a | b |\n|   |   |\n| c | d |\n"
+  },
+  "convert: single line": {
+    "output": "| ‸a | b | c |\n"
+  },
+  "convert: single word": {
+    "output": "| ‸abc |\n"
+  },
+  "convert: numbers": {
+    "output": "| ‸name  |  1 |\n| other | 22 |\n"
+  },
+  "convert: text around": {
+    "output": "before\n| ‸a | b |\n| c | d |\nafter\n"
+  },
+  "convert: under a table": {
+    "output": "| x | y |\n| ‸a | b |\n| c | d |\n"
+  },
+  "convert: indented": {
+    "output": "‸| a | b |\n| c | d |\n"
+  },
+  "convert: forced comma": {
+    "output": "‸| a b | c d |\n| e f | g h |\n"
+  },
+  "convert: forced tab": {
+    "output": "| ‸a b | c,d |\n| e f | g,h |\n"
+  },
+  "convert: two or more spaces": {
+    "output": "| ‸a b | c d |\n| e f | g h |\n"
+  },
+  "convert: regexp separator": {
+    "output": "| ‸a | b | c |\n| d | e | f |\n"
+  },
+  "convert: tab and space mix": {
+    "output": "| ‸a | b | c |\n| d | e | f |\n"
+  },
+  "create: on a blank line under an indented table": {
+    "output": "  | a |   |\n‸  |   |   |\n  |---+---|\n  |   |   |\n  \n"
+  },
+  "create: many columns": {
+    "output": "‸|   |   |   |   |   |   |   |   |   |   |   |   |\n\n"
+  },
+  "convert: above a table": {
+    "output": "| ‸a | b |\n| c | d |\n| x | y |\n"
+  },
+  "convert: csv matching its aligned form, no final newline": {
+    "output": "‸| a | b |\n| c | d |\n"
+  },
+  "convert: region of one empty line": {
+    "output": "x\n|‸|\ny\n"
+  },
+  "convert: tabs with empty fields": {
+    "output": "| ‸a |   | c |\n|   | b |   |\n"
+  },
+  "convert: leading tab": {
+    "output": "| ‸  | a | b |\n|   | c | d |\n"
+  },
+  "convert: quotes without commas": {
+    "output": "| ‸\"a | b\" | c |\n| \"d | e\" | f |\n"
+  },
+  "convert: csv with an unclosed quote": {
+    "output": "‸| \"a | b |\n| c  | d |\n"
+  },
+  "convert: csv with an empty last line": {
+    "output": "‸| a | b |\n| c | d |\n\n"
+  },
+  "convert: csv with an empty line inside": {
+    "output": "‸| a | b |\n|   |   |\n| c | d |\n"
+  },
+  "convert: spaces with an empty last line": {
+    "output": "| ‸a | b |\n| c | d |\n|   |   |\n"
+  }
+}

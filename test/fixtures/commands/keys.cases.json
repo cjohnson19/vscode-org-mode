@@ -1,0 +1,686 @@
+[
+  {
+    "name": "M-RET: item",
+    "command": "metaReturn",
+    "form": "(org-meta-return)",
+    "input": "- a\n- b‸\n"
+  },
+  {
+    "name": "M-RET: item body line",
+    "command": "metaReturn",
+    "form": "(org-meta-return)",
+    "input": "- a\n  more‸\n- b\n"
+  },
+  {
+    "name": "M-RET: numbered item",
+    "command": "metaReturn",
+    "form": "(org-meta-return)",
+    "input": "1. a‸\n2. b\n"
+  },
+  {
+    "name": "M-RET: heading",
+    "command": "metaReturn",
+    "form": "(org-meta-return)",
+    "input": "* A\n** B‸\n"
+  },
+  {
+    "name": "M-RET: heading with body",
+    "command": "metaReturn",
+    "form": "(org-meta-return)",
+    "input": "* A‸\nbody\n* B\n"
+  },
+  {
+    "name": "M-RET: body text",
+    "command": "metaReturn",
+    "form": "(org-meta-return)",
+    "input": "* A\nbody‸\n"
+  },
+  {
+    "name": "M-S-RET: checkbox item",
+    "command": "shiftMetaReturn",
+    "form": "(org-insert-todo-heading nil)",
+    "input": "- [X] a‸\n"
+  },
+  {
+    "name": "M-S-RET: plain item",
+    "command": "shiftMetaReturn",
+    "form": "(org-insert-todo-heading nil)",
+    "input": "- a‸\n"
+  },
+  {
+    "name": "M-S-RET: heading",
+    "command": "shiftMetaReturn",
+    "form": "(org-insert-todo-heading nil)",
+    "input": "* TODO a‸\n"
+  },
+  {
+    "name": "M-S-RET: heading without keyword",
+    "command": "shiftMetaReturn",
+    "form": "(org-insert-todo-heading nil)",
+    "input": "* A\n** b‸\n"
+  },
+  {
+    "name": "M-S-RET: done heading",
+    "command": "shiftMetaReturn",
+    "form": "(org-insert-todo-heading nil)",
+    "input": "* DONE a‸\n"
+  },
+  {
+    "name": "M-S-RET: heading under a counting parent",
+    "command": "shiftMetaReturn",
+    "form": "(org-insert-todo-heading nil)",
+    "input": "* P [0/1]\n** TODO a‸\n"
+  },
+  {
+    "name": "M-S-RET: heading under a percent parent",
+    "command": "shiftMetaReturn",
+    "form": "(org-insert-todo-heading nil)",
+    "input": "* P [50%]\n** DONE a\n** TODO b‸\n"
+  },
+  {
+    "name": "M-S-RET: item under a counting heading",
+    "command": "shiftMetaReturn",
+    "form": "(org-insert-todo-heading nil)",
+    "input": "* P [1/1]\n- [X] a‸\n"
+  },
+  {
+    "name": "M-S-RET: item under a counting item",
+    "command": "shiftMetaReturn",
+    "form": "(org-insert-todo-heading nil)",
+    "input": "- [ ] p [0/1]\n  - [ ] a‸\n"
+  },
+  {
+    "name": "M-LEFT: table",
+    "command": "metaLeft",
+    "form": "(org-metaleft)",
+    "input": "| a | b‸ | c |\n| 1 | 2 | 3 |\n"
+  },
+  {
+    "name": "M-LEFT: heading",
+    "command": "metaLeft",
+    "form": "(org-metaleft)",
+    "input": "* A\n** B‸\n*** C\n"
+  },
+  {
+    "name": "M-LEFT: top heading",
+    "command": "metaLeft",
+    "form": "(org-metaleft)",
+    "input": "* A‸\n"
+  },
+  {
+    "name": "M-LEFT: item",
+    "command": "metaLeft",
+    "form": "(org-metaleft)",
+    "input": "- a\n  - b‸\n"
+  },
+  {
+    "name": "M-LEFT: item out of a counting item",
+    "command": "metaLeft",
+    "form": "(org-metaleft)",
+    "input": "- [ ] a [0/2]\n  - [ ] b\n  - [ ] c‸\n"
+  },
+  {
+    "name": "M-LEFT: table inside an item",
+    "command": "metaLeft",
+    "form": "(org-metaleft)",
+    "input": "- a\n  - b\n    | x | y‸ |\n"
+  },
+  {
+    "name": "M-RIGHT: table",
+    "command": "metaRight",
+    "form": "(org-metaright)",
+    "input": "| a‸ | b | c |\n| 1 | 2 | 3 |\n"
+  },
+  {
+    "name": "M-RIGHT: heading",
+    "command": "metaRight",
+    "form": "(org-metaright)",
+    "input": "* A\n** B‸\n*** C\n"
+  },
+  {
+    "name": "M-RIGHT: item",
+    "command": "metaRight",
+    "form": "(org-metaright)",
+    "input": "- a\n- b‸\n"
+  },
+  {
+    "name": "M-RIGHT: item into a counting item",
+    "command": "metaRight",
+    "form": "(org-metaright)",
+    "input": "- [ ] a [0/1]\n  - [ ] b\n- [X] c‸\n"
+  },
+  {
+    "name": "M-RIGHT: item under a counting heading",
+    "command": "metaRight",
+    "form": "(org-metaright)",
+    "input": "* P [1/2]\n- [ ] a\n- [X] b‸\n"
+  },
+  {
+    "name": "M-RIGHT: first item",
+    "command": "metaRight",
+    "form": "(org-metaright)",
+    "input": "- a‸\n- b\n"
+  },
+  {
+    "name": "M-UP: table",
+    "command": "metaUp",
+    "form": "(org-metaup)",
+    "input": "| a | b |\n| 1‸ | 2 |\n"
+  },
+  {
+    "name": "M-UP: heading",
+    "command": "metaUp",
+    "form": "(org-metaup)",
+    "input": "* A\nbody a\n* B‸\nbody b\n"
+  },
+  {
+    "name": "M-UP: first heading",
+    "command": "metaUp",
+    "form": "(org-metaup)",
+    "input": "* A‸\n* B\n"
+  },
+  {
+    "name": "M-UP: item",
+    "command": "metaUp",
+    "form": "(org-metaup)",
+    "input": "- a\n- b‸\n  more\n"
+  },
+  {
+    "name": "M-UP: numbered item",
+    "command": "metaUp",
+    "form": "(org-metaup)",
+    "input": "1. a\n2. b‸\n"
+  },
+  {
+    "name": "M-DOWN: table",
+    "command": "metaDown",
+    "form": "(org-metadown)",
+    "input": "| a‸ | b |\n| 1 | 2 |\n"
+  },
+  {
+    "name": "M-DOWN: heading",
+    "command": "metaDown",
+    "form": "(org-metadown)",
+    "input": "* A‸\n** A1\n* B\n"
+  },
+  {
+    "name": "M-DOWN: item",
+    "command": "metaDown",
+    "form": "(org-metadown)",
+    "input": "- a‸\n- b\n"
+  },
+  {
+    "name": "M-DOWN: last item",
+    "command": "metaDown",
+    "form": "(org-metadown)",
+    "input": "- a\n- b‸\n"
+  },
+  {
+    "name": "M-S-LEFT: table",
+    "command": "shiftMetaLeft",
+    "form": "(org-shiftmetaleft)",
+    "input": "| a | b‸ | c |\n| 1 | 2 | 3 |\n"
+  },
+  {
+    "name": "M-S-LEFT: heading",
+    "command": "shiftMetaLeft",
+    "form": "(org-shiftmetaleft)",
+    "input": "* A\n** B‸\n*** C\n"
+  },
+  {
+    "name": "M-S-LEFT: item",
+    "command": "shiftMetaLeft",
+    "form": "(org-shiftmetaleft)",
+    "input": "- a\n  - b‸\n    - c\n"
+  },
+  {
+    "name": "M-S-RIGHT: table",
+    "command": "shiftMetaRight",
+    "form": "(org-shiftmetaright)",
+    "input": "| a | b‸ |\n| 1 | 2 |\n"
+  },
+  {
+    "name": "M-S-RIGHT: heading",
+    "command": "shiftMetaRight",
+    "form": "(org-shiftmetaright)",
+    "input": "* A\n** B‸\n*** C\n"
+  },
+  {
+    "name": "M-S-RIGHT: item",
+    "command": "shiftMetaRight",
+    "form": "(org-shiftmetaright)",
+    "input": "- a\n- b‸\n  - c\n"
+  },
+  {
+    "name": "M-S-UP: table",
+    "command": "shiftMetaUp",
+    "form": "(org-shiftmetaup)",
+    "input": "| a | b |\n| 1‸ | 2 |\n| 3 | 4 |\n"
+  },
+  {
+    "name": "M-S-DOWN: table",
+    "command": "shiftMetaDown",
+    "form": "(org-shiftmetadown)",
+    "input": "| a | b |\n| 1‸ | 2 |\n"
+  },
+  {
+    "name": "S-UP: timestamp day",
+    "command": "shiftUp",
+    "form": "(org-shiftup)",
+    "input": "<2026-12-2‸8 Mon>\n"
+  },
+  {
+    "name": "S-UP: timestamp month",
+    "command": "shiftUp",
+    "form": "(org-shiftup)",
+    "input": "<2026-1‸2-28 Mon>\n"
+  },
+  {
+    "name": "S-UP: timestamp time",
+    "command": "shiftUp",
+    "form": "(org-shiftup)",
+    "input": "<2026-12-28 Mon 10:0‸0>\n"
+  },
+  {
+    "name": "S-UP: inactive timestamp",
+    "command": "shiftUp",
+    "form": "(org-shiftup)",
+    "input": "[2026-12-2‸8 Mon]\n"
+  },
+  {
+    "name": "S-UP: timestamp in a heading",
+    "command": "shiftUp",
+    "form": "(org-shiftup)",
+    "input": "* TODO [#B] call <2026-12-2‸8 Mon>\n"
+  },
+  {
+    "name": "S-UP: planning line",
+    "command": "shiftUp",
+    "form": "(org-shiftup)",
+    "input": "* A\nSCHEDULED: <2026-12-2‸8 Mon>\n"
+  },
+  {
+    "name": "S-UP: heading with a priority",
+    "command": "shiftUp",
+    "form": "(org-shiftup)",
+    "input": "* TODO [#B] A‸\n"
+  },
+  {
+    "name": "S-UP: heading without a priority",
+    "command": "shiftUp",
+    "form": "(org-shiftup)",
+    "input": "* A‸\n"
+  },
+  {
+    "name": "S-UP: heading at the highest priority",
+    "command": "shiftUp",
+    "form": "(org-shiftup)",
+    "input": "* [#A] A‸\n"
+  },
+  {
+    "name": "S-UP: item, shift select off",
+    "command": "shiftUp",
+    "form": "(org-shiftup)",
+    "input": "- a\n- b‸\n",
+    "vars": {
+      "org-support-shift-select": "nil"
+    },
+    "config": {
+      "supportShiftSelect": false
+    }
+  },
+  {
+    "name": "S-UP: first item, shift select off",
+    "command": "shiftUp",
+    "form": "(org-shiftup)",
+    "input": "- a‸\n- b\n",
+    "vars": {
+      "org-support-shift-select": "nil"
+    },
+    "config": {
+      "supportShiftSelect": false
+    }
+  },
+  {
+    "name": "S-UP: timestamp, shift select always",
+    "command": "shiftUp",
+    "form": "(org-shiftup)",
+    "input": "<2026-12-2‸8 Mon>\n",
+    "vars": {
+      "org-support-shift-select": "'always"
+    },
+    "config": {
+      "supportShiftSelect": "always"
+    }
+  },
+  {
+    "name": "S-UP: heading, shift select on",
+    "command": "shiftUp",
+    "form": "(org-shiftup)",
+    "input": "* [#B] A‸\n",
+    "vars": {
+      "org-support-shift-select": "t"
+    },
+    "config": {
+      "supportShiftSelect": true
+    }
+  },
+  {
+    "name": "S-DOWN: timestamp day",
+    "command": "shiftDown",
+    "form": "(org-shiftdown)",
+    "input": "<2026-12-2‸8 Mon>\n"
+  },
+  {
+    "name": "S-DOWN: timestamp year",
+    "command": "shiftDown",
+    "form": "(org-shiftdown)",
+    "input": "<202‸6-12-28 Mon>\n"
+  },
+  {
+    "name": "S-DOWN: heading with a priority",
+    "command": "shiftDown",
+    "form": "(org-shiftdown)",
+    "input": "* [#B] A‸\n"
+  },
+  {
+    "name": "S-DOWN: heading without a priority",
+    "command": "shiftDown",
+    "form": "(org-shiftdown)",
+    "input": "* TODO A‸\n"
+  },
+  {
+    "name": "S-DOWN: heading at the lowest priority",
+    "command": "shiftDown",
+    "form": "(org-shiftdown)",
+    "input": "* [#C] A‸\n"
+  },
+  {
+    "name": "S-DOWN: item, shift select off",
+    "command": "shiftDown",
+    "form": "(org-shiftdown)",
+    "input": "- a‸\n- b\n",
+    "vars": {
+      "org-support-shift-select": "nil"
+    },
+    "config": {
+      "supportShiftSelect": false
+    }
+  },
+  {
+    "name": "S-LEFT: timestamp",
+    "command": "shiftLeft",
+    "form": "(org-shiftleft)",
+    "input": "<2026-12-2‸8 Mon>\n"
+  },
+  {
+    "name": "S-LEFT: timestamp in a heading",
+    "command": "shiftLeft",
+    "form": "(org-shiftleft)",
+    "input": "* TODO call <2026-12-2‸8 Mon>\n"
+  },
+  {
+    "name": "S-LEFT: todo heading",
+    "command": "shiftLeft",
+    "form": "(org-shiftleft)",
+    "input": "* TODO A‸\n"
+  },
+  {
+    "name": "S-LEFT: done heading",
+    "command": "shiftLeft",
+    "form": "(org-shiftleft)",
+    "input": "* DONE A‸\n"
+  },
+  {
+    "name": "S-LEFT: plain heading",
+    "command": "shiftLeft",
+    "form": "(org-shiftleft)",
+    "input": "* A‸\n"
+  },
+  {
+    "name": "S-LEFT: timestamp, shift select always",
+    "command": "shiftLeft",
+    "form": "(org-shiftleft)",
+    "input": "[2026-01-0‸1 Thu]\n",
+    "vars": {
+      "org-support-shift-select": "'always"
+    },
+    "config": {
+      "supportShiftSelect": "always"
+    }
+  },
+  {
+    "name": "S-RIGHT: timestamp",
+    "command": "shiftRight",
+    "form": "(org-shiftright)",
+    "input": "<2026-12-3‸1 Thu>\n"
+  },
+  {
+    "name": "S-RIGHT: timestamp in a heading",
+    "command": "shiftRight",
+    "form": "(org-shiftright)",
+    "input": "* TODO call <2026-12-2‸8 Mon>\n"
+  },
+  {
+    "name": "S-RIGHT: todo heading",
+    "command": "shiftRight",
+    "form": "(org-shiftright)",
+    "input": "* TODO A‸\n"
+  },
+  {
+    "name": "S-RIGHT: done heading",
+    "command": "shiftRight",
+    "form": "(org-shiftright)",
+    "input": "* DONE A‸\n"
+  },
+  {
+    "name": "S-RIGHT: plain heading",
+    "command": "shiftRight",
+    "form": "(org-shiftright)",
+    "input": "* A‸\n"
+  },
+  {
+    "name": "S-RIGHT: heading with tags",
+    "command": "shiftRight",
+    "form": "(org-shiftright)",
+    "input": "* A‸                                                                     :x:\n"
+  },
+  {
+    "name": "S-RIGHT: heading under a counting parent",
+    "command": "shiftRight",
+    "form": "(org-shiftright)",
+    "input": "* P [0/1]\n** TODO A‸\n"
+  },
+  {
+    "name": "S-RIGHT: heading, shift select on",
+    "command": "shiftRight",
+    "form": "(org-shiftright)",
+    "input": "* TODO A‸\n",
+    "vars": {
+      "org-support-shift-select": "t"
+    },
+    "config": {
+      "supportShiftSelect": true
+    }
+  },
+  {
+    "name": "C-c C-c: unchecked box",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "- [ ] a‸\n"
+  },
+  {
+    "name": "C-c C-c: checked box",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "- [X] a‸\n"
+  },
+  {
+    "name": "C-c C-c: box under a counting heading",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "* P [0/2]\n- [ ] a‸\n- [ ] b\n"
+  },
+  {
+    "name": "C-c C-c: box under a counting item",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "- [ ] p [0/1]\n  - [ ] a‸\n"
+  },
+  {
+    "name": "C-c C-c: item without a box repairs numbering",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "1. a\n1. b‸\n"
+  },
+  {
+    "name": "C-c C-c: item without a box repairs bullets",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "- a\n+ b‸\n"
+  },
+  {
+    "name": "C-c C-c: item without a box refreshes the count",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "* P [0/0]\n- [ ] a\n- b‸\n"
+  },
+  {
+    "name": "C-c C-c: second line of an item",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "- [ ] a\n  more‸\n"
+  },
+  {
+    "name": "C-c C-c: cookie on a heading",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "* P [0/0‸]\n** TODO a\n** DONE b\n"
+  },
+  {
+    "name": "C-c C-c: cookie on an item",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "- [ ] p [0/0‸]\n  - [X] a\n"
+  },
+  {
+    "name": "C-c C-c: cookie that is right on a heading",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "* P [1/‸2]\n** TODO a\n** DONE b\n"
+  },
+  {
+    "name": "C-c C-c: cookie that is right on an item",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "- [X] p [1/‸1]\n  - [X] a\n"
+  },
+  {
+    "name": "C-c C-c: cookie counting boxes on a heading",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "* P [0/‸0] more\n- [ ] a\n- [X] b\n"
+  },
+  {
+    "name": "C-c C-c: cookie counting boxes that is right",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "* P [1/‸2] more\n- [ ] a\n- [X] b\n"
+  },
+  {
+    "name": "C-c C-c: start of a cookie",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "* P ‸[0/0]\n** TODO a\n"
+  },
+  {
+    "name": "C-c C-c: start of a box cookie",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "* P ‸[0/0]\n- [ ] a\n"
+  },
+  {
+    "name": "C-c C-c: percent cookie",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "* P [‸%] more\n** DONE a\n"
+  },
+  {
+    "name": "C-c C-c: second of two cookies",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "* P [0/0] [5‸%]\n** DONE a\n** TODO b\n"
+  },
+  {
+    "name": "C-c C-c: table",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "| a | b |\n| ccc‸ | d |\n"
+  },
+  {
+    "name": "C-c C-c: table in an item",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "- a\n  | x | y |\n  | long‸ | z |\n"
+  },
+  {
+    "name": "C-c C-c: timestamp with the wrong day",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "<2026-12-28 Tue‸>\n"
+  },
+  {
+    "name": "C-c C-c: timestamp in a table",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "| <2026-12-28 Tue‸> | b |\n| c | d |\n"
+  },
+  {
+    "name": "C-c C-c: timestamp in a box item",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "- [ ] a <2026-12-28 Tue‸>\n"
+  },
+  {
+    "name": "C-c C-c: timestamp in a heading",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "* TODO a <2026-12-28 Tue‸>\n"
+  },
+  {
+    "name": "C-c C-c: paragraph",
+    "command": "ctrlCCtrlC",
+    "form": "(org-ctrl-c-ctrl-c)",
+    "input": "just text‸\n"
+  },
+  {
+    "name": "TAB: table",
+    "command": "tabInTable",
+    "form": "(org-cycle)",
+    "input": "| a‸ | b |\n| ccc | d |\n"
+  },
+  {
+    "name": "TAB: last field",
+    "command": "tabInTable",
+    "form": "(org-cycle)",
+    "input": "| a | b‸ |\n"
+  },
+  {
+    "name": "S-TAB: table",
+    "command": "shiftTabInTable",
+    "form": "(org-shifttab)",
+    "input": "| a | b‸ |\n| ccc | d |\n"
+  },
+  {
+    "name": "RET: table",
+    "command": "returnKey",
+    "form": "(org-return)",
+    "input": "| a‸ | b |\n| ccc | d |\n"
+  },
+  {
+    "name": "RET: last row",
+    "command": "returnKey",
+    "form": "(org-return)",
+    "input": "| a | b‸ |\n"
+  }
+]
