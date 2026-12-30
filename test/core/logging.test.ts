@@ -52,6 +52,17 @@ suite("state logging and notes agree with Emacs", () => {
   test("and ask for a note where Emacs does", () =>
     assert.deepStrictEqual(promptsDiffering("logging"), []));
 
+  test("a note written with CRLF line ends is stored as with LF", () => {
+    const ctx = createContext("* Task\n");
+    const note = addNote(ctx)?.note;
+    assert.ok(note);
+    const written = notePrompt(note) + "one\n\n  two\n";
+    assert.deepStrictEqual(
+      storeNote(ctx, note, written.replace(/\n/g, "\r\n")),
+      storeNote(ctx, note, written),
+    );
+  });
+
   test("a note needs an entry", () => {
     const ctx = createContext("intro\n* Task\n");
     assert.strictEqual(addNote(ctx), undefined);

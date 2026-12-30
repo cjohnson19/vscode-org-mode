@@ -94,7 +94,10 @@ export const notePrompt = ({ purpose, state, previous, about }: LogNote): string
 
 /** The lines of a note without the comment lines it starts with, split as `org-split-string' does. */
 const noteLines = (text: string): string[] => {
-  const written = text.replace(/^(?:# .*\n[ \t\n]*)+/, "").replace(/[ \t]+$/, "");
+  const written = text
+    .replace(/\r\n?/g, "\n")
+    .replace(/^(?:# .*\n[ \t\n]*)+/, "")
+    .replace(/[ \t]+$/, "");
   return written === "" ? [] : written.replace(/^\n/, "").replace(/\n$/, "").split("\n");
 };
 

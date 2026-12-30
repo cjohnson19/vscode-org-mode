@@ -58,10 +58,13 @@ async function closeNote(editor: vscode.TextEditor): Promise<void> {
 export async function finishNote(editor: vscode.TextEditor): Promise<boolean> {
   const session = sessionOf(editor);
   if (session === undefined) return false;
-  const target = await vscode.workspace.openTextDocument(session.uri);
+  const target = await Promise.resolve(
+    vscode.workspace.openTextDocument(session.uri),
+  ).catch(() => undefined);
   // Opening the file may have taken a while, in which it may have been edited.
   const { note } = sessionOf(editor) ?? session;
-  const stored = storeNote(documentContext(target), note, editor.document.getText());
+  const stored =
+    target && storeNote(documentContext(target), note, editor.document.getText());
   if (stored === undefined || !(await editFile(session.uri, stored.changes))) {
     vscode.window.showErrorMessage(
       "The note was not stored: its entry is gone or the file cannot be edited",
