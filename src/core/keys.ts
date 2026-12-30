@@ -34,7 +34,7 @@ import {
   promoteSubtree,
 } from "./structure";
 import {
-  alignTable,
+  alignTableAfterFormulas,
   deleteTableColumn,
   insertTableColumn,
   insertTableRow,
@@ -44,6 +44,7 @@ import {
   moveTableRowDown,
   moveTableRowUp,
 } from "./table-commands";
+import { applyFormulaLine, recalculateTableFromStart } from "./table-recalc";
 import { tableAt } from "./table-state";
 import {
   normalizeTimestamp,
@@ -196,11 +197,14 @@ export const shiftRight: CoreCommand = firstOf(
   atBullet(cycleBulletForward),
 );
 
-/** C-c C-c on a timestamp, a statistics cookie or a table. */
+/** C-c C-c on a line of table formulas, a timestamp, a statistics cookie or a table. */
 export const ctrlCCtrlCInText: CoreCommand = firstOf(
+  applyFormulaLine,
   normalizeTimestamp,
-  updateStatisticsAtCookie,
-  alignTable,
+  // Org knows no cookies in a table field: C-c C-c there is for the table.
+  (ctx) => (tableAt(ctx) ? undefined : updateStatisticsAtCookie(ctx)),
+  recalculateTableFromStart,
+  alignTableAfterFormulas,
 );
 
 /** C-c C-c on the first line of an item: toggles its box, or repairs the list when it has none. */

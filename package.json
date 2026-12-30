@@ -716,6 +716,34 @@
                 "title": "Org: Insert Table Horizontal Line And Move"
             },
             {
+                "command": "org.tableRecalculateLine",
+                "title": "Org: Recalculate Table Line"
+            },
+            {
+                "command": "org.tableRecalculate",
+                "title": "Org: Recalculate Table"
+            },
+            {
+                "command": "org.tableIterate",
+                "title": "Org: Iterate Table"
+            },
+            {
+                "command": "org.tableRecalculateBufferTables",
+                "title": "Org: Recalculate Buffer Tables"
+            },
+            {
+                "command": "org.tableIterateBufferTables",
+                "title": "Org: Iterate Buffer Tables"
+            },
+            {
+                "command": "org.tableRotateRecalcMarks",
+                "title": "Org: Rotate Table Recalculation Marks"
+            },
+            {
+                "command": "org.tableSum",
+                "title": "Org: Sum Table Column Or Rectangle"
+            },
+            {
                 "command": "org.tab",
                 "title": "Org: Tab"
             },
@@ -785,15 +813,15 @@
             },
             {
                 "command": "org.ctrlCMinus",
-                "title": "Org: C-c - in Context"
-            },
-            {
-                "command": "org.ctrlCStar",
-                "title": "Org: C-c * in Context"
+                "title": "Org: Ctrl-C Minus"
             },
             {
                 "command": "org.ctrlCCtrlC",
                 "title": "Org: Ctrl-C Ctrl-C"
+            },
+            {
+                "command": "org.ctrlCStar",
+                "title": "Org: Ctrl-C Star"
             },
             {
                 "command": "org.babelExecuteSrcBlock",
@@ -1484,6 +1512,30 @@
                     "type": "boolean",
                     "default": true,
                     "description": "Whether moving to the next table field skips horizontal lines."
+                },
+                "org.tableDurationCustomFormat": {
+                    "enum": [
+                        "seconds",
+                        "minutes",
+                        "hours",
+                        "days",
+                        "hh:mm"
+                    ],
+                    "default": "hours",
+                    "description": "How a table formula with the `t` flag writes a duration: as a number of seconds, minutes, hours or days, or as hours and minutes."
+                },
+                "org.tableDurationHourZeroPadding": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Whether a table formula writes the hours of a duration with two digits, 08:32:34 rather than 8:32:34."
+                },
+                "org.tableFormulaConstants": {
+                    "type": "object",
+                    "additionalProperties": {
+                        "type": "string"
+                    },
+                    "default": {},
+                    "description": "Constants for table formulas, by name: `{\"c\": \"299792458.\"}` lets a formula say `$c`. A `#+CONSTANTS:` line in the file comes first."
                 },
                 "org.supportShiftSelect": {
                     "enum": [
@@ -2336,16 +2388,6 @@
                 "when": "editorTextFocus && editorLangId == 'org' && !org.atTable"
             },
             {
-                "command": "org.ctrlCStar",
-                "key": "ctrl+alt+o shift+8",
-                "when": "editorTextFocus && editorLangId == 'org' && !org.atTable"
-            },
-            {
-                "command": "org.ctrlCStar",
-                "mac": "ctrl+c shift+8",
-                "when": "editorTextFocus && editorLangId == 'org' && !org.atTable"
-            },
-            {
                 "command": "org.tableHlineAndMove",
                 "key": "ctrl+alt+o enter",
                 "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
@@ -2353,6 +2395,31 @@
             {
                 "command": "org.tableHlineAndMove",
                 "mac": "ctrl+c enter",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
+            },
+            {
+                "command": "org.ctrlCStar",
+                "key": "ctrl+alt+o shift+8",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.ctrlCStar",
+                "mac": "ctrl+c shift+8",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.tableRotateRecalcMarks",
+                "key": "ctrl+shift+3",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
+            },
+            {
+                "command": "org.tableSum",
+                "key": "ctrl+alt+o shift+=",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
+            },
+            {
+                "command": "org.tableSum",
+                "mac": "ctrl+c shift+=",
                 "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
             },
             {
