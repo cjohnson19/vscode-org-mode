@@ -298,5 +298,10 @@
     "ascii": ",----\n| one\n|       \ttwo\n|          three\n|           \n`----\n",
     "latin1": ",----\n| one\n|       \ttwo\n|          three\n|           \n`----\n",
     "utf-8": "┌────\n│ one\n│       \ttwo\n│          three\n│           \n└────\n"
+  },
+  "empty verse block": {
+    "ascii": "Before\n\nAfter\n",
+    "latin1": "Before\n\nAfter\n",
+    "utf-8": "Before\n\nAfter\n"
   }
 }

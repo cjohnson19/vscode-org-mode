@@ -271,5 +271,26 @@
   },
   "smart quotes with special characters": {
     "md": "\n# Table of Contents\n\n\n\n&ldquo;<tag> & &lsquo;x&rsquo;&rdquo; and 5&rsquo; 6&ldquo; tall and &rdquo;a&ldquo;-&rdquo;b&ldquo; (&rdquo;c&ldquo;) &rsquo;tis &rdquo;&rsquo;tis\".\n\n"
+  },
+  "toc with a target": {
+    "md": "\n# Table of Contents\n\n1.  [One](#here)\n    1.  [One one](#org4bb64e2)\n        1.  [Deep](#org4edf8ee)\n2.  [Two](#orgfd8ec39)\n    1.  [Two one](#org4f40dc6)\n\n1.  [One one](#org4bb64e2)\n\n1.  [Two one](#org4f40dc6)\n\n\n<a id=\"here\"></a>\n\n# One\n\n\n<a id=\"org4bb64e2\"></a>\n\n## One one\n\n\n<a id=\"org4edf8ee\"></a>\n\n### Deep\n\n\n<a id=\"orgfd8ec39\"></a>\n\n# Two\n\n\n<a id=\"org4f40dc6\"></a>\n\n## Two one\n\n"
+  },
+  "toc with an unknown target": {
+    "error": "Unable to resolve link; aborting: \"*Nowhere\""
+  },
+  "toc with an unknown target where broken links are marked": {
+    "error": "Unable to resolve link; aborting: \"nowhere\""
+  },
+  "toc with the name of a table as its target": {
+    "md": "\n# Table of Contents\n\n1.  [One](#org5f9e9fb)\n    1.  [Two](#org75af7e9)\n        1.  [Three](#org34fa2e8)\n2.  [Four](#org1a1a091)\n\n\n<a id=\"org5f9e9fb\"></a>\n\n# One\n\n\n<a id=\"org75af7e9\"></a>\n\n## Two\n\n<table id=\"orgff3680c\" border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">a</td>\n</tr>\n</tbody>\n</table>\n\n\n<a id=\"org34fa2e8\"></a>\n\n### Three\n\n\n<a id=\"org1a1a091\"></a>\n\n# Four\n\n1.  [Three](#org34fa2e8)\n\n"
+  },
+  "paths from the root and from home": {
+    "md": "\n# Table of Contents\n\n\n\n<file:///home/test/x.txt> [notes](file:///home/test/notes.md) <file:///home/test/b.md> <file:///abs/c/d.txt> <file:///> <file:///home/test> ![img](/home/test/pic.png) ![img](/pic.png) <../up.txt>\n\n"
+  },
+  "short captions in the lists": {
+    "md": "\n# Table of Contents\n\n\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n<caption class=\"t-above\"><span class=\"table-number\">Table 1:</span> A long table caption</caption>\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">a</td>\n</tr>\n</tbody>\n</table>\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n<caption class=\"t-above\"><span class=\"table-number\">Table 2:</span> No short one</caption>\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">b</td>\n</tr>\n</tbody>\n</table>\n\n    ls\n\n"
+  },
+  "properties without a value": {
+    "md": "\n# Table of Contents\n\n1.  [One](#org0e99c4b)\n\n\n\n<a id=\"org0e99c4b\"></a>\n\n# One\n\n    EMPTY: \n    \n    FULL: x\n\nText\n\n"
   }
 }

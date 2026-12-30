@@ -297,6 +297,37 @@ suite("Export commands", () => {
     }
   });
 
+  test("an export does not replace the file it comes from", async () => {
+    const source = "#+OPTIONS: toc:nil\nSome /text/.\n";
+    const editor = await showOrgFile("notes.txt", source);
+    await vscode.languages.setTextDocumentLanguage(editor.document, "org");
+    const written = await run("org.exportAsciiToFile", { bodyOnly: true });
+    assert.strictEqual(path.basename(written!), "notes.txt.txt");
+    assert.strictEqual(fs.readFileSync(editor.document.uri.fsPath, "utf8"), source);
+  });
+
+  test("exports the subtree at the cursor to Markdown and plain text", async () => {
+    const editor = await showOrgFile(
+      "notes.org",
+      "#+OPTIONS: toc:nil\n* One\nNot this.\n* Two\nOnly *this*.\n",
+    );
+    const select = async () => {
+      const shown = await vscode.window.showTextDocument(editor.document);
+      const at = offsetOf(shown, "Only");
+      shown.selection = new vscode.Selection(at, at);
+    };
+    await select();
+    assert.strictEqual(
+      await run("org.exportMarkdownToBuffer", { subtree: true }),
+      "Only **this**.\n\n",
+    );
+    await select();
+    assert.strictEqual(
+      await run("org.exportAsciiToBuffer", { subtree: true, bodyOnly: true }),
+      "Only *this*.\n",
+    );
+  });
+
   test("the dispatcher runs an entry by its keys", async () => {
     const dispatch = (keys: string) => run("org.exportDispatch", { keys, bodyOnly: true });
     await showOrgText("#+OPTIONS: toc:nil\n* Heading\nSome *bold* text.\n");

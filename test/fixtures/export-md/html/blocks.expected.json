@@ -178,5 +178,8 @@
   },
   "deep tabs in indented example": {
     "md": "\n# Table of Contents\n\n\n\n    one\n          \ttwo\n             three\n\n"
+  },
+  "empty verse block": {
+    "error": "Wrong type argument: arrayp, nil"
   }
 }

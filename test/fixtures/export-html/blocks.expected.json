@@ -178,5 +178,8 @@
   },
   "deep tabs in indented example": {
     "html": "<pre class=\"example\" id=\"orgda4ed7a\">\none\n      \ttwo\n         three\n          \n</pre>\n"
+  },
+  "empty verse block": {
+    "error": "Wrong type argument: arrayp, nil"
   }
 }

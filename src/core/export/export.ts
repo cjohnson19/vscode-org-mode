@@ -44,6 +44,8 @@ export interface ExportSettings {
   options?: Options;
   now?: LocalDateTime;
   file?: { name: string; modified: LocalDateTime | null } | null;
+  /** The home directory; without it a path from `~` stays as written. */
+  home?: string;
   /** Reads the files `#+SETUPFILE:` lines name; without it the lines do nothing. */
   readSetupFile?: SetupReader;
 }
@@ -239,6 +241,7 @@ export function exportAs(
     bodyOnly: settings.bodyOnly ?? false,
     file,
     now,
+    home: settings.home ?? null,
     scratch: {},
   };
   if (subtree) {

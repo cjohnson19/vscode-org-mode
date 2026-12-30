@@ -41,7 +41,7 @@ import { footnoteNumber } from "./footnotes";
 import { getOrdinal, itemNumber } from "./links";
 import { OptionSpec, isOn, keyword, textOf, variable } from "./options";
 import { activateSmartQuotes } from "./smart-quotes";
-import { headlinesToc } from "./toc";
+import { headlinesToc, tocScope } from "./toc";
 import { ExportNode, ancestors } from "./tree";
 import { UTF8_SMART_QUOTES } from "./utf8-quotes";
 
@@ -179,7 +179,7 @@ const keywordLine: Transcoder = (node, _contents, info) => {
   const toc = headlinesToc(node.value);
   if (toc !== null) {
     return justifyElement(
-      buildToc(info, toc.depth, node, toc.local ? node : null),
+      buildToc(info, toc.depth, node, tocScope(toc, node, info)),
       node,
       info,
     );

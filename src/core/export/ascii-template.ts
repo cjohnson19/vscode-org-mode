@@ -89,6 +89,10 @@ const byline = (
   return hasEmail ? `${email}\n\n\n` : "";
 };
 
+/** `upcase`, which leaves the two letters without a capital of their own alone. */
+const upcase = (text: string): string =>
+  text.replace(/[^ıſ]+/g, (run) => run.toUpperCase());
+
 /** `org-ascii-template--document-title`. */
 const documentTitle = (channel: Info): string => {
   const info = withoutNotes(channel);
@@ -117,7 +121,7 @@ const documentTitle = (channel: Info): string => {
     [
       `${line}\n`,
       utf8 ? "" : "\n",
-      fillString(title, titleWidth, info).toUpperCase(),
+      upcase(fillString(title, titleWidth, info)),
       isBlankText(subtitle) ? "" : `\n${fillString(subtitle, titleWidth, info)}`,
       names.length > 0 ? `\n\n${names.join("\n")}` : "",
       `\n${line}`,

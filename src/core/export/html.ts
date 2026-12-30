@@ -67,7 +67,7 @@ import {
   startsColumnGroup,
   startsRowGroup,
 } from "./tables";
-import { headlinesToc, tocEntryTitle } from "./toc";
+import { headlinesToc, tocEntryTitle, tocScope } from "./toc";
 import {
   ExportNode,
   NodeType,
@@ -432,7 +432,7 @@ const keywordLine: Transcoder = (node, _contents, info) => {
   if (node.key !== "TOC") return null;
   if (node.value in LISTINGS) return listOf(LISTINGS[node.value], info);
   const toc = headlinesToc(node.value);
-  return toc && tableOfContents(toc.depth, info, toc.local ? node : null);
+  return toc && tableOfContents(toc.depth, info, tocScope(toc, node, info));
 };
 
 /** `org-html-do-format-code`, without colors: htmlize is an Emacs package. */
@@ -681,9 +681,9 @@ const orgFileAsHtml = (path: string): string => {
   return match ? `${match[1]}.html` : path;
 };
 
-const linkPath = (link: ExportNode): string => {
+const linkPath = (link: ExportNode, info: Info): string => {
   if (link.key !== "file") return encodeUrl(`${link.key}:${link.value}`);
-  const path = orgFileAsHtml(fileUri(link.value));
+  const path = orgFileAsHtml(fileUri(link.value, info));
   if (link.searchOption === null) return path;
   return link.searchOption.startsWith("#")
     ? `${path}${link.searchOption}`
@@ -760,7 +760,7 @@ const link: Transcoder = (node, contents, info) => {
   if (node.key === "info") {
     return `<a href="${infoUrl(node.value)}">${description ?? node.value}</a>`;
   }
-  const path = linkPath(node);
+  const path = linkPath(node, info);
   if (isInlineImage(node, IMAGE_RULES)) return formatImage(path, plist, info);
   if (node.key === "radio") {
     const destination = resolveRadioLink(node, info);

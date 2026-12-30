@@ -41,6 +41,7 @@ const VARS = {
     'user-mail-address': '"test@example.org"',
 };
 const SEPARATOR = '\t';
+const HOME = '/home/test';
 
 // Each variant of a back-end is the EXT-PLIST its export is called with.
 const BACKENDS = {
@@ -96,6 +97,24 @@ function casesFile(backend, area) {
     return path.join(fixtureDir(owner), name + SUFFIX);
 }
 
+function withoutIds(output) {
+    const seen = [];
+    return JSON.stringify(output).replace(/org[0-9a-f]{7}/g, id => {
+        if (!seen.includes(id)) seen.push(id);
+        return `id-${seen.indexOf(id)}`;
+    });
+}
+
+// Emacs draws ids at random: an output that differs from the recorded one in
+// nothing else keeps the recorded one, so that only real changes show.
+function keepingIds(expected, target) {
+    const recorded = fs.existsSync(target) ? JSON.parse(fs.readFileSync(target, 'utf8')) : {};
+    return Object.fromEntries(Object.entries(expected).map(([name, output]) => [
+        name,
+        recorded[name] && withoutIds(recorded[name]) === withoutIds(output) ? recorded[name] : output,
+    ]));
+}
+
 function record(backend, area) {
     const { variants } = BACKENDS[backend];
     const documents = parseCases(fs.readFileSync(casesFile(backend, area), 'utf8'))
@@ -121,7 +140,7 @@ function record(backend, area) {
     const result = spawnSync(
         'emacs',
         ['--batch', '-Q', ...loadPath, '-l', script, input, resultFile],
-        { encoding: 'utf8', maxBuffer: 1 << 30 },
+        { encoding: 'utf8', maxBuffer: 1 << 30, env: { ...process.env, HOME } },
     );
     if (result.error || result.status !== 0) {
         throw new Error(`emacs failed for ${backend} ${area}: ${result.error || result.stderr}`);
@@ -140,7 +159,7 @@ function record(backend, area) {
     }));
     const target = path.join(fixtureDir(backend), `${area}.expected.json`);
     fs.mkdirSync(path.dirname(target), { recursive: true });
-    fs.writeFileSync(target, JSON.stringify(expected, null, 2) + '\n');
+    fs.writeFileSync(target, JSON.stringify(keepingIds(expected, target), null, 2) + '\n');
     fs.rmSync(work, { recursive: true });
     console.log(`${backend} ${area}: ${names.length} cases`);
 }

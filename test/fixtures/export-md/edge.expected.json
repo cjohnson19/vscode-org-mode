@@ -1,0 +1,110 @@
+{
+  "table in a list and a quote": {
+    "md": "\n# Table of Contents\n\n\n\n-   item\n    \n    <table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n    \n    \n    <colgroup>\n    <col  class=\"org-left\" />\n    \n    <col  class=\"org-left\" />\n    </colgroup>\n    <thead>\n    <tr>\n    <th scope=\"col\" class=\"org-left\">a</th>\n    <th scope=\"col\" class=\"org-left\"><b>b</b></th>\n    </tr>\n    </thead>\n    <tbody>\n    <tr>\n    <td class=\"org-left\"><a href=\"https://a.org\">x</a></td>\n    <td class=\"org-left\"><code>c</code></td>\n    </tr>\n    </tbody>\n    </table>\n\n> <table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n> \n> \n> <colgroup>\n> <col  class=\"org-left\" />\n> </colgroup>\n> <tbody>\n> <tr>\n> <td class=\"org-left\">a</td>\n> </tr>\n> </tbody>\n> </table>\n\n"
+  },
+  "table with a caption and a name": {
+    "md": "\n# Table of Contents\n\n\n\n<table id=\"orgab745c8\" border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n<caption class=\"t-above\"><span class=\"table-number\">Table 1:</span> A <i>caption</i> with <a href=\"https://a.org\">x</a></caption>\n\n<colgroup>\n<col  class=\"org-right\" />\n\n<col  class=\"org-right\" />\n</colgroup>\n<thead>\n<tr>\n<th scope=\"col\" class=\"org-right\">a</th>\n<th scope=\"col\" class=\"org-right\">b</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class=\"org-right\">1</td>\n<td class=\"org-right\">2</td>\n</tr>\n</tbody>\n</table>\n\nSee [1](#orgab745c8) and [desc](#orgab745c8).\n\n"
+  },
+  "special and center blocks with contents": {
+    "md": "\n# Table of Contents\n\n1.  [Head](#orgd48c669)\n\n<div class=\"note\" id=\"orgb066643\">\n<p>\nText <b>bold</b> with <a href=\"https://a.org\">x</a> and <a href=\"b.html\">y</a>.\n</p>\n\n<ul class=\"org-ul\">\n<li>a</li>\n<li class=\"on\"><code>[X]</code> b</li>\n</ul>\n\n<div class=\"org-src-container\">\n<pre class=\"src src-sh\">ls -l\n</pre>\n</div>\n\n\n<div id=\"org47b8fba\" class=\"figure\">\n<p><img src=\"a.png\" alt=\"a.png\" />\n</p>\n</div>\n\n</div>\n\n<div class=\"org-center\">\n<p>\nText<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup> with <a href=\"#orgd48c669\">1</a> and <a href=\"#orgd48c669\">desc</a>\n</p>\n</div>\n\n\n<a id=\"orgd48c669\"></a>\n\n# Head\n\n\n# Footnotes\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> A note.\n"
+  },
+  "links to a custom id from html parts": {
+    "md": "<div class=\"org-center\">\n<p>\n<a href=\"#cid\">1</a> <a href=\"#cid\">desc</a>\n</p>\n</div>\n\n\n<a id=\"cid\"></a>\n\n# Head\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\"><a href=\"#cid\">x</a></td>\n</tr>\n</tbody>\n</table>\n\n"
+  },
+  "footnote in a table": {
+    "md": "\n# Table of Contents\n\n\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-left\" />\n\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">a<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup></td>\n<td class=\"org-left\">b</td>\n</tr>\n</tbody>\n</table>\n\nThen<sup><a id=\"fnr.1.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup> and<sup><a id=\"fnr.2\" class=\"footref\" href=\"#fn.2\" role=\"doc-backlink\">2</a></sup>.\n\n\n# Footnotes\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> First.\n\n<sup><a id=\"fn.2\" href=\"#fnr.2\">2</a></sup> Second:\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">t</td>\n</tr>\n</tbody>\n</table>\n\n-   list\n"
+  },
+  "verse block": {
+    "md": "\n# Table of Contents\n\n\n\n<p class=\"verse\">\nOne **two**<br />\n&#xa0;&#xa0;three<br />\n<br />\nfour<br />\n</p>\n\n"
+  },
+  "file link forms": {
+    "md": "\n# Table of Contents\n\n\n\n[x](a b.md) [x](a.md) <a.md> <file:///abs/a.md> <./A.md> <sub/a.md> <a.org.txt> <a.b/c> [up](../x.md)\n\n"
+  },
+  "image forms": {
+    "md": "\n# Table of Contents\n\n\n\n![img](a.png) ![img](./b.jpg) ![img](https://a.org/c.svg) ![img](/d.png)\n\n[![img](a.png)](https://a.org)\n\n[![img](https://a.org/b.png)](a.png)\n\n![img](a.png \"cap **bold** \"q\"\")\n\n"
+  },
+  "shell and elisp links": {
+    "md": "\n# Table of Contents\n\n\n\n[run](shell:ls) [lisp](elisp:(+ 1 2)) [manual](info:org#Top) <help:car> <news:x.y> [f](ftp://x.org)\n\n"
+  },
+  "target and radio target": {
+    "md": "\n# Table of Contents\n\n\n\n<a id=\"orga7c443e\"></a> A target. <a id=\"org06ffe9b\">radio</a> and <a href=\"#org06ffe9b\">radio</a>.\n\n-   <a id=\"orgac91cab\"></a> x\n\n[d](#orga7c443e) [1](#orgac91cab) [d](#orgac91cab)\n\n"
+  },
+  "items that hold blocks first": {
+    "md": "\n# Table of Contents\n\n\n\n-   \\#+begin<sub>src</sub> sh\n    ls\n    \\#+end<sub>src</sub>\n-   | a |\n-   \\#+begin<sub>quote</sub>\n    q\n    \\#+end<sub>quote</sub>\n-   five\n-   [ ] six\n    \n    -   sub\n    \n    after\n\n"
+  },
+  "quote with several elements": {
+    "md": "\n# Table of Contents\n\n\n\n> One\n> \n> -   a\n>     -   b\n> \n>     fixed\n> \n> \\#+begin<sub>quote</sub>\n> nested\n\n\\#+end<sub>quote</sub>\n\n"
+  },
+  "empty quote with a comment": {
+    "error": "Wrong type argument: arrayp, nil"
+  },
+  "empty blocks": {
+    "md": "\n# Table of Contents\n\n\n\n<div class=\"org-center\">\nnil</div>\n\n<div class=\"note\" id=\"org807ac04\">\n\n</div>\n\n"
+  },
+  "empty quote block": {
+    "error": "Wrong type argument: arrayp, nil"
+  },
+  "empty document": {
+    "md": "\n# Table of Contents\n\n\n\n\n"
+  },
+  "empty document in full": {
+    "md": "\n# Table of Contents\n\n\n\n\n"
+  },
+  "only a heading": {
+    "md": "\n# Table of Contents\n\n1.  [Heading](#org7e8487a)\n\n\n<a id=\"org7e8487a\"></a>\n\n# Heading\n\n"
+  },
+  "no newline at the end": {
+    "md": "\n# Table of Contents\n\n\n\ntext\n\n"
+  },
+  "toc in an item": {
+    "md": "\n# Table of Contents\n\n1.  [One](#org159fe50)\n    1.  [Two](#org304659b)\n\n\n<a id=\"org159fe50\"></a>\n\n# One\n\n-   item\n    \n    \n    # Table of Contents\n    \n    1.  [One](#org159fe50)\n\n\n<a id=\"org304659b\"></a>\n\n## Two\n\n"
+  },
+  "levels off": {
+    "md": "\n# Table of Contents\n\n\n\n\n1.  One\n\n    Text\n    \n    1.  Two\n    \n        -   a\n\n"
+  },
+  "low level with blocks": {
+    "md": "\n# Table of Contents\n\n1.  [One](#org2822b2f)\n\n\n\n<a id=\"org2822b2f\"></a>\n\n# One\n\n1.  Two\n\n        a\n        \n        b\n    \n    <table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n    \n    \n    <colgroup>\n    <col  class=\"org-left\" />\n    </colgroup>\n    <tbody>\n    <tr>\n    <td class=\"org-left\">t</td>\n    </tr>\n    </tbody>\n    </table>\n    \n    1.  Three\n    \n        text\n\n"
+  },
+  "subtree": {
+    "error": "Org export aborted.  Unable to resolve link: \"*One\"\nSee ‘org-export-with-broken-links’"
+  },
+  "markdown characters": {
+    "md": "\n# Table of Contents\n\n\n\n1.  text\n2.  other\n\n1986\\\\. A year. + plus - minus > greater < less & amp <b>raw</b> [brackets](paren) \\![img] | pipe ``tilde`tick`` snake<sub>case</sub> a\\*b\\*c &alpha; back/\n\n-   plus\n\n> greater\n\n"
+  },
+  "line starting with markers": {
+    "md": "\n# Table of Contents\n\n\n\nSome text\n\\#hash\n+plus and more\n\n"
+  },
+  "entities and special strings": {
+    "md": "\n# Table of Contents\n\n\n\n&alpha;x &ensp;&nbsp; y &#x2013; z &#x2014; w&#x2026; \\&#x00ad; a  \nb\n\n"
+  },
+  "latex in tables and blocks": {
+    "md": "\n# Table of Contents\n\n\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-left\" />\n\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">\\(x\\)</td>\n<td class=\"org-left\">\\(y\\)</td>\n</tr>\n</tbody>\n</table>\n\n<div class=\"note\" id=\"org0ff2ddb\">\n<p>\n\\[z\\]\n</p>\n\n\\begin{equation}\na\n\\end{equation}\n\n</div>\n\n"
+  },
+  "latex environment with a name": {
+    "md": "\n# Table of Contents\n\n\n\n\\begin{equation}\n\\label{org8d26baf}\na_1\n\\end{equation}\n\nSee [1](#org8d26baf) and [this](#org8d26baf).\n\n"
+  },
+  "captioned source block": {
+    "md": "\n# Table of Contents\n\n\n\n    1  a\n    2  b\n\nSee [1](#org2f40f9e) and [it](#org2f40f9e).\n\n"
+  },
+  "source block with backquotes and tabs": {
+    "md": "\n# Table of Contents\n\n\n\n          a `b`\n    \n    c\n\n"
+  },
+  "inline html export": {
+    "md": "\n# Table of Contents\n\n\n\n<b>x</b> \n\n"
+  },
+  "smart quotes in html parts": {
+    "md": "\n# Table of Contents\n\n\n\n&ldquo;a&rdquo; &rsquo;b&rsquo;\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-left\" />\n\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">&ldquo;a&rdquo;</td>\n<td class=\"org-left\">it&rsquo;s</td>\n</tr>\n</tbody>\n</table>\n\n"
+  },
+  "verbatim forms": {
+    "md": "\n# Table of Contents\n\n\n\n`a` `b` `` ` `` ``a`b`` `` `x` `` ``a``b`` = = `` ls `x` ``\n\n"
+  },
+  "breaks kept": {
+    "md": "\n# Table of Contents\n\n\n\na  \nb  \n\n-   c  \n    d\n\n<p class=\"verse\">\ne<br />\nf<br />\n</p>\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">x</td>\n</tr>\n</tbody>\n</table>\n\n"
+  },
+  "wide setext titles": {
+    "md": "\nTable of Contents\n=================\n\n1.  [日本語 **b** x](#org05aa491):t:\n    1.  [😀 emoji](#org19329a9)\n\n\n<a id=\"org05aa491\"></a>\n\n日本語 **b** [x](https://a.org)     :t:\n============================\n\n\n<a id=\"org19329a9\"></a>\n\n😀 emoji\n-------\n\n"
+  },
+  "planning and clocks": {
+    "md": "\n# Table of Contents\n\n1.  [Task](#orgef739b6)\n\n\n\n<a id=\"orgef739b6\"></a>\n\n# TODO Task\n\n<p><span class=\"timestamp-wrapper\"><span class=\"timestamp-kwd\">SCHEDULED:</span> <span class=\"timestamp\">&lt;2026-01-01 Thu&gt;</span></span></p>\n\n    Effort: 1:00\n\n<p>\n<span class=\"timestamp-wrapper\">\n<span class=\"timestamp-kwd\">CLOCK:</span> <span class=\"timestamp\">[2026-01-01 Thu 10:00]--[2026-01-01 Thu 11:30] </span> <span class=\"timestamp\">(1:30)</span>\n</span>\n</p>\n\n-   a\n    \n    <p>\n    <span class=\"timestamp-wrapper\">\n    <span class=\"timestamp-kwd\">CLOCK:</span> <span class=\"timestamp\">[2026-01-01 Thu 10:00]</span>nil\n    </span>\n    </p>\n\n"
+  }
+}

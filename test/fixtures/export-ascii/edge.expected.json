@@ -1,0 +1,313 @@
+{
+  "table in a footnote with links": {
+    "ascii": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] Table:\n\n a                                 [site] (<https://example.org>) \n------------------------------------------------------------------\n [b] (<https://example.org/long>)  c\n",
+    "latin1": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] Table:\n\n a                                 [site] (<https://example.org>) \n------------------------------------------------------------------\n [b] (<https://example.org/long>)  c\n",
+    "utf-8": "Text[1].\n\n\n\nFootnotes\n─────────\n\n[1] Table:\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n a                                 [site] (<https://example.org>) \n──────────────────────────────────────────────────────────────────\n [b] (<https://example.org/long>)  c                              \n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
+  },
+  "paragraph and table links in a footnote": {
+    "ascii": "See[1] and [a].\n\n\n[a] <https://a.org>\n\n\n\nFootnotes\n_________\n\n[1] About [b] (<https://b.org>) and [a] (<https://a.org>).\n\nSecond paragraph of it, with [c] (<https://c.org>), long enough that it\nhas to be filled to the width of the text.\n",
+    "latin1": "See[1] and [a].\n\n\n[a] <https://a.org>\n\n\n\nFootnotes\n_________\n\n[1] About [b] (<https://b.org>) and [a] (<https://a.org>).\n\nSecond paragraph of it, with [c] (<https://c.org>), long enough that it\nhas to be filled to the width of the text.\n",
+    "utf-8": "See[1] and [a].\n\n\n[a] <https://a.org>\n\n\n\nFootnotes\n─────────\n\n[1] About [b] (<https://b.org>) and [a] (<https://a.org>).\n\nSecond paragraph of it, with [c] (<https://c.org>), long enough that it\nhas to be filled to the width of the text.\n"
+  },
+  "inline footnote with a link": {
+    "ascii": "One[1] and [b].\n\n\n[here] <https://a.org>\n\n[b] <https://b.org>\n\n\n1 H\n===\n\n  Two[2] and again[2].\n\n\n[here] <https://a.org>\n\n\n\nFootnotes\n_________\n\n[1] see [here] or there\n\n[2] named [here]\n",
+    "latin1": "One[1] and [b].\n\n\n[here] <https://a.org>\n\n[b] <https://b.org>\n\n\n1 H\n===\n\n  Two[2] and again[2].\n\n\n[here] <https://a.org>\n\n\n\nFootnotes\n_________\n\n[1] see [here] or there\n\n[2] named [here]\n",
+    "utf-8": "One[1] and [b].\n\n\n[here] <https://a.org>\n\n[b] <https://b.org>\n\n\n1 H\n═══\n\n  Two[2] and again[2].\n\n\n[here] <https://a.org>\n\n\n\nFootnotes\n─────────\n\n[1] see [here] or there\n\n[2] named [here]\n"
+  },
+  "table of one rule": {
+    "ascii": "",
+    "latin1": "",
+    "utf-8": ""
+  },
+  "table of empty cells": {
+    "ascii": "    \n",
+    "latin1": "    \n",
+    "utf-8": "━━━━\n    \n━━━━\n"
+  },
+  "table with only special rows": {
+    "ascii": "",
+    "latin1": "",
+    "utf-8": ""
+  },
+  "table with a marking column": {
+    "ascii": "-------\n a   1 \n b   2 \n c  30 \n",
+    "latin1": "-------\n a   1 \n b   2 \n c  30 \n",
+    "utf-8": "━━━━━━━\n a   1 \n b   2 \n c  30 \n━━━━━━━\n"
+  },
+  "cookies of one and two columns": {
+    "ascii": " a  bc  def \n abc=>  =>  a=> \n",
+    "latin1": " a  bc  def \n abc=>  =>  a=> \n",
+    "utf-8": "━━━━━━━━━━━━\n a  bc  def \n abc=>  =>  a=> \n━━━━━━━━━━━━\n"
+  },
+  "cookie narrower than wide characters": {
+    "ascii": " 日本=>  日本語=> \n ab=>  日本語=> \n",
+    "latin1": " 日本=>  日本語=> \n ab=>  日本語=> \n",
+    "utf-8": "━━━━━━━━━━━━━\n 日本=>  日本語=> \n ab=>  日本語=> \n━━━━━━━━━━━━━\n"
+  },
+  "narrow width in nested quotes": {
+    "ascii": "      one two\n      three\n      #+begin_quote\n      four\n      five six\n#+end_quote\n",
+    "latin1": "      one two\n      three\n      #+begin_quote\n      four\n      five six\n#+end_quote\n",
+    "utf-8": "      one two\n      three\n      #+begin_quote\n      four\n      five six\n#+end_quote\n"
+  },
+  "width smaller than the margins": {
+    "ascii": "1 Head\n======\n\n  - item one\n    two\n    - nested\n      item\n      three\n      four\n      - deep\n        item\n        five\n        six\n              alpha\n              beta\n              gamma\n",
+    "latin1": "1 Head\n======\n\n  - item one\n    two\n    - nested\n      item\n      three\n      four\n      - deep\n        item\n        five\n        six\n              alpha\n              beta\n              gamma\n",
+    "utf-8": "1 Head\n══════\n\n  • item one\n    two\n    • nested\n      item\n      three\n      four\n      • deep\n        item\n        five\n        six\n              alpha\n              beta\n              gamma\n"
+  },
+  "centered in a width smaller than the margins": {
+    "ascii": "      alpha\n      beta\n      gamma\n",
+    "latin1": "      alpha\n      beta\n      gamma\n",
+    "utf-8": "      alpha\n      beta\n      gamma\n"
+  },
+  "description list with an item without a tag": {
+    "ascii": "a\n      first\n\n      second\n[X] c[X] \n      third\n      x\n            y\n",
+    "latin1": "a\n      first\n\n      second\n[X] c[X] \n      third\n      x\n            y\n",
+    "utf-8": "a\n      first\n\n      second\n☑ c☑ \n      third\n      x\n            y\n"
+  },
+  "description tag with markup and a link": {
+    "ascii": "*bold* `code' [l]\n      Text that is long enough to be filled at the usual width of the\n      text of a document.\n\n\n[l] <https://a.org>\n",
+    "latin1": "*bold* `code' [l]\n      Text that is long enough to be filled at the usual width of the\n      text of a document.\n\n\n[l] <https://a.org>\n",
+    "utf-8": "*bold* `code' [l]\n      Text that is long enough to be filled at the usual width of the\n      text of a document.\n\n\n[l] <https://a.org>\n"
+  },
+  "lower case justify blocks": {
+    "ascii": "right?\n\n                                                              right text\n                            centered inside\n",
+    "latin1": "right?\n\n                                                              right text\n                            centered inside\n",
+    "utf-8": "right?\n\n                                                              right text\n                            centered inside\n"
+  },
+  "justified list table and code": {
+    "ascii": "- one\n- two\n\n                                                                   a  b \n\n                                                                   ,----\n                                                                   | ls\n                                                                   `----\n\n                                                                 ,----\n                                                                 | fixed\n                                                                 `----\n\n\n------------------------------------------------------------------------\n",
+    "latin1": "- one\n- two\n\n                                                                   a  b \n\n                                                                   ,----\n                                                                   | ls\n                                                                   `----\n\n                                                                 ,----\n                                                                 | fixed\n                                                                 `----\n\n\n------------------------------------------------------------------------\n",
+    "utf-8": "• one\n• two\n\n                                                                  ━━━━━━\n                                                                   a  b \n                                                                  ━━━━━━\n\n                                                                   ┌────\n                                                                   │ ls\n                                                                   └────\n\n                                                                 ┌────\n                                                                 │ fixed\n                                                                 └────\n\n\n――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――\n"
+  },
+  "title in upper case": {
+    "ascii": "                   __________________________________\n\n                  STRASSE FIN Ǆ ʼN Ϊ́ ΣΑΣ İSTANBUL ı Ÿ\n\n                              Test Author\n                   __________________________________\n\n\nx\n",
+    "latin1": "                   __________________________________\n\n                  STRASSE FIN Ǆ ʼN Ϊ́ ΣΑΣ İSTANBUL ı Ÿ\n\n                              Test Author\n                   __________________________________\n\n\nx\n",
+    "utf-8": "                   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n                  STRASSE FIN Ǆ ʼN Ϊ́ ΣΑΣ İSTANBUL ı Ÿ\n\n                              Test Author\n                   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n\nx\n"
+  },
+  "title with a footnote and a line break": {
+    "ascii": "                    ________________________________\n\n                     TITLE[FN:1] WITH \\\\ AND *BOLD*\n                      Sub [link] (<https://a.org>)\n\n                            A. *Bold* Author\n                    ________________________________\n\n\nTable of Contents\n_________________\n\n\n\n\nText[1].\n\n\n\nFootnotes\n_________\n\n[1] Note.\n",
+    "latin1": "                    ________________________________\n\n                     TITLE[FN:1] WITH \\\\ AND *BOLD*\n                      Sub [link] (<https://a.org>)\n\n                            A. *Bold* Author\n                    ________________________________\n\n\nTable of Contents\n_________________\n\n\n\n\nText[1].\n\n\n\nFootnotes\n_________\n\n[1] Note.\n",
+    "utf-8": "                    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n                     TITLE[FN:1] WITH \\\\ AND *BOLD*\n                      Sub [link] (<https://a.org>)\n\n                            A. *Bold* Author\n                    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n\nTable of Contents\n─────────────────\n\n\n\n\nText[1].\n\n\n\nFootnotes\n─────────\n\n[1] Note.\n"
+  },
+  "title of several lines": {
+    "ascii": "                        ________________________\n\n                         FIRST PART SECOND PART\n                                one two\n\n                              Test Author\n                        ________________________\n\n\nTable of Contents\n_________________\n\n\n\n\nText\n",
+    "latin1": "                        ________________________\n\n                         FIRST PART SECOND PART\n                                one two\n\n                              Test Author\n                        ________________________\n\n\nTable of Contents\n_________________\n\n\n\n\nText\n",
+    "utf-8": "                        ━━━━━━━━━━━━━━━━━━━━━━━━\n                         FIRST PART SECOND PART\n                                one two\n\n                              Test Author\n                        ━━━━━━━━━━━━━━━━━━━━━━━━\n\n\nTable of Contents\n─────────────────\n\n\n\n\nText\n"
+  },
+  "verse with indentation and blank lines": {
+    "ascii": "      One\n        two  three\n\n           four -- five...\n",
+    "latin1": "      One\n        two  three\n\n           four -- five...\n",
+    "utf-8": "      One\n        two  three\n\n           four – five…\n"
+  },
+  "verse under a heading in an item": {
+    "ascii": "1 H\n===\n\n  - item\n          a line\n            another line\n",
+    "latin1": "1 H\n===\n\n  - item\n          a line\n            another line\n",
+    "utf-8": "1 H\n═══\n\n  • item\n          a line\n            another line\n"
+  },
+  "empty footnote and unused one": {
+    "ascii": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1]\n",
+    "latin1": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1]\n",
+    "utf-8": "Text[1].\n\n\n\nFootnotes\n─────────\n\n[1]\n"
+  },
+  "footnote with several elements": {
+    "ascii": "Text[1][2].\n\nAfter.\n\n\n\nFootnotes\n_________\n\n[1] \n,----\n| x\n`----\n\n[2] - a\n- b\n",
+    "latin1": "Text[1][2].\n\nAfter.\n\n\n\nFootnotes\n_________\n\n[1] \n,----\n| x\n`----\n\n[2] - a\n- b\n",
+    "utf-8": "Text[1][2].\n\nAfter.\n\n\n\nFootnotes\n─────────\n\n[1] \n┌────\n│ x\n└────\n\n[2] - a\n• b\n"
+  },
+  "heading with a footnote and tags": {
+    "ascii": "1 A heading[1] with a link [x]                               :tag1:tag2:\n==============================\n\n  Body [y].\n\n\n[x] <https://a.org>\n\n[y] <https://b.org>\n\n1.1 Sub [z]                                                        :sub:\n~~~~~~~~~~~\n\n  Body.\n\n\n[z] <https://c.org>\n\n\n\nFootnotes\n_________\n\n[1] Note.\n",
+    "latin1": "1 A heading[1] with a link [x]                               :tag1:tag2:\n==============================\n\n  Body [y].\n\n\n[x] <https://a.org>\n\n[y] <https://b.org>\n\n1.1 Sub [z]                                                        :sub:\n~~~~~~~~~~~\n\n  Body.\n\n\n[z] <https://c.org>\n\n\n\nFootnotes\n_________\n\n[1] Note.\n",
+    "utf-8": "1 A heading[1] with a link [x]                               :tag1:tag2:\n══════════════════════════════\n\n  Body [y].\n\n\n[x] <https://a.org>\n\n[y] <https://b.org>\n\n1.1 Sub [z]                                                        :sub:\n───────────\n\n  Body.\n\n\n[z] <https://c.org>\n\n\n\nFootnotes\n─────────\n\n[1] Note.\n"
+  },
+  "very long heading with tags": {
+    "ascii": "1 A heading that is so long that the tags after it have no place on the line :tagone:tagtwo:\n============================================================================\n\n1.1 Another heading that nearly fills the line of the text width :tagone:tagtwo:\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n",
+    "latin1": "1 A heading that is so long that the tags after it have no place on the line :tagone:tagtwo:\n============================================================================\n\n1.1 Another heading that nearly fills the line of the text width :tagone:tagtwo:\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n",
+    "utf-8": "1 A heading that is so long that the tags after it have no place on the line :tagone:tagtwo:\n════════════════════════════════════════════════════════════════════════════\n\n1.1 Another heading that nearly fills the line of the text width :tagone:tagtwo:\n────────────────────────────────────────────────────────────────\n"
+  },
+  "wide heading with tags": {
+    "ascii": "Test Author\n\n\nTable of Contents\n_________________\n\n1. 日本語の見出し                                                 :仕事:\n2. Émile naïve                                                    :café:\n\n\n1 日本語の見出し                                                  :仕事:\n================\n\n  Text\n\n\n2 Émile naïve                                                     :café:\n=============\n",
+    "latin1": "Test Author\n\n\nTable of Contents\n_________________\n\n1. 日本語の見出し                                                 :仕事:\n2. Émile naïve                                                    :café:\n\n\n1 日本語の見出し                                                  :仕事:\n================\n\n  Text\n\n\n2 Émile naïve                                                     :café:\n=============\n",
+    "utf-8": "Test Author\n\n\nTable of Contents\n─────────────────\n\n1. 日本語の見出し                                                 :仕事:\n2. Émile naïve                                                    :café:\n\n\n1 日本語の見出し                                                  :仕事:\n════════════════\n\n  Text\n\n\n2 Émile naïve                                                     :café:\n═════════════\n"
+  },
+  "levels off": {
+    "ascii": "* 1 One\n\n  Text\n\n\n  + 1.1 Two\n\n    More\n",
+    "latin1": "§ 1 One\n\n  Text\n\n\n  ¶ 1.1 Two\n\n    More\n",
+    "utf-8": "◊ 1 One\n\n  Text\n\n\n  ◊ 1.1 Two\n\n    More\n"
+  },
+  "one level": {
+    "ascii": "1 One\n=====\n\n  Text [a]\n\n  Second paragraph\n\n\n[a] <https://a.org>\n\n* 1.1 Two                                                            :x:\n\n  More [b]\n\n\n  [b] <https://b.org>\n\n  + 1.1.1 Three\n\n    Even more\n\n\n    - 1.1.1.1 Four\n\n      * 1.1.1.1.1 Five\n",
+    "latin1": "1 One\n=====\n\n  Text [a]\n\n  Second paragraph\n\n\n[a] <https://a.org>\n\n§ 1.1 Two                                                            :x:\n\n  More [b]\n\n\n  [b] <https://b.org>\n\n  ¶ 1.1.1 Three\n\n    Even more\n\n\n    § 1.1.1.1 Four\n\n      ¶ 1.1.1.1.1 Five\n",
+    "utf-8": "1 One\n═════\n\n  Text [a]\n\n  Second paragraph\n\n\n[a] <https://a.org>\n\n◊ 1.1 Two                                                            :x:\n\n  More [b]\n\n\n  [b] <https://b.org>\n\n  ◊ 1.1.1 Three\n\n    Even more\n\n\n    ◊ 1.1.1.1 Four\n\n      ◊ 1.1.1.1.1 Five\n"
+  },
+  "fifteen stars": {
+    "ascii": "1 One\n=====\n\n- 1.0.0.0.0.0.0.0.0.0.0.0.0.0.1 Task\n\n  Contents\n\n\n- 1.0.0.0.0.0.0.0.0.0.0.0.0.0.2 END\n\n  After\n",
+    "latin1": "1 One\n=====\n\n¶ 1.0.0.0.0.0.0.0.0.0.0.0.0.0.1 Task\n\n  Contents\n\n\n¶ 1.0.0.0.0.0.0.0.0.0.0.0.0.0.2 END\n\n  After\n",
+    "utf-8": "1 One\n═════\n\n◊ 1.0.0.0.0.0.0.0.0.0.0.0.0.0.1 Task\n\n  Contents\n\n\n◊ 1.0.0.0.0.0.0.0.0.0.0.0.0.0.2 END\n\n  After\n"
+  },
+  "only a heading": {
+    "ascii": "1 Heading\n=========\n",
+    "latin1": "1 Heading\n=========\n",
+    "utf-8": "1 Heading\n═════════\n"
+  },
+  "only a heading without a title": {
+    "ascii": "1 \n==\n",
+    "latin1": "1 \n==\n",
+    "utf-8": "1 \n══\n"
+  },
+  "empty document": {
+    "ascii": "Test Author\n\n\nTable of Contents\n_________________\n\n\n\n\n",
+    "latin1": "Test Author\n\n\nTable of Contents\n_________________\n\n\n\n\n",
+    "utf-8": "Test Author\n\n\nTable of Contents\n─────────────────\n\n\n\n\n"
+  },
+  "only blank lines": {
+    "ascii": "Test Author\n\n\nTable of Contents\n_________________\n\n\n\n\n",
+    "latin1": "Test Author\n\n\nTable of Contents\n_________________\n\n\n\n\n",
+    "utf-8": "Test Author\n\n\nTable of Contents\n─────────────────\n\n\n\n\n"
+  },
+  "no newline at the end": {
+    "ascii": "Test Author\n\n\nTable of Contents\n_________________\n\n\n\n\nlast line\n",
+    "latin1": "Test Author\n\n\nTable of Contents\n_________________\n\n\n\n\nlast line\n",
+    "utf-8": "Test Author\n\n\nTable of Contents\n─────────────────\n\n\n\n\nlast line\n"
+  },
+  "list of tables where there are none": {
+    "ascii": "List of Tables\n______________\n\nList of Listings\n________________\n",
+    "latin1": "List of Tables\n______________\n\nList of Listings\n________________\n",
+    "utf-8": "List of Tables\n──────────────\n\nList of Listings\n────────────────\n"
+  },
+  "rule with odd widths": {
+    "ascii": "----------------------------------------------------------------------------------------------------\n\n                               ----------\n\n------------------------------------------------------------------------\n",
+    "latin1": "----------------------------------------------------------------------------------------------------\n\n                               ----------\n\n------------------------------------------------------------------------\n",
+    "utf-8": "――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――\n\n                               ――――――――――\n\n――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――\n"
+  },
+  "markup over lines": {
+    "ascii": "Some *bold text* and /italic that is broken/ here with `verbatim code'\nin it.\n",
+    "latin1": "Some *bold text* and /italic that is broken/ here with `verbatim code'\nin it.\n",
+    "utf-8": "Some *bold text* and /italic that is broken/ here with `verbatim code'\nin it.\n"
+  },
+  "entities next to text": {
+    "ascii": "alphax beta y -> - z degree (c) EUR w A [sum]\n",
+    "latin1": "alphax beta y -> -  z ° © EUR w Á [sum]\n",
+    "utf-8": "αx β y → –  z ° © €    w Á ∑\n"
+  },
+  "sub in super": {
+    "ascii": "x^{a_{b}} y_1^2 H_{2}O a^*\n",
+    "latin1": "x^{a_{b}} y_1^2 H_{2}O a^*\n",
+    "utf-8": "x^{a_{b}} y_1^2 H_{2}O a^*\n"
+  },
+  "link descriptions": {
+    "ascii": "<https://a.org> [https://a.org] <https://a.org> <https://a.org> [file\nlink] <file:a.org> [mail] <mailto:x@y.z>\n\n\n[ ] <https://a.org>\n\n[https://a.org] <https://a.org>\n\n[file link] <file:a.org::*Head>\n\n[mail] <mailto:x@y.z>\n",
+    "latin1": "<https://a.org> [https://a.org] <https://a.org> <https://a.org> [file\nlink] <file:a.org> [mail] <mailto:x@y.z>\n\n\n[ ] <https://a.org>\n\n[https://a.org] <https://a.org>\n\n[file link] <file:a.org::*Head>\n\n[mail] <mailto:x@y.z>\n",
+    "utf-8": "<https://a.org> [https://a.org] <https://a.org> <https://a.org> [file\nlink] <file:a.org> [mail] <mailto:x@y.z>\n\n\n[ ] <https://a.org>\n\n[https://a.org] <https://a.org>\n\n[file link] <file:a.org::*Head>\n\n[mail] <mailto:x@y.z>\n"
+  },
+  "image with a caption": {
+    "ascii": "<file:a.png>\n\nSee 1 and [the figure].\n\n\n[the figure] See figure 1\n",
+    "latin1": "<file:a.png>\n\nSee 1 and [the figure].\n\n\n[the figure] See figure 1\n",
+    "utf-8": "<file:a.png>\n\nSee 1 and [the figure].\n\n\n[the figure] See figure 1\n"
+  },
+  "link to a target in a list and a table": {
+    "ascii": "- item\n- other\n\n a \n\n b \nTable 1: cap\n\n1 [desc] ??? [desc] 1 [desc]\n\n\n[desc] See figure (1)\n\n[desc] Unknown reference\n\n[desc] See table 1\n",
+    "latin1": "- item\n- other\n\n a \n\n b \nTable 1: cap\n\n1 [desc] ??? [desc] 1 [desc]\n\n\n[desc] See figure (1)\n\n[desc] Unknown reference\n\n[desc] See table 1\n",
+    "utf-8": "• item\n• other\n\n━━━\n a \n━━━\n\n━━━\n b \n━━━\nTable 1: cap\n\n1 [desc] ??? [desc] 1 [desc]\n\n\n[desc] See figure (1)\n\n[desc] Unknown reference\n\n[desc] See table 1\n"
+  },
+  "blank lines between items": {
+    "ascii": "- one\n\n- two\n\n  second paragraph\n\n\n- another list\n",
+    "latin1": "- one\n\n- two\n\n  second paragraph\n\n\n- another list\n",
+    "utf-8": "• one\n\n• two\n\n  second paragraph\n\n\n• another list\n"
+  },
+  "items with tables and code": {
+    "ascii": "1. A table:\n    a  b \n   ------\n    1  2\n2. | a |\n3. #+begin_src sh ls #+end_src\n4. text\n\n   ,----\n   | 1  ls\n   | 2  pwd\n   `----\n",
+    "latin1": "1. A table:\n    a  b \n   ------\n    1  2\n2. | a |\n3. #+begin_src sh ls #+end_src\n4. text\n\n   ,----\n   | 1  ls\n   | 2  pwd\n   `----\n",
+    "utf-8": "1. A table:\n   ━━━━━━\n    a  b \n   ──────\n    1  2 \n   ━━━━━━\n2. | a |\n3. #+begin_src sh ls #+end_src\n4. text\n\n   ┌────\n   │ 1  ls\n   │ 2  pwd\n   └────\n"
+  },
+  "checkbox items in several lines": {
+    "ascii": "- [X] an item with a checkbox\n  that needs more lines\n  - [ ] a nested item with\n    a checkbox that\n    needs more lines\n  10. [-] a third level\n      that has a\n      checkbox and\n      more lines\n",
+    "latin1": "- [X] an item with a checkbox\n  that needs more lines\n  - [ ] a nested item with\n    a checkbox that\n    needs more lines\n  10. [-] a third level\n      that has a\n      checkbox and\n      more lines\n",
+    "utf-8": "• ☑ an item with a checkbox\n  that needs more lines\n  • ☐ a nested item with a\n    checkbox that needs\n    more lines\n  10. ☒ a third level that\n      has a checkbox and\n      more lines\n"
+  },
+  "line break in a caption and a cell": {
+    "ascii": " a \\\\  b \nTable 1: one \\\\ two\n",
+    "latin1": " a \\\\  b \nTable 1: one \\\\ two\n",
+    "utf-8": "━━━━━━━━━\n a \\\\  b \n━━━━━━━━━\nTable 1: one \\\\ two\n"
+  },
+  "breaks kept everywhere": {
+    "ascii": "One\ntwo[1]\n\n- item\n  more\n- [a\n  b]\n\n      q\n      r\n\n\n[a\nb] <https://a.org>\n\n\n\nFootnotes\n_________\n\n[1] Note\nof two lines\n",
+    "latin1": "One\ntwo[1]\n\n- item\n  more\n- [a\n  b]\n\n      q\n      r\n\n\n[a\nb] <https://a.org>\n\n\n\nFootnotes\n_________\n\n[1] Note\nof two lines\n",
+    "utf-8": "One\ntwo[1]\n\n• item\n  more\n• [a\n  b]\n\n      q\n      r\n\n\n[a\nb] <https://a.org>\n\n\n\nFootnotes\n─────────\n\n[1] Note\nof two lines\n"
+  },
+  "form feed and other blanks": {
+    "ascii": "a b c\n\nx y z\n",
+    "latin1": "a b c\n\nx y z\n",
+    "utf-8": "a b c\n\nx y z\n"
+  },
+  "special strings in several places": {
+    "ascii": "1 A -- b --- c...  d\n====================\n\n  a -- b\n        c...\n\n   a -- b  c... \n\n  `a -- b' [2026-01-01 Thu]--[2026-01-02 Fri] <2026-01-01 Thu\n  10:00-11:00>\n",
+    "latin1": "1 A -- b --- c...  d\n====================\n\n  a -- b\n        c...\n\n   a -- b  c... \n\n  `a -- b' [2026-01-01 Thu]--[2026-01-02 Fri] <2026-01-01 Thu\n  10:00-11:00>\n",
+    "utf-8": "1 A – b — c…  d\n═══════════════\n\n  a – b\n        c…\n\n  ━━━━━━━━━━━\n   a – b  c… \n  ━━━━━━━━━━━\n\n  `a -- b' [2026-01-01 Thu]–[2026-01-02 Fri] <2026-01-01 Thu\n  10:00-11:00>\n"
+  },
+  "smart quotes across objects": {
+    "ascii": "\"Hello\" *\"bold\"* '\"nested\"' it's '90s \"a [\"quoted\" link]\" (\"x\")\n\n\n[\"quoted\" link] <https://a.org>\n\n\n1 \"Title\" it's\n==============\n\n  \"tag\"\n        \"text\"\n\n   \"a\"  'b' \n",
+    "latin1": "\"Hello\" *\"bold\"* '\"nested\"' it's '90s \"a [\"quoted\" link]\" (\"x\")\n\n\n[\"quoted\" link] <https://a.org>\n\n\n1 \"Title\" it's\n==============\n\n  \"tag\"\n        \"text\"\n\n   \"a\"  'b' \n",
+    "utf-8": "“Hello” *“bold”* ’“nested”’ it’s ’90s “a [“quoted” link]” (“x”)\n\n\n[“quoted” link] <https://a.org>\n\n\n1 “Title” it’s\n══════════════\n\n  “tag”\n        “text”\n\n  ━━━━━━━━━━\n   “a”  ’b’ \n  ━━━━━━━━━━\n"
+  },
+  "done and todo tasks": {
+    "ascii": "1 TODO (#A) Open\n================\n\n  Text\n\n\n2 Plain\n=======\n",
+    "latin1": "1 TODO (#A) Open\n================\n\n  Text\n\n\n2 Plain\n=======\n",
+    "utf-8": "1 TODO (#A) Open\n════════════════\n\n  Text\n\n\n2 Plain\n═══════\n"
+  },
+  "planning properties and logbook shown": {
+    "ascii": "1 TODO Task\n===========\n\n  DEADLINE: <2026-01-02 Fri +1w> SCHEDULED: <2026-01-01 Thu> \n  Effort: 1:00\n  - State \"DONE\" from \"TODO\" [2026-01-01 Thu 10:00]\n  CLOCK: [2026-01-01 Thu 10:00]--[2026-01-01 Thu 11:30]  =>  1:30\n  CLOCK: [2026-01-01 Thu 12:00]\n  Text\n",
+    "latin1": "1 TODO Task\n===========\n\n  DEADLINE: <2026-01-02 Fri +1w> SCHEDULED: <2026-01-01 Thu> \n  Effort: 1:00\n  - State \"DONE\" from \"TODO\" [2026-01-01 Thu 10:00]\n  CLOCK: [2026-01-01 Thu 10:00]--[2026-01-01 Thu 11:30]  =>  1:30\n  CLOCK: [2026-01-01 Thu 12:00]\n  Text\n",
+    "utf-8": "1 TODO Task\n═══════════\n\n  DEADLINE: <2026-01-02 Fri +1w> SCHEDULED: <2026-01-01 Thu> \n  Effort: 1:00\n  • State \"DONE\" from \"TODO\" [2026-01-01 Thu 10:00]\n  CLOCK: [2026-01-01 Thu 10:00]--[2026-01-01 Thu 11:30]  =>  1:30\n  CLOCK: [2026-01-01 Thu 12:00]\n  Text\n"
+  },
+  "subtree with properties": {
+    "error": "Org export aborted.  Unable to resolve link: \"One\"\nSee ‘org-export-with-broken-links’"
+  },
+  "long lines in example and fixed width": {
+    "ascii": ",----\n| a line that is much longer than the text width of the document and must stay as it is here\n`----\n\n\n,----\n| a line that is much longer than the text width of the document and must stay as it is here\n`----\n",
+    "latin1": ",----\n| a line that is much longer than the text width of the document and must stay as it is here\n`----\n\n\n,----\n| a line that is much longer than the text width of the document and must stay as it is here\n`----\n",
+    "utf-8": "┌────\n│ a line that is much longer than the text width of the document and must stay as it is here\n└────\n\n\n┌────\n│ a line that is much longer than the text width of the document and must stay as it is here\n└────\n"
+  },
+  "numbered code that continues": {
+    "ascii": ",----\n|  9  a\n| 10  b\n`----\n\n,----\n| 11  c      (c)\n| 12  d\n`----\n\nSee c and line c.\n",
+    "latin1": ",----\n|  9  a\n| 10  b\n`----\n\n,----\n| 11  c      (c)\n| 12  d\n`----\n\nSee c and line c.\n",
+    "utf-8": "┌────\n│  9  a\n│ 10  b\n└────\n\n┌────\n│ 11  c      (c)\n│ 12  d\n└────\n\nSee c and line c.\n"
+  },
+  "latex in several places": {
+    "ascii": "Inline \\(a+b\\) and $x$ and \\[y\\]\n\n\\begin{equation}\n  x = 1\n\\end{equation}\n",
+    "latin1": "Inline \\(a+b\\) and $x$ and \\[y\\]\n\n\\begin{equation}\n  x = 1\n\\end{equation}\n",
+    "utf-8": "Inline \\(a+b\\) and $x$ and \\[y\\]\n\n\\begin{equation}\n  x = 1\n\\end{equation}\n"
+  },
+  "comments between paragraphs and in lists": {
+    "ascii": "one\n\ntwo\n\nthree\n- a\n- b\n",
+    "latin1": "one\n\ntwo\n\nthree\n- a\n- b\n",
+    "utf-8": "one\n\ntwo\n\nthree\n• a\n• b\n"
+  },
+  "centered heading contents": {
+    "ascii": "1 H\n===\n\n  #+begin_center\n\n\n1.1 not a heading\n~~~~~~~~~~~~~~~~~\n\n   a  b \n  a paragraph #+end_center\n",
+    "latin1": "1 H\n===\n\n  #+begin_center\n\n\n1.1 not a heading\n~~~~~~~~~~~~~~~~~\n\n   a  b \n  a paragraph #+end_center\n",
+    "utf-8": "1 H\n═══\n\n  #+begin_center\n\n\n1.1 not a heading\n─────────────────\n\n  ━━━━━━\n   a  b \n  ━━━━━━\n  a paragraph #+end_center\n"
+  },
+  "emphasis marks at the fill limit": {
+    "ascii": "Alpha beta gamma delta\n*epsilon zeta* `eta\ntheta iota' [kappa\nlambda mu] nu.\n\n\n[kappa lambda mu]\n<https://a.org>\n",
+    "latin1": "Alpha beta gamma delta\n*epsilon zeta* `eta\ntheta iota' [kappa\nlambda mu] nu.\n\n\n[kappa lambda mu]\n<https://a.org>\n",
+    "utf-8": "Alpha beta gamma delta\n*epsilon zeta* `eta\ntheta iota' [kappa\nlambda mu] nu.\n\n\n[kappa lambda mu]\n<https://a.org>\n"
+  },
+  "paragraph with prefix characters": {
+    "ascii": "- - not a list item\n    because of this text\n- % percent sign\n    paragraph that is\n    long enough\n- | bar text that is not\n    a table but long\n    enough\n",
+    "latin1": "- - not a list item\n    because of this text\n- % percent sign\n    paragraph that is\n    long enough\n- | bar text that is not\n    a table but long\n    enough\n",
+    "utf-8": "• - not a list item\n    because of this text\n• % percent sign\n    paragraph that is\n    long enough\n• | bar text that is not\n    a table but long\n    enough\n"
+  },
+  "paragraph after a removed object": {
+    "ascii": "1 text continues here.\n",
+    "latin1": "1 text continues here.\n",
+    "utf-8": "1 text continues here.\n"
+  },
+  "crossing footnotes": {
+    "error": "Lisp nesting exceeds ‘max-lisp-eval-depth’"
+  },
+  "list in a footnote definition with links": {
+    "ascii": "A[1].\n\n\n\nFootnotes\n_________\n\n[1] Text:\n- [one] (<https://a.org>)\n- two\n",
+    "latin1": "A[1].\n\n\n\nFootnotes\n_________\n\n[1] Text:\n- [one] (<https://a.org>)\n- two\n",
+    "utf-8": "A[1].\n\n\n\nFootnotes\n─────────\n\n[1] Text:\n• [one] (<https://a.org>)\n• two\n"
+  }
+}

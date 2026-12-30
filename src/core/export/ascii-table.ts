@@ -46,7 +46,7 @@ export const tableCell: Transcoder = (node, contents, info) => {
   const text = fits
     ? contents
     : `${Array.from(contents ?? "")
-        .slice(0, Math.max(0, width - 2))
+        .slice(0, width - 2)
         .join("")}=>`;
   const data = text === null ? "" : justifyLines(text, width, cellAlignment(node, info));
   const padding = " ".repeat(Math.max(0, width - stringWidth(data)));

@@ -107,10 +107,25 @@ export const isInlineImage = (link: ExportNode, rules: ImageRules): boolean =>
   link.children.length === 0 &&
   rules.some(([type, path]) => link.key === type && path.test(link.value));
 
+/** `expand-file-name` for a path from the root or from `~`; any other stays as it is. */
+export const expandAbsolute = (name: string, info: Info): string => {
+  const path =
+    info.home === null ? name : name.replace(/^~(?=\/|$)/, info.home.replace(/\\/g, "/"));
+  if (!path.startsWith("/")) return path;
+  const parts = path.split("/").reduce<string[]>((kept, part, index, all) => {
+    const last = index === all.length - 1;
+    if (part === "..") return kept.slice(0, -1);
+    return part === "." || (part === "" && !last) ? kept : [...kept, part];
+  }, []);
+  return `/${parts.join("/")}`;
+};
+
 /** `org-export-file-uri`. */
-export const fileUri = (name: string): string => {
+export const fileUri = (name: string, info: Info): string => {
   if (name.startsWith("//")) return `file:${name}`;
-  return name.startsWith("/") ? `file://${name}` : name;
+  const path = expandAbsolute(name, info);
+  if (path.startsWith("/")) return `file://${path}`;
+  return /^[A-Za-z]:\//.test(path) && path !== name ? `file:///${path}` : path;
 };
 
 /** The number of a list item among its siblings, counters included. */

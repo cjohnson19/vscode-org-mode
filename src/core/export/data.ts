@@ -69,6 +69,8 @@ export interface Info {
   /** The file being exported, when there is one. */
   file: { name: string; modified: LocalDateTime | null } | null;
   now: LocalDateTime;
+  /** The home directory `~` stands for, when it is known. */
+  home: string | null;
   /** Values a back-end keeps between transcoder calls. */
   scratch: Record<string, number>;
 }

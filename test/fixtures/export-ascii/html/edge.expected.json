@@ -445,5 +445,36 @@
     "ascii": "\"<tag> & 'x'\" and 5' 6\" tall and \"a\"-\"b\" (\"c\") 'tis \"'tis\".\n",
     "latin1": "\"<tag> & 'x'\" and 5' 6\" tall and \"a\"-\"b\" (\"c\") 'tis \"'tis\".\n",
     "utf-8": "“<tag> & ‘x’” and 5’ 6“ tall and ”a“-”b“ (”c“) ’tis ”’tis\".\n"
+  },
+  "toc with a target": {
+    "ascii": ".. 1. One one\n.. 1. Two one\n\n\n1 One\n=====\n\n1.1 One one\n~~~~~~~~~~~\n\n1.1.1 Deep\n----------\n\n\n2 Two\n=====\n\n2.1 Two one\n~~~~~~~~~~~\n",
+    "latin1": ".. 1. One one\n.. 1. Two one\n\n\n1 One\n=====\n\n1.1 One one\n~~~~~~~~~~~\n\n1.1.1 Deep\n----------\n\n\n2 Two\n=====\n\n2.1 Two one\n~~~~~~~~~~~\n",
+    "utf-8": ".. 1. One one\n.. 1. Two one\n\n\n1 One\n═════\n\n1.1 One one\n───────────\n\n1.1.1 Deep\n╌╌╌╌╌╌╌╌╌╌\n\n\n2 Two\n═════\n\n2.1 Two one\n───────────\n"
+  },
+  "toc with an unknown target": {
+    "error": "Unable to resolve link; aborting: \"*Nowhere\""
+  },
+  "toc with an unknown target where broken links are marked": {
+    "error": "Unable to resolve link; aborting: \"nowhere\""
+  },
+  "toc with the name of a table as its target": {
+    "ascii": "1 One\n=====\n\n1.1 Two\n~~~~~~~\n\n   a \n\n\n1.1.1 Three\n-----------\n\n\n2 Four\n======\n\n  ..... 1. Three\n",
+    "latin1": "1 One\n=====\n\n1.1 Two\n~~~~~~~\n\n   a \n\n\n1.1.1 Three\n-----------\n\n\n2 Four\n======\n\n  ..... 1. Three\n",
+    "utf-8": "1 One\n═════\n\n1.1 Two\n───────\n\n  ━━━\n   a \n  ━━━\n\n\n1.1.1 Three\n╌╌╌╌╌╌╌╌╌╌╌\n\n\n2 Four\n══════\n\n  ..... 1. Three\n"
+  },
+  "paths from the root and from home": {
+    "ascii": "<file:~/x.txt> [notes] <~/a/../b.org> <file:/abs/./c//d.txt>\n<file:/abs/..> <file:~> <file:~/pic.png> <file:/a/../pic.png>\n<file:../up.txt>\n\n\n[notes] <file:~/notes.org>\n",
+    "latin1": "<file:~/x.txt> [notes] <~/a/../b.org> <file:/abs/./c//d.txt>\n<file:/abs/..> <file:~> <file:~/pic.png> <file:/a/../pic.png>\n<file:../up.txt>\n\n\n[notes] <file:~/notes.org>\n",
+    "utf-8": "<file:~/x.txt> [notes] <~/a/../b.org> <file:/abs/./c//d.txt>\n<file:/abs/..> <file:~> <file:~/pic.png> <file:/a/../pic.png>\n<file:../up.txt>\n\n\n[notes] <file:~/notes.org>\n"
+  },
+  "short captions in the lists": {
+    "ascii": "List of Tables\n______________\n\nTable 1: short *table*\nTable 2: No short one\nList of Listings\n________________\n\nListing 1: short\n\n a \nTable 1: A long table caption\n\n b \nTable 2: No short one\n\n,----\n| ls\n`----\nListing 1: A long listing caption\n",
+    "latin1": "List of Tables\n______________\n\nTable 1: short *table*\nTable 2: No short one\nList of Listings\n________________\n\nListing 1: short\n\n a \nTable 1: A long table caption\n\n b \nTable 2: No short one\n\n,----\n| ls\n`----\nListing 1: A long listing caption\n",
+    "utf-8": "List of Tables\n──────────────\n\nTable 1: short *table*\nTable 2: No short one\nList of Listings\n────────────────\n\nListing 1: short\n\n━━━\n a \n━━━\nTable 1: A long table caption\n\n━━━\n b \n━━━\nTable 2: No short one\n\n┌────\n│ ls\n└────\nListing 1: A long listing caption\n"
+  },
+  "properties without a value": {
+    "ascii": "1 One\n=====\n\n  EMPTY: \n  FULL: x\n  Text\n",
+    "latin1": "1 One\n=====\n\n  EMPTY: \n  FULL: x\n  Text\n",
+    "utf-8": "1 One\n═════\n\n  EMPTY: \n  FULL: x\n  Text\n"
   }
 }

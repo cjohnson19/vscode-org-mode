@@ -78,6 +78,7 @@ async function settingsOf(
     config: editorConfig(document.uri),
     options,
     now: localDateTime(new Date()),
+    home: os.homedir(),
     readSetupFile: setupReader(document),
     file: document.isUntitled
       ? null
@@ -88,13 +89,29 @@ async function settingsOf(
   };
 }
 
-/** Where the export of `document` goes: beside it, or where the user says for an unsaved one. */
+/** `file-equal-p`: true for two names of one file on disk. */
+const isSameFile = (a: string, b: string): boolean => {
+  const [first, second] = [a, b].map((name) => fs.statSync(name, { throwIfNoEntry: false }));
+  return (
+    first !== undefined &&
+    second !== undefined &&
+    first.dev === second.dev &&
+    first.ino === second.ino
+  );
+};
+
+/**
+ * Where the export of `document` goes: beside it, or where the user says for an
+ * unsaved one. An export never replaces the file it comes from: its name gets
+ * the extension a second time.
+ */
 async function outputUri(
   document: vscode.TextDocument,
   backend: Backend,
   settings: ExportSettings,
 ): Promise<vscode.Uri | undefined> {
-  const named = exportFileName(document.getText(), settings.subtreeAt, settings.config);
+  const given = exportFileName(document.getText(), settings.subtreeAt, settings.config);
+  const named = given === null ? null : expandHome(given);
   if (document.isUntitled && (named === null || !path.isAbsolute(named))) {
     return vscode.window.showSaveDialog({
       filters: { [backend.name.toUpperCase()]: [backend.extension] },
@@ -102,7 +119,10 @@ async function outputUri(
   }
   const directory = path.dirname(document.uri.fsPath);
   const base = named ?? path.basename(document.uri.fsPath, path.extname(document.uri.fsPath));
-  return vscode.Uri.file(path.resolve(directory, `${base}.${backend.extension}`));
+  const output = path.resolve(directory, `${base}.${backend.extension}`);
+  return vscode.Uri.file(
+    isSameFile(output, document.uri.fsPath) ? `${output}.${backend.extension}` : output,
+  );
 }
 
 /** Shows a written file: a page in the browser, text in an editor as `org-open-file` does. */

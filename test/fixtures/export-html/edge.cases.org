@@ -332,3 +332,53 @@ A "quote" and it's.
 === smart quotes with special characters
 #+OPTIONS: ':t
 "<tag> & 'x'" and 5' 6" tall and "a"-"b" ("c") 'tis "'tis".
+=== toc with a target
+#+TOC: headlines 1 :target "#here"
+#+TOC: headlines :target "*Two"
+* One
+:PROPERTIES:
+:CUSTOM_ID: here
+:END:
+** One one
+*** Deep
+* Two
+** Two one
+=== toc with an unknown target
+#+TOC: headlines :target "*Nowhere"
+* One
+=== toc with an unknown target where broken links are marked
+#+OPTIONS: broken-links:mark
+#+TOC: headlines :target "#nowhere"
+* One
+=== toc with the name of a table as its target
+* One
+** Two
+#+NAME: t
+| a |
+*** Three
+* Four
+#+TOC: headlines :target t local
+=== paths from the root and from home
+[[file:~/x.txt]] [[file:~/notes.org][notes]] [[~/a/../b.org]] [[file:/abs/./c//d.txt]] [[file:/abs/..]] [[file:~]] [[file:~/pic.png]] [[file:/a/../pic.png]] [[file:../up.txt]]
+=== short captions in the lists
+#+TOC: tables
+#+TOC: listings
+
+#+CAPTION[short *table*]: A long table caption
+| a |
+
+#+CAPTION: No short one
+| b |
+
+#+CAPTION[short]: A long listing caption
+#+begin_src sh
+ls
+#+end_src
+=== properties without a value
+#+OPTIONS: prop:t
+* One
+:PROPERTIES:
+:EMPTY:
+:FULL: x
+:END:
+Text

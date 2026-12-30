@@ -2,7 +2,6 @@ import { getCaption } from "./attributes";
 import { coderefFormat, formatCodeDefault, removeIndentation, resolveCoderef } from "./code";
 import {
   Backend,
-  ExportError,
   Info,
   Transcoder,
   exportData,
@@ -23,6 +22,7 @@ import {
 import { anchor, htmlBackend, IMAGE_RULES, insertImageLinks } from "./html";
 import { convertSpecialStrings, smartQuotes, translated } from "./html-common";
 import {
+  expandAbsolute,
   fileUri,
   getOrdinal,
   getReference,
@@ -34,7 +34,7 @@ import {
 } from "./links";
 import { OptionSpec, isOn, textOf, variable } from "./options";
 import { isBlank, numberText, prefixLines, removeBlankLines, tagString, trim } from "./strings";
-import { headlinesToc, tocEntryTitle } from "./toc";
+import { headlinesToc, tocEntryTitle, tocScope } from "./toc";
 import { ExportNode, ancestors, isObject, parentElement } from "./tree";
 
 const MD_OPTIONS: OptionSpec[] = [
@@ -270,7 +270,7 @@ const keyword: Transcoder = (node, contents, info) => {
   if (node.key !== "TOC") return exportWithBackend(htmlBackend, node, contents, info);
   const toc = headlinesToc(node.value);
   return (
-    toc && removeIndentation(buildToc(info, toc.depth, toc.local ? node : null))
+    toc && removeIndentation(buildToc(info, toc.depth, tocScope(toc, node, info)))
   );
 };
 
@@ -305,13 +305,13 @@ const internalLink = (
 
 const link: Transcoder = (node, description, info) => {
   const path =
-    node.key === "file" ? fileUri(orgFileAsMd(node.value)) : `${node.key}:${node.value}`;
+    node.key === "file" ? fileUri(orgFileAsMd(node.value), info) : `${node.key}:${node.value}`;
   if (node.key === "doi") return `https://doi.org/${node.value}`;
   if (["custom-id", "id", "fuzzy"].includes(node.key)) {
     return internalLink(node, description, info);
   }
   if (isInlineImage(node, IMAGE_RULES)) {
-    const source = node.key === "file" ? node.value : path;
+    const source = node.key === "file" ? expandAbsolute(node.value, info) : path;
     const container = parentElement(node);
     const caption = container === null ? "" : exportData(getCaption(container), info);
     return `![img](${isBlank(caption) ? source : `${source} "${caption}"`})`;
@@ -347,11 +347,9 @@ const plainText = (value: string, info: Info, node?: ExportNode): string => {
   return isOn(info.options.preserveBreaks) ? special.replace(/[ \t]*\n/g, "  \n") : special;
 };
 
-// An empty quote block has no contents, and ox-md fails on the nil it is given.
-const quoteBlock: Transcoder = (_node, contents) => {
-  if (contents === null) throw new ExportError("Wrong type argument: arrayp, nil");
-  return prefixLines(contents.replace(/\n$/, ""), "> ");
-};
+// ox-md fails with a Lisp error on an empty quote block; here it exports nothing.
+const quoteBlock: Transcoder = (_node, contents) =>
+  contents === null ? null : prefixLines(contents.replace(/\n$/, ""), "> ");
 
 const asHtml: Transcoder = (node, _contents, info) =>
   exportDataWithBackend(node, htmlBackend, info);
