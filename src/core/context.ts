@@ -34,6 +34,10 @@ export type CursorFlag =
   | "footnote"
   | "foldable";
 
+/** `heading` becomes the context key `org.atHeading`, for keybinding when-clauses. */
+export const contextKey = (flag: CursorFlag): string =>
+  `org.at${flag[0].toUpperCase()}${flag.slice(1)}`;
+
 const FLAG_BY_TYPE: Partial<Record<ElementType, CursorFlag>> = {
   "property-drawer": "drawer",
   drawer: "drawer",

@@ -9,6 +9,7 @@
             "es2020.bigint"
         ],
         "sourceMap": true,
+        "skipLibCheck": true,
         "rootDir": "."
     },
     "exclude": [

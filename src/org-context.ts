@@ -1,5 +1,5 @@
 import * as vscode from "vscode";
-import { CursorFlag, cursorFlags } from "./core/context";
+import { CursorFlag, contextKey, cursorFlags } from "./core/context";
 import { commandContext } from "./core-command";
 
 const FLAGS: CursorFlag[] = [
@@ -23,10 +23,6 @@ const FLAGS: CursorFlag[] = [
   "footnote",
   "foldable",
 ];
-
-/** `heading` becomes the context key `org.atHeading`, for keybinding when-clauses. */
-export const contextKey = (flag: CursorFlag): string =>
-  `org.at${flag[0].toUpperCase()}${flag.slice(1)}`;
 
 /** Every context key kept up to date here, for checking the keybindings against. */
 export const CONTEXT_KEYS = FLAGS.map(contextKey);
