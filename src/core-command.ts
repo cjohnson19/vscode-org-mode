@@ -1,4 +1,5 @@
 import * as vscode from "vscode";
+import { clockOffset, reportClock } from "./clock-state";
 import {
   CommandContext,
   CoreCommand,
@@ -7,13 +8,16 @@ import {
   shiftOffset,
 } from "./core/edit";
 import { localDateTime } from "./core/timestamp";
+import { askForNote } from "./log-notes";
 import { editorConfig, parsedDocument } from "./org-document";
 
 /** What a core command gets to see of the editor. */
 export function commandContext(editor: vscode.TextEditor): CommandContext {
   const { document, selection } = editor;
+  const parsed = parsedDocument(document);
   return {
-    ...parsedDocument(document),
+    ...parsed,
+    clock: clockOffset(document.uri, parsed.src),
     config: editorConfig(document.uri),
     cursor: document.offsetAt(selection.active),
     selection: {
@@ -27,7 +31,7 @@ export function commandContext(editor: vscode.TextEditor): CommandContext {
 const rangeOf = (document: vscode.TextDocument, change: TextChange): vscode.Range =>
   new vscode.Range(document.positionAt(change.start), document.positionAt(change.end));
 
-/** Makes a core command's changes in the editor and puts the cursor where it asks. */
+/** Makes a core command's changes in the editor, puts the cursor where it asks, and opens an editor for a note it waits for. */
 export async function applyResult(
   editor: vscode.TextEditor,
   result: EditResult,
@@ -55,7 +59,9 @@ export async function applyResult(
     document.positionAt(active),
   );
   editor.revealRange(editor.selection);
+  if (result.clock !== undefined) reportClock(document, result.clock);
   if (result.message) vscode.window.setStatusBarMessage(result.message, 5000);
+  if (result.note) await askForNote(document.uri, result.note);
   return true;
 }
 

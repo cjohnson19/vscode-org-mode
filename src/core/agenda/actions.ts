@@ -1,15 +1,9 @@
-import { TextChange } from "../edit";
+import { EditResult, TextChange } from "../edit";
 import { Headline, OrgData } from "../element-types";
-import {
-  headlineAt,
-  planningOf,
-  propertyDrawerOf,
-  rewriteHeading,
-  setPlanning,
-} from "../entry";
+import { planningOf, rewriteHeading, setPlanning } from "../entry";
 import { FileSettings } from "../file-settings";
-import { findIndexFrom, matchAll } from "../iterate";
-import { Source, lineAt, lineEnd } from "../source";
+import { matchAll } from "../iterate";
+import { Source, lineAt } from "../source";
 import {
   LocalDateTime,
   Timestamp,
@@ -26,10 +20,15 @@ export interface EntryTarget {
   tree: OrgData;
   settings: FileSettings;
   headline: Headline;
+  /** The URI of the entry's file, for what is kept by file, such as the running clock. */
+  file?: string;
 }
 
 export type PlanKind = "SCHEDULED" | "DEADLINE";
 export type Direction = "up" | "down";
+
+/** The changes to make in the entry's file, with the note to ask for once they are made and what to say. */
+export type EntryEdit = Pick<EditResult, "changes" | "note" | "message">;
 
 /**
  * What the agenda can do to the entry behind a line. Each action returns the
@@ -37,7 +36,7 @@ export type Direction = "up" | "down";
  */
 export interface EntryActions {
   /** `org-todo`: moves the entry to its next TODO state. */
-  todo: (target: EntryTarget, now: LocalDateTime) => TextChange[];
+  todo: (target: EntryTarget, now: LocalDateTime) => EntryEdit;
   /** `org-priority-up` and `org-priority-down`. */
   priority: (target: EntryTarget, direction: Direction) => TextChange[];
   /** `org-set-tags`: replaces the entry's own tags. */
@@ -47,7 +46,7 @@ export interface EntryActions {
     target: EntryTarget,
     kind: PlanKind,
     stamp: Timestamp | null,
-  ) => TextChange[];
+  ) => EntryEdit;
   /** `org-agenda-date-later`: moves the timestamp at `pos` by `days`. */
   shiftDate: (
     target: EntryTarget,
@@ -55,10 +54,6 @@ export interface EntryActions {
     days: number,
     now: LocalDateTime,
   ) => TextChange[] | null;
-  /** `org-clock-in`. */
-  clockIn: (target: EntryTarget, now: LocalDateTime) => TextChange[];
-  /** `org-clock-out` for the clock running in this entry. */
-  clockOut: (target: EntryTarget, now: LocalDateTime) => TextChange[] | null;
 }
 
 /** Turns what was typed at a date prompt into a timestamp, or null when it is no date. */
@@ -86,10 +81,11 @@ export const parseIsoDate: DateParser = (input) => {
 const nextKeyword = (all: string[], current: string | null): string | null =>
   (current === null ? all[0] : all[all.indexOf(current) + 1]) ?? null;
 
-const cycleTodo = ({ src, headline, settings }: EntryTarget): TextChange[] =>
-  rewriteHeading(src, headline, settings.todo, {
+const cycleTodo = ({ src, headline, settings }: EntryTarget): EntryEdit => ({
+  changes: rewriteHeading(src, headline, settings.todo, {
     todoKeyword: nextKeyword(settings.todo.all, headline.todoKeyword),
-  });
+  }),
+});
 
 const rank = (priority: string): number =>
   /^\d+$/.test(priority) ? Number(priority) : priority.charCodeAt(0);
@@ -126,8 +122,14 @@ const plan = (
   { src, headline }: EntryTarget,
   kind: PlanKind,
   stamp: Timestamp | null,
-): TextChange[] =>
-  setPlanning(src, headline, kind, stamp === null ? null : formatTimestamp(stamp));
+): EntryEdit => ({
+  changes: setPlanning(
+    src,
+    headline,
+    kind,
+    stamp === null ? null : formatTimestamp(stamp),
+  ),
+});
 
 /** The entry's SCHEDULED or DEADLINE stamp. */
 export const plannedStamp = (
@@ -186,94 +188,9 @@ const shiftDate = (
   ];
 };
 
-const HEADING = /^\*+ /;
-const DRAWER_END = /^[ \t]*:END:[ \t]*$/i;
-const CLOCK_DRAWER = /^[ \t]*:LOGBOOK:[ \t]*$/i;
-const OPEN_CLOCK = /^([ \t]*CLOCK:[ \t]*)(\[[^\]\n]+\])[ \t]*$/i;
-
-const inactiveNow = (now: LocalDateTime): string =>
-  formatTimestamp(timestampOf(now, { active: false, time: now }));
-
-/** The line after an entry's heading, planning line and property drawer. */
-const bodyStart = (src: Source, headline: Headline): number => {
-  const last = propertyDrawerOf(headline) ?? planningOf(headline);
-  return last === null
-    ? lineAt(src, headline.begin) + 1
-    : lineAt(src, last.end - 1) + 1;
-};
-
-const sectionEnd = (src: Source, from: number): number => {
-  const next = findIndexFrom(src.lines, from, src.lines.length, (line) =>
-    HEADING.test(line),
-  );
-  return next === -1 ? src.lines.length : next;
-};
-
-/** A new clock goes first in the entry's LOGBOOK drawer, which is made when missing. */
-const clockIn = ({ src, headline }: EntryTarget, now: LocalDateTime): TextChange[] => {
-  const line = bodyStart(src, headline);
-  const clock = `CLOCK: ${inactiveNow(now)}`;
-  const at = lineEnd(src, line - 1);
-  const hasDrawer =
-    CLOCK_DRAWER.test(src.lines[line] ?? "") &&
-    findIndexFrom(src.lines, line, sectionEnd(src, line), (text) =>
-      DRAWER_END.test(text),
-    ) !== -1;
-  return hasDrawer
-    ? [{ start: lineEnd(src, line), end: lineEnd(src, line), text: `\n${clock}` }]
-    : [{ start: at, end: at, text: `\n:LOGBOOK:\n${clock}\n:END:` }];
-};
-
-const minutesOf = (time: LocalDateTime): number =>
-  dayNumber(time) * 1440 + time.hour * 60 + time.minute;
-
-const twoDigits = (value: number): string => (value < 10 ? `0${value}` : `${value}`);
-
-/** The line of the clock still running in the entry that starts at `headline`. */
-const openClockLine = (src: Source, headline: Headline): number => {
-  const first = lineAt(src, headline.begin) + 1;
-  return findIndexFrom(src.lines, first, sectionEnd(src, first), (text) =>
-    OPEN_CLOCK.test(text),
-  );
-};
-
-/** The entry with the first clock still running in a file. */
-export const runningClockHeadline = (
-  src: Source,
-  tree: OrgData,
-): Headline | null => {
-  const line = findIndexFrom(src.lines, 0, src.lines.length, (text) =>
-    OPEN_CLOCK.test(text),
-  );
-  return line === -1 ? null : headlineAt(src, tree, src.starts[line]);
-};
-
-const clockOut = (
-  { src, headline }: EntryTarget,
-  now: LocalDateTime,
-): TextChange[] | null => {
-  const line = openClockLine(src, headline);
-  const match = line === -1 ? null : OPEN_CLOCK.exec(src.lines[line]);
-  const started = match ? parseTimestamp(match[2]) : null;
-  if (!match || started === null || started.time === null) return null;
-  const minutes = Math.max(
-    minutesOf(now) - minutesOf({ ...started.date, ...started.time }),
-    0,
-  );
-  const hours = Math.floor(minutes / 60);
-  const duration = `${hours < 10 ? " " : ""}${hours}:${twoDigits(minutes % 60)}`;
-  return [
-    {
-      start: src.starts[line],
-      end: lineEnd(src, line),
-      text: `${match[1]}${match[2]}--${inactiveNow(now)} => ${duration}`,
-    },
-  ];
-};
-
 /**
  * The actions as the agenda does them on its own: plain state cycling with no
- * logging or repeating, and clocks with no running-clock bookkeeping.
+ * logging or repeating.
  */
 export const defaultEntryActions: EntryActions = {
   todo: cycleTodo,
@@ -281,6 +198,4 @@ export const defaultEntryActions: EntryActions = {
   tags: setTags,
   plan,
   shiftDate,
-  clockIn,
-  clockOut,
 };

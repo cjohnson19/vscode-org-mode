@@ -1,0 +1,3459 @@
+[
+ {
+  "name": "in: bare heading",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: from the body",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\nbody‸\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: heading on the last line",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: body on the last line",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\nbody‸",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: after planning",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\nSCHEDULED: <2027-01-05 Tue>\n‸body\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: after properties",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\n:PROPERTIES:\n:K: v\n:END:\nbody‸\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: after planning and properties",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* TODO Task :tag:\nDEADLINE: <2027-01-05 Tue>\n:PROPERTIES:\n:K: v\n:END:\n\nbody‸\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: planning on the last line",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nSCHEDULED: <2027-01-05 Tue>",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: properties on the last line",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:K: v\n:END:",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: before blank lines",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n\n\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: before a child",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n** Child\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: nested entry",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Parent\n** Child\ntext‸\n** Sibling\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: before a list",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n- item one\n- item two\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: before the first heading",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "intro‸\n* Task\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: cursor where the drawer goes",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\n‸body\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: cursor at the end of the text",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\nbody\n‸",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: cursor at the end after the heading",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\n‸",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: cursor on the next heading",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\nbody\n‸* Next\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: cursor at the end of the last line",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\nbody‸",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: with a selection",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Ta⁁sk\nbo‸dy\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: commented heading",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* COMMENT Task‸\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: keyword, priority and tags",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* TODO [#A] Task [1/2] [[https://x.org][link]] :a:b:‸\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: drawer: first in it",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: drawer: empty",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:LOGBOOK:\n:END:\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: drawer: after the body",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nbody\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nmore\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: drawer: lower case",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:logbook:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:end:\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: drawer: holds an open clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]\n:END:\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: drawer: indented",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n  :LOGBOOK:\n  CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n  :END:\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: drawer: indented with a tab",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n\t:LOGBOOK:\n\tCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n\t:END:\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: drawer: cursor on its first line",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\n:LOGBOOK:\n‸CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: drawer: cursor on its last line",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n‸:END:\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: drawer: cursor after its name",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\n:LOGBOOK:‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: drawer: not one inside a block",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n#+begin_example\n:LOGBOOK:\n:END:\n#+end_example\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: drawer: of the entry only",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n** Child\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: indent: like the properties",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\n  SCHEDULED: <2027-01-05 Tue>\n  :PROPERTIES:\n  :K: v\n  :END:\n  body‸\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: indent: before a sibling",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n  :PROPERTIES:\n  :K: v\n  :END:\n* Next\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: indent: at the end",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n  :PROPERTIES:\n  :K: v\n  :END:\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: indent: on the last line",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n  :PROPERTIES:\n  :K: v\n  :END:",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: indent: before a child",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n  :PROPERTIES:\n  :K: v\n  :END:\n** Child\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: indent: before blank lines",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n  :PROPERTIES:\n  :K: v\n  :END:\n\n* Next\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: indent: properties more than planning",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nSCHEDULED: <2027-01-05 Tue>\n  :PROPERTIES:\n  :K: v\n  :END:\n** Child\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: indent: properties less than planning",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n  SCHEDULED: <2027-01-05 Tue>\n:PROPERTIES:\n:K: v\n:END:\n** Child\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: indent: like the planning line",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n  SCHEDULED: <2027-01-05 Tue>\n  body\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: indent: not like text before the heading",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "  intro\n* Task‸\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: indent: no drawer, like the properties",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n  :PROPERTIES:\n  :K: v\n  :END:\n  body\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "nil"
+  },
+  "config": {
+   "clockIntoDrawer": false
+  }
+ },
+ {
+  "name": "in: indent: no drawer, before a sibling",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n  :PROPERTIES:\n  :K: v\n  :END:\n* Next\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "nil"
+  },
+  "config": {
+   "clockIntoDrawer": false
+  }
+ },
+ {
+  "name": "in: indent: no drawer, before an indented clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n  CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n  body\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "nil"
+  },
+  "config": {
+   "clockIntoDrawer": false
+  }
+ },
+ {
+  "name": "in: indent: no drawer, after indented text",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n  text\n  CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n  body\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "nil"
+  },
+  "config": {
+   "clockIntoDrawer": false
+  }
+ },
+ {
+  "name": "in: wrap: two clocks",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: wrap: three clocks",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nCLOCK: [2027-01-02 Sat 10:00]--[2027-01-02 Sat 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: wrap: one clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: wrap: clocks apart",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\n\nmore\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: wrap: after text",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nsome text\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: wrap: indented clocks",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n  SCHEDULED: <2027-01-05 Tue>\n  :PROPERTIES:\n  :K: v\n  :END:\n  CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n  CLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\n  body\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: wrap: one indented clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n  SCHEDULED: <2027-01-05 Tue>\n  CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n  body\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: wrap: an open clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: wrap: clock on the last line",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: wrap: blank line before the clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: wrap: blank lines around the clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nSCHEDULED: <2027-01-05 Tue>\n\n\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: wrap: not the clocks of a child",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n** Child\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: wrap: clock in another drawer",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:OLD:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: wrap: not a clock inside a block",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n#+begin_example\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n#+end_example\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: wrap: cursor where the drawer goes",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\n‸CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: wrap: cursor in the first clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon‸ 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: wrap: cursor in the second clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-03 Sun‸ 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: wrap: cursor after the clocks",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\n‸body\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: wrap: cursor in the body",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nbo‸dy\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: wrap: one clock, cursor on it",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\n‸CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: wrap: one clock, cursor in it",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon‸ 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: no drawer: bare heading",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "nil"
+  },
+  "config": {
+   "clockIntoDrawer": false
+  }
+ },
+ {
+  "name": "in: no drawer: from the body",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\nbody‸\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "nil"
+  },
+  "config": {
+   "clockIntoDrawer": false
+  }
+ },
+ {
+  "name": "in: no drawer: after planning",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\nSCHEDULED: <2027-01-05 Tue>\nbody‸\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "nil"
+  },
+  "config": {
+   "clockIntoDrawer": false
+  }
+ },
+ {
+  "name": "in: no drawer: heading on the last line",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "nil"
+  },
+  "config": {
+   "clockIntoDrawer": false
+  }
+ },
+ {
+  "name": "in: no drawer: cursor at the end after the heading",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\n‸",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "nil"
+  },
+  "config": {
+   "clockIntoDrawer": false
+  }
+ },
+ {
+  "name": "in: no drawer: before the first clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "nil"
+  },
+  "config": {
+   "clockIntoDrawer": false
+  }
+ },
+ {
+  "name": "in: no drawer: clock after text",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nsome text\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "nil"
+  },
+  "config": {
+   "clockIntoDrawer": false
+  }
+ },
+ {
+  "name": "in: no drawer: clocks in a drawer",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "nil"
+  },
+  "config": {
+   "clockIntoDrawer": false
+  }
+ },
+ {
+  "name": "in: no drawer: before a list",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n- item one\n- item two\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "nil"
+  },
+  "config": {
+   "clockIntoDrawer": false
+  }
+ },
+ {
+  "name": "in: no drawer: clock after a list",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n- item one\n- item two\n\n\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "nil"
+  },
+  "config": {
+   "clockIntoDrawer": false
+  }
+ },
+ {
+  "name": "in: no drawer: cursor on the first clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\n‸CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "nil"
+  },
+  "config": {
+   "clockIntoDrawer": false
+  }
+ },
+ {
+  "name": "in: from 1 clocks: none yet",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "1"
+  },
+  "config": {
+   "clockIntoDrawer": 1
+  }
+ },
+ {
+  "name": "in: from 1 clocks: one",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "1"
+  },
+  "config": {
+   "clockIntoDrawer": 1
+  }
+ },
+ {
+  "name": "in: from 1 clocks: two",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "1"
+  },
+  "config": {
+   "clockIntoDrawer": 1
+  }
+ },
+ {
+  "name": "in: from 1 clocks: drawer there",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "1"
+  },
+  "config": {
+   "clockIntoDrawer": 1
+  }
+ },
+ {
+  "name": "in: from 2 clocks: none yet",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "2"
+  },
+  "config": {
+   "clockIntoDrawer": 2
+  }
+ },
+ {
+  "name": "in: from 2 clocks: one",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "2"
+  },
+  "config": {
+   "clockIntoDrawer": 2
+  }
+ },
+ {
+  "name": "in: from 2 clocks: two",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "2"
+  },
+  "config": {
+   "clockIntoDrawer": 2
+  }
+ },
+ {
+  "name": "in: from 2 clocks: drawer there",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "2"
+  },
+  "config": {
+   "clockIntoDrawer": 2
+  }
+ },
+ {
+  "name": "in: from 3 clocks: none yet",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "3"
+  },
+  "config": {
+   "clockIntoDrawer": 3
+  }
+ },
+ {
+  "name": "in: from 3 clocks: one",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "3"
+  },
+  "config": {
+   "clockIntoDrawer": 3
+  }
+ },
+ {
+  "name": "in: from 3 clocks: two",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "3"
+  },
+  "config": {
+   "clockIntoDrawer": 3
+  }
+ },
+ {
+  "name": "in: from 3 clocks: drawer there",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "3"
+  },
+  "config": {
+   "clockIntoDrawer": 3
+  }
+ },
+ {
+  "name": "in: named drawer: new",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "\"CLOCKING\""
+  },
+  "config": {
+   "clockIntoDrawer": "CLOCKING"
+  }
+ },
+ {
+  "name": "in: named drawer: beside the log drawer",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:LOGBOOK:\n- note\n:END:\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "\"CLOCKING\""
+  },
+  "config": {
+   "clockIntoDrawer": "CLOCKING"
+  }
+ },
+ {
+  "name": "in: named drawer: there",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:CLOCKING:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "\"CLOCKING\""
+  },
+  "config": {
+   "clockIntoDrawer": "CLOCKING"
+  }
+ },
+ {
+  "name": "in: log drawer: default name",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "in: log drawer: named",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-log-into-drawer": "\"NOTES\""
+  },
+  "config": {
+   "logIntoDrawer": "NOTES"
+  }
+ },
+ {
+  "name": "in: log drawer: above the notes",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:NOTES:\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n:END:\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-log-into-drawer": "\"NOTES\""
+  },
+  "config": {
+   "logIntoDrawer": "NOTES"
+  }
+ },
+ {
+  "name": "in: log drawer: named, from 2 clocks",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-log-into-drawer": "\"NOTES\"",
+   "org-clock-into-drawer": "2"
+  },
+  "config": {
+   "logIntoDrawer": "NOTES",
+   "clockIntoDrawer": 2
+  }
+ },
+ {
+  "name": "in: log drawer: startup word, from 2 clocks",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "#+STARTUP: logdrawer\n* Task‸\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "2"
+  },
+  "config": {
+   "clockIntoDrawer": 2
+  }
+ },
+ {
+  "name": "in: property: CLOCK_INTO_DRAWER nil, one clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: nil\n:END:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: property: CLOCK_INTO_DRAWER nil, no clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: nil\n:END:\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: property: CLOCK_INTO_DRAWER t, one clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: t\n:END:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: property: CLOCK_INTO_DRAWER t, no clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: t\n:END:\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: property: CLOCK_INTO_DRAWER 3, one clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: 3\n:END:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: property: CLOCK_INTO_DRAWER 3, no clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: 3\n:END:\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: property: CLOCK_INTO_DRAWER MYCLOCKS, one clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: MYCLOCKS\n:END:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: property: CLOCK_INTO_DRAWER MYCLOCKS, no clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: MYCLOCKS\n:END:\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: property: CLOCK_INTO_DRAWER 0, one clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: 0\n:END:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: property: CLOCK_INTO_DRAWER 0, no clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: 0\n:END:\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: property: CLOCK_INTO_DRAWER 1, one clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: 1\n:END:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: property: CLOCK_INTO_DRAWER 1, no clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: 1\n:END:\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: property: inherited",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Parent\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: nil\n:END:\n** Task‸\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: property: inherited, overridden",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Parent\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: nil\n:END:\n** Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: t\n:END:\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: property: file keyword",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "#+PROPERTY: CLOCK_INTO_DRAWER nil\n* Task‸\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: property: file drawer",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": ":PROPERTIES:\n:CLOCK_INTO_DRAWER: FILEDRAWER\n:END:\n* Task‸\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: property: LOG_INTO_DRAWER nil",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:LOG_INTO_DRAWER: nil\n:END:\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: property: LOG_INTO_DRAWER nil, no clock drawer",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:LOG_INTO_DRAWER: nil\n:END:\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "nil"
+  },
+  "config": {
+   "clockIntoDrawer": false
+  }
+ },
+ {
+  "name": "in: property: LOG_INTO_DRAWER t",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:LOG_INTO_DRAWER: t\n:END:\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: property: LOG_INTO_DRAWER t, no clock drawer",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:LOG_INTO_DRAWER: t\n:END:\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "nil"
+  },
+  "config": {
+   "clockIntoDrawer": false
+  }
+ },
+ {
+  "name": "in: property: LOG_INTO_DRAWER NOTES",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:LOG_INTO_DRAWER: NOTES\n:END:\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: property: LOG_INTO_DRAWER NOTES, no clock drawer",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:LOG_INTO_DRAWER: NOTES\n:END:\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "nil"
+  },
+  "config": {
+   "clockIntoDrawer": false
+  }
+ },
+ {
+  "name": "in: property: both",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: t\n:LOG_INTO_DRAWER: NOTES\n:END:\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: property: number, log drawer named",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:CLOCK_INTO_DRAWER: 1\n:LOG_INTO_DRAWER: NOTES\n:END:\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: oldest first: last in the drawer",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\n:END:\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "in: oldest first: empty drawer",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:LOGBOOK:\n:END:\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "in: oldest first: new drawer",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "in: oldest first: wrap two",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "in: oldest first: wrap three",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nCLOCK: [2027-01-02 Sat 10:00]--[2027-01-02 Sat 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "in: oldest first: wrap one",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "in: oldest first: wrap one, cursor on it",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\n‸CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "in: oldest first: no drawer",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-log-states-order-reversed": "nil",
+   "org-clock-into-drawer": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false,
+   "clockIntoDrawer": false
+  }
+ },
+ {
+  "name": "in: oldest first: startup word",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "#+STARTUP: nologstatesreversed\n* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: oldest first: startup word against the setting",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "#+STARTUP: logstatesreversed\n* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "in: oldest first: cursor on the drawer end",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n‸:END:\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "in: oldest first: after a note",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n  :LOGBOOK:\n  - note\n    more\n  :END:\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "in: oldest first: like the last clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:LOGBOOK:\n    CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "in: oldest first: blank line in the drawer",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "in: state: switched",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "#+TODO: TODO STARTED | DONE\n* TODO Task‸\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-in-switch-to-state": "\"STARTED\""
+  },
+  "config": {
+   "clockInSwitchToState": "STARTED"
+  }
+ },
+ {
+  "name": "in: state: already there",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "#+TODO: TODO STARTED | DONE\n* STARTED Task‸\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-in-switch-to-state": "\"STARTED\""
+  },
+  "config": {
+   "clockInSwitchToState": "STARTED"
+  }
+ },
+ {
+  "name": "in: state: from none",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "#+TODO: TODO STARTED | DONE\n* Task‸\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-in-switch-to-state": "\"STARTED\""
+  },
+  "config": {
+   "clockInSwitchToState": "STARTED"
+  }
+ },
+ {
+  "name": "in: state: from the body",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "#+TODO: TODO STARTED | DONE\n* TODO Task\nbo‸dy\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-in-switch-to-state": "\"STARTED\""
+  },
+  "config": {
+   "clockInSwitchToState": "STARTED"
+  }
+ },
+ {
+  "name": "in: state: reopened",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "#+TODO: TODO STARTED | DONE\n* DONE Task‸\nCLOSED: [2027-01-04 Mon 10:00]\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-in-switch-to-state": "\"STARTED\"",
+   "org-log-done": "'time"
+  },
+  "config": {
+   "clockInSwitchToState": "STARTED",
+   "logDone": "time"
+  }
+ },
+ {
+  "name": "in: state: not in the file",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* TODO Task‸\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-in-switch-to-state": "\"STARTED\""
+  },
+  "config": {
+   "clockInSwitchToState": "STARTED"
+  }
+ },
+ {
+  "name": "in: state: tags realigned",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "#+TODO: TODO STARTED | DONE\n* TODO Task :a:‸\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-in-switch-to-state": "\"STARTED\""
+  },
+  "config": {
+   "clockInSwitchToState": "STARTED"
+  }
+ },
+ {
+  "name": "in: total: today",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:CLOCK_MODELINE_TOTAL: today\n:END:\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: total: current",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:CLOCK_MODELINE_TOTAL: current\n:END:\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: total: repeat",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:CLOCK_MODELINE_TOTAL: repeat\n:END:\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: total: all",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:CLOCK_MODELINE_TOTAL: all\n:LAST_REPEAT: [2027-01-03 Sun 10:00]\n:END:\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: total: since the last repeat",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-03 Sun 10:00]\n:END:\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: total: setting",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-mode-line-total": "'today"
+  },
+  "config": {
+   "clockModeLineTotal": "today"
+  }
+ },
+ {
+  "name": "in: total: property is not inherited",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* P\n:PROPERTIES:\n:CLOCK_MODELINE_TOTAL: today\n:END:\n** Task‸\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: total: property over the setting",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:CLOCK_MODELINE_TOTAL: current\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-mode-line-total": "'today"
+  },
+  "config": {
+   "clockModeLineTotal": "today"
+  }
+ },
+ {
+  "name": "out: from the body",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbo‸dy\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: cursor at the end of the clock line",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]‸\n:END:\nbody\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: cursor in the stamp",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:‸05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: cursor at the start of the clock line",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task\n:LOGBOOK:\n‸CLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: from an entry before",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Other‸\n* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: from an entry after",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n* Later\ntext‸\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: clock under the heading",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]\nbody\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: indented",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\n  :LOGBOOK:\n  CLOCK: [2027-01-05 Tue 09:05]\n  :END:\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: spaces after the stamp",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]   \nbody\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: cursor in the spaces after the stamp",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task\nCLOCK: [2027-01-05 Tue 09:05]  ‸ \nbody\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: over midnight",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 23:50]\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: over days",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\nCLOCK: [2027-01-01 Fri 08:00]\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: over a hundred hours",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\nCLOCK: [2026-12-25 Fri 08:00]\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: start after now",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\nCLOCK: [2027-01-05 Tue 10:20]\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: start a day after now",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\nCLOCK: [2027-01-06 Wed 12:20]\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: no time spent",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\nCLOCK: [2027-01-05 Tue 10:15]\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: clock on the last line",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: zero: line and drawer removed",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:15]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-out-remove-zero-time-clocks": "t"
+  },
+  "config": {
+   "clockOutRemoveZeroTimeClocks": true
+  }
+ },
+ {
+  "name": "out: zero: drawer kept for other clocks",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:15]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-out-remove-zero-time-clocks": "t"
+  },
+  "config": {
+   "clockOutRemoveZeroTimeClocks": true
+  }
+ },
+ {
+  "name": "out: zero: under the heading",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\nCLOCK: [2027-01-05 Tue 10:15]\nbody\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-out-remove-zero-time-clocks": "t"
+  },
+  "config": {
+   "clockOutRemoveZeroTimeClocks": true
+  }
+ },
+ {
+  "name": "out: zero: cursor on the line",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:‸15]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-out-remove-zero-time-clocks": "t"
+  },
+  "config": {
+   "clockOutRemoveZeroTimeClocks": true
+  }
+ },
+ {
+  "name": "out: zero: cursor on the drawer end",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:15]\n:EN‸D:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-out-remove-zero-time-clocks": "t"
+  },
+  "config": {
+   "clockOutRemoveZeroTimeClocks": true
+  }
+ },
+ {
+  "name": "out: zero: last line of the text",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\nCLOCK: [2027-01-05 Tue 10:15]",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-out-remove-zero-time-clocks": "t"
+  },
+  "config": {
+   "clockOutRemoveZeroTimeClocks": true
+  }
+ },
+ {
+  "name": "out: zero: before the next heading",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task\nCLOCK: [2027-01-05 Tue 10:15]\n‸* Next\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-out-remove-zero-time-clocks": "t"
+  },
+  "config": {
+   "clockOutRemoveZeroTimeClocks": true
+  }
+ },
+ {
+  "name": "out: zero: time was spent",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:14]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-out-remove-zero-time-clocks": "t"
+  },
+  "config": {
+   "clockOutRemoveZeroTimeClocks": true
+  }
+ },
+ {
+  "name": "out: empty drawers: of the entry and below it",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]\n** Child\n:LOGBOOK:\n:END:\ntext\n* Sibling\n:LOGBOOK:\n:END:\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: empty drawers: before the clock",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\n:LOGBOOK:\n:END:\nCLOCK: [2027-01-05 Tue 09:05]\n\n\nbody\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: empty drawers: blank lines kept",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]\n:LOGBOOK:\n:END:\n\n\nbody\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: empty drawers: not other drawers",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]\n:NOTES:\n:END:\nbody\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: empty drawers: named by the setting",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]\n:NOTES:\n:END:\n:LOGBOOK:\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-into-drawer": "\"NOTES\""
+  },
+  "config": {
+   "clockIntoDrawer": "NOTES"
+  }
+ },
+ {
+  "name": "out: empty drawers: none without a clock drawer",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]\n:LOGBOOK:\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-into-drawer": "nil"
+  },
+  "config": {
+   "clockIntoDrawer": false
+  }
+ },
+ {
+  "name": "out: state: switched",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* TODO Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-out-switch-to-state": "\"DONE\""
+  },
+  "config": {
+   "clockOutSwitchToState": "DONE"
+  }
+ },
+ {
+  "name": "out: state: already there",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* DONE Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-out-switch-to-state": "\"DONE\""
+  },
+  "config": {
+   "clockOutSwitchToState": "DONE"
+  }
+ },
+ {
+  "name": "out: state: closed stamp added",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* TODO Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-out-switch-to-state": "\"DONE\"",
+   "org-log-done": "'time"
+  },
+  "config": {
+   "clockOutSwitchToState": "DONE",
+   "logDone": "time"
+  }
+ },
+ {
+  "name": "out: state: not in the file",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* TODO Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-out-switch-to-state": "\"WAIT\""
+  },
+  "config": {
+   "clockOutSwitchToState": "WAIT"
+  }
+ },
+ {
+  "name": "out: state: from another entry",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Other‸\n* TODO Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-out-switch-to-state": "\"DONE\""
+  },
+  "config": {
+   "clockOutSwitchToState": "DONE"
+  }
+ },
+ {
+  "name": "out: state: cursor in the title",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* TODO Ta‸sk\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-out-switch-to-state": "\"DONE\""
+  },
+  "config": {
+   "clockOutSwitchToState": "DONE"
+  }
+ },
+ {
+  "name": "out: odd line: lower case is gone",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*clock: *\\\\[[^]]*\\\\]\") (move-marker org-clock-marker (point)) (org-back-to-heading t) (move-marker org-clock-hd-marker (point)) (setq org-clock-heading (org-clock--mode-line-heading) org-clock-current-task (org-get-heading t t t t))) (org-clock-out))",
+  "input": "* Task‸\nclock: [2027-01-05 Tue 09:05]\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: odd line: stamp without a day name",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*clock: *\\\\[[^]]*\\\\]\") (move-marker org-clock-marker (point)) (org-back-to-heading t) (move-marker org-clock-hd-marker (point)) (setq org-clock-heading (org-clock--mode-line-heading) org-clock-current-task (org-get-heading t t t t))) (org-clock-out))",
+  "input": "* Task‸\nCLOCK: [2027-01-05 09:05]\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: odd line: text after the stamp",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*clock: *\\\\[[^]]*\\\\]\") (move-marker org-clock-marker (point)) (org-back-to-heading t) (move-marker org-clock-hd-marker (point)) (setq org-clock-heading (org-clock--mode-line-heading) org-clock-current-task (org-get-heading t t t t))) (org-clock-out))",
+  "input": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05] and more\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: odd line: already closed",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*clock: *\\\\[[^]]*\\\\]\") (move-marker org-clock-marker (point)) (org-back-to-heading t) (move-marker org-clock-hd-marker (point)) (setq org-clock-heading (org-clock--mode-line-heading) org-clock-current-task (org-get-heading t t t t))) (org-clock-out))",
+  "input": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 09:30] =>  0:25\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "cancel: from the body",
+  "command": "clockCancel",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-cancel))",
+  "input": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbo‸dy\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "cancel: cursor on the clock line",
+  "command": "clockCancel",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-cancel))",
+  "input": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:‸05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "cancel: drawer kept for other clocks",
+  "command": "clockCancel",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-cancel))",
+  "input": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nbody\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "cancel: last of the drawer",
+  "command": "clockCancel",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-cancel))",
+  "input": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "cancel: clock under the heading",
+  "command": "clockCancel",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-cancel))",
+  "input": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]\nbody\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "cancel: clock on the last line",
+  "command": "clockCancel",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-cancel))",
+  "input": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "cancel: indented drawer",
+  "command": "clockCancel",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-cancel))",
+  "input": "* Task‸\n  :LOGBOOK:\n  CLOCK: [2027-01-05 Tue 09:05]\n  :END:\n\nbody\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "cancel: cursor at the start of the clock line",
+  "command": "clockCancel",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-cancel))",
+  "input": "* Task\n:LOGBOOK:\n‸CLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "cancel: cursor at the start of the drawer end",
+  "command": "clockCancel",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-cancel))",
+  "input": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n‸:END:\nbody\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "cancel: cursor after the drawer",
+  "command": "clockCancel",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-cancel))",
+  "input": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n‸body\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "cancel: after an empty drawer",
+  "command": "clockCancel",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-cancel))",
+  "input": "* Task‸\n:NOTES:\n:END:\nCLOCK: [2027-01-05 Tue 09:05]\nbody\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "cancel: lower case",
+  "command": "clockCancel",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*clock: *\\\\[[^]]*\\\\]\") (move-marker org-clock-marker (point)) (org-back-to-heading t) (move-marker org-clock-hd-marker (point)) (setq org-clock-heading (org-clock--mode-line-heading) org-clock-current-task (org-get-heading t t t t))) (org-clock-cancel))",
+  "input": "* Task‸\nclock: [2027-01-05 Tue 09:05]\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "interrupt: another entry after",
+  "command": "clockInRunning",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-in))",
+  "input": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n* Other‸\ntext\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "interrupt: another entry before",
+  "command": "clockInRunning",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-in))",
+  "input": "* Other‸\ntext\n* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "interrupt: the same entry",
+  "command": "clockInRunning",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-in))",
+  "input": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "interrupt: the same entry from its body",
+  "command": "clockInRunning",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-in))",
+  "input": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbo‸dy\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "interrupt: the same entry, link in the heading",
+  "command": "clockInRunning",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-in))",
+  "input": "* TODO [#A] See [[https://x.org][the \"site\"]] :tag:‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "interrupt: a child of the clocked entry",
+  "command": "clockInRunning",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-in))",
+  "input": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n** Child‸\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "interrupt: the parent of the clocked entry",
+  "command": "clockInRunning",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-in))",
+  "input": "* Parent‸\n** Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "interrupt: no time spent, line removed",
+  "command": "clockInRunning",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-in))",
+  "input": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:15]\n:END:\nbody\n* Other‸\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-out-remove-zero-time-clocks": "t"
+  },
+  "config": {
+   "clockOutRemoveZeroTimeClocks": true
+  }
+ },
+ {
+  "name": "interrupt: no time spent, entry before",
+  "command": "clockInRunning",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-in))",
+  "input": "* Other‸\n* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:15]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-out-remove-zero-time-clocks": "t"
+  },
+  "config": {
+   "clockOutRemoveZeroTimeClocks": true
+  }
+ },
+ {
+  "name": "interrupt: states switched on both",
+  "command": "clockInRunning",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-in))",
+  "input": "#+TODO: TODO STARTED | DONE\n* STARTED Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n* TODO Other‸\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-in-switch-to-state": "\"STARTED\"",
+   "org-clock-out-switch-to-state": "\"TODO\""
+  },
+  "config": {
+   "clockInSwitchToState": "STARTED",
+   "clockOutSwitchToState": "TODO"
+  }
+ },
+ {
+  "name": "interrupt: cursor on the heading after the clock",
+  "command": "clockInRunning",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-in))",
+  "input": "* Task\nCLOCK: [2027-01-05 Tue 09:05]\n‸* Other\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-into-drawer": "nil"
+  },
+  "config": {
+   "clockIntoDrawer": false
+  }
+ },
+ {
+  "name": "todo: done stops the clock",
+  "command": "todo",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-todo 'done))",
+  "input": "* TODO Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "done"
+  ]
+ },
+ {
+  "name": "todo: from the body",
+  "command": "todo",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-todo 'done))",
+  "input": "* TODO Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbo‸dy\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "done"
+  ]
+ },
+ {
+  "name": "todo: closed stamp above the clock",
+  "command": "todo",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-todo 'done))",
+  "input": "* TODO Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "done"
+  ],
+  "vars": {
+   "org-log-done": "'time"
+  },
+  "config": {
+   "logDone": "time"
+  }
+ },
+ {
+  "name": "todo: cycling to done",
+  "command": "todo",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-todo))",
+  "input": "* TODO Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": []
+ },
+ {
+  "name": "todo: a state that is not done",
+  "command": "todo",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-todo \"TODO\"))",
+  "input": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   {
+    "keyword": "TODO"
+   }
+  ]
+ },
+ {
+  "name": "todo: another entry",
+  "command": "todo",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-todo 'done))",
+  "input": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n* TODO Other‸\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "done"
+  ]
+ },
+ {
+  "name": "todo: a child of the clocked entry",
+  "command": "todo",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-todo 'done))",
+  "input": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n** TODO Child‸\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "done"
+  ]
+ },
+ {
+  "name": "todo: the parent of the clocked entry",
+  "command": "todo",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-todo 'done))",
+  "input": "* TODO Parent‸\n** Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "done"
+  ]
+ },
+ {
+  "name": "todo: setting off",
+  "command": "todo",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-todo 'done))",
+  "input": "* TODO Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "done"
+  ],
+  "vars": {
+   "org-clock-out-when-done": "nil"
+  },
+  "config": {
+   "clockOutWhenDone": false
+  }
+ },
+ {
+  "name": "todo: listed state",
+  "command": "todo",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-todo \"WAIT\"))",
+  "input": "#+TODO: TODO WAIT | DONE\n* TODO Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   {
+    "keyword": "WAIT"
+   }
+  ],
+  "vars": {
+   "org-clock-out-when-done": "'(\"WAIT\")"
+  },
+  "config": {
+   "clockOutWhenDone": [
+    "WAIT"
+   ]
+  }
+ },
+ {
+  "name": "todo: done is not listed",
+  "command": "todo",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-todo 'done))",
+  "input": "#+TODO: TODO WAIT | DONE\n* TODO Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "done"
+  ],
+  "vars": {
+   "org-clock-out-when-done": "'(\"WAIT\")"
+  },
+  "config": {
+   "clockOutWhenDone": [
+    "WAIT"
+   ]
+  }
+ },
+ {
+  "name": "todo: done once more",
+  "command": "todo",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-todo \"DONE\"))",
+  "input": "* DONE Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   {
+    "keyword": "DONE"
+   }
+  ]
+ },
+ {
+  "name": "todo: no time spent, line removed",
+  "command": "todo",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-todo 'done))",
+  "input": "* TODO Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:15]\n:END:\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "done"
+  ],
+  "vars": {
+   "org-clock-out-remove-zero-time-clocks": "t"
+  },
+  "config": {
+   "clockOutRemoveZeroTimeClocks": true
+  }
+ },
+ {
+  "name": "todo: selection of headings",
+  "command": "todo",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-todo 'done))",
+  "input": "⁁* TODO A\n* TODO Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n‸",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "done"
+  ]
+ },
+ {
+  "name": "todo: clock under the heading",
+  "command": "todo",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-todo 'done))",
+  "input": "* TODO Task‸\nCLOCK: [2027-01-05 Tue 09:05]\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "done"
+  ],
+  "vars": {
+   "org-log-done": "'time"
+  },
+  "config": {
+   "logDone": "time"
+  }
+ },
+ {
+  "name": "todo: cursor on the clock line",
+  "command": "todo",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-todo 'done))",
+  "input": "* TODO Task\nCLOCK: [2027-01-05 Tue 09:05]‸\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "done"
+  ],
+  "vars": {
+   "org-log-done": "'time"
+  },
+  "config": {
+   "logDone": "time"
+  }
+ },
+ {
+  "name": "todo: parent cookie",
+  "command": "todo",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-todo 'done))",
+  "input": "* Parent [0/1]\n** TODO Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "done"
+  ]
+ },
+ {
+  "name": "update: total wrong",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30] =>  1:00‸\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "update: no total",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30]‸\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "update: day names wrong",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "* Task\nCLO‸CK: [2027-01-04 Tue 10:00]--[2027-01-05 Fri 11:30] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "update: over days",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "* Task\n‸CLOCK: [2027-01-01 Fri 08:00]--[2027-01-05 Tue 10:15] =>  0:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "update: end before start",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "* Task\nCLOCK: [2027-01-05 Tue 10:20]--[2027-01-05 Tue 10:15] =>  0:00‸\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "update: indented",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "* Task\n  CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30] =>  9:99‸\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "update: cursor in the total",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30] => 10:0‸0\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "update: cursor in the first stamp",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:‸00]--[2027-01-04 Mon 11:30] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "update: stamps without day names, cursor at the end",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "* Task\nCLOCK: [2027-01-04 10:00]--[2027-01-04 11:30]‸\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "update: stamps without day names, cursor in the second",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "* Task\nCLOCK: [2027-01-04 10:00]--[2027-01-04 11:‸30] =>  0:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "update: stamps without day names, cursor between them",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "* Task\nCLOCK: [2027-01-04 10:00]-‸-[2027-01-04 11:30] =>  0:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "update: text after the stamps",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30] and more‸\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "update: open clock",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]‸\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "update: not a clock line",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "* Task\nbody‸ [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30]\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "update: total already right",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30] =>  1:30‸\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "display: this year by default",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": []
+ },
+ {
+  "name": "display: today",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display '(4)) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "today"
+  ]
+ },
+ {
+  "name": "display: all",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 1) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "all"
+  ]
+ },
+ {
+  "name": "display: yesterday",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'yesterday) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "yesterday"
+  ]
+ },
+ {
+  "name": "display: thisweek",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'thisweek) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "thisweek"
+  ]
+ },
+ {
+  "name": "display: lastweek",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'lastweek) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "lastweek"
+  ]
+ },
+ {
+  "name": "display: thismonth",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'thismonth) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "thismonth"
+  ]
+ },
+ {
+  "name": "display: lastmonth",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'lastmonth) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "lastmonth"
+  ]
+ },
+ {
+  "name": "display: thisyear",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'thisyear) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "thisyear"
+  ]
+ },
+ {
+  "name": "display: lastyear",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'lastyear) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "lastyear"
+  ]
+ },
+ {
+  "name": "display: untilnow",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'untilnow) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "untilnow"
+  ]
+ },
+ {
+  "name": "display: default range from the setting",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "#+TITLE: Clocked\nCLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10\n* TODO [#A] Project‸ :work:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\nCLOCK: [2027-01-04 Mon 23:30]--[2027-01-05 Tue 00:45] =>  1:15\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 02:00] =>  3:00\n:END:\n** Sub task with a long title that goes on and on until it is past the column\nCLOCK: [2026-12-28 Mon 10:00]--[2026-12-28 Mon 10:20] =>  0:20\n*** DONE Deep\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:30] =>  0:30\nCLOCK: [2027-01-05 Tue 10:00]\n** Nothing clocked\nbody\n* Other\nCLOCK: [2026-06-01 Mon 09:00]--[2026-06-03 Wed 12:00] => 51:00\nCLOCK: => 2:05\n* Wide 日本語 title\nCLOCK: [2027-01-03 Sun 09:00]--[2027-01-03 Sun 09:01] =>  0:01\n* Empty\n",
+  "time": "2027-01-05 10:15",
+  "args": [],
+  "vars": {
+   "org-clock-display-default-range": "'lastyear"
+  },
+  "config": {
+   "clockDisplayDefaultRange": "lastyear"
+  }
+ },
+ {
+  "name": "display: nothing clocked",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "* Task‸\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": []
+ },
+ {
+  "name": "display: no heading",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "CLOCK: [2027-01-04 Mon 08:00]--[2027-01-04 Mon 08:10] =>  0:10‸\n",
+  "time": "2027-01-05 10:15",
+  "args": []
+ },
+ {
+  "name": "display: more than a day",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "* Long‸\nCLOCK: [2027-01-01 Fri 08:00]--[2027-01-03 Sun 10:15] => 50:15\n",
+  "time": "2027-01-05 10:15",
+  "args": []
+ },
+ {
+  "name": "shift: first stamp, year",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [20‸27-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, year, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [20‸27-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, month",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-0‸1-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, month, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-0‸1-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, day",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-0‸4 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, day, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-0‸4 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, day name",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 M‸on 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, day name, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 M‸on 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, hour",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 1‸0:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, hour, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 1‸0:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, minute",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:0‸0]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, minute, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:0‸0]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, opening bracket",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: ‸[2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, opening bracket, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: ‸[2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, closing bracket",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00‸]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, closing bracket, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00‸]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, after the stamp",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]‸--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: first stamp, after the stamp, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]‸--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, year",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[20‸27-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, year, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[20‸27-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, month",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-0‸1-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, month, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-0‸1-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, day",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-0‸4 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, day, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-0‸4 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, hour",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 1‸1:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, hour, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 1‸1:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, minute",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:0‸0] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, minute, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:0‸0] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, after the stamp",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00]‸ =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: second stamp, after the stamp, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00]‸ =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: minutes off the step",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:0‸3]--[2027-01-04 Mon 11:58] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: minutes off the step, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:0‸3]--[2027-01-04 Mon 11:58] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: minutes off the step, second stamp",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:03]--[2027-01-04 Mon 11:5‸8] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: minutes off the step, second stamp, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:03]--[2027-01-04 Mon 11:5‸8] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: rounding step of 15",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:0‸0]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-time-stamp-rounding-minutes": "'(0 15)"
+  },
+  "config": {
+   "timestampRoundingMinutes": [
+    0,
+    15
+   ]
+  }
+ },
+ {
+  "name": "shift: over midnight",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 2‸3:30]--[2027-01-05 Tue 00:15] =>  0:45\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: month from the 31st",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-3‸1 Sun 10:00]--[2027-02-01 Mon 11:00] => 25:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: month on the 31st",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-0‸1-31 Sun 10:00]--[2027-02-01 Mon 11:00] => 25:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: year in a leap year",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [202‸8-02-29 Tue 10:00]--[2028-03-01 Wed 11:00] => 25:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: stamps without day names",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 10:00]--[2027-01-04 1‸1:00] =>  1:00\n",
+  "time": "2027-01-05 10:15",
+  "differs": true
+ },
+ {
+  "name": "shift: stamps without day names, first",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 1‸0:00]--[2027-01-04 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15",
+  "differs": true
+ },
+ {
+  "name": "shift: total wrong",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 1‸0:00]--[2027-01-04 Mon 11:00] =>  9:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: no total",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 1‸0:00]--[2027-01-04 Mon 11:00]\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: indented in a drawer",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\n:LOGBOOK:\n  CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 1‸1:00] =>  1:00\n:END:\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: open clock",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 1‸0:00]\n",
+  "time": "2027-01-05 10:15",
+  "differs": true
+ },
+ {
+  "name": "shift: open clock, down",
+  "command": "clockTimestampsDown",
+  "form": "(org-shiftcontroldown)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:0‸0]\n",
+  "time": "2027-01-05 10:15",
+  "differs": true
+ },
+ {
+  "name": "shift: between the stamps",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]-‸-[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: on the keyword",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCL‸OCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: in the total",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:0‸0\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: not a clock line",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nSCHEDULED: <2027-01-04 Mon 1‸0:00>\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "shift: stamp in text",
+  "command": "clockTimestampsUp",
+  "form": "(org-shiftcontrolup)",
+  "input": "* Task\nmet [2027-01-04 Mon 1‸0:00]--[2027-01-04 Mon 11:00]\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "in: multi-byte heading",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Tâche 😀 日本‸\ncorps é\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: multi-byte text before",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "😀 é\n* Tâche‸\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: before a table",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n| a |\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: before a block",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n#+begin_src sh\necho\n#+end_src\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: before state notes",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: no drawer: before state notes",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "nil"
+  },
+  "config": {
+   "clockIntoDrawer": false
+  }
+ },
+ {
+  "name": "in: wrap: clock after state notes",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: no drawer: clock after state notes",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "nil"
+  },
+  "config": {
+   "clockIntoDrawer": false
+  }
+ },
+ {
+  "name": "in: wrap: clock in a list item",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n- item\n  CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: deep heading",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "*** Task‸\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: last line of blanks",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n   ",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: blank lines to the end",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n\n\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: from 2 clocks: drawer with notes only",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:LOGBOOK:\n- note\n:END:\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "2"
+  },
+  "config": {
+   "clockIntoDrawer": 2
+  }
+ },
+ {
+  "name": "in: from 2 clocks: one in the drawer, one loose",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "2"
+  },
+  "config": {
+   "clockIntoDrawer": 2
+  }
+ },
+ {
+  "name": "in: drawer: after a loose clock",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:LOGBOOK:\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\n:END:\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: drawer: not closed",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: drawer: its end on the last line",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: heading without a title",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* ‸\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: very deep heading",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task\n*************** inline‸\n*************** END\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: property: in lower case",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\n:PROPERTIES:\n:clock_into_drawer: nil\n:END:\nbody\n",
+  "time": "2027-01-05 09:05"
+ },
+ {
+  "name": "in: state: done with closed",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "#+TODO: TODO STARTED | DONE\n* TODO Task‸\nbody\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-in-switch-to-state": "\"DONE\"",
+   "org-log-done": "'time"
+  },
+  "config": {
+   "clockInSwitchToState": "DONE",
+   "logDone": "time"
+  }
+ },
+ {
+  "name": "in: from 0 clocks: one",
+  "command": "clockIn",
+  "form": "(org-clock-in)",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 09:05",
+  "vars": {
+   "org-clock-into-drawer": "0"
+  },
+  "config": {
+   "clockIntoDrawer": 0
+  }
+ },
+ {
+  "name": "out: multi-byte",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Tâche 😀‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\ncorps é\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: indented with a tab",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\n\tCLOCK: [2027-01-05 Tue 09:05]\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: two open clocks",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-05 Tue 08:05]\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: a day exactly",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:15]\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: over a thousand hours",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\nCLOCK: [2026-11-01 Sun 08:00]\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: zero: drawer kept for a note",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:15]\n- note\n:END:\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-out-remove-zero-time-clocks": "t"
+  },
+  "config": {
+   "clockOutRemoveZeroTimeClocks": true
+  }
+ },
+ {
+  "name": "out: zero: indented drawer",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\n  :LOGBOOK:\n  CLOCK: [2027-01-05 Tue 10:15]\n  :END:\n  body\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-out-remove-zero-time-clocks": "t"
+  },
+  "config": {
+   "clockOutRemoveZeroTimeClocks": true
+  }
+ },
+ {
+  "name": "out: zero: drawer on the last lines",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:15]\n:END:",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-out-remove-zero-time-clocks": "t"
+  },
+  "config": {
+   "clockOutRemoveZeroTimeClocks": true
+  }
+ },
+ {
+  "name": "out: state: tags realigned",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "#+TODO: TODO STARTED | DONE\n* TODO Task‸ :a:b:\nCLOCK: [2027-01-05 Tue 09:05]\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-out-switch-to-state": "\"DONE\""
+  },
+  "config": {
+   "clockOutSwitchToState": "DONE"
+  }
+ },
+ {
+  "name": "out: cursor on the empty last line",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "* Task\nCLOCK: [2027-01-05 Tue 09:05]\n‸",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "out: cursor before the first heading",
+  "command": "clockOut",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-out))",
+  "input": "‸intro\n* Task\nCLOCK: [2027-01-05 Tue 09:05]\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "cancel: multi-byte",
+  "command": "clockCancel",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-cancel))",
+  "input": "* Tâche 😀‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\ncorps é\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "cancel: drawer on the last lines",
+  "command": "clockCancel",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-cancel))",
+  "input": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "cancel: drawer kept for a note",
+  "command": "clockCancel",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-cancel))",
+  "input": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n- note\n:END:\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "cancel: cursor on the empty last line",
+  "command": "clockCancel",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-cancel))",
+  "input": "* Task\nCLOCK: [2027-01-05 Tue 09:05]\n‸",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "interrupt: loose clocks wrapped below the stopped one",
+  "command": "clockInRunning",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-in))",
+  "input": "* A\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n* B‸\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "interrupt: a child, from its body",
+  "command": "clockInRunning",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-in))",
+  "input": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n** Child\nte‸xt\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "interrupt: no time spent, entry after",
+  "command": "clockInRunning",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-clock-in))",
+  "input": "* A‸\n* B\nCLOCK: [2027-01-05 Tue 10:15]\n",
+  "time": "2027-01-05 10:15",
+  "vars": {
+   "org-clock-out-remove-zero-time-clocks": "t"
+  },
+  "config": {
+   "clockOutRemoveZeroTimeClocks": true
+  }
+ },
+ {
+  "name": "todo: no time spent, drawer kept, closed",
+  "command": "todo",
+  "form": "(progn (save-excursion (goto-char (point-min)) (re-search-forward \"^[ \\t]*CLOCK: \\\\[[^]]*\\\\][ \\t]*$\") (let ((org-clock-in-resume t) (org-clock-in-switch-to-state nil)) (org-clock-in))) (org-todo 'done))",
+  "input": "* TODO Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:15]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "done"
+  ],
+  "vars": {
+   "org-clock-out-remove-zero-time-clocks": "t",
+   "org-log-done": "'time"
+  },
+  "config": {
+   "clockOutRemoveZeroTimeClocks": true,
+   "logDone": "time"
+  }
+ },
+ {
+  "name": "update: multi-byte line before",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "* Tâche 😀\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30] =>  1:00‸\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "update: active stamps",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "* Task\nCLOCK: <2027-01-04 Mon 10:00>--<2027-01-04 Mon 11:30> =>  1:00‸\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "update: one dash",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00]-[2027-01-04 Mon 11:30] =>  1:00‸\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "update: lower case",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "* Task\nclock: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30] =>  1:00‸\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "update: no space after the colon",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "* Task\nCLOCK:[2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30] =>  1:00‸\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "update: stamps with seconds",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00:30]--[2027-01-04 Mon 11:30:10] =>  1:00‸\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "update: cursor at the start of the first line",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "‸CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30] =>  1:00\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "update: over years",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "* Task\nCLOCK: [2025-01-04 Sat 10:00]--[2027-01-04 Mon 11:30] =>  1:00‸\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "update: time range in the first stamp",
+  "command": "updateClockTotal",
+  "form": "(org-clock-update-time-maybe)",
+  "input": "* Task\nCLOCK: [2027-01-04 Mon 10:00-10:30]--[2027-01-04 Mon 11:30] =>  1:00‸\n",
+  "time": "2027-01-05 10:15"
+ },
+ {
+  "name": "display: mixed entries, default",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "* A‸\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n** B :tag:\nCLOCK: [2027-01-05 Tue 23:00]--[2027-01-06 Wed 01:00] =>  2:00\n*** C\n- note\nCLOCK: [2027-01-04 Mon 23:00]--[2027-01-05 Tue 01:00] =>  2:00\n* D\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:15] =>  0:15\n:END:\n#+begin_example\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n#+end_example\n* E [1/2] [[https://x.org][link]] *bold*\nCLOCK: [2027-01-03 Sun 08:00]--[2027-01-04 Mon 09:30] => 25:30\n  CLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 08:01]\n* F\nclock: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n",
+  "time": "2027-01-05 10:15",
+  "args": []
+ },
+ {
+  "name": "display: mixed entries, today",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display '(4)) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "* A‸\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n** B :tag:\nCLOCK: [2027-01-05 Tue 23:00]--[2027-01-06 Wed 01:00] =>  2:00\n*** C\n- note\nCLOCK: [2027-01-04 Mon 23:00]--[2027-01-05 Tue 01:00] =>  2:00\n* D\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:15] =>  0:15\n:END:\n#+begin_example\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n#+end_example\n* E [1/2] [[https://x.org][link]] *bold*\nCLOCK: [2027-01-03 Sun 08:00]--[2027-01-04 Mon 09:30] => 25:30\n  CLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 08:01]\n* F\nclock: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "today"
+  ]
+ },
+ {
+  "name": "display: mixed entries, yesterday",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'yesterday) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "* A‸\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n** B :tag:\nCLOCK: [2027-01-05 Tue 23:00]--[2027-01-06 Wed 01:00] =>  2:00\n*** C\n- note\nCLOCK: [2027-01-04 Mon 23:00]--[2027-01-05 Tue 01:00] =>  2:00\n* D\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:15] =>  0:15\n:END:\n#+begin_example\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n#+end_example\n* E [1/2] [[https://x.org][link]] *bold*\nCLOCK: [2027-01-03 Sun 08:00]--[2027-01-04 Mon 09:30] => 25:30\n  CLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 08:01]\n* F\nclock: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "yesterday"
+  ]
+ },
+ {
+  "name": "display: mixed entries, thisweek",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'thisweek) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "* A‸\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n** B :tag:\nCLOCK: [2027-01-05 Tue 23:00]--[2027-01-06 Wed 01:00] =>  2:00\n*** C\n- note\nCLOCK: [2027-01-04 Mon 23:00]--[2027-01-05 Tue 01:00] =>  2:00\n* D\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:15] =>  0:15\n:END:\n#+begin_example\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n#+end_example\n* E [1/2] [[https://x.org][link]] *bold*\nCLOCK: [2027-01-03 Sun 08:00]--[2027-01-04 Mon 09:30] => 25:30\n  CLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 08:01]\n* F\nclock: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "thisweek"
+  ]
+ },
+ {
+  "name": "display: mixed entries, all",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 1) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "* A‸\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n** B :tag:\nCLOCK: [2027-01-05 Tue 23:00]--[2027-01-06 Wed 01:00] =>  2:00\n*** C\n- note\nCLOCK: [2027-01-04 Mon 23:00]--[2027-01-05 Tue 01:00] =>  2:00\n* D\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:15] =>  0:15\n:END:\n#+begin_example\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n#+end_example\n* E [1/2] [[https://x.org][link]] *bold*\nCLOCK: [2027-01-03 Sun 08:00]--[2027-01-04 Mon 09:30] => 25:30\n  CLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 08:01]\n* F\nclock: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "all"
+  ]
+ },
+ {
+  "name": "display: mixed entries, thismonth",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'thismonth) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "* A‸\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n** B :tag:\nCLOCK: [2027-01-05 Tue 23:00]--[2027-01-06 Wed 01:00] =>  2:00\n*** C\n- note\nCLOCK: [2027-01-04 Mon 23:00]--[2027-01-05 Tue 01:00] =>  2:00\n* D\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:15] =>  0:15\n:END:\n#+begin_example\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n#+end_example\n* E [1/2] [[https://x.org][link]] *bold*\nCLOCK: [2027-01-03 Sun 08:00]--[2027-01-04 Mon 09:30] => 25:30\n  CLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 08:01]\n* F\nclock: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "thismonth"
+  ]
+ },
+ {
+  "name": "display: mixed entries, untilnow",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'untilnow) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "* A‸\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n** B :tag:\nCLOCK: [2027-01-05 Tue 23:00]--[2027-01-06 Wed 01:00] =>  2:00\n*** C\n- note\nCLOCK: [2027-01-04 Mon 23:00]--[2027-01-05 Tue 01:00] =>  2:00\n* D\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:15] =>  0:15\n:END:\n#+begin_example\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n#+end_example\n* E [1/2] [[https://x.org][link]] *bold*\nCLOCK: [2027-01-03 Sun 08:00]--[2027-01-04 Mon 09:30] => 25:30\n  CLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 08:01]\n* F\nclock: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "untilnow"
+  ]
+ },
+ {
+  "name": "display: a running clock beside a closed one",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display '(4)) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "* A‸\nCLOCK: [2027-01-05 Tue 08:00]\n* B\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:00] =>  1:00\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "today"
+  ]
+ },
+ {
+  "name": "display: long heading with tags",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display '(4)) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "* xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx :tag:‸\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:00] =>  1:00\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "today"
+  ]
+ },
+ {
+  "name": "display: outermost heading below level 1",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display '(4)) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "********* Deep‸\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:00] =>  1:00\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "today"
+  ]
+ },
+ {
+  "name": "display: outermost headings of several levels",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 1) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "** A‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n*** B\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\n* C\nCLOCK: [2027-01-02 Sat 10:00]--[2027-01-02 Sat 11:00] =>  1:00\n** D\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "all"
+  ]
+ },
+ {
+  "name": "display: over a hundred hours",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 1) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "* A‸\nCLOCK: [2027-01-01 Fri 00:00]--[2027-01-05 Tue 10:00] => 106:00\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "all"
+  ]
+ },
+ {
+  "name": "display: only a naked time",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 1) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "* A‸\nCLOCK: => 3:30\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "all"
+  ]
+ },
+ {
+  "name": "display: clock over the start of this week",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'thisweek) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "* A‸\nCLOCK: [2027-01-03 Sun 23:00]--[2027-01-04 Mon 01:00] =>  2:00\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "thisweek"
+  ]
+ },
+ {
+  "name": "display: clock over the end of last week",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'lastweek) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "* A‸\nCLOCK: [2027-01-03 Sun 23:00]--[2027-01-04 Mon 01:00] =>  2:00\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "lastweek"
+  ]
+ },
+ {
+  "name": "display: clock over the start of this month",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'thismonth) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "* A‸\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 01:00] =>  2:00\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "thismonth"
+  ]
+ },
+ {
+  "name": "display: clock over the end of last month",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'lastmonth) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "* A‸\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 01:00] =>  2:00\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "lastmonth"
+  ]
+ },
+ {
+  "name": "display: clock over the end of last year",
+  "command": "clockDisplay",
+  "form": "(progn (org-clock-display 'lastyear) (mapconcat (lambda (o) (format \"%d|%s\" (line-number-at-pos (overlay-start o)) (overlay-get o 'display))) (sort (copy-sequence org-clock-overlays) (lambda (a b) (< (overlay-start a) (overlay-start b)))) \"\n\"))",
+  "input": "* A‸\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 01:00] =>  2:00\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   "lastyear"
+  ]
+ }
+]

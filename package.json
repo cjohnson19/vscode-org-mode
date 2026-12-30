@@ -84,6 +84,46 @@
                 "title": "Org: Update Clock Total"
             },
             {
+                "command": "org.clockCancel",
+                "title": "Org: Clock Cancel"
+            },
+            {
+                "command": "org.clockGoto",
+                "title": "Org: Clock Goto"
+            },
+            {
+                "command": "org.clockGotoRecent",
+                "title": "Org: Clock Goto Recent Task"
+            },
+            {
+                "command": "org.clockInRecent",
+                "title": "Org: Clock In Recent Task"
+            },
+            {
+                "command": "org.clockInLast",
+                "title": "Org: Clock In Last"
+            },
+            {
+                "command": "org.clockDisplay",
+                "title": "Org: Clock Display"
+            },
+            {
+                "command": "org.clockRemoveOverlays",
+                "title": "Org: Clock Remove Overlays"
+            },
+            {
+                "command": "org.clockTimestampsUp",
+                "title": "Org: Clock Timestamps Up"
+            },
+            {
+                "command": "org.clockTimestampsDown",
+                "title": "Org: Clock Timestamps Down"
+            },
+            {
+                "command": "org.clockMenu",
+                "title": "Org: Clock Menu"
+            },
+            {
                 "command": "org.incrementContext",
                 "title": "Org: Increment Context"
             },
@@ -146,6 +186,26 @@
             {
                 "command": "org.todoSelect",
                 "title": "Org: Select TODO State"
+            },
+            {
+                "command": "org.todoWithNote",
+                "title": "Org: Change TODO State With Note"
+            },
+            {
+                "command": "org.todoCancelRepeater",
+                "title": "Org: Change TODO State and Cancel Repeater"
+            },
+            {
+                "command": "org.addNote",
+                "title": "Org: Add Note"
+            },
+            {
+                "command": "org.noteFinish",
+                "title": "Org: Finish Note"
+            },
+            {
+                "command": "org.noteAbort",
+                "title": "Org: Abort Note"
             },
             {
                 "command": "org.todoNextSet",
@@ -771,20 +831,75 @@
                     ],
                     "description": "TODO keywords in the order they cycle, written as on a #+TODO: line: \"|\" separates the states that count as done (without it the last keyword is the done state), and \"WAIT(w)\" gives a keyword a selection key. A file's own #+TODO: lines take precedence."
                 },
-                "org.addLeftZero": {
-                    "type": "boolean",
+                "org.clockIntoDrawer": {
+                    "type": [
+                        "boolean",
+                        "integer",
+                        "string"
+                    ],
                     "default": true,
-                    "description": "Add left zero to single-digit dates and months."
+                    "description": "Where an entry's CLOCK lines go. true puts them in the LOGBOOK drawer, or in the drawer org.logIntoDrawer names; a name puts them in a drawer of that name; a number makes the drawer once the entry has that many clock lines; false leaves them under the heading. An entry's CLOCK_INTO_DRAWER property takes precedence."
                 },
-                "org.clockInOutSeparator": {
-                    "type": "string",
-                    "default": "--",
-                    "description": "Clock in and clock out separator"
+                "org.clockOutRemoveZeroTimeClocks": {
+                    "type": "boolean",
+                    "default": false,
+                    "description": "On clocking out, remove the CLOCK line when no time was spent."
                 },
-                "org.clockTotalSeparator": {
+                "org.clockOutWhenDone": {
+                    "type": [
+                        "boolean",
+                        "array"
+                    ],
+                    "items": {
+                        "type": "string"
+                    },
+                    "default": true,
+                    "description": "Stop the clock when the entry it runs on moves to a done state, or to one of the TODO keywords listed here."
+                },
+                "org.clockInSwitchToState": {
                     "type": "string",
-                    "default": " =>  ",
-                    "description": "Clock total separator"
+                    "default": "",
+                    "description": "The TODO keyword an entry moves to when the clock starts on it; empty leaves the state alone."
+                },
+                "org.clockOutSwitchToState": {
+                    "type": "string",
+                    "default": "",
+                    "description": "The TODO keyword an entry moves to when its clock is stopped; empty leaves the state alone."
+                },
+                "org.clockDisplayDefaultRange": {
+                    "type": "string",
+                    "enum": [
+                        "today",
+                        "yesterday",
+                        "thisweek",
+                        "lastweek",
+                        "thismonth",
+                        "lastmonth",
+                        "thisyear",
+                        "lastyear",
+                        "untilnow",
+                        "all"
+                    ],
+                    "default": "thisyear",
+                    "description": "The time that counts when clocked totals are shown on the headings."
+                },
+                "org.clockHistoryLength": {
+                    "type": "integer",
+                    "default": 5,
+                    "minimum": 1,
+                    "description": "How many recently clocked tasks are remembered, to clock in on again or go to."
+                },
+                "org.clockModeLineTotal": {
+                    "type": "string",
+                    "enum": [
+                        "auto",
+                        "all",
+                        "today",
+                        "repeat",
+                        "current"
+                    ],
+                    "default": "auto",
+                    "description": "What the clock in the status bar adds to the running time: every clock of the task (all), those of today, those since the task last repeated, or nothing (current). auto means since the last repeat for a repeating task and all otherwise. An entry's CLOCK_MODELINE_TOTAL property takes precedence."
                 },
                 "org.externalLinkSchemes": {
                     "type": "array",
@@ -836,7 +951,63 @@
                         "note"
                     ],
                     "default": "none",
-                    "description": "What to record when a task moves to a done state: \"time\" adds a CLOSED timestamp under the heading. \"note\" does the same; closing notes are not supported yet. A file's #+STARTUP: logdone or nologdone takes precedence."
+                    "description": "What to record when a task moves to a done state: \"time\" adds a CLOSED timestamp under the heading, and \"note\" also asks for a closing note. An entry's LOGGING property and a file's #+STARTUP: logdone, lognotedone or nologdone take precedence."
+                },
+                "org.logRepeat": {
+                    "type": "string",
+                    "enum": [
+                        "none",
+                        "time",
+                        "note"
+                    ],
+                    "default": "time",
+                    "description": "What to log when a repeating task is marked done and starts over: \"time\" adds a line with the state and the time, and \"note\" also asks for a note. Both record the time in the LAST_REPEAT property. An entry's LOGGING property and a file's #+STARTUP: logrepeat, lognoterepeat or nologrepeat take precedence."
+                },
+                "org.logReschedule": {
+                    "type": "string",
+                    "enum": [
+                        "none",
+                        "time",
+                        "note"
+                    ],
+                    "default": "none",
+                    "description": "What to log when a scheduled date is changed or removed: \"time\" adds a line with the old date, and \"note\" also asks for a note. A file's #+STARTUP: logreschedule, lognotereschedule or nologreschedule takes precedence."
+                },
+                "org.logRedeadline": {
+                    "type": "string",
+                    "enum": [
+                        "none",
+                        "time",
+                        "note"
+                    ],
+                    "default": "none",
+                    "description": "What to log when a deadline is changed or removed: \"time\" adds a line with the old date, and \"note\" also asks for a note. A file's #+STARTUP: logredeadline, lognoteredeadline or nologredeadline takes precedence."
+                },
+                "org.logNoteClockOut": {
+                    "type": "boolean",
+                    "default": false,
+                    "description": "Ask for a note on the work done when the clock is stopped. A file's #+STARTUP: lognoteclock-out or nolognoteclock-out takes precedence."
+                },
+                "org.todoRepeatToState": {
+                    "type": [
+                        "boolean",
+                        "string"
+                    ],
+                    "default": false,
+                    "description": "The state a repeating task goes back to when it is marked done: false for the first state of its sequence, true for the state it had, or a TODO keyword. An entry's REPEAT_TO_STATE property takes precedence."
+                },
+                "org.logIntoDrawer": {
+                    "type": [
+                        "boolean",
+                        "string"
+                    ],
+                    "default": false,
+                    "description": "The drawer an entry's log lines go in: true for LOGBOOK, or a drawer name; false puts them under the heading. An entry's LOG_INTO_DRAWER property and a file's #+STARTUP: logdrawer or nologdrawer take precedence."
+                },
+                "org.logStatesOrderReversed": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Put a new log line above the older ones. A file's #+STARTUP: logstatesreversed or nologstatesreversed takes precedence."
                 },
                 "org.useFastTodoSelection": {
                     "type": "boolean",
@@ -1314,6 +1485,36 @@
                 "when": "editorLangId == 'org'"
             },
             {
+                "command": "org.clockCancel",
+                "key": "ctrl+alt+o ctrl+x ctrl+q",
+                "when": "editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockGoto",
+                "key": "ctrl+alt+o ctrl+x ctrl+j",
+                "when": "editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockInLast",
+                "key": "ctrl+alt+o ctrl+x ctrl+x",
+                "when": "editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockDisplay",
+                "key": "ctrl+alt+o ctrl+x ctrl+d",
+                "when": "editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockTimestampsUp",
+                "key": "ctrl+shift+up",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atClock && org.atTimestamp && !editorHasSelection"
+            },
+            {
+                "command": "org.clockTimestampsDown",
+                "key": "ctrl+shift+down",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atClock && org.atTimestamp && !editorHasSelection"
+            },
+            {
                 "command": "org.bold",
                 "key": "ctrl+alt+o b",
                 "when": "editorLangId == 'org'"
@@ -1584,6 +1785,26 @@
                 "when": "editorTextFocus && editorLangId == 'org'"
             },
             {
+                "command": "org.addNote",
+                "key": "ctrl+alt+o ctrl+z",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.addNote",
+                "mac": "ctrl+c ctrl+z",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.noteAbort",
+                "key": "ctrl+alt+o ctrl+k",
+                "when": "editorTextFocus && editorLangId == 'org' && org.noteActive"
+            },
+            {
+                "command": "org.noteAbort",
+                "mac": "ctrl+c ctrl+k",
+                "when": "editorTextFocus && editorLangId == 'org' && org.noteActive"
+            },
+            {
                 "command": "org.schedule",
                 "key": "ctrl+alt+o ctrl+s",
                 "when": "editorTextFocus && editorLangId == 'org'"
@@ -1796,6 +2017,26 @@
             {
                 "command": "org.updateclock",
                 "mac": "ctrl+c ctrl+y",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockCancel",
+                "mac": "ctrl+c ctrl+x ctrl+q",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockGoto",
+                "mac": "ctrl+c ctrl+x ctrl+j",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockInLast",
+                "mac": "ctrl+c ctrl+x ctrl+x",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockDisplay",
+                "mac": "ctrl+c ctrl+x ctrl+d",
                 "when": "editorTextFocus && editorLangId == 'org'"
             },
             {
@@ -2200,6 +2441,14 @@
         ],
         "menus": {
             "commandPalette": [
+                {
+                    "command": "org.noteFinish",
+                    "when": "org.noteActive"
+                },
+                {
+                    "command": "org.noteAbort",
+                    "when": "org.noteActive"
+                },
                 {
                     "command": "org.agendaRedo",
                     "when": "editorLangId == 'org-agenda'"

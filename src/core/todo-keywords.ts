@@ -41,7 +41,8 @@ export interface KeywordLine {
   value: string;
 }
 
-const keyword = (word: string): TodoKeyword => {
+/** Reads a keyword as a `#+TODO:` line writes it, such as `WAIT(w@/!)`. */
+export const keywordOf = (word: string): TodoKeyword => {
   const match = /^(.*?)(?:\(([^!@/])?(.*?)\))?$/.exec(word);
   return {
     name: match?.[1] ?? word,
@@ -58,7 +59,7 @@ const keyword = (word: string): TodoKeyword => {
 const sequence = ({ key, value }: KeywordLine): TodoSequence => {
   const words = value.split(/\s+/).filter(Boolean);
   const bar = words.indexOf("|");
-  const keywords = words.filter((word) => word !== "|").map(keyword);
+  const keywords = words.filter((word) => word !== "|").map(keywordOf);
   const names = keywords.map(({ name }) => name);
   return {
     type: key === "TYP_TODO" ? "type" : "sequence",
@@ -66,7 +67,7 @@ const sequence = ({ key, value }: KeywordLine): TodoSequence => {
     done:
       bar === -1
         ? names.slice(-1)
-        : words.slice(bar + 1).map((word) => keyword(word).name),
+        : words.slice(bar + 1).map((word) => keywordOf(word).name),
   };
 };
 

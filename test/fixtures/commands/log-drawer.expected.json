@@ -1,0 +1,387 @@
+{
+  "drawer, create: bare heading": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\n"
+  },
+  "drawer, find: bare heading": {
+    "output": "* Task\n‸"
+  },
+  "drawer, oldest first: bare heading": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\n"
+  },
+  "no drawer: bare heading": {
+    "output": "* Task\n‸"
+  },
+  "no drawer, oldest first: bare heading": {
+    "output": "* Task\n‸"
+  },
+  "drawer, create: heading on the last line": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:"
+  },
+  "drawer, find: heading on the last line": {
+    "output": "‸* Task"
+  },
+  "drawer, oldest first: heading on the last line": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:"
+  },
+  "no drawer: heading on the last line": {
+    "output": "* Task‸"
+  },
+  "no drawer, oldest first: heading on the last line": {
+    "output": "* Task‸"
+  },
+  "drawer, create: body": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\nbody\n"
+  },
+  "drawer, find: body": {
+    "output": "* Task\n‸body\n"
+  },
+  "drawer, oldest first: body": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\nbody\n"
+  },
+  "no drawer: body": {
+    "output": "* Task\n‸body\n"
+  },
+  "no drawer, oldest first: body": {
+    "output": "* Task\n‸body\n"
+  },
+  "drawer, create: body on the last line": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\nbody"
+  },
+  "drawer, find: body on the last line": {
+    "output": "* Task\n‸body"
+  },
+  "drawer, oldest first: body on the last line": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\nbody"
+  },
+  "no drawer: body on the last line": {
+    "output": "* Task\n‸body"
+  },
+  "no drawer, oldest first: body on the last line": {
+    "output": "* Task\n‸body"
+  },
+  "drawer, create: blank line then body": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\n\nbody\n"
+  },
+  "drawer, find: blank line then body": {
+    "output": "* Task\n‸\nbody\n"
+  },
+  "drawer, oldest first: blank line then body": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\n\nbody\n"
+  },
+  "no drawer: blank line then body": {
+    "output": "* Task\n\n‸body\n"
+  },
+  "no drawer, oldest first: blank line then body": {
+    "output": "* Task\n‸\nbody\n"
+  },
+  "drawer, create: planning and properties": {
+    "output": "* Task\nSCHEDULED: <2027-01-05 Tue>\n:PROPERTIES:\n:K: v\n:END:\n:LOGBOOK:\n‸:END:\nbody\n"
+  },
+  "drawer, find: planning and properties": {
+    "output": "* Task\nSCHEDULED: <2027-01-05 Tue>\n:PROPERTIES:\n:K: v\n:END:\n‸body\n"
+  },
+  "drawer, oldest first: planning and properties": {
+    "output": "* Task\nSCHEDULED: <2027-01-05 Tue>\n:PROPERTIES:\n:K: v\n:END:\n:LOGBOOK:\n‸:END:\nbody\n"
+  },
+  "no drawer: planning and properties": {
+    "output": "* Task\nSCHEDULED: <2027-01-05 Tue>\n:PROPERTIES:\n:K: v\n:END:\n‸body\n"
+  },
+  "no drawer, oldest first: planning and properties": {
+    "output": "* Task\nSCHEDULED: <2027-01-05 Tue>\n:PROPERTIES:\n:K: v\n:END:\n‸body\n"
+  },
+  "drawer, create: indented planning": {
+    "output": "* Task\n  SCHEDULED: <2027-01-05 Tue>\n  :LOGBOOK:\n‸  :END:\n  body\n"
+  },
+  "drawer, find: indented planning": {
+    "output": "* Task\n  SCHEDULED: <2027-01-05 Tue>\n‸  body\n"
+  },
+  "drawer, oldest first: indented planning": {
+    "output": "* Task\n  SCHEDULED: <2027-01-05 Tue>\n  :LOGBOOK:\n‸  :END:\n  body\n"
+  },
+  "no drawer: indented planning": {
+    "output": "* Task\n  SCHEDULED: <2027-01-05 Tue>\n‸  body\n"
+  },
+  "no drawer, oldest first: indented planning": {
+    "output": "* Task\n  SCHEDULED: <2027-01-05 Tue>\n‸  body\n"
+  },
+  "drawer, create: indented properties before a heading": {
+    "output": "* Task\n  :PROPERTIES:\n  :K: v\n  :END:\n  :LOGBOOK:\n‸  :END:\n* Next\n"
+  },
+  "drawer, find: indented properties before a heading": {
+    "output": "* Task\n  :PROPERTIES:\n  :K: v\n  :END:\n‸* Next\n"
+  },
+  "drawer, oldest first: indented properties before a heading": {
+    "output": "* Task\n  :PROPERTIES:\n  :K: v\n  :END:\n  :LOGBOOK:\n‸  :END:\n* Next\n"
+  },
+  "no drawer: indented properties before a heading": {
+    "output": "* Task\n  :PROPERTIES:\n  :K: v\n  :END:\n‸* Next\n"
+  },
+  "no drawer, oldest first: indented properties before a heading": {
+    "output": "* Task\n  :PROPERTIES:\n  :K: v\n  :END:\n‸* Next\n"
+  },
+  "drawer, create: next heading": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\n* Next\n"
+  },
+  "drawer, find: next heading": {
+    "output": "* Task\n‸* Next\n"
+  },
+  "drawer, oldest first: next heading": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\n* Next\n"
+  },
+  "no drawer: next heading": {
+    "output": "* Task\n‸* Next\n"
+  },
+  "no drawer, oldest first: next heading": {
+    "output": "* Task\n‸* Next\n"
+  },
+  "drawer, create: child heading": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\n** Child\n"
+  },
+  "drawer, find: child heading": {
+    "output": "* Task\n‸** Child\n"
+  },
+  "drawer, oldest first: child heading": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\n** Child\n"
+  },
+  "no drawer: child heading": {
+    "output": "* Task\n‸** Child\n"
+  },
+  "no drawer, oldest first: child heading": {
+    "output": "* Task\n‸** Child\n"
+  },
+  "drawer, create: planning then heading": {
+    "output": "* Task\nSCHEDULED: <2027-01-05 Tue>\n:LOGBOOK:\n‸:END:\n* Next\n"
+  },
+  "drawer, find: planning then heading": {
+    "output": "* Task\nSCHEDULED: <2027-01-05 Tue>\n‸* Next\n"
+  },
+  "drawer, oldest first: planning then heading": {
+    "output": "* Task\nSCHEDULED: <2027-01-05 Tue>\n:LOGBOOK:\n‸:END:\n* Next\n"
+  },
+  "no drawer: planning then heading": {
+    "output": "* Task\nSCHEDULED: <2027-01-05 Tue>\n‸* Next\n"
+  },
+  "no drawer, oldest first: planning then heading": {
+    "output": "* Task\nSCHEDULED: <2027-01-05 Tue>\n‸* Next\n"
+  },
+  "drawer, create: planning on the last line": {
+    "output": "* Task\nSCHEDULED: <2027-01-05 Tue>\n:LOGBOOK:\n‸:END:"
+  },
+  "drawer, find: planning on the last line": {
+    "output": "* Task\n‸SCHEDULED: <2027-01-05 Tue>"
+  },
+  "drawer, oldest first: planning on the last line": {
+    "output": "* Task\nSCHEDULED: <2027-01-05 Tue>\n:LOGBOOK:\n‸:END:"
+  },
+  "no drawer: planning on the last line": {
+    "output": "* Task\nSCHEDULED: <2027-01-05 Tue>‸"
+  },
+  "no drawer, oldest first: planning on the last line": {
+    "output": "* Task\nSCHEDULED: <2027-01-05 Tue>‸"
+  },
+  "drawer, create: drawer with a note": {
+    "output": "* Task\n:LOGBOOK:\n‸- Note taken on [2027-01-04 Mon 10:00] \\\\\n  hello\n:END:\nbody\n"
+  },
+  "drawer, find: drawer with a note": {
+    "output": "* Task\n:LOGBOOK:\n‸- Note taken on [2027-01-04 Mon 10:00] \\\\\n  hello\n:END:\nbody\n"
+  },
+  "drawer, oldest first: drawer with a note": {
+    "output": "* Task\n:LOGBOOK:\n- Note taken on [2027-01-04 Mon 10:00] \\\\\n  hello\n‸:END:\nbody\n"
+  },
+  "no drawer: drawer with a note": {
+    "output": "* Task\n‸:LOGBOOK:\n- Note taken on [2027-01-04 Mon 10:00] \\\\\n  hello\n:END:\nbody\n"
+  },
+  "no drawer, oldest first: drawer with a note": {
+    "output": "* Task\n‸:LOGBOOK:\n- Note taken on [2027-01-04 Mon 10:00] \\\\\n  hello\n:END:\nbody\n"
+  },
+  "drawer, create: empty drawer": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\nbody\n"
+  },
+  "drawer, find: empty drawer": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\nbody\n"
+  },
+  "drawer, oldest first: empty drawer": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\nbody\n"
+  },
+  "no drawer: empty drawer": {
+    "output": "* Task\n‸:LOGBOOK:\n:END:\nbody\n"
+  },
+  "no drawer, oldest first: empty drawer": {
+    "output": "* Task\n‸:LOGBOOK:\n:END:\nbody\n"
+  },
+  "drawer, create: drawer after the body": {
+    "output": "* Task\nbody\n:LOGBOOK:\n‸- note\n:END:\n"
+  },
+  "drawer, find: drawer after the body": {
+    "output": "* Task\nbody\n:LOGBOOK:\n‸- note\n:END:\n"
+  },
+  "drawer, oldest first: drawer after the body": {
+    "output": "* Task\nbody\n:LOGBOOK:\n- note\n‸:END:\n"
+  },
+  "no drawer: drawer after the body": {
+    "output": "* Task\n‸body\n:LOGBOOK:\n- note\n:END:\n"
+  },
+  "no drawer, oldest first: drawer after the body": {
+    "output": "* Task\n‸body\n:LOGBOOK:\n- note\n:END:\n"
+  },
+  "drawer, create: indented drawer": {
+    "output": "* Task\n  :LOGBOOK:\n‸  - note\n  :END:\n"
+  },
+  "drawer, find: indented drawer": {
+    "output": "* Task\n  :LOGBOOK:\n‸  - note\n  :END:\n"
+  },
+  "drawer, oldest first: indented drawer": {
+    "output": "* Task\n  :LOGBOOK:\n  - note\n‸  :END:\n"
+  },
+  "no drawer: indented drawer": {
+    "output": "* Task\n‸  :LOGBOOK:\n  - note\n  :END:\n"
+  },
+  "no drawer, oldest first: indented drawer": {
+    "output": "* Task\n‸  :LOGBOOK:\n  - note\n  :END:\n"
+  },
+  "drawer, create: lower case drawer": {
+    "output": "* Task\n:logbook:\n‸- note\n:END:\nbody\n"
+  },
+  "drawer, find: lower case drawer": {
+    "output": "* Task\n:logbook:\n‸- note\n:END:\nbody\n"
+  },
+  "drawer, oldest first: lower case drawer": {
+    "output": "* Task\n:logbook:\n- note\n‸:END:\nbody\n"
+  },
+  "no drawer: lower case drawer": {
+    "output": "* Task\n‸:logbook:\n- note\n:END:\nbody\n"
+  },
+  "no drawer, oldest first: lower case drawer": {
+    "output": "* Task\n‸:logbook:\n- note\n:END:\nbody\n"
+  },
+  "drawer, create: clock line": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n"
+  },
+  "drawer, find: clock line": {
+    "output": "* Task\n‸CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n"
+  },
+  "drawer, oldest first: clock line": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n"
+  },
+  "no drawer: clock line": {
+    "output": "* Task\n‸CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n"
+  },
+  "no drawer, oldest first: clock line": {
+    "output": "* Task\n‸CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n"
+  },
+  "drawer, create: state notes": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n- State \"TODO\"       from              [2027-01-03 Sun 10:00]\nbody\n"
+  },
+  "drawer, find: state notes": {
+    "output": "* Task\n‸- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n- State \"TODO\"       from              [2027-01-03 Sun 10:00]\nbody\n"
+  },
+  "drawer, oldest first: state notes": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n- State \"TODO\"       from              [2027-01-03 Sun 10:00]\nbody\n"
+  },
+  "no drawer: state notes": {
+    "output": "* Task\n‸- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n- State \"TODO\"       from              [2027-01-03 Sun 10:00]\nbody\n"
+  },
+  "no drawer, oldest first: state notes": {
+    "output": "* Task\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n- State \"TODO\"       from              [2027-01-03 Sun 10:00]\n‸body\n"
+  },
+  "drawer, create: state notes then a blank line": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n\nbody\n"
+  },
+  "drawer, find: state notes then a blank line": {
+    "output": "* Task\n‸- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n\nbody\n"
+  },
+  "drawer, oldest first: state notes then a blank line": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n\nbody\n"
+  },
+  "no drawer: state notes then a blank line": {
+    "output": "* Task\n‸- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n\nbody\n"
+  },
+  "no drawer, oldest first: state notes then a blank line": {
+    "output": "* Task\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n‸\nbody\n"
+  },
+  "drawer, create: state note then another item": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n- other\nbody\n"
+  },
+  "drawer, find: state note then another item": {
+    "output": "* Task\n‸- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n- other\nbody\n"
+  },
+  "drawer, oldest first: state note then another item": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n- other\nbody\n"
+  },
+  "no drawer: state note then another item": {
+    "output": "* Task\n‸- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n- other\nbody\n"
+  },
+  "no drawer, oldest first: state note then another item": {
+    "output": "* Task\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n‸- other\nbody\n"
+  },
+  "drawer, create: blank line then state notes": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\n\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\nbody\n"
+  },
+  "drawer, find: blank line then state notes": {
+    "output": "* Task\n‸\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\nbody\n"
+  },
+  "drawer, oldest first: blank line then state notes": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\n\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\nbody\n"
+  },
+  "no drawer: blank line then state notes": {
+    "output": "* Task\n\n‸- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\nbody\n"
+  },
+  "no drawer, oldest first: blank line then state notes": {
+    "output": "* Task\n\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n‸body\n"
+  },
+  "drawer, create: list that is not notes": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\n- item\n- item two\n"
+  },
+  "drawer, find: list that is not notes": {
+    "output": "* Task\n‸- item\n- item two\n"
+  },
+  "drawer, oldest first: list that is not notes": {
+    "output": "* Task\n:LOGBOOK:\n‸:END:\n- item\n- item two\n"
+  },
+  "no drawer: list that is not notes": {
+    "output": "* Task\n‸- item\n- item two\n"
+  },
+  "no drawer, oldest first: list that is not notes": {
+    "output": "* Task\n‸- item\n- item two\n"
+  },
+  "drawer, create: nested entry": {
+    "output": "* Parent\n** Task\n:LOGBOOK:\n‸:END:\ntext\n** Next\n"
+  },
+  "drawer, find: nested entry": {
+    "output": "* Parent\n** Task\n‸text\n** Next\n"
+  },
+  "drawer, oldest first: nested entry": {
+    "output": "* Parent\n** Task\n:LOGBOOK:\n‸:END:\ntext\n** Next\n"
+  },
+  "no drawer: nested entry": {
+    "output": "* Parent\n** Task\n‸text\n** Next\n"
+  },
+  "no drawer, oldest first: nested entry": {
+    "output": "* Parent\n** Task\n‸text\n** Next\n"
+  },
+  "named drawer": {
+    "output": "* Task\n:NOTES:\n‸:END:\nbody\n"
+  },
+  "property names the drawer": {
+    "output": "* Task\n:PROPERTIES:\n:LOG_INTO_DRAWER: MINE\n:END:\n:MINE:\n‸:END:\nbody\n"
+  },
+  "property inherited": {
+    "output": "* P\n:PROPERTIES:\n:LOG_INTO_DRAWER: t\n:END:\n** Task\n:LOGBOOK:\n‸:END:\nbody\n"
+  },
+  "property turns the drawer off": {
+    "output": "* Task\n:PROPERTIES:\n:LOG_INTO_DRAWER: nil\n:END:\n‸body\n"
+  },
+  "startup word": {
+    "output": "#+STARTUP: logdrawer\n* Task\n:LOGBOOK:\n‸:END:\nbody\n"
+  },
+  "startup word turns the drawer off": {
+    "output": "#+STARTUP: nologdrawer\n* Task\n‸body\n"
+  },
+  "before the first heading": {
+    "output": "intro‸\n* Task\n",
+    "error": "Before first headline at position 1 in buffer  *temp*"
+  },
+  "drawer name inside a block": {
+    "output": "* Task\n#+begin_example\n:LOGBOOK:\n:LOGBOOK:\n‸:END:\n:END:\n#+end_example\n"
+  }
+}
