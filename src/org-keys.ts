@@ -8,6 +8,7 @@ import {
   previousTableField,
   returnInTable,
 } from "./core/table-commands";
+import { ctrlCMinus, ctrlCStar } from "./core/toggle";
 import { editorFlags } from "./org-context";
 import { propertyActionAtDrawer, setTagsAtHeading } from "./task-commands";
 import { cycle, globalCycle } from "./visibility";
@@ -149,6 +150,16 @@ const KEY_COMMANDS: KeyCommand[] = [
     id: "org.shiftRight",
     handlers: [core(keys.shiftRight)],
     fallback: { command: "cursorRightSelect" },
+  },
+  {
+    id: "org.ctrlCStar",
+    handlers: [core(ctrlCStar)],
+    nothing: "C-c * can do nothing useful here",
+  },
+  {
+    id: "org.ctrlCMinus",
+    handlers: [core(ctrlCMinus)],
+    nothing: "C-c - can do nothing useful here",
   },
   {
     id: "org.ctrlCCtrlC",

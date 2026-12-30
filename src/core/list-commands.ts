@@ -13,7 +13,9 @@ import {
   bulletString,
   endBeforeBlank,
   firstChild,
+  firstSibling,
   fixBullets,
+  fixIndentation,
   indentedParents,
   itemAt,
   itemHolding,
@@ -174,7 +176,7 @@ export const inItem = (ctx: CommandContext): boolean => {
 export const onItemLine = (ctx: CommandContext): boolean =>
   isItemLine(ctx, cursorLine(ctx));
 
-interface ListView {
+export interface ListView {
   /** Offsets of the part of the text the structure's positions are relative to. */
   start: number;
   end: number;
@@ -228,7 +230,7 @@ type ListCommand = (buffer: TextBuffer, view: ListView) => TextBuffer;
  * Runs `edit` on the list and reports a move Org refuses as a message. With a
  * selection it runs again to carry the other end along, as Emacs' mark is.
  */
-const editList = (
+export const editList = (
   ctx: CommandContext,
   view: ListView,
   edit: ListCommand,
@@ -401,7 +403,7 @@ export const insertCheckboxItem: CoreCommand = withLineFeeds(
 );
 
 /** The list around the cursor's line when that line starts an item. */
-const listAtCursorLine = (
+export const listAtCursorLine = (
   ctx: CommandContext,
   offset = ctx.cursor,
 ): { view: ListView; item: number } | undefined => {
@@ -546,3 +548,70 @@ export const repairList: CoreCommand = withLineFeeds((ctx) => {
     )
   );
 });
+
+/** `org-at-item-bullet-p`: the cursor is on the bullet itself. */
+export const onItemBullet = (ctx: CommandContext): boolean => {
+  const { src, cursor } = ctx;
+  const line = cursorLine(ctx);
+  const bullet = ITEM.exec(textOfLine(src, line))?.[0] ?? "";
+  return (
+    onItemLine(ctx) &&
+    cursor < src.starts[line] + bullet.length &&
+    !/[ \t]/.test(src.text[cursor] ?? "")
+  );
+};
+
+/** Where point stands in an item's line, kept as Org keeps it while the bullet changes. */
+const pointByBullet = (from: TextBuffer, to: TextBuffer): TextBuffer => {
+  const parts = ({ text, point }: TextBuffer): { start: number; indent: number; bullet: number } => {
+    const start = lineStart(text, point);
+    const line = lineTextAt(text, start);
+    const indent = /^[ \t]*/.exec(line)?.[0].length ?? 0;
+    return { start, indent, bullet: FULL_ITEM.exec(line)?.[1].length ?? 0 };
+  };
+  const [old, now] = [parts(from), parts(to)];
+  const column = from.point - old.start - old.indent;
+  const past = column - old.bullet;
+  if (past >= 0) return moveTo(to, now.start + now.indent + now.bullet + past);
+  return moveTo(to, now.start + (column >= 0 ? now.indent : old.indent) + column);
+};
+
+/** org-at-item-description-p, which takes a term of a single letter for text. */
+const DESCRIPTION = /^\S.+[ \t]+::(?:[ \t]+|$)/;
+
+const cycleBullet =
+  (step: 1 | -1): CoreCommand =>
+  (ctx) => {
+    const found = listAtCursorLine(ctx);
+    if (found === undefined) return undefined;
+    const { view, item } = found;
+    const line = textOfLine(ctx.src, cursorLine(ctx));
+    const indented = /^[ \t]/.test(line);
+    const describing = DESCRIPTION.test(line.replace(ITEM_PREFIX, ""));
+    const bullets = [
+      "-",
+      "+",
+      ...(indented ? ["*"] : []),
+      ...(describing ? [] : ["1.", "1)"]),
+    ];
+    return editList(ctx, view, (buffer, { struct }) => {
+      const prevs = prevsOf(struct);
+      const first = firstSibling(prevs, item);
+      const bullet = (itemAt(struct, first)?.bullet ?? "").trim();
+      const index = bullets.indexOf(bullet.replace(/^.*(?=[.)])/, "1"));
+      const from = index === -1 ? bullets.length : index;
+      const next = bullets[(from + step + bullets.length) % bullets.length];
+      const cycled = struct.map((entry) =>
+        entry.pos === first ? { ...entry, bullet: bulletString(next) } : entry,
+      );
+      const fixed = fixIndentation(fixBullets(cycled, prevs), parentsOf(struct));
+      const written = applyStruct(moveTo(buffer, item), fixed, struct);
+      return pointByBullet(buffer, written);
+    });
+  };
+
+/** `org-cycle-list-bullet`, S-RIGHT on a bullet: `-`, `+`, `*` where it is indented, `1.` and `1)` in turn. */
+export const cycleBulletForward: CoreCommand = withLineFeeds(cycleBullet(1));
+
+/** `org-cycle-list-bullet` backward, S-LEFT on a bullet. */
+export const cycleBulletBackward: CoreCommand = withLineFeeds(cycleBullet(-1));

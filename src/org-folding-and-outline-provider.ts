@@ -9,7 +9,9 @@ import {
 } from "vscode";
 import { foldingRanges } from "./core/folding";
 import { OutlineSymbol, outlineSymbols } from "./core/outline";
+import { rangesWithRuns } from "./core/sparse-folds";
 import { parsedDocument } from "./org-document";
+import { onDidChangeSparseView, sparseRuns } from "./sparse-view";
 
 const SYMBOL_KINDS: Record<OutlineSymbol["kind"], SymbolKind> = {
   heading: SymbolKind.Constant,
@@ -42,9 +44,11 @@ const documentSymbol = (
 export class OrgFoldingAndOutlineProvider
   implements FoldingRangeProvider, DocumentSymbolProvider
 {
+  public readonly onDidChangeFoldingRanges = onDidChangeSparseView;
+
   public provideFoldingRanges(document: TextDocument): FoldingRange[] {
     const { src, tree } = parsedDocument(document);
-    return foldingRanges(src, tree).map(
+    return rangesWithRuns(foldingRanges(src, tree), sparseRuns(document)).map(
       ({ start, end }) => new FoldingRange(start, end),
     );
   }

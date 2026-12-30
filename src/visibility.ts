@@ -10,8 +10,9 @@ import {
   subtreeCycle,
   visibilityProperties,
 } from "./core/visibility";
-import { foldingRanges } from "./core/folding";
+import { FoldRange, foldingRanges } from "./core/folding";
 import { editorConfig, parsedDocument } from "./org-document";
+import { releaseSparseRuns } from "./sparse-view";
 
 type CycleState = "folded" | "children" | "subtree" | "overview" | "contents" | "all";
 
@@ -37,7 +38,8 @@ const remember = (editor: vscode.TextEditor, scope: string, state: CycleState, m
 const previousState = (editor: vscode.TextEditor, scope: string): CycleState | undefined =>
   lastCycle?.at === place(editor, scope) ? lastCycle.state : undefined;
 
-const fold = async (lines: number[]): Promise<void> => {
+/** Closes the folds that start at `lines`. */
+export const fold = async (lines: number[]): Promise<void> => {
   if (lines.length > 0) {
     await vscode.commands.executeCommand("editor.fold", { selectionLines: lines, levels: 1 });
   }
@@ -80,15 +82,32 @@ async function isFolded(editor: vscode.TextEditor, line: number): Promise<boolea
   return isVisible(editor, line) && !isVisible(editor, line + 1);
 }
 
+/**
+ * The folds that are closed, as far as the editor tells: those between the
+ * lines on screen, and the one at `line` when nothing shows below it.
+ */
+export async function closedFolds(editor: vscode.TextEditor, line: number): Promise<FoldRange[]> {
+  const folded = await isFolded(editor, line);
+  const shown = editor.visibleRanges;
+  const between = shown.slice(1).map((range, index) => ({
+    start: shown[index].end.line,
+    end: range.start.line - 1,
+  }));
+  const toEnd = folded && between.every(({ start }) => start !== line);
+  return toEnd ? [...between, { start: line, end: editor.document.lineCount - 1 }] : between;
+}
+
 /** TAB on a heading: FOLDED, then CHILDREN, then SUBTREE, as `org-cycle` goes. */
 async function cycleSubtree(editor: vscode.TextEditor, line: number): Promise<boolean> {
   const { src, tree } = parsedDocument(editor.document);
   const target = subtreeCycle(src, tree, line);
   if (target === null) return false;
   const scope = `subtree:${line}`;
+  const folded = !target.empty && (await isFolded(editor, line));
+  await releaseSparseRuns(editor.document, line, lastLineOf(editor, line));
   if (target.empty) {
     vscode.window.setStatusBarMessage("EMPTY ENTRY", 2000);
-  } else if (await isFolded(editor, line)) {
+  } else if (folded) {
     await unfold([line]);
     await fold([...target.children, ...target.entryDrawers]);
     remember(
@@ -125,6 +144,7 @@ export async function cycle(editor: vscode.TextEditor): Promise<boolean> {
 export async function globalCycle(editor: vscode.TextEditor): Promise<void> {
   const { src, tree } = parsedDocument(editor.document);
   const previous = previousState(editor, "global");
+  await releaseSparseRuns(editor.document);
   if (previous === "overview") {
     await vscode.commands.executeCommand("editor.unfoldAll");
     await fold(contentsFolds(src, tree));
@@ -178,6 +198,7 @@ export async function setStartupVisibility(editor: vscode.TextEditor): Promise<v
     "showeverything",
   );
   const { view, hideBlocks, hideDrawers } = startupVisibility(settings.startup, fallback);
+  await releaseSparseRuns(editor.document);
   if (view === "showeverything") return;
   if (view === "overview") {
     await vscode.commands.executeCommand("editor.foldAll");

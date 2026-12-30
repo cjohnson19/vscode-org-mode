@@ -1,0 +1,202 @@
+{
+  "open: see https://exa‸mple.org/a?b=c#d now⏎": {
+    "output": "see https://exa‸mple.org/a?b=c#d now\n",
+    "value": "https://example.org/a?b=c#d"
+  },
+  "open: see ‸https://example.org.⏎": {
+    "output": "see ‸https://example.org.\n",
+    "value": "https://example.org"
+  },
+  "open: (https://example.org/x_(y)‸z)⏎": {
+    "output": "(https://example.org/x_(y)‸z)\n",
+    "value": "https://example.org/x_(y)z"
+  },
+  "open: see <https://example.org/a ‸b> now⏎": {
+    "output": "see <https://example.org/a ‸b> now\n",
+    "value": "https://example.org/a b"
+  },
+  "open: ‸<mailto:me@example.org>⏎": {
+    "output": "‸<mailto:me@example.org>\n",
+    "value": "mailto:me@example.org"
+  },
+  "open: mail mailto:me@exa‸mple.org, please⏎": {
+    "output": "mail mailto:me@exa‸mple.org, please\n",
+    "value": "mailto:me@example.org"
+  },
+  "open: file:no‸tes.org::*Heading⏎": {
+    "output": "file:no‸tes.org::*Heading\n",
+    "value": "file:notes.org::*Heading"
+  },
+  "open: file:~/a/no‸tes.org::12⏎": {
+    "output": "file:~/a/no‸tes.org::12\n",
+    "value": "file:~/a/notes.org::12"
+  },
+  "open: <file:my no‸tes.org::some text>⏎": {
+    "output": "<file:my no‸tes.org::some text>\n",
+    "value": "file:my notes.org::some text"
+  },
+  "open: id:abc-‸123⏎": {
+    "output": "id:abc-‸123\n",
+    "value": "id:abc-123"
+  },
+  "open: [[https://example.org][the si‸te]]⏎": {
+    "output": "[[https://example.org][the si‸te]]\n",
+    "value": "https://example.org"
+  },
+  "open: [[*Head‸ing]]⏎": {
+    "output": "[[*Head‸ing]]\n",
+    "value": "*Heading"
+  },
+  "open: [[a\\[b\\]‸c]]⏎": {
+    "output": "[[a\\[b\\]‸c]]\n",
+    "value": "a[b]c"
+  },
+  "open: [[file:a.org::x][https://exam‸ple.org]]⏎": {
+    "output": "[[file:a.org::x][https://exam‸ple.org]]\n",
+    "value": "file:a.org::x"
+  },
+  "open: * See https://exa‸mple.org :tag:⏎": {
+    "output": "* See https://exa‸mple.org :tag:\n",
+    "value": "https://example.org"
+  },
+  "open: * TODO [#A] <https://exa‸mple.org>⏎": {
+    "output": "* TODO [#A] <https://exa‸mple.org>\n",
+    "value": "https://example.org"
+  },
+  "open: - https://exa‸mple.org :: term⏎": {
+    "output": "- https://exa‸mple.org :: term\n",
+    "value": "https://example.org"
+  },
+  "open: - [ ] go to https://exa‸mple.org⏎": {
+    "output": "- [ ] go to https://exa‸mple.org\n",
+    "value": "https://example.org"
+  },
+  "open: | a | https://exa‸mple.org |⏎": {
+    "output": "| a | https://exa‸mple.org |\n",
+    "value": "https://example.org"
+  },
+  "open: | a | [[https://example.org][x‸]] |⏎": {
+    "output": "| a | [[https://example.org][x‸]] |\n",
+    "value": "https://example.org"
+  },
+  "open: *bold https://exa‸mple.org text*⏎": {
+    "output": "*bold https://exa‸mple.org text*\n",
+    "value": "https://example.org"
+  },
+  "open: /https://exa‸mple.org/⏎": {
+    "output": "/https://exa‸mple.org/\n",
+    "value": "https://example.org"
+  },
+  "open: =https://exa‸mple.org=⏎": {
+    "output": "=https://exa‸mple.org=\n",
+    "error": "No link found"
+  },
+  "open: a footnote[fn:1: https://exa‸mple.org]⏎": {
+    "output": "a footnote[fn:1: https://exa‸mple.org]\n",
+    "value": "https://example.org"
+  },
+  "open: [fn:1] https://exa‸mple.org⏎": {
+    "output": "[fn:1] https://exa‸mple.org\n",
+    "value": "https://example.org"
+  },
+  "open: # https://exa‸mple.org⏎": {
+    "output": "# https://exa‸mple.org\n",
+    "value": "https://example.org"
+  },
+  "open: # <https://exa‸mple.org/x y>⏎": {
+    "output": "# <https://exa‸mple.org/x y>\n",
+    "value": "https://example.org/x y"
+  },
+  "open: # [[https://example.org][the s‸ite]]⏎": {
+    "output": "# [[https://example.org][the s‸ite]]\n",
+    "value": "https://example.org"
+  },
+  "open: #+begin_comment⏎https://exa‸mple.org⏎#+end_comment⏎": {
+    "output": "#+begin_comment\nhttps://exa‸mple.org\n#+end_comment\n",
+    "value": "https://example.org"
+  },
+  "open: #+URL: https://exa‸mple.org⏎": {
+    "output": "#+URL: https://exa‸mple.org\n",
+    "value": "https://example.org"
+  },
+  "open: #+CAPTION: https://exa‸mple.org⏎text⏎": {
+    "output": "#+CAPTION: https://exa‸mple.org\ntext\n",
+    "value": "https://example.org"
+  },
+  "open: * A⏎:PROPERTIES:⏎:URL: https://exa‸mple.org⏎:END:⏎": {
+    "output": "* A\n:PROPERTIES:\n:URL: https://exa‸mple.org\n:END:\n",
+    "value": "https://example.org"
+  },
+  "open: * A⏎:NOTE:⏎https://exa‸mple.org⏎:END:⏎": {
+    "output": "* A\n:NOTE:\nhttps://exa‸mple.org\n:END:\n",
+    "value": "https://example.org"
+  },
+  "open: #+begin_quote⏎https://exa‸mple.org⏎#+end_quote⏎": {
+    "output": "#+begin_quote\nhttps://exa‸mple.org\n#+end_quote\n",
+    "value": "https://example.org"
+  },
+  "open: #+begin_verse⏎https://exa‸mple.org⏎#+end_verse⏎": {
+    "output": "#+begin_verse\nhttps://exa‸mple.org\n#+end_verse\n",
+    "value": "https://example.org"
+  },
+  "open: #+begin_example⏎https://exa‸mple.org⏎#+end_example⏎": {
+    "output": "#+begin_example\nhttps://exa‸mple.org\n#+end_example\n",
+    "error": "No link found"
+  },
+  "open: : https://exa‸mple.org⏎": {
+    "output": ": https://exa‸mple.org\n",
+    "error": "No link found"
+  },
+  "open: #+LINK: gh https://github.com/%s⏎[[gh:a/‸b]]⏎": {
+    "output": "#+LINK: gh https://github.com/%s\n[[gh:a/‸b]]\n",
+    "value": "https://github.com/a/b"
+  },
+  "open: #+LINK: gh https://github.com/⏎gh:a/‸b⏎": {
+    "output": "#+LINK: gh https://github.com/\ngh:a/‸b\n",
+    "error": "No link found"
+  },
+  "open: no link ‸here⏎": {
+    "output": "no link ‸here\n",
+    "error": "No link found"
+  },
+  "open: xhttps://exa‸mple.org⏎": {
+    "output": "xhttps://exa‸mple.org\n",
+    "error": "No link found"
+  },
+  "open: elisp:(mes‸sage)⏎": {
+    "output": "elisp:(mes‸sage)\n",
+    "error": "No link found"
+  },
+  "open: slack:chan‸nel⏎": {
+    "output": "slack:chan‸nel\n",
+    "error": "No link found"
+  },
+  "open: doi:10.1000/1‸82⏎": {
+    "output": "doi:10.1000/1‸82\n",
+    "value": "doi:10.1000/182"
+  },
+  "open: a <<<radio>>> and rad‸io⏎": {
+    "output": "a <<<radio>>> and rad‸io\n",
+    "value": "radio"
+  },
+  "open: see <https://example.org/a⏎b‸c> now⏎": {
+    "output": "see <https://example.org/a\nb‸c> now\n",
+    "value": "https://example.org/a\nbc"
+  },
+  "behind: https://example.org/‸)⏎": {
+    "output": "https://example.org/‸)\n",
+    "error": "No link found"
+  },
+  "behind: https://example.org‸ now⏎": {
+    "output": "https://example.org‸ now\n",
+    "error": "No link found"
+  },
+  "behind: [[x]]‸⏎": {
+    "output": "[[x]]‸\n",
+    "error": "No link found"
+  },
+  "behind: <https://example.org>‸⏎": {
+    "output": "<https://example.org>‸\n",
+    "error": "No link found"
+  }
+}
