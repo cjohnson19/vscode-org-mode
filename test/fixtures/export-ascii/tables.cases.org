@@ -132,6 +132,28 @@ echo
 #+TBLFM: $2=$1+1
 === table without vertical lines is not too wide
 | aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa | bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb |
+=== short captions in the lists
+#+TOC: tables
+#+TOC: listings
+
+#+CAPTION[Short one]: A long caption
+| a |
+
+#+CAPTION[Short *code*]: A long caption for the code
+#+begin_src sh
+echo
+#+end_src
+
+#+CAPTION[]: Empty short
+| b |
+
+#+CAPTION[Short a]: Long a
+#+CAPTION[Short b]: Long b
+| c |
+
+#+CAPTION: No short
+#+CAPTION[Short second]: Long second
+| d |
 === list of tables and listings
 #+TOC: tables
 #+TOC: listings

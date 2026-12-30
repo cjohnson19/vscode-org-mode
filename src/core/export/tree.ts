@@ -46,6 +46,8 @@ export interface ExportNode {
   name: string | null;
   /** One parsed `#+CAPTION:` per entry. */
   caption: ExportNode[][];
+  /** The `[short]` form of each caption line, empty where the line has none. */
+  shortCaption: ExportNode[][];
   /** `#+ATTR_BACKEND:` lines by upper-case back-end name. */
   attributes: Record<string, string[]>;
   level: number;
@@ -100,6 +102,7 @@ export const createNode = (
   key: "",
   name: null,
   caption: [],
+  shortCaption: [],
   attributes: {},
   level: 0,
   rawValue: "",
@@ -236,15 +239,19 @@ const affiliated = (build: Build, element: OrgElement): Partial<ExportNode> => {
     .slice(lineAt(src, element.begin), lineAt(src, element.postAffiliated))
     .flatMap((line) => {
       const match = AFFILIATED_LINE.exec(line);
-      return match ? [{ key: match[1].toUpperCase(), value: match[3] }] : [];
+      return match
+        ? [{ key: match[1].toUpperCase(), short: match[2] ?? "", value: match[3] }]
+        : [];
     });
   if (element.begin === element.postAffiliated) return {};
   const name = lines.filter(({ key }) => NAME_KEYWORDS.includes(key)).pop();
+  const captions = lines.filter(({ key }) => key === "CAPTION");
   return {
     name: name ? name.value : null,
-    caption: lines
-      .filter(({ key }) => key === "CAPTION")
-      .map(({ value }) => parseSecondary(value, "keyword", build.options)),
+    caption: captions.map(({ value }) => parseSecondary(value, "keyword", build.options)),
+    shortCaption: captions.map(({ short }) =>
+      parseSecondary(short, "keyword", build.options),
+    ),
     attributes: lines
       .filter(({ key }) => key.startsWith("ATTR_"))
       .reduce<Record<string, string[]>>((acc, { key, value }) => {

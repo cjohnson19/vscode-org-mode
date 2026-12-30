@@ -4,6 +4,7 @@ import {
   Plist,
   combinePlists,
   getCaption,
+  getListCaption,
   plistGet,
   plistHas,
   plistPut,
@@ -416,7 +417,7 @@ const listOf = (listing: Listing, info: Info): string | null => {
   const items = entries.map((entry, index) => {
     const label = reference(entry, info, true);
     const number = `<span class="${listing.numberClass}">${numbered(listing.format, index + 1, info)}</span>`;
-    const text = `${number} ${trim(exportData(getCaption(entry), info))}`;
+    const text = `${number} ${trim(exportData(getListCaption(entry), info))}`;
     return `<li>${label === null ? text : `<a href="#${label}">${text}</a>`}</li>`;
   });
   return [

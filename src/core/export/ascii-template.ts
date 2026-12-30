@@ -12,7 +12,7 @@ import {
   trimText,
   withoutNotes,
 } from "./ascii-text";
-import { getCaption } from "./attributes";
+import { getListCaption } from "./attributes";
 import { stringWidth } from "./chars";
 import { Info, exportData, mapNodes, normalizeString } from "./data";
 import { justifyLines } from "./fill";
@@ -58,7 +58,11 @@ export const listOf = (
     .map((node, index) => {
       const initial = translated(label, info).replace("%d", String(index + 1));
       const initialWidth = stringWidth(initial);
-      const caption = fillString(exportData(getCaption(node), info), width - initialWidth, info);
+      const caption = fillString(
+        exportData(getListCaption(node), info),
+        width - initialWidth,
+        info,
+      );
       return `${initial} ${trimText(indentString(caption, initialWidth))}`;
     });
   return `${ruled(translated(title, info), info)}\n\n${entries.join("\n")}`;
