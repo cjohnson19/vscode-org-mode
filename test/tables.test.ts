@@ -166,6 +166,12 @@ suite("Table formulas", () => {
       "| 1 | 2 |  2 |\n| 3 | 4 | 12 |\n#+TBLFM: $3=$1+$2\n#+TBLFM: $3=$1*$2‸\n",
     ],
     [
+      "C-c C-c at the start of a table recalculates it",
+      "org.ctrlCCtrlC",
+      "‸| 1 | 2 |  |\n| 3 | 4 |  |\n#+TBLFM: $3=$1+$2\n",
+      "‸| 1 | 2 | 3 |\n| 3 | 4 | 7 |\n#+TBLFM: $3=$1+$2\n",
+    ],
+    [
       "TAB recalculates a line marked for it",
       "org.tab",
       "| # | 2‸ | 3 |  |\n#+TBLFM: $4=$2*$3\n",

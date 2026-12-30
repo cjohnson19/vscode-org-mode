@@ -59,7 +59,7 @@ const fromDouble = (value: number, prec: number): Float => {
 };
 
 /** `math-use-emacs-fn`, or undefined where Calc falls back on its own arithmetic. */
-const viaMachine = (
+export const viaMachine = (
   fn: (x: number) => number,
   x: Float,
   prec: number,
@@ -142,7 +142,7 @@ export const sqrt = (a: Real, modes: CalcModes): Real => {
   return sqrtFloat(a, undefined, modes);
 };
 
-const needMachine = (result: Float | undefined, what: string): Float =>
+export const needMachine = (result: Float | undefined, what: string): Float =>
   result ?? unsupported(`${what} beyond the reach of machine floating point`);
 
 /** `math-exp-raw` of a float. */

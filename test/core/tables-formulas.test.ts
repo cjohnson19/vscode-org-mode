@@ -95,7 +95,7 @@ suite("table formulas the port does not compute", () => {
     ["an Emacs Lisp formula", "$3='(+ $1 $2)", "an Emacs Lisp formula"],
     ["Calc units", "$3=$1+$2;u", "Calc units"],
     ["algebra", "$3=$1*x", "* with the variable x"],
-    ["a function outside the boundary", "$3=sin($1)", "the function sin"],
+    ["a function outside the boundary", "$3=arcsin($1)", "the function arcsin"],
     ["a vector as a value", "$3=[$1, $2]*2", "* with a vector"],
     ["a number in another radix", "$3=16#FF", "the number form 16#FF"],
     ["a timestamp", "$3=<2026-01-01 Thu>", "a timestamp in a formula"],
@@ -112,16 +112,16 @@ suite("table formulas the port does not compute", () => {
   );
 
   test("declines the whole table when one formula is out of reach", () =>
-    assert.deepStrictEqual(recalculated("$1=$1+1::$3=sin($1)"), {
-      message: `${DECLINED}the function sin, in the formula for $3`,
+    assert.deepStrictEqual(recalculated("$1=$1+1::$3=arcsin($1)"), {
+      message: `${DECLINED}the function arcsin, in the formula for $3`,
       changed: false,
     }));
 
   test("declines every table of the buffer when one formula is out of reach", () => {
-    const input = `| 1 |  |\n#+TBLFM: $2=$1+1\n\n${PAIRS}#+TBLFM: $3=sin($1)\n`;
+    const input = `| 1 |  |\n#+TBLFM: $2=$1+1\n\n${PAIRS}#+TBLFM: $3=arcsin($1)\n`;
     const { text, result } = run(recalculateBufferTables, input);
     assert.strictEqual(text, input);
-    assert.strictEqual(result?.message, `${DECLINED}the function sin, in the formula for $3`);
+    assert.strictEqual(result?.message, `${DECLINED}the function arcsin, in the formula for $3`);
   });
 
   test("leaves the table alone where Org stops halfway with an error", () =>
@@ -129,6 +129,24 @@ suite("table formulas the port does not compute", () => {
       message: "Row descriptor +1 leads outside table",
       changed: false,
     }));
+
+  test("adds up a range of thousands of fields", () => {
+    const rows = Array.from({ length: 10000 }, (_, index) => `| ${index + 1} |  |\n`).join("");
+    const { text } = run(recalculateTable, `${rows}#+TBLFM: @1$2=vsum(@1$1..@>$1)\n`);
+    assert.ok(/^\| +1 \| 50005000 \|\n/.test(text));
+  });
+
+  test("declines a formula too long to evaluate", () =>
+    assert.deepStrictEqual(recalculated(`$3=1${"+1".repeat(10000)}`), {
+      message: `${DECLINED}a formula this long, in the formula for $3`,
+      changed: false,
+    }));
+
+  test("keeps CRLF line endings", () =>
+    assert.strictEqual(
+      run(recalculateTable, "| 1 |  |\r\n| 2 |  |\r\n#+TBLFM: $2=$1*2\r\n").text,
+      "| 1 | 2 |\r\n| 2 | 4 |\r\n#+TBLFM: $2=$1*2\r\n",
+    ));
 
   // Emacs looks for a data line after the rule and never comes back.
   test("stops at a reference to the rule that ends the table", () => {

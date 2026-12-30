@@ -205,6 +205,14 @@ export const divide = (a: Real, b: Real, { prec, preferFrac }: Precision): Real 
   return divFloat(toFloat(a, prec), toFloat(b, prec), prec);
 };
 
+/** `calcFunc-scf`: times 10^n, exactly where the number is exact. */
+export const scaleByTen = (a: Real, n: number, p: Precision): Real => {
+  if (n === 0) return a;
+  if (isFloat(a)) return makeFloat(a.mant, a.exp + n, p.prec);
+  if (isInt(a)) return n > 0 ? a * pow10(n) : divide(a, pow10(-n), p);
+  return n > 0 ? makeFrac(a.num * pow10(n), a.den) : makeFrac(a.num, a.den * pow10(-n));
+};
+
 /** `math-lessp-float`. */
 const lessFloat = (a: Float, b: Float, prec: number): boolean => {
   const gap = a.exp - b.exp;

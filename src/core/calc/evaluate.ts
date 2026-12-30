@@ -85,6 +85,10 @@ export const calcEval = (
     if (error instanceof Unsupported) {
       return { type: "unsupported", construct: error.construct };
     }
+    // The reader and the evaluator recurse, which a very long formula can exhaust.
+    if (error instanceof RangeError) {
+      return { type: "unsupported", construct: "a formula this long" };
+    }
     throw error;
   }
 };

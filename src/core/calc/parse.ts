@@ -1,3 +1,4 @@
+import { unfold } from "../iterate";
 import { CalcError, unsupported } from "./errors";
 import { Real, ZERO, floatOf, makeFloat, makeFrac, normalize, toFloat } from "./number";
 
@@ -231,13 +232,25 @@ const continueLevel = (
   return continueLevel(call(operator.name, left, right), rest, level, false);
 };
 
-/** `math-read-expr-list`: expressions separated by commas. */
-const readList = (state: State): Parsed<Node[]> => {
-  const [first, after] = readLevel(state, 0);
-  if (!isPunc(after, ",")) return [[first], after];
-  const [others, rest] = readList(advance(after));
-  return [[first, ...others], rest];
+/**
+ * Expressions in a row. `next` says where the one after a state starts, or
+ * undefined where the row ends. A range can put thousands of them here.
+ */
+const readSequence = (
+  start: State,
+  next: (after: State) => State | undefined,
+): Parsed<Node[]> => {
+  const read = unfold<State | undefined, Parsed<Node>>(start, (state) => {
+    if (state === undefined) return undefined;
+    const parsed = readLevel(state, 0);
+    return [parsed, next(parsed[1])];
+  });
+  return [read.map(([node]) => node), read[read.length - 1][1]];
 };
+
+/** `math-read-expr-list`: expressions separated by commas. */
+const readList = (state: State): Parsed<Node[]> =>
+  readSequence(state, (after) => (isPunc(after, ",") ? advance(after) : undefined));
 
 const readCall = (name: string, state: State): Parsed<Node> => {
   if (!/^[a-zA-Z0-9]+$/.test(name)) return unsupported(`the function ${name}`);
@@ -263,12 +276,11 @@ const bracketContent = (text: string, from: number): { commas: boolean; inside: 
   return { commas, inside: text.slice(from, end) };
 };
 
-const readItems = (state: State): Parsed<Node[]> => {
-  const [item, after] = readLevel(state, 0);
-  if (atEnd(after) || isPunc(after, ";") || isPunc(after, "]")) return [[item], after];
-  const [others, rest] = readItems(isPunc(after, ",") ? advance(after) : after);
-  return [[item, ...others], rest];
-};
+const readItems = (state: State): Parsed<Node[]> =>
+  readSequence(state, (after) => {
+    if (atEnd(after) || isPunc(after, ";") || isPunc(after, "]")) return undefined;
+    return isPunc(after, ",") ? advance(after) : after;
+  });
 
 /** `math-read-brackets`. Calc also takes spaces as separators, which the port leaves alone. */
 const readVector = (state: State): Parsed<Node> => {

@@ -20,12 +20,14 @@ import {
   negate,
   normalize,
   round,
+  scaleByTen,
   sign,
   subtract,
   toFloat,
   truncate,
 } from "./number";
 import { exp, factorial, ln, power, sqrt } from "./roots";
+import { cos, sin, tan } from "./trig";
 import {
   CalcModes,
   NAN,
@@ -124,6 +126,26 @@ const integerOf = (name: string, body: (a: Real, modes: CalcModes) => bigint): C
       ? unsupported("an integer too large for Emacs to compute")
       : body(a, modes),
   );
+
+const MOST_PLACES = BigInt(1000);
+
+/**
+ * `calcFunc-round` and its relatives, whose optional second argument says how
+ * many decimal places to keep: `round(3.14159, 2)` is 3.14.
+ */
+const rounding = (name: string, body: (a: Real, modes: CalcModes) => bigint): CalcFunction => {
+  const whole = integerOf(name, body);
+  const toPlaces = onReals(name, (a, count, modes) => {
+    const places = isFloat(count) && count.exp >= 0 ? truncate(count) : count;
+    if (!isInt(places)) return unsupported(`${name} to a fraction of a place`);
+    if (places > MOST_PLACES || places < -MOST_PLACES) return unsupported(`${name} to ${places} places`);
+    if (places <= ZERO && isInt(a)) return a;
+    const shift = Number(places);
+    const scaled = scaleByTen(a, shift, { ...modes, preferFrac: true });
+    return scaleByTen(whole([scaled], modes) as bigint, -shift, modes);
+  });
+  return (args, modes) => (args.length === 2 ? toPlaces : whole)(args, modes);
+};
 
 const extreme = (name: string, replaces: (order: number) => boolean): CalcFunction =>
   (args, modes) => {
@@ -338,13 +360,16 @@ export const FUNCTIONS: Record<string, CalcFunction> = {
   abs: unary("abs", absolute),
   sign: arity("sign", 1, ([a]) => BigInt(sign(realOf(a, "sign")))),
   sqrt: unary("sqrt", sqrt),
-  floor: integerOf("floor", floor),
-  ceil: integerOf("ceil", ceiling),
-  round: integerOf("round", round),
-  trunc: integerOf("trunc", truncate),
+  floor: rounding("floor", floor),
+  ceil: rounding("ceil", ceiling),
+  round: rounding("round", round),
+  trunc: rounding("trunc", truncate),
   float: arity("float", 1, ([a], modes) => toFloat(realOf(a, "float"), modes.prec)),
   exp: unary("exp", exp),
   ln: unary("ln", ln),
+  sin: unary("sin", sin),
+  cos: unary("cos", cos),
+  tan: unary("tan", tan),
   min: extreme("min", (order) => order === 1),
   max: extreme("max", (order) => order === -1),
   vsum: reduction("vsum", plus, ZERO),
