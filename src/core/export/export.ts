@@ -1,3 +1,4 @@
+import { BabelDocument } from "../babel/blocks";
 import { Config, TextChange, applyChanges, configOf, shiftOffset } from "../edit";
 import { lastTextLine } from "../element-lines";
 import { Headline, OrgData, OrgElement } from "../element-types";
@@ -9,6 +10,7 @@ import { parseOrg } from "../parse";
 import { Source, createSource, lineAt } from "../source";
 import { LocalDateTime } from "../timestamp";
 import { todoKeywordsOf } from "../todo-keywords";
+import { blockChanges, resultChanges } from "./babel";
 import { Backend, exportData, ExportError, Info, normalizeString } from "./data";
 import { collectNumbering, headlineOffset } from "./headlines";
 import { expandMacros } from "./macros";
@@ -184,18 +186,24 @@ export function exportAs(
     ),
   });
 
-  const whole = { src: createSource(expanded.text), tree: parse(expanded.text) };
-  const fileWide = fileSettings(whole.tree, config);
+  const babelDocument = (source: string): BabelDocument => {
+    const tree = parse(source);
+    return { src: createSource(source), tree, settings: fileSettings(tree, config), config };
+  };
+  const cleaned = edit(expanded.text, resultChanges(babelDocument(expanded.text)));
+  const evaluated = edit(cleaned.text, blockChanges(babelDocument(cleaned.text)));
+
+  const whole = babelDocument(evaluated.text);
+  const fileWide = whole.settings;
   const subtree =
     settings.subtreeAt === undefined || settings.subtreeAt === null
       ? null
       : headlineAt(
           whole.src,
           whole.tree,
-          expanded.shift(
-            configured.shift(
-              uncommented.shift(visible.shift(unix.shift(settings.subtreeAt))),
-            ),
+          [unix, visible, uncommented, configured, expanded, cleaned, evaluated].reduce(
+            (offset, { shift }) => shift(offset),
+            settings.subtreeAt,
           ),
         );
   if (settings.subtreeAt !== undefined && settings.subtreeAt !== null && !subtree) {
@@ -209,7 +217,7 @@ export function exportAs(
     ...(subtree ? subtreeOptions(upperKeys(subtree), subtree.rawValue, specs) : {}),
   };
 
-  const region = subtree ? subtreeText(whole.src, subtree) : expanded.text;
+  const region = subtree ? subtreeText(whole.src, subtree) : evaluated.text;
   const src = subtree ? createSource(region) : whole.src;
   const parsed = subtree
     ? parseOrg(region, { todoKeywords: todoKeywordsOf(fileWide.todo) })

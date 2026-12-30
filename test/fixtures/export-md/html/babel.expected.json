@@ -1,0 +1,56 @@
+{
+  "results of a block that exports its code": {
+    "md": "\n# Table of Contents\n\n\n\nBefore\n\n    print(1)\n\nAfter\n\n"
+  },
+  "results of a block that exports both": {
+    "md": "\n# Table of Contents\n\n\n\n    print(1)\n\n    1\n\nAfter\n\n"
+  },
+  "results of a block that exports only them": {
+    "md": "\n# Table of Contents\n\n\n\nBefore\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-right\" />\n\n<col  class=\"org-right\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-right\">1</td>\n<td class=\"org-right\">2</td>\n</tr>\n</tbody>\n</table>\n\nAfter\n\n"
+  },
+  "results of a block that exports nothing": {
+    "md": "\n# Table of Contents\n\n\n\nBefore\nAfter\n\n"
+  },
+  "named results elsewhere": {
+    "md": "\n# Table of Contents\n\n\n\nText\n\n    print(1)\n\n    kept, because the block has a name\n\n"
+  },
+  "results with a caption and a link": {
+    "md": "\n# Table of Contents\n\n\n\n    plot()\n\nAfter\n\n"
+  },
+  "results in a drawer and as a list": {
+    "md": "\n# Table of Contents\n\n\n\n    x\n\n    y\n\nText\n\n"
+  },
+  "results that are a paragraph": {
+    "md": "\n# Table of Contents\n\n\n\n    x\n\nraw text stays\n\nAfter\n\n"
+  },
+  "results with a hash": {
+    "md": "\n# Table of Contents\n\n\n\n    x\n\n"
+  },
+  "exports set for the file": {
+    "md": "\n# Table of Contents\n\n\n\n    1\n\n    y\n\n"
+  },
+  "exports set for a subtree": {
+    "md": "\n# Table of Contents\n\n1.  [One](#orgd51a425)\n2.  [Two](#org9ed3e5d)\n    1.  [Three](#orge7fc280)\n\n\n<a id=\"orgd51a425\"></a>\n\n# One\n\n    x\n\n    1\n\n\n<a id=\"org9ed3e5d\"></a>\n\n# Two\n\nText\n\n\n<a id=\"orge7fc280\"></a>\n\n## Three\n\n    y\n\n"
+  },
+  "exports on a header line": {
+    "md": "\n# Table of Contents\n\n\n\n    1\n\n"
+  },
+  "blocks in a list": {
+    "md": "\n# Table of Contents\n\n\n\n-   item\n    \n        x\n    \n    more\n-   next\n-   last\n\n"
+  },
+  "blocks under an archived heading": {
+    "md": "\n# Table of Contents\n\n1.  [One](#org95efdbb):ARCHIVE:\n\n\n\n<a id=\"org95efdbb\"></a>\n\n# One     :ARCHIVE:\n\n    x\n\n    x\n\n    1\n\n"
+  },
+  "an unknown value of exports": {
+    "md": "\n# Table of Contents\n\n\n\n    x\n\n    1\n\n"
+  },
+  "hidden block at the end": {
+    "md": "\n# Table of Contents\n\n\n\nText\n\n"
+  },
+  "results in a subtree": {
+    "md": "\n# Table of Contents\n\n\n\n    y\n\nAfter\n\n"
+  },
+  "block text that looks like an exports argument": {
+    "md": "\n# Table of Contents\n\n\n\n    #+begin_src python :exports none\n    x\n    #+end_src\n\n"
+  }
+}
