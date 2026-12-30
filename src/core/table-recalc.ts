@@ -84,7 +84,7 @@ export const storedFormulas = (line: string | undefined): Equation[] => {
   );
   if (repeated) {
     throw new TableError(
-      `Double definition \`${repeated.target}=' in TBLFM line, please fix by hand`,
+      `Double definition ‘${repeated.target}=’ in TBLFM line, please fix by hand`,
     );
   }
   return equations;
@@ -99,7 +99,7 @@ export const formulaLineAfter = (lines: string[], end: number): number | undefin
 /** The left side of a formula with `$<` and `@>` as numbers, after Org's checks of it. */
 const resolvedTarget = (sheet: Sheet, { target }: Equation, all: Equation[]): string => {
   if (/^@-?I+/i.test(target)) {
-    throw new TableError("Can't assign to hline relative reference");
+    throw new TableError("Can’t assign to hline relative reference");
   }
   const resolved = withFirstAndLast(sheet, target);
   if (/^\$[<>]/.test(target) && all.some((other) => other.target === resolved)) {

@@ -131,3 +131,68 @@ suite("Tables", () => {
     );
   });
 });
+
+suite("Table formulas", () => {
+  const sums = "| 1 | 2‸ |  |\n| 3 | 4 |  |\n#+TBLFM: $3=$1+$2\n";
+  const chain = "| 1‸ |  |  |\n#+TBLFM: $3=$2+1::$2=$1+1\n";
+  const product = "\n| 3 | 4 |  |\n#+TBLFM: $3=$1*$2\n";
+  const lineDone = "| 1 | ‸2 | 3 |\n| 3 | 4 |   |\n#+TBLFM: $3=$1+$2\n";
+  const cases: [string, string, string, string][] = [
+    ["C-c * recalculates the line", "org.ctrlCStar", sums, lineDone],
+    ["recalculate the line", "org.tableRecalculateLine", sums, lineDone],
+    [
+      "recalculate the table",
+      "org.tableRecalculate",
+      sums,
+      "| 1 | ‸2 | 3 |\n| 3 | 4 | 7 |\n#+TBLFM: $3=$1+$2\n",
+    ],
+    ["iterate the table", "org.tableIterate", chain, "| ‸1 | 2 | 3 |\n#+TBLFM: $3=$2+1::$2=$1+1\n"],
+    [
+      "recalculate every table",
+      "org.tableRecalculateBufferTables",
+      `| 1‸ | 2 |  |\n#+TBLFM: $3=$1+$2\n${product}`,
+      "| 1‸ | 2 | 3 |\n#+TBLFM: $3=$1+$2\n\n| 3 | 4 | 12 |\n#+TBLFM: $3=$1*$2\n",
+    ],
+    [
+      "iterate every table",
+      "org.tableIterateBufferTables",
+      `${chain}${product}`,
+      "| 1‸ | 2 | 3 |\n#+TBLFM: $3=$2+1::$2=$1+1\n\n| 3 | 4 | 12 |\n#+TBLFM: $3=$1*$2\n",
+    ],
+    [
+      "C-c C-c applies the line of formulas it is on",
+      "org.ctrlCCtrlC",
+      "| 1 | 2 |  |\n| 3 | 4 |  |\n#+TBLFM: $3=$1+$2\n#+TBLFM: $3=$1*$2‸\n",
+      "| 1 | 2 |  2 |\n| 3 | 4 | 12 |\n#+TBLFM: $3=$1+$2\n#+TBLFM: $3=$1*$2‸\n",
+    ],
+    [
+      "a formula out of reach leaves the table alone",
+      "org.tableRecalculate",
+      "| 1‸ | 2 |  |\n#+TBLFM: $3='(+ $1 $2)\n",
+      "| 1‸ | 2 |  |\n#+TBLFM: $3='(+ $1 $2)\n",
+    ],
+  ];
+  cases.forEach(([name, id, input, expected]) =>
+    test(name, async () => assert.strictEqual(await edited(input, command(id)), expected)),
+  );
+
+  test("settings reach the formulas", async () => {
+    const duration = "| 1:30‸ | 0:45 |  |\n#+TBLFM: $3=$1+$2;t\n";
+    assert.strictEqual(
+      await edited(duration, command("org.tableRecalculate")),
+      "| ‸1:30 | 0:45 | 2.25 |\n#+TBLFM: $3=$1+$2;t\n",
+    );
+    assert.strictEqual(
+      await withSetting("tableDurationCustomFormat", "minutes", () =>
+        edited(duration, command("org.tableRecalculate")),
+      ),
+      "| ‸1:30 | 0:45 | 135.0 |\n#+TBLFM: $3=$1+$2;t\n",
+    );
+    assert.strictEqual(
+      await withSetting("tableFormulaConstants", { g: "9.81" }, () =>
+        edited("| 2‸ |  |\n#+TBLFM: $2=$1*$g\n", command("org.tableRecalculate")),
+      ),
+      "| ‸2 | 19.62 |\n#+TBLFM: $2=$1*$g\n",
+    );
+  });
+});
