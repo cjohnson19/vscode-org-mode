@@ -900,7 +900,7 @@ const transcoders: Backend["transcoders"] = {
   "dynamic-block": (_node, contents) => contents,
   "property-drawer": (_node, contents) =>
     isBlank(contents) ? null : `<pre class="example">\n${contents}</pre>`,
-  "node-property": (node) => `${node.key}:${node.value === "" ? "" : ` ${node.value}`}`,
+  "node-property": (node) => `${node.key}: ${node.value}`,
   planning,
   clock,
   "horizontal-rule": (_node, _contents, info) => closeTag("hr", "", info),

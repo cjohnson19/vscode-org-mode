@@ -48,7 +48,7 @@
     "md": "Inline $a+b$ and $c$ and display $$x^2$$ and $$y$$ and &alpha;&beta;.\n\n"
   },
   "latex environment": {
-    "md": "\\begin{equation}\n\\label{orge270b0f}\n  x = 1\n\\end{equation}\n\n\\begin{align}\n  a &= b\n\\end{align}\n\n"
+    "md": "\\begin{equation}\n\\label{org41eb156}\n  x = 1\n\\end{equation}\n\n\\begin{align}\n  a &= b\n\\end{align}\n\n"
   },
   "latex off": {
     "md": "Inline here.\n\n"
@@ -66,7 +66,7 @@
     "md": "On <span class=\"timestamp-wrapper\"><span class=\"timestamp\">&lt;2026-03-04 Wed&gt; </span></span> and <span class=\"timestamp-wrapper\"><span class=\"timestamp\">[2026-03-04 Wed 10:00]&#x2013;[2026-03-05 Thu 11:00]</span></span>.\n\n"
   },
   "statistics cookie and targets": {
-    "md": "Progress <code>[2/3]</code> <a id=\"orgaf511e9\"></a> and a <a id=\"orgf365b3d\">radio target</a> then <a href=\"#orgf365b3d\">radio target</a> again.\n\n"
+    "md": "Progress <code>[2/3]</code> <a id=\"orgca6242b\"></a> and a <a id=\"orgd83ad53\">radio target</a> then <a href=\"#orgd83ad53\">radio target</a> again.\n\n"
   },
   "footnotes": {
     "md": "First<sup><a id=\"fnr.a\" class=\"footref\" href=\"#fn.a\" role=\"doc-backlink\">1</a></sup> and inline<sup><a id=\"fnr.2\" class=\"footref\" href=\"#fn.2\" role=\"doc-backlink\">2</a></sup> and named inline<sup><a id=\"fnr.b\" class=\"footref\" href=\"#fn.b\" role=\"doc-backlink\">3</a></sup> and again<sup><a id=\"fnr.a.1\" class=\"footref\" href=\"#fn.a\" role=\"doc-backlink\">1</a></sup>.\n\n\n# Footnotes\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> A definition\nwith two lines.\n\nAnd a second paragraph.\n\n<sup><a id=\"fn.2\" href=\"#fnr.2\">2</a></sup> An **inline** note.\n\n<sup><a id=\"fn.3\" href=\"#fnr.3\">3</a></sup> Named.\n"
@@ -76,6 +76,12 @@
   },
   "footnote formats": {
     "md": "Text<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup>.\n\n\n# Footnotes\n\n<div>[<a id=\"fn.1\" href=\"#fnr.1\">1</a>] Note.\n</div>"
+  },
+  "footnote section on its own lines": {
+    "md": "Text<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup> and more<sup><a id=\"fnr.2\" class=\"footref\" href=\"#fn.2\" role=\"doc-backlink\">2</a></sup>.\n\n\n# Footnotes\n\n\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> Note.\n\n<sup><a id=\"fn.2\" href=\"#fnr.2\">2</a></sup> Another.\n\n"
+  },
+  "property with an empty value": {
+    "md": "\n\n# Task\n\n    EMPTY: \n    \n    Effort: 1:00\n\nBody.\n\n"
   },
   "paragraph with removed objects": {
     "md": "One\ntwo.\n\n"

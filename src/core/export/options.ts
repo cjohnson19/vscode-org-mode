@@ -91,12 +91,14 @@ export const CORE_OPTIONS: OptionSpec[] = [
 
 const TOKEN = /\(|\)|"(?:[^"\\]|\\.)*"|[^\s()"]+/g;
 
+const ESCAPES: Record<string, string> = { n: "\n", t: "\t" };
+
 const atom = (token: string): Lisp => {
   if (token === "nil") return false;
   if (token === "t") return true;
   if (/^[-+]?\d+(?:\.\d+)?$/.test(token)) return Number(token);
   return token.startsWith('"')
-    ? token.slice(1, -1).replace(/\\(.)/g, "$1")
+    ? token.slice(1, -1).replace(/\\(.)/g, (_match, char: string) => ESCAPES[char] ?? char)
     : token;
 };
 

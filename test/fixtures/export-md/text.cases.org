@@ -120,6 +120,21 @@ Text[fn:1].
 Text[fn:1].
 
 [fn:1] Note.
+=== footnote section on its own lines | org-md-footnotes-section="%s\n\n%s\n"
+#+OPTIONS: toc:nil
+Text[fn:1] and more[fn:2].
+
+[fn:1] Note.
+
+[fn:2] Another.
+=== property with an empty value
+#+OPTIONS: toc:nil prop:t
+* Task
+:PROPERTIES:
+:EMPTY:
+:Effort: 1:00
+:END:
+Body.
 === paragraph with removed objects
 #+OPTIONS: toc:nil stat:nil
 One
