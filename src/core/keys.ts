@@ -41,6 +41,7 @@ import {
   moveTableRowDown,
   moveTableRowUp,
 } from "./table-commands";
+import { applyFormulaLine } from "./table-recalc";
 import { tableAt } from "./table-state";
 import {
   normalizeTimestamp,
@@ -181,8 +182,9 @@ export const shiftRight: CoreCommand = firstOf(
   unlessShiftSelect("always", todoRight),
 );
 
-/** C-c C-c on a timestamp, a statistics cookie or a table. */
+/** C-c C-c on a line of table formulas, a timestamp, a statistics cookie or a table. */
 export const ctrlCCtrlCInText: CoreCommand = firstOf(
+  applyFormulaLine,
   normalizeTimestamp,
   updateStatisticsAtCookie,
   alignTable,

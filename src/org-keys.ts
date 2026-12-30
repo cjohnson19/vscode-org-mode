@@ -8,6 +8,7 @@ import {
   previousTableField,
   returnInTable,
 } from "./core/table-commands";
+import { recalculateTableLine } from "./core/table-recalc";
 import { editorFlags } from "./org-context";
 import { propertyActionAtDrawer, setTagsAtHeading } from "./task-commands";
 import { cycle, globalCycle } from "./visibility";
@@ -50,9 +51,8 @@ const updateClock: KeyHandler = async () => {
  * C-c C-c on a `#+KEYWORD:` line makes Org read the file's settings again.
  * They are read on every change here, so there is nothing to do but say so.
  */
-const refreshSetup: KeyHandler = (editor) => {
-  const formula = editorFlags(editor).includes("tableFormula");
-  say(formula ? "Table formulas are not evaluated" : "Local setup has been refreshed");
+const refreshSetup: KeyHandler = () => {
+  say("Local setup has been refreshed");
   return true;
 };
 
@@ -162,6 +162,11 @@ const KEY_COMMANDS: KeyCommand[] = [
       at("keyword", refreshSetup),
     ],
     nothing: "C-c C-c can do nothing useful here",
+  },
+  {
+    id: "org.ctrlCStar",
+    handlers: [core(recalculateTableLine)],
+    nothing: "Not at a table",
   },
 ];
 

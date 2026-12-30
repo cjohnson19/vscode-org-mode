@@ -23,6 +23,13 @@ import {
   createTable,
   isTableSize,
 } from "./core/table-create";
+import {
+  iterateBufferTables,
+  iterateTable,
+  recalculateBufferTables,
+  recalculateTable,
+  recalculateTableLine,
+} from "./core/table-recalc";
 import { editorConfig } from "./org-document";
 
 const COMMANDS: [string, CoreCommand][] = [
@@ -40,6 +47,11 @@ const COMMANDS: [string, CoreCommand][] = [
   ["org.tableMoveRowDown", moveTableRowDown],
   ["org.tableInsertHline", insertTableRule],
   ["org.tableHlineAndMove", tableRuleAndMove],
+  ["org.tableRecalculateLine", recalculateTableLine],
+  ["org.tableRecalculate", recalculateTable],
+  ["org.tableIterate", iterateTable],
+  ["org.tableRecalculateBufferTables", recalculateBufferTables],
+  ["org.tableIterateBufferTables", iterateBufferTables],
 ];
 
 interface SeparatorItem extends vscode.QuickPickItem {
