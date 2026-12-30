@@ -714,6 +714,26 @@
             {
                 "command": "org.exportHtmlToBuffer",
                 "title": "Org: Export To HTML Buffer"
+            },
+            {
+                "command": "org.exportMarkdownToFile",
+                "title": "Org: Export To Markdown File"
+            },
+            {
+                "command": "org.exportMarkdownToFileAndOpen",
+                "title": "Org: Export To Markdown File And Open"
+            },
+            {
+                "command": "org.exportMarkdownToBuffer",
+                "title": "Org: Export To Markdown Buffer"
+            },
+            {
+                "command": "org.exportAsciiToFile",
+                "title": "Org: Export To Plain Text File"
+            },
+            {
+                "command": "org.exportAsciiToBuffer",
+                "title": "Org: Export To Plain Text Buffer"
             }
         ],
         "languages": [
@@ -1253,6 +1273,43 @@
                     "type": "string",
                     "default": "",
                     "description": "Export options for every document, written as on an #+OPTIONS line (for example \"toc:nil num:nil\"). A document overrides them with its own lines."
+                },
+                "org.exportMarkdownHeadlineStyle": {
+                    "type": "string",
+                    "enum": [
+                        "atx",
+                        "setext",
+                        "mixed"
+                    ],
+                    "default": "atx",
+                    "description": "How Markdown export writes headings: \"atx\" with number signs, \"setext\" underlined for the first two levels and as list items below, \"mixed\" underlined for the first two levels and with number signs below (org-md-headline-style)."
+                },
+                "org.exportMarkdownToplevelHlevel": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "default": 1,
+                    "description": "Heading level Markdown export gives the top-level headings of a document (org-md-toplevel-hlevel)."
+                },
+                "org.exportAsciiCharset": {
+                    "type": "string",
+                    "enum": [
+                        "ascii",
+                        "latin1",
+                        "utf-8"
+                    ],
+                    "default": "ascii",
+                    "description": "Characters plain text export may use when the export does not say: only ASCII, Latin-1, or all of Unicode with box-drawing rules and typographic quotes (org-ascii-charset). The dispatcher entries name their charset themselves."
+                },
+                "org.exportAsciiTextWidth": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "default": 72,
+                    "description": "Columns plain text export fills text to, margins included (org-ascii-text-width)."
+                },
+                "org.exportAsciiLinksToNotes": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Whether plain text export lists the destinations of described links after each section instead of writing them in the text (org-ascii-links-to-notes)."
                 }
             }
         },
