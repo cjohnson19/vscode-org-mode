@@ -95,6 +95,7 @@ const pickPriority = (ctx: CommandContext): Promise<PriorityAction | undefined> 
     ...priorityChoices(ctx).map((value) => ({
       label: `[#${value}]`,
       key: value.length === 1 ? value.toLowerCase() : null,
+      alias: value,
       value: { value },
     })),
     { label: "Remove priority", key: " ", value: "remove" as const },
