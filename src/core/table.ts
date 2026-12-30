@@ -132,7 +132,8 @@ const columnOf = (
   };
 };
 
-const alignField = (
+/** `org-table--align-field`: a field padded to its column, with a blank on either side. */
+export const alignField = (
   field: string,
   { width, alignment }: Column,
   options: TableOptions,

@@ -19,6 +19,8 @@ export interface FieldPosition {
 
 export interface Sheet {
   rows: Row[];
+  /** Whether the last field of each line has no bar after it. */
+  open: boolean[];
   /** The index of each data line, in order: data line 1 is `dataLines[0]`. */
   dataLines: number[];
   /** `org-table-current-ncol`: the fields of the first data line. */
@@ -86,6 +88,7 @@ export const analyze = (lines: string[]): Sheet => {
   const named = rows.flatMap((_, index) => fieldsNamedBy(rows, index));
   return {
     rows,
+    open: lines.map((line, index) => rows[index] !== undefined && !/\|[ \t]*$/.test(line)),
     dataLines,
     columns: (rows[dataLines[0]] ?? []).length,
     columnNames: columnNames(rows),
@@ -212,9 +215,14 @@ const cornersOf = (sheet: Sheet, reference: string, at: FieldPosition): Corners 
   };
 };
 
-/** `org-table-get-field`: empty for a column the line does not have. */
-export const fieldAt = (sheet: Sheet, line: number, column: number): string =>
-  sheet.rows[line]?.[column - 1] ?? "";
+/**
+ * `org-table-get-field`: what follows the last bar for a column the line
+ * does not have, which is nothing unless the last field is still open.
+ */
+export const fieldAt = (sheet: Sheet, line: number, column: number): string => {
+  const row = sheet.rows[line] ?? [];
+  return row[sheet.open[line] ? Math.min(column, row.length) - 1 : column - 1] ?? "";
+};
 
 const dataLineFrom = (sheet: Sheet, line: number): number => {
   const found = findIndexFrom(sheet.rows, line, sheet.rows.length, (row) => row !== undefined);
@@ -250,16 +258,23 @@ export const rangeAt = (
   }
   const first = dataLineFrom(sheet, corners.firstLine);
   const last = dataLineUpTo(sheet, corners.lastLine);
-  requireField(sheet, first, corners.firstColumn);
-  requireField(sheet, last, corners.lastColumn);
-  const [top, bottom] = [Math.min(first, last), Math.max(first, last)];
+  // In a line whose last field is open, a column past it is that field.
+  const within = (line: number, column: number): number =>
+    sheet.open[line] ? Math.min(column, (sheet.rows[line] ?? []).length) : column;
+  const lastColumn = within(last, corners.lastColumn);
+  requireField(sheet, last, lastColumn);
+  // Between two rules with no data line there is nothing, yet Org comes back
+  // with the last field of the line above them.
+  if (first > last) return [fieldAt(sheet, last, lastColumn)];
+  const firstColumn = within(first, corners.firstColumn);
+  requireField(sheet, first, firstColumn);
   return sheet.rows
-    .slice(top, bottom + 1)
+    .slice(first, last + 1)
     .flatMap((row, offset) =>
       row === undefined
         ? []
-        : Array.from({ length: corners.lastColumn - corners.firstColumn + 1 }, (_, index) =>
-            fieldAt(sheet, top + offset, corners.firstColumn + index),
+        : Array.from({ length: lastColumn - firstColumn + 1 }, (_, index) =>
+            fieldAt(sheet, first + offset, firstColumn + index),
           ),
     );
 };
@@ -337,5 +352,9 @@ export const setField = (
   ...sheet,
   rows: sheet.rows.map((row, index) =>
     index === line && row !== undefined ? withField(row, column, value) : row,
+  ),
+  // Org closes the last field of a line when it writes that field.
+  open: sheet.open.map(
+    (open, index) => open && !(index === line && column >= (sheet.rows[line] ?? []).length),
   ),
 });

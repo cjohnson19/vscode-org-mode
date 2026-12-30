@@ -8,10 +8,10 @@ import { endsWithNewline, isBlank, lineAt } from "./source";
 import {
   Column,
   TableOptions,
+  alignField,
   alignLines,
   fieldWidth,
   isRule,
-  parseRow,
   tableColumns,
 } from "./table";
 import { DurationUnit, FormulaSettings, evaluateFormula, substituteNames } from "./table-formula";
@@ -171,44 +171,42 @@ const candidateLines = (sheet: Sheet, cursor: number, all: boolean): number[] =>
   return sheet.dataLines.filter((line) => line >= from);
 };
 
-/**
- * The columns Org counts on a line, by its bars: a last field that has no
- * closing bar is not one of them until a formula has written past it.
- */
-const columnsIn = (lines: string[], sheet: Sheet, line: number): number => {
-  if (isRule(lines[line])) return (lines[line].match(/[+|]/g) ?? []).length - 1;
-  const fields = (sheet.rows[line] ?? []).length;
-  const open = !/\|[ \t]*$/.test(lines[line]) && fields === parseRow(lines[line]).length;
-  return open ? fields - 1 : fields;
-};
+/** Whether the last field of a table line lacks its closing bar. */
+const isOpen = (line: string): boolean => !isRule(line) && !/\|[ \t]*$/.test(line);
 
 interface Progress {
   sheet: Sheet;
   /** The line Org's point is on, which decides how many columns it believes the table has. */
   point: number;
+  written: Written[];
 }
 
 export type Scope = "line" | "all";
+
+/** A field a formula set, with its value as the formula gave it, blanks at its ends included. */
+export interface Written extends FieldPosition {
+  value: string;
+}
 
 /**
  * A table line with the fields a formula set written the way Org writes a
  * value into a table it has yet to align, ` value |`, and the others as
  * they were.
  */
-const withValues = (
-  line: string,
-  row: string[],
-  isWritten: (column: number) => boolean,
-): string => {
+const withValues = (line: string, row: string[], written: Written[]): string => {
   const opening = /^[ \t]*\|?/.exec(line)?.[0] ?? "";
   const pieces = line.slice(opening.length).split("|");
   const last = pieces[pieces.length - 1];
   const closed = isBlank(last);
   const cells = closed ? pieces.slice(0, -1) : pieces;
-  const fields = row.map((value, index) =>
-    isWritten(index + 1) || index >= cells.length ? ` ${value} ` : cells[index],
-  );
-  return `${opening}${fields.join("|")}|${closed ? last : ""}`;
+  const fields = row.map((value, index) => {
+    const set = written.find(({ column }) => column === index + 1);
+    if (set) return ` ${set.value} `;
+    return index < cells.length ? cells[index] : ` ${value} `;
+  });
+  // Org leaves a blank after a bar it adds, for a new column or to close a row.
+  const added = row.length > cells.length || !closed;
+  return `${opening}${fields.join("|")}|${closed ? last : ""}${added ? " " : ""}`;
 };
 
 export interface Recalculated {
@@ -218,6 +216,7 @@ export interface Recalculated {
    * has Org align the table again even where every new value fits.
    */
   marked: boolean;
+  written: Written[];
 }
 
 /** The value of a formula, with the field it is for named in what goes wrong. */
@@ -290,44 +289,80 @@ export const recalculate = (
         at: { line, column: Number(target.slice(1)) },
       })),
     );
-  const afterColumns = columnFields.reduce((current, { formula, at }) => {
-    if (at.column === 0) throw new Unsupported("a formula for column 0");
-    // Org adds the columns a row lacks before it looks whether to skip the field.
-    const wide = setField(current, at, fieldAt(current, at.line, at.column));
-    return own.has(key(at))
-      ? wide
-      : setField(wide, at, computed(formula, `$${at.column}`, wide, at, settings));
-  }, sheet);
-  const start: Progress = {
-    sheet: afterColumns,
-    point: candidates.length > 0 ? candidates[candidates.length - 1] : all ? 0 : cursor,
+  // Going to the field of a column formula closes a last field that has no
+  // bar after it. One that stays open is not a column Org counts, and
+  // writing to it stops Org with an error.
+  const fieldsOn = (line: number): number => (sheet.rows[line] ?? []).length;
+  const stillOpen = (line: number): boolean =>
+    isOpen(lines[line]) &&
+    !columnFields.some(({ at }) => at.line === line && at.column >= fieldsOn(line));
+  const columnsIn = (current: Sheet, line: number): number => {
+    if (isRule(lines[line])) return (lines[line].match(/[+|]/g) ?? []).length - 1;
+    return (current.rows[line] ?? []).length - (stillOpen(line) ? 1 : 0);
   };
-  const done = fields.reduce(({ sheet: current, point }, { target, formula }) => {
+  const ragged = [...own].some((field) => {
+    const [line, column] = field.split(":").map(Number);
+    return column > fieldsOn(line);
+  });
+  if (ragged && columnFields.length > 0) {
+    throw new Unsupported("a field formula for a column its row does not have");
+  }
+  // A field Org reads back has lost the blanks at the ends of what was written.
+  const write = (progress: Progress, at: FieldPosition, value: string): Progress => ({
+    ...progress,
+    sheet: setField(progress.sheet, at, value.replace(/^ +| +$/g, "")),
+    written: [...progress.written.filter((field) => key(field) !== key(at)), { ...at, value }],
+  });
+  const afterColumns = columnFields.reduce<Progress>(
+    (progress, { formula, at }) => {
+      if (at.column === 0) throw new Unsupported("a formula for column 0");
+      if (isOpen(lines[at.line]) && at.column > fieldsOn(at.line)) {
+        throw new Unsupported("a new column in a row that has no closing bar");
+      }
+      // Org adds the columns a row lacks before it looks whether to skip the field.
+      const wide = setField(progress.sheet, at, fieldAt(progress.sheet, at.line, at.column));
+      const padded = { ...progress, sheet: wide };
+      return own.has(key(at))
+        ? padded
+        : write(padded, at, computed(formula, `$${at.column}`, wide, at, settings));
+    },
+    {
+      sheet,
+      written: [],
+      point: candidates.length > 0 ? candidates[candidates.length - 1] : all ? 0 : cursor,
+    },
+  );
+  const done = fields.reduce((progress, { target, formula }) => {
+    const { sheet: current, point } = progress;
     const at = fieldOf(current, target);
     if (at.column > 1000) throw new TableError("Formula column target too large");
-    if (at.column > columnsIn(lines, current, point)) {
+    if (at.column > columnsIn(current, point)) {
       throw new TableError("Missing columns in the table.  Aborting");
     }
     if (at.column > (current.rows[at.line] ?? []).length) {
       throw new Unsupported("a field formula for a column its row does not have");
     }
+    if (stillOpen(at.line) && at.column === fieldsOn(at.line)) {
+      throw new TableError("Wrong type argument: number-or-marker-p, nil");
+    }
     return {
-      sheet: setField(current, at, computed(formula, target, current, at, settings)),
+      ...write(progress, at, computed(formula, target, current, at, settings)),
       point: at.line,
     };
-  }, start).sheet;
-  const written = new Set([
-    ...columnFields.map(({ at }) => key(at)).filter((field) => !own.has(field)),
-    ...fields.map(({ target }) => key(fieldOf(done, target))),
-  ]);
+  }, afterColumns);
   return {
     lines: lines.map((line, index) => {
-      const row = done.rows[index];
+      const row = done.sheet.rows[index];
       return row === undefined || row === sheet.rows[index]
         ? line
-        : withValues(line, row, (column) => written.has(key({ line: index, column })));
+        : withValues(
+            line,
+            row,
+            done.written.filter((field) => field.line === index),
+          );
     }),
     marked: own.size > 0,
+    written: done.written,
   };
 };
 
@@ -369,24 +404,32 @@ const attempt =
   };
 
 /**
- * The lines laid out in `columns`, when every field fits. In a table it has
- * just aligned, Org justifies each new value where it stands and does not
+ * The aligned lines of a table with new values justified where they stand,
+ * when each fits its column. In a table it has just aligned, Org does not
  * align again, so a column can stay wider than its fields need.
  */
 const inPlace = (
-  lines: string[],
+  aligned: string[],
+  written: Written[],
   columns: Column[],
   options: TableOptions,
 ): string[] | undefined => {
-  const fits = lines.every((line) => {
-    const row = parseRow(line);
-    return (
-      row === "hline" ||
-      (row.length <= columns.length &&
-        row.every((field, index) => fieldWidth(field, options) <= columns[index].width))
-    );
+  const fits = written.every(
+    ({ column, value }) =>
+      column <= columns.length && fieldWidth(value, options) <= columns[column - 1].width,
+  );
+  if (!fits) return undefined;
+  return aligned.map((line, index) => {
+    const here = written.filter((field) => field.line === index);
+    if (here.length === 0) return line;
+    const opening = /^[ \t]*\|/.exec(line)?.[0] ?? "";
+    const cells = line.slice(opening.length).split("|");
+    const justified = cells.map((cell, at) => {
+      const set = here.find(({ column }) => column === at + 1);
+      return set ? alignField(set.value, columns[at], options) : cell;
+    });
+    return opening + justified.join("|");
   });
-  return fits ? alignLines(lines, options, columns) : undefined;
 };
 
 interface Pass {
@@ -402,9 +445,10 @@ const recalculationPass =
     const { line, column } = state.point;
     const result = recalculate(state.lines, formulaLine, line, scope, settings);
     if (result === undefined) return { state, layout };
-    const { lines, marked } = result;
+    const { lines, marked, written } = result;
     const field = columnNumber(state.lines[line], column);
-    const kept = layout && !marked ? inPlace(lines, layout, state.options) : undefined;
+    const kept =
+      layout && !marked ? inPlace(state.lines, written, layout, state.options) : undefined;
     const point = (text: string[]) => ({ line, column: fieldStart(text[line], field) });
     if (kept !== undefined) return { state: { ...state, lines: kept, point: point(kept) }, layout };
     const aligned = align({ ...state, lines, point: point(lines) });
