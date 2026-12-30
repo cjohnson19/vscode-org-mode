@@ -166,6 +166,19 @@ suite("Table formulas", () => {
       "| 1 | 2 |  2 |\n| 3 | 4 | 12 |\n#+TBLFM: $3=$1+$2\n#+TBLFM: $3=$1*$2‸\n",
     ],
     [
+      "TAB recalculates a line marked for it",
+      "org.tab",
+      "| # | 2‸ | 3 |  |\n#+TBLFM: $4=$2*$3\n",
+      "| # | 2 | ‸3 | 6 |\n#+TBLFM: $4=$2*$3\n",
+    ],
+    [
+      "a remote reference reads another table",
+      "org.tableRecalculate",
+      "#+NAME: a\n| 5 |\n\n| ‸ |\n#+TBLFM: $1=remote(a, @1$1)*2\n",
+      "#+NAME: a\n| 5 |\n\n| ‸10 |\n#+TBLFM: $1=remote(a, @1$1)*2\n",
+    ],
+    ["C-# changes the mark of a line", "org.tableRotateRecalcMarks", "| a‸ | b |\n", "| # | ‸a | b |\n"],
+    [
       "a formula out of reach leaves the table alone",
       "org.tableRecalculate",
       "| 1‸ | 2 |  |\n#+TBLFM: $3='(+ $1 $2)\n",
@@ -175,6 +188,16 @@ suite("Table formulas", () => {
   cases.forEach(([name, id, input, expected]) =>
     test(name, async () => assert.strictEqual(await edited(input, command(id)), expected)),
   );
+
+  // Before the first bar there is no column to add up, so nothing is copied
+  // and the clipboard of whoever runs the tests is left alone.
+  test("C-c + answers where there is no column to add up", async () => {
+    const input = "‸| 1 |\n| 2 |\n";
+    const text = await edited(input, async () =>
+      assert.strictEqual(await vscode.commands.executeCommand("org.tableSum"), true),
+    );
+    assert.strictEqual(text, input);
+  });
 
   test("settings reach the formulas", async () => {
     const duration = "| 1:30‸ | 0:45 |  |\n#+TBLFM: $3=$1+$2;t\n";

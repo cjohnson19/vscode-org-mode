@@ -608,6 +608,14 @@
                 "title": "Org: Iterate Buffer Tables"
             },
             {
+                "command": "org.tableRotateRecalcMarks",
+                "title": "Org: Rotate Table Recalculation Marks"
+            },
+            {
+                "command": "org.tableSum",
+                "title": "Org: Sum Table Column Or Rectangle"
+            },
+            {
                 "command": "org.tab",
                 "title": "Org: Tab"
             },
@@ -1885,6 +1893,21 @@
                 "command": "org.ctrlCStar",
                 "mac": "ctrl+c shift+8",
                 "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.tableRotateRecalcMarks",
+                "key": "ctrl+shift+3",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
+            },
+            {
+                "command": "org.tableSum",
+                "key": "ctrl+alt+o shift+=",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
+            },
+            {
+                "command": "org.tableSum",
+                "mac": "ctrl+c shift+=",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
             },
             {
                 "command": "org.agendaFileToFront",

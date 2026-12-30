@@ -41,6 +41,15 @@ const times = ["| 1:30 | 0:45 |  |", "| 10:15:20 | 2:00 |  |", "| 90 | 1:00 |  |
 
 const eachFormula = (rows, formulas) => formulas.map((formula) => table(rows, formula));
 
+const prices =
+  "#+NAME: prices\n| item | price |\n|------+-------|\n| nut | 0.25 |\n| bolt | 1.5 |\n| gear | 20 |\n";
+const orders = (formula, before = prices) =>
+  `${before}\n‸| nut | 3 |  |\n| gear | 2 |  |\n#+TBLFM: ${formula}\n`;
+const sums = "#+NAME: a\n| 1 | 2 |  |\n| 3 | 4 |  |\n#+TBLFM: $3=$1+$2\n";
+const totals = "#+NAME: b\n| 10 |  |\n| 20 |  |\n#+TBLFM: $2=$1+vsum(remote(a, @1$3..@2$3))\n";
+const needsLater = "#+NAME: c\n| 5 |  |\n#+TBLFM: $2=$1+remote(d, @1$2)\n";
+const doubled = "#+NAME: d\n| 7 |  |\n#+TBLFM: $2=$1*2\n";
+
 module.exports = [
   {
     label: "arithmetic",
@@ -471,6 +480,66 @@ module.exports = [
     vars: { "org-table-formula-constants": '\'(("g" . "9.81") ("k" . "2"))' },
     config: { tableFormulaConstants: { g: "9.81", k: "2" } },
     inputs: ["| 2 |  |\n#+TBLFM: $2=$1*$g*$k\n", "#+CONSTANTS: g=10\n‸| 2 |  |\n#+TBLFM: $2=$1*$g*$k\n"],
+  },
+  {
+    label: "remote",
+    ...all,
+    inputs: [
+      ...[
+        "$3=remote(prices, @2$2)",
+        "$3=remote(prices, @2$2)*$2",
+        "$3=vsum(remote(prices, @2$2..@4$2))",
+        "$3=vsum(remote(prices, @I$2..@>$2))",
+        "$3=vsum(remote(prices, @<<$>..@>$>))",
+        "$3=remote(prices, B3)",
+        "$3=vsum(remote(prices, B2..B4))",
+        "$3=remote(prices, $2)",
+        "$3=remote(prices,@3$2)+remote( prices , @4$2 )",
+        "$3=remote(PRICES, @2$2)",
+        "$3=remote(nosuch, @2$2)",
+        "$3=remote(prices, @2$9)",
+        "$3=remote(prices, @2$1)",
+        "$3=remote(prices, @>$2);%.1f",
+        "$3=vmean(remote(prices, @I$2..@>$2));EN",
+        "@1$3=remote(prices, @#$2)",
+      ].map((formula) => orders(formula)),
+      orders("$3=remote(prices, @2$2)", "#+NAME: prices\ntext\n* H\n| 1 | 2 |\n"),
+      orders("$3=remote(prices, @1$2)", "#+NAME: prices\ntext\n\n| 1 | 2 |\n"),
+      orders("$3=remote(prices, @1$2)", "#+TBLNAME: prices\n| 1 | 2 |\n"),
+      orders("$3=remote(prices, @1$2)", "  #+name:   prices  \n  | 1 | 2 |\n"),
+      orders("$3=remote(prices, @1$2)", "#+NAME: prices\n#+CAPTION: x\n| 1 | 2:30 |\n"),
+      orders("$3=remote(prices, @1$2);T", "#+NAME: prices\n| 1 | 2:30 |\n"),
+      orders("$3=remote(prices, $max)", "#+NAME: prices\n| $ | max=7 |\n| # | 3 |\n"),
+      orders("$3=remote(prices, @2$n)", "#+NAME: prices\n| ! | n |\n| # | 3 |\n"),
+      orders("$3=remote(prices, $top)", "#+NAME: prices\n| # | 3 |\n| ^ | top |\n"),
+      "#+NAME: a\n| x | 5 |\n\n| a | ‸ |\n| a |  |\n#+TBLFM: $2=remote($1, @1$2)\n",
+      "#+NAME: a\n| x | 5 |\n\n| a | ‸ |\n| a |  |\n#+TBLFM: $2=remote(@1$1, @1$2)\n",
+      `${sums}\n#+NAME: b\n| 10 | ‸ |\n| 20 |  |\n#+TBLFM: $2=$1+vsum(remote(a, @1$3..@2$3))\n`,
+    ],
+  },
+  ...[
+    ["remote in every table", "recalculateBufferTables", "(org-table-recalculate-buffer-tables)"],
+    ["remote, iterating every table", "iterateBufferTables", "(org-table-iterate-buffer-tables)"],
+  ].map(([label, command, form]) => ({
+    label,
+    command,
+    form,
+    inputs: [
+      `${sums}\n${totals}`,
+      `${totals}\n${sums}`,
+      `${needsLater}\n${doubled}`,
+      `${doubled}\ntext\n${needsLater}`,
+      `‸${needsLater}\n${doubled}\n${sums}\n${totals}`,
+    ],
+  })),
+  {
+    label: "remote, declined",
+    ...all,
+    differs: true,
+    inputs: [
+      "#+NAME: s\n| 7 | ‸ |\n#+TBLFM: $2=remote(s, @1$1)\n",
+      orders("$3=vsum(remote(prices, @I..@>$2))"),
+    ],
   },
   {
     label: "errors before anything changes",

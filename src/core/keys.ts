@@ -31,7 +31,7 @@ import {
   promoteSubtree,
 } from "./structure";
 import {
-  alignTable,
+  alignTableAfterFormulas,
   deleteTableColumn,
   insertTableColumn,
   insertTableRow,
@@ -187,7 +187,7 @@ export const ctrlCCtrlCInText: CoreCommand = firstOf(
   applyFormulaLine,
   normalizeTimestamp,
   updateStatisticsAtCookie,
-  alignTable,
+  alignTableAfterFormulas,
 );
 
 /** C-c C-c on the first line of an item: toggles its box, or repairs the list when it has none. */

@@ -15,6 +15,7 @@ import {
   tableColumns,
 } from "./table";
 import { DurationUnit, FormulaSettings, evaluateFormula, substituteNames } from "./table-formula";
+import { remoteRange } from "./table-remote";
 import {
   Block,
   Step,
@@ -373,8 +374,11 @@ const fileConstants = (ctx: CommandContext): [string, string][] =>
     .map((word) => /^([^=]+)=(.*)$/.exec(word))
     .flatMap((match) => (match ? [[match[1], match[2]] as [string, string]] : []));
 
-/** What formulas take from outside the table, with the cursor of `ctx` in the table. */
-const settingsOf = (ctx: CommandContext): FormulaSettings => ({
+/**
+ * What formulas take from outside the table, with the cursor of `ctx` in the
+ * table and `lines` the text other tables are read from.
+ */
+const settingsOf = (ctx: CommandContext, lines = ctx.src.lines): FormulaSettings => ({
   durationFormat: ctx.config.get<DurationUnit>("tableDurationCustomFormat", "hours"),
   padHours: ctx.config.get("tableDurationHourZeroPadding", true),
   constants: new Map([
@@ -383,9 +387,7 @@ const settingsOf = (ctx: CommandContext): FormulaSettings => ({
   ]),
   property: (name) =>
     entryProperty(ctx, ownerAtCursor(ctx), name, { inherit: true }) ?? undefined,
-  remote: () => {
-    throw new Unsupported("a remote reference");
-  },
+  remote: remoteRange(ctx, lines, lineAt(ctx.src, ctx.cursor), () => settingsOf(ctx, lines)),
 });
 
 const REFUSED = "Table left as it is: no support for";
@@ -504,13 +506,35 @@ const inTable =
     return table && editOf(ctx.src, table.block, attempt(step(ctx, table.block))(table.state));
   };
 
+/** `org-table-recalculate` for the line of the cursor. */
+const lineRecalculation =
+  (ctx: CommandContext, block: Block): Step =>
+  (state) => ({
+    ...recalculation(formulaLineOf(ctx, block), "line", settingsOf(ctx))(state),
+    ...(formulaLineOf(ctx, block) === undefined
+      ? {}
+      : { message: "Re-applying formulas... done" }),
+  });
+
 /** C-c * in a table: applies the formulas to the current line. */
-export const recalculateTableLine: CoreCommand = inTable((ctx, block) => (state) => ({
-  ...recalculation(formulaLineOf(ctx, block), "line", settingsOf(ctx))(state),
-  ...(formulaLineOf(ctx, block) === undefined
-    ? {}
-    : { message: "Re-applying formulas... done" }),
-}));
+export const recalculateTableLine: CoreCommand = inTable(lineRecalculation);
+
+// `org-table-auto-recalculate-regexp`.
+const RECALCULATED_BY_ITSELF = /^[ \t]*\| *# *(\||$)/;
+
+/**
+ * `org-table-maybe-recalculate-line`: the formulas for the line of the
+ * cursor, when a # in its first column asks for them each time the cursor
+ * leaves a field. An error stops the steps that follow, as it does in Org.
+ * A formula the port does not compute is reported, and the steps go on.
+ */
+export const marked =
+  (ctx: CommandContext, block: Block): Step =>
+  (state) => {
+    if (!RECALCULATED_BY_ITSELF.test(state.lines[state.point.line])) return state;
+    const { stopped, ...after } = attempt(lineRecalculation(ctx, block))(state);
+    return stopped && !after.message?.startsWith(REFUSED) ? { ...after, stopped } : after;
+  };
 
 /** C-u C-c *: applies the formulas to the whole table. */
 export const recalculateTable: CoreCommand = inTable((ctx, block) =>
@@ -589,7 +613,7 @@ const recalculateEvery = (ctx: CommandContext, blocks: Block[], lines: string[])
       formula === undefined ? undefined : current[formula],
       0,
       "all",
-      settingsOf(inside),
+      settingsOf(inside, current),
     );
     return result === undefined ? current : withTable(current, block, result.lines);
   }, lines);

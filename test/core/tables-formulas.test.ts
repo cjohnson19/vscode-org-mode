@@ -145,6 +145,33 @@ suite("table formulas the port does not compute", () => {
     }));
 });
 
+suite("remote references", () => {
+  // Emacs finds an ID only in a file, which the recorded cases do not have.
+  test("names a table by the ID of its entry", () =>
+    assert.strictEqual(
+      run(
+        recalculateTable,
+        "* H\n:PROPERTIES:\n:ID: abc\n:END:\n| 1 | 2 |\n* T\n| 7 | ‸ |\n#+TBLFM: $2=remote(abc, @1$2)\n",
+      ).output,
+      "* H\n:PROPERTIES:\n:ID: abc\n:END:\n| 1 | 2 |\n* T\n| 7 | ‸2 |\n#+TBLFM: $2=remote(abc, @1$2)\n",
+    ));
+
+  test("stops where the entry has no table of its own", () =>
+    assert.strictEqual(
+      run(
+        recalculateTable,
+        "* H\n:PROPERTIES:\n:ID: abc\n:END:\n** Sub\n| 1 | 2 |\n* T\n| 7 | ‸ |\n#+TBLFM: $2=remote(abc, @1$2)\n",
+      ).result?.message,
+      "Cannot find a table at NAME or ID abc",
+    ));
+
+  test("leaves the table alone when a formula names its own table", () =>
+    assert.strictEqual(
+      run(recalculateTable, "#+NAME: s\n| 7 | ‸ |\n#+TBLFM: $2=remote(s, @1$1)\n").result?.message,
+      `${DECLINED}a remote reference to the table it is in, in the formula for $2`,
+    ));
+});
+
 suite("table formula messages", () => {
   test("recalculating a line says so", () =>
     assert.strictEqual(recalculated("$3=$1+$2", recalculateTableLine).message, "Re-applying formulas... done"));

@@ -17,6 +17,7 @@ import {
   TableError,
   dataLineOf,
   rangeAt,
+  withFirstAndLast,
 } from "./table-sheet";
 
 // One formula applied to one field: `org-table-eval-formula`. Org works on
@@ -222,6 +223,8 @@ const substituteAll = (
   }).text;
 
 const REMOTE = /(?<![a-zA-Z0-9])remote\([ \t]*([^,)]+)[ \t]*,[ \t]*([^\n)]+)\)/;
+// A remote table named by a field of this table, as in remote($1, @>$2).
+const REMOTE_BY_FIELD = /((?<![a-zA-Z0-9])remote\([ \t]*)([@$][^ \t,]+)(?=[ \t]*,[ \t]*[^\n)]+\))/g;
 
 /** The values of the fields in place of every reference to them. */
 const withValues = (
@@ -251,7 +254,14 @@ const withValues = (
       "Formula contains old &row reference, please rewrite using @-syntax",
     );
   }
-  const withRemote = substituteAll(numbered, REMOTE, (match) =>
+  // `org-table-remote-reference-indirection`.
+  const named = numbered.replace(REMOTE_BY_FIELD, (_, opening: string, field: string) => {
+    const reference = withFirstAndLast(sheet, field);
+    const name = rangeAt(sheet, /^\$[0-9]+$/.test(reference) ? `@0${reference}` : reference, at);
+    if (typeof name !== "string") throw new Unsupported("a range that names a remote table");
+    return opening + name;
+  });
+  const withRemote = substituteAll(named, REMOTE, (match) =>
     calcReference(inSeconds(settings.remote(match[1], match[2])), modes),
   );
   const withRanges = substituteAll(withRemote, RANGE, (match, text) => {
