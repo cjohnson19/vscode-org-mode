@@ -14,8 +14,7 @@ export const removeBlankLines = (text: string): string =>
  * end of the text counts as a line only after a line that is not empty.
  */
 export const prefixLines = (text: string, prefix: string): string =>
-  text.replace(/(^|\n)(?=[^])/g, (_match, start: string) => start + prefix) +
-  (/[^\n]\n$/.test(text) ? prefix : "");
+  text.replace(/^(?=[^])/gm, prefix) + (/[^\n]\n$/.test(text) ? prefix : "");
 
 /** `org-make-tag-string`. */
 export const tagString = (tags: string[]): string =>

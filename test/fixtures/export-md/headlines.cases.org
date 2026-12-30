@@ -203,3 +203,13 @@ Text[fn:1].
 Text.
 === setup file line alone
 #+SETUPFILE: no-such-file.org
+=== list item headings without text of their own | org-md-headline-style=setext
+* One
+** Two
+*** Three
+**** Four
+Text.
+***** Five
+*** Three again
+#+INDEX: nothing to export
+**** Four again
