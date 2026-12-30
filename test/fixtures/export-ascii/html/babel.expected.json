@@ -1,0 +1,92 @@
+{
+  "results of a block that exports its code": {
+    "ascii": "Before\n\n,----\n| print(1)\n`----\n\nAfter\n",
+    "latin1": "Before\n\n,----\n| print(1)\n`----\n\nAfter\n",
+    "utf-8": "Before\n\n┌────\n│ print(1)\n└────\n\nAfter\n"
+  },
+  "results of a block that exports both": {
+    "ascii": ",----\n| print(1)\n`----\n\n,----\n| 1\n`----\n\n\nAfter\n",
+    "latin1": ",----\n| print(1)\n`----\n\n,----\n| 1\n`----\n\n\nAfter\n",
+    "utf-8": "┌────\n│ print(1)\n└────\n\n┌────\n│ 1\n└────\n\n\nAfter\n"
+  },
+  "results of a block that exports only them": {
+    "ascii": "Before\n\n 1  2 \n\nAfter\n",
+    "latin1": "Before\n\n 1  2 \n\nAfter\n",
+    "utf-8": "Before\n\n━━━━━━\n 1  2 \n━━━━━━\n\nAfter\n"
+  },
+  "results of a block that exports nothing": {
+    "ascii": "Before After\n",
+    "latin1": "Before After\n",
+    "utf-8": "Before After\n"
+  },
+  "named results elsewhere": {
+    "ascii": "Text\n\n,----\n| print(1)\n`----\n\n,----\n| kept, because the block has a name\n`----\n",
+    "latin1": "Text\n\n,----\n| print(1)\n`----\n\n,----\n| kept, because the block has a name\n`----\n",
+    "utf-8": "Text\n\n┌────\n│ print(1)\n└────\n\n┌────\n│ kept, because the block has a name\n└────\n"
+  },
+  "results with a caption and a link": {
+    "ascii": ",----\n| plot()\n`----\n\nAfter\n",
+    "latin1": ",----\n| plot()\n`----\n\nAfter\n",
+    "utf-8": "┌────\n│ plot()\n└────\n\nAfter\n"
+  },
+  "results in a drawer and as a list": {
+    "ascii": ",----\n| x\n`----\n\n,----\n| y\n`----\n\nText\n",
+    "latin1": ",----\n| x\n`----\n\n,----\n| y\n`----\n\nText\n",
+    "utf-8": "┌────\n│ x\n└────\n\n┌────\n│ y\n└────\n\nText\n"
+  },
+  "results that are a paragraph": {
+    "ascii": ",----\n| x\n`----\nraw text stays\n\nAfter\n",
+    "latin1": ",----\n| x\n`----\nraw text stays\n\nAfter\n",
+    "utf-8": "┌────\n│ x\n└────\nraw text stays\n\nAfter\n"
+  },
+  "results with a hash": {
+    "ascii": ",----\n| x\n`----\n",
+    "latin1": ",----\n| x\n`----\n",
+    "utf-8": "┌────\n│ x\n└────\n"
+  },
+  "exports set for the file": {
+    "ascii": ",----\n| 1\n`----\n\n\n,----\n| y\n`----\n",
+    "latin1": ",----\n| 1\n`----\n\n\n,----\n| y\n`----\n",
+    "utf-8": "┌────\n│ 1\n└────\n\n\n┌────\n│ y\n└────\n"
+  },
+  "exports set for a subtree": {
+    "ascii": "1 One\n=====\n\n  ,----\n  | x\n  `----\n\n  ,----\n  | 1\n  `----\n\n\n2 Two\n=====\n\n  Text\n\n\n2.1 Three\n~~~~~~~~~\n\n  ,----\n  | y\n  `----\n",
+    "latin1": "1 One\n=====\n\n  ,----\n  | x\n  `----\n\n  ,----\n  | 1\n  `----\n\n\n2 Two\n=====\n\n  Text\n\n\n2.1 Three\n~~~~~~~~~\n\n  ,----\n  | y\n  `----\n",
+    "utf-8": "1 One\n═════\n\n  ┌────\n  │ x\n  └────\n\n  ┌────\n  │ 1\n  └────\n\n\n2 Two\n═════\n\n  Text\n\n\n2.1 Three\n─────────\n\n  ┌────\n  │ y\n  └────\n"
+  },
+  "exports on a header line": {
+    "ascii": ",----\n| 1\n`----\n",
+    "latin1": ",----\n| 1\n`----\n",
+    "utf-8": "┌────\n│ 1\n└────\n"
+  },
+  "blocks in a list": {
+    "ascii": "- item\n  ,----\n  | x\n  `----\n\n  more\n- next\n- last\n",
+    "latin1": "- item\n  ,----\n  | x\n  `----\n\n  more\n- next\n- last\n",
+    "utf-8": "• item\n  ┌────\n  │ x\n  └────\n\n  more\n• next\n• last\n"
+  },
+  "blocks under an archived heading": {
+    "ascii": "1 One                                                          :ARCHIVE:\n=====\n\n  ,----\n  | x\n  `----\n\n  ,----\n  | x\n  `----\n\n  ,----\n  | 1\n  `----\n",
+    "latin1": "1 One                                                          :ARCHIVE:\n=====\n\n  ,----\n  | x\n  `----\n\n  ,----\n  | x\n  `----\n\n  ,----\n  | 1\n  `----\n",
+    "utf-8": "1 One                                                          :ARCHIVE:\n═════\n\n  ┌────\n  │ x\n  └────\n\n  ┌────\n  │ x\n  └────\n\n  ┌────\n  │ 1\n  └────\n"
+  },
+  "an unknown value of exports": {
+    "ascii": ",----\n| x\n`----\n\n,----\n| 1\n`----\n",
+    "latin1": ",----\n| x\n`----\n\n,----\n| 1\n`----\n",
+    "utf-8": "┌────\n│ x\n└────\n\n┌────\n│ 1\n└────\n"
+  },
+  "hidden block at the end": {
+    "ascii": "Text\n",
+    "latin1": "Text\n",
+    "utf-8": "Text\n"
+  },
+  "results in a subtree": {
+    "ascii": ",----\n| y\n`----\n\nAfter\n",
+    "latin1": ",----\n| y\n`----\n\nAfter\n",
+    "utf-8": "┌────\n│ y\n└────\n\nAfter\n"
+  },
+  "block text that looks like an exports argument": {
+    "ascii": ",----\n| #+begin_src python :exports none\n| x\n| #+end_src\n`----\n",
+    "latin1": ",----\n| #+begin_src python :exports none\n| x\n| #+end_src\n`----\n",
+    "utf-8": "┌────\n│ #+begin_src python :exports none\n│ x\n│ #+end_src\n└────\n"
+  }
+}

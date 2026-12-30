@@ -189,19 +189,24 @@ const specialValue = (
 /**
  * `org-entry-get`: the value of `key` for an entry, special properties
  * included. With `inherit` the search goes up the outline and on to the file's
- * `#+PROPERTY:` lines, as Org does for the properties it inherits.
+ * `#+PROPERTY:` lines, as Org does for the properties it inherits. With
+ * `literalNil` an inherited value of `nil` comes back as that word, for the
+ * properties where it means "off" instead of "not set".
  */
 export const entryProperty = (
   ctx: CommandContext,
   owner: PropertyOwner,
   key: string,
-  options: { inherit?: boolean } = {},
+  options: { inherit?: boolean; literalNil?: boolean } = {},
 ): string | null => {
   if (isSpecial(key)) return specialValue(ctx, owner, key);
   if (sameKey(key, "CATEGORY")) {
     return notNil(inheritedValue(ctx, owner, key)) ?? ctx.settings.category;
   }
-  if (options.inherit) return notNil(inheritedValue(ctx, owner, key));
+  if (options.inherit) {
+    const inherited = inheritedValue(ctx, owner, key);
+    return options.literalNil ? inherited : notNil(inherited);
+  }
   const { base, extra } = localValues(owner, key);
   const values = [...(notNil(base) === null ? [] : [base]), ...extra];
   return values.length > 0 ? notNil(values.join(" ")) : null;

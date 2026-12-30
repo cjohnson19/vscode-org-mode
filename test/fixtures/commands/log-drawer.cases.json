@@ -1,0 +1,1937 @@
+[
+ {
+  "name": "drawer, create: bare heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: bare heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Task‸\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: bare heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: bare heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: bare heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "drawer, create: heading on the last line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: heading on the last line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Task‸",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: heading on the last line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: heading on the last line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: heading on the last line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "drawer, create: body",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task\nbo‸dy\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: body",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Task\nbo‸dy\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: body",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task\nbo‸dy\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: body",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task\nbo‸dy\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: body",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task\nbo‸dy\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "drawer, create: body on the last line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task\nbo‸dy",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: body on the last line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Task\nbo‸dy",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: body on the last line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task\nbo‸dy",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: body on the last line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task\nbo‸dy",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: body on the last line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task\nbo‸dy",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "drawer, create: blank line then body",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: blank line then body",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Task‸\n\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: blank line then body",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: blank line then body",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: blank line then body",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "drawer, create: planning and properties",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\nSCHEDULED: <2027-01-05 Tue>\n:PROPERTIES:\n:K: v\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: planning and properties",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Task‸\nSCHEDULED: <2027-01-05 Tue>\n:PROPERTIES:\n:K: v\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: planning and properties",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\nSCHEDULED: <2027-01-05 Tue>\n:PROPERTIES:\n:K: v\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: planning and properties",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\nSCHEDULED: <2027-01-05 Tue>\n:PROPERTIES:\n:K: v\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: planning and properties",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\nSCHEDULED: <2027-01-05 Tue>\n:PROPERTIES:\n:K: v\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "drawer, create: indented planning",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n  SCHEDULED: <2027-01-05 Tue>\n  body\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: indented planning",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Task‸\n  SCHEDULED: <2027-01-05 Tue>\n  body\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: indented planning",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n  SCHEDULED: <2027-01-05 Tue>\n  body\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: indented planning",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n  SCHEDULED: <2027-01-05 Tue>\n  body\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: indented planning",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n  SCHEDULED: <2027-01-05 Tue>\n  body\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "drawer, create: indented properties before a heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n  :PROPERTIES:\n  :K: v\n  :END:\n* Next\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: indented properties before a heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Task‸\n  :PROPERTIES:\n  :K: v\n  :END:\n* Next\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: indented properties before a heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n  :PROPERTIES:\n  :K: v\n  :END:\n* Next\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: indented properties before a heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n  :PROPERTIES:\n  :K: v\n  :END:\n* Next\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: indented properties before a heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n  :PROPERTIES:\n  :K: v\n  :END:\n* Next\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "drawer, create: next heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n* Next\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: next heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Task‸\n* Next\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: next heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n* Next\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: next heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n* Next\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: next heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n* Next\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "drawer, create: child heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n** Child\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: child heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Task‸\n** Child\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: child heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n** Child\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: child heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n** Child\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: child heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n** Child\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "drawer, create: planning then heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\nSCHEDULED: <2027-01-05 Tue>\n* Next\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: planning then heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Task‸\nSCHEDULED: <2027-01-05 Tue>\n* Next\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: planning then heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\nSCHEDULED: <2027-01-05 Tue>\n* Next\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: planning then heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\nSCHEDULED: <2027-01-05 Tue>\n* Next\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: planning then heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\nSCHEDULED: <2027-01-05 Tue>\n* Next\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "drawer, create: planning on the last line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\nSCHEDULED: <2027-01-05 Tue>",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: planning on the last line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Task‸\nSCHEDULED: <2027-01-05 Tue>",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: planning on the last line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\nSCHEDULED: <2027-01-05 Tue>",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: planning on the last line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\nSCHEDULED: <2027-01-05 Tue>",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: planning on the last line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\nSCHEDULED: <2027-01-05 Tue>",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "drawer, create: drawer with a note",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n:LOGBOOK:\n- Note taken on [2027-01-04 Mon 10:00] \\\\\n  hello\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: drawer with a note",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Task‸\n:LOGBOOK:\n- Note taken on [2027-01-04 Mon 10:00] \\\\\n  hello\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: drawer with a note",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n:LOGBOOK:\n- Note taken on [2027-01-04 Mon 10:00] \\\\\n  hello\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: drawer with a note",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n:LOGBOOK:\n- Note taken on [2027-01-04 Mon 10:00] \\\\\n  hello\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: drawer with a note",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n:LOGBOOK:\n- Note taken on [2027-01-04 Mon 10:00] \\\\\n  hello\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "drawer, create: empty drawer",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n:LOGBOOK:\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: empty drawer",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Task‸\n:LOGBOOK:\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: empty drawer",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n:LOGBOOK:\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: empty drawer",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n:LOGBOOK:\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: empty drawer",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n:LOGBOOK:\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "drawer, create: drawer after the body",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\nbody\n:LOGBOOK:\n- note\n:END:\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: drawer after the body",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Task‸\nbody\n:LOGBOOK:\n- note\n:END:\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: drawer after the body",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\nbody\n:LOGBOOK:\n- note\n:END:\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: drawer after the body",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\nbody\n:LOGBOOK:\n- note\n:END:\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: drawer after the body",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\nbody\n:LOGBOOK:\n- note\n:END:\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "drawer, create: indented drawer",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n  :LOGBOOK:\n  - note\n  :END:\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: indented drawer",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Task‸\n  :LOGBOOK:\n  - note\n  :END:\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: indented drawer",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n  :LOGBOOK:\n  - note\n  :END:\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: indented drawer",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n  :LOGBOOK:\n  - note\n  :END:\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: indented drawer",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n  :LOGBOOK:\n  - note\n  :END:\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "drawer, create: lower case drawer",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n:logbook:\n- note\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: lower case drawer",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Task‸\n:logbook:\n- note\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: lower case drawer",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n:logbook:\n- note\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: lower case drawer",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n:logbook:\n- note\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: lower case drawer",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n:logbook:\n- note\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "drawer, create: clock line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: clock line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: clock line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: clock line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: clock line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "drawer, create: state notes",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n- State \"TODO\"       from              [2027-01-03 Sun 10:00]\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: state notes",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n- State \"TODO\"       from              [2027-01-03 Sun 10:00]\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: state notes",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n- State \"TODO\"       from              [2027-01-03 Sun 10:00]\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: state notes",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n- State \"TODO\"       from              [2027-01-03 Sun 10:00]\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: state notes",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n- State \"TODO\"       from              [2027-01-03 Sun 10:00]\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "drawer, create: state notes then a blank line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: state notes then a blank line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: state notes then a blank line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: state notes then a blank line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: state notes then a blank line",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "drawer, create: state note then another item",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n- other\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: state note then another item",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n- other\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: state note then another item",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n- other\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: state note then another item",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n- other\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: state note then another item",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n- other\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "drawer, create: blank line then state notes",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: blank line then state notes",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Task‸\n\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: blank line then state notes",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: blank line then state notes",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: blank line then state notes",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "drawer, create: list that is not notes",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n- item\n- item two\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: list that is not notes",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Task‸\n- item\n- item two\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: list that is not notes",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n- item\n- item two\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: list that is not notes",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n- item\n- item two\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: list that is not notes",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n- item\n- item two\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "drawer, create: nested entry",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Parent\n** Task\ntext‸\n** Next\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, find: nested entry",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning))",
+  "input": "* Parent\n** Task\ntext‸\n** Next\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   false
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer, oldest first: nested entry",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Parent\n** Task\ntext‸\n** Next\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t",
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logIntoDrawer": true,
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "no drawer: nested entry",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Parent\n** Task\ntext‸\n** Next\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "no drawer, oldest first: nested entry",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Parent\n** Task\ntext‸\n** Next\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-states-order-reversed": "nil"
+  },
+  "config": {
+   "logStatesOrderReversed": false
+  }
+ },
+ {
+  "name": "named drawer",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "\"NOTES\""
+  },
+  "config": {
+   "logIntoDrawer": "NOTES"
+  }
+ },
+ {
+  "name": "property names the drawer",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n:PROPERTIES:\n:LOG_INTO_DRAWER: MINE\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "property inherited",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* P\n:PROPERTIES:\n:LOG_INTO_DRAWER: t\n:END:\n** Task‸\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "property turns the drawer off",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n:PROPERTIES:\n:LOG_INTO_DRAWER: nil\n:END:\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "startup word",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "#+STARTUP: logdrawer\n* Task‸\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ]
+ },
+ {
+  "name": "startup word turns the drawer off",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "#+STARTUP: nologdrawer\n* Task‸\nbody\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "before the first heading",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "intro‸\n* Task\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "drawer name inside a block",
+  "command": "logBeginning",
+  "form": "(goto-char (org-log-beginning t))",
+  "input": "* Task‸\n#+begin_example\n:LOGBOOK:\n:END:\n#+end_example\n",
+  "time": "2027-01-05 10:15",
+  "args": [
+   true
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  },
+  "differs": true
+ }
+]

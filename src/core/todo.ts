@@ -1,12 +1,31 @@
-import { CommandContext, EditResult, TextChange, shiftOffset } from "./edit";
+import { stopClock, stopsClock } from "./clock";
+import {
+  CommandContext,
+  EditResult,
+  TextChange,
+  sequence,
+  shiftOffset,
+} from "./edit";
 import { Headline } from "./element-types";
 import {
   headingLineOf,
   planningOf,
   rewriteHeading,
   setPlanning,
+  setProperty,
 } from "./entry";
-import { hasSelection, targetHeadlines } from "./selection";
+import { entryElements } from "./log-drawer";
+import { LogNote, settleLog } from "./log-note";
+import { LogSettings, logSettings, loggingProperty } from "./log-settings";
+import {
+  cancelRepeater,
+  dropSingleSchedule,
+  repeatProblem,
+  repeats,
+  shiftRepeaters,
+  stateAfterRepeat,
+} from "./repeaters";
+import { hasSelection, sameHeadline, targetHeadlines } from "./selection";
 import { lineAt } from "./source";
 import {
   headingCookieChanges,
@@ -35,6 +54,10 @@ export type TodoAction =
 export interface TodoOptions {
   /** True when the command just before was this same one, which makes type keywords cycle. */
   repeated?: boolean;
+  /** As with C-u: ask for a note on the change, whatever the settings log. */
+  note?: boolean;
+  /** As with a prefix argument of -1: set the repeater of the entry's date to zero first, so that it stays done. */
+  cancelRepeater?: boolean;
 }
 
 const sequenceOf = (todo: TodoSettings, keyword: string | null) =>
@@ -98,48 +121,72 @@ export const nextTodoState = (
   }
 };
 
-/** `org-log-done`: the `org.logDone` setting unless a `#+STARTUP:` word overrides it. */
-export const logDone = (ctx: CommandContext): "time" | "note" | null => {
-  const words: Record<string, "time" | "note" | null> = {
-    logdone: "time",
-    lognotedone: "note",
-    nologdone: null,
-  };
-  const startup = ctx.settings.startup.filter((word) => word in words);
-  if (startup.length > 0) return words[startup[startup.length - 1]];
-  const configured = ctx.config.get<string>("logDone", "none");
-  return configured === "time" || configured === "note" ? configured : null;
-};
-
-const logsStates = (todo: TodoSettings): boolean =>
-  todo.sequences.some(({ keywords }) =>
-    keywords.some(({ logging }) => logging !== null),
-  );
-
-const closedStamp = (ctx: CommandContext): string =>
+const nowStamp = (ctx: CommandContext): string =>
   formatTimestamp(timestampOf(ctx.now, { active: false, time: ctx.now }));
 
-/** The CLOSED bookkeeping `org-todo` does when a heading goes from `from` to `to`. */
-const closedChanges = (
+/** True for the actions Org logs nothing for: those that only pick another keyword set. */
+const picksSet = (action: TodoAction): boolean =>
+  action === "nextset" || action === "previousset";
+
+const NO_LOGGING: LogSettings = { done: null, repeat: null, states: new Map() };
+
+/** A log line on its way. Org has room for one at a time, and a later one replaces it. */
+type PendingLog = Omit<LogNote, "at" | "time"> & { headline: Headline };
+
+/** What moving `headline` from one state to another does besides changing the keyword. */
+interface Transition {
+  headline: Headline;
+  from: string | null;
+  to: string | null;
+  /** True when a task that was not done is now. */
+  nowDone: boolean;
+  logs: LogSettings;
+  log: PendingLog | null;
+  /** Set for a task that repeats: the state it goes back to. */
+  back?: string | null;
+}
+
+/** The part of `org-todo` that decides what to record. */
+const transition = (
   ctx: CommandContext,
   headline: Headline,
   from: string | null,
   to: string | null,
-): TextChange[] => {
-  const { todo } = ctx.settings;
-  const log = logDone(ctx);
-  if (log === null && !logsStates(todo)) return [];
+  logs: LogSettings,
+  options: TodoOptions = {},
+): Transition => {
+  const { done } = ctx.settings.todo;
   const nowDone =
-    to !== null && todo.done.includes(to) && !(from !== null && todo.done.includes(from));
-  if (nowDone && log !== null) {
-    return setPlanning(ctx.src, headline, "CLOSED", closedStamp(ctx));
+    to !== null && done.includes(to) && !(from !== null && done.includes(from));
+  const how = options.note
+    ? "note"
+    : (logs.states.get(to ?? "")?.enter ?? logs.states.get(from ?? "")?.leave ?? null);
+  const log: PendingLog | null =
+    to !== null && how !== null
+      ? { purpose: "state", state: to, previous: from, how, headline }
+      : nowDone && logs.done === "note"
+        ? { purpose: "done", state: to, previous: from, how: "note", headline }
+        : null;
+  return { headline, from, to, nowDone, logs, log };
+};
+
+const withoutClosed = (ctx: CommandContext, headline: Headline): TextChange[] =>
+  planningOf(headline)?.closed ? setPlanning(ctx.src, headline, "CLOSED", null) : [];
+
+/** The CLOSED bookkeeping `org-todo` does, which it skips where nothing is logged. */
+const closedChanges = (
+  ctx: CommandContext,
+  { headline, from, to, nowDone, logs }: Transition,
+  options: TodoOptions,
+): TextChange[] => {
+  const { active } = ctx.settings.todo;
+  if (logs.done === null && logs.states.size === 0 && !options.note) return [];
+  if (nowDone && logs.done !== null) {
+    return setPlanning(ctx.src, headline, "CLOSED", nowStamp(ctx));
   }
   const reopened =
-    to === null ||
-    (todo.active.includes(to) && !(from !== null && todo.active.includes(from)));
-  return reopened && planningOf(headline)?.closed
-    ? setPlanning(ctx.src, headline, "CLOSED", null)
-    : [];
+    to === null || (active.includes(to) && !(from !== null && active.includes(from)));
+  return reopened ? withoutClosed(ctx, headline) : [];
 };
 
 /**
@@ -159,30 +206,13 @@ const keywordRegion = (
   return { start, end: start + spaces + keyword.length + trailing };
 };
 
-/**
- * `org-todo`: changes the TODO state of the entry the cursor is in, or with a
- * selection of every heading in it. Keeps the CLOSED stamp and the parents'
- * statistics cookies in step. Undefined before the first heading.
- */
-export const todo = (
+/** Puts headings in the states `states` gives them, keeps the parents' statistics cookies in step, and makes the `extra` changes. */
+const setStates = (
   ctx: CommandContext,
-  action: TodoAction = "cycle",
-  options: TodoOptions = {},
-): EditResult | undefined => {
-  const headlines = targetHeadlines(ctx);
-  if (headlines.length === 0) return undefined;
-  const settings = ctx.settings.todo;
-  const keywords = todoKeywordsOf(settings);
-  const states = new Map(
-    headlines.map((headline): [Headline, string | null | undefined] => [
-      headline,
-      nextTodoState(settings, headline.todoKeyword, action, options),
-    ]),
-  );
-  if ([...states.values()].includes(undefined)) {
-    const name = typeof action === "object" && "keyword" in action ? action.keyword : "";
-    return { changes: [], message: `State "${name}" not valid in this file` };
-  }
+  states: Map<Headline, string | null>,
+  extra: TextChange[],
+): EditResult => {
+  const headlines = [...states.keys()];
   const stateOf = (headline: Headline): string | null =>
     states.has(headline) ? (states.get(headline) ?? null) : headline.todoKeyword;
   const counts = todoCookieCounts(ctx, headlines, stateOf);
@@ -192,7 +222,7 @@ export const todo = (
       return rewriteHeading(
         ctx.src,
         headline,
-        keywords,
+        todoKeywordsOf(ctx.settings.todo),
         {
           todoKeyword: stateOf(headline),
           ...(count ? { title: withCookies(headline.rawValue, count) } : {}),
@@ -203,9 +233,7 @@ export const todo = (
     ...[...counts]
       .filter(([headline]) => !states.has(headline))
       .flatMap(([headline, count]) => headingCookieChanges(ctx, headline, count)),
-    ...headlines.flatMap((headline) =>
-      closedChanges(ctx, headline, headline.todoKeyword, stateOf(headline)),
-    ),
+    ...extra,
   ];
   const [only] = headlines;
   const line = headingLineOf(ctx.src, only);
@@ -226,6 +254,159 @@ export const todo = (
     cursor: shiftOffset(changes, ctx.src.starts[line]) + behind,
     ...message,
   };
+};
+
+const hasClock = (headline: Headline): boolean =>
+  entryElements(headline).some(({ type }) => type === "clock");
+
+/** Runs `step` on the entry of `headline`, in the text as `before` leaves it. */
+const onEntry = (
+  ctx: CommandContext,
+  before: EditResult,
+  headline: Headline,
+  step: (after: CommandContext, entry: Headline) => EditResult,
+): EditResult =>
+  sequence(ctx, before, (after) => {
+    const entry = sameHeadline(ctx, headline, after);
+    return entry === null ? undefined : step(after, entry);
+  });
+
+/**
+ * `org-auto-repeat-maybe` for an entry that was just marked done, in the text
+ * as that left it: returns it to `back`, records the repeat in LAST_REPEAT
+ * and moves its repeating dates on.
+ */
+const repeatEntry = (
+  ctx: CommandContext,
+  headline: Headline,
+  back: string | null,
+  logs: LogSettings,
+): EditResult => {
+  const steps: ((after: CommandContext, entry: Headline) => EditResult)[] = [
+    (after, entry) => ({
+      changes:
+        logs.repeat !== null || hasClock(entry)
+          ? setProperty(after.src, entry, "LAST_REPEAT", nowStamp(after))
+          : [],
+    }),
+    (after, entry) => ({ changes: dropSingleSchedule(after, entry) }),
+    shiftRepeaters,
+  ];
+  return steps.reduce(
+    (before, step) => onEntry(ctx, before, headline, step),
+    setStates(ctx, new Map([[headline, back]]), withoutClosed(ctx, headline)),
+  );
+};
+
+/** The log line of a repeating task, given the one its done state or an entry before it left waiting. */
+const repeatLog = (
+  ctx: CommandContext,
+  { headline, from, to, logs }: Transition,
+  back: string | null,
+  waiting: PendingLog | null,
+): PendingLog | null => {
+  // Going back is a state change of its own, which only a LOGGING property has logged.
+  const local = loggingProperty(ctx, headline);
+  const returned = local && transition(ctx, headline, to, back, local).log;
+  const log = returned ?? waiting;
+  if (logs.repeat === null) return log;
+  if (log !== null) return logs.repeat === "note" ? { ...log, how: "note" } : log;
+  return { purpose: "state", state: to, previous: from ?? "", how: logs.repeat, headline };
+};
+
+const pendingLog = (ctx: CommandContext, changed: Transition[]): PendingLog | null =>
+  changed.reduce<PendingLog | null>((earlier, change) => {
+    const waiting = change.log ?? earlier;
+    return change.back === undefined
+      ? waiting
+      : repeatLog(ctx, change, change.back, waiting);
+  }, null);
+
+const changeStates = (
+  ctx: CommandContext,
+  action: TodoAction,
+  options: TodoOptions,
+): EditResult | undefined => {
+  const headlines = targetHeadlines(ctx);
+  if (headlines.length === 0) return undefined;
+  const states = headlines.map(({ todoKeyword }) =>
+    nextTodoState(ctx.settings.todo, todoKeyword, action, options),
+  );
+  if (states.includes(undefined)) {
+    const name = typeof action === "object" && "keyword" in action ? action.keyword : "";
+    return { changes: [], message: `State "${name}" not valid in this file` };
+  }
+  const changed = headlines.map((headline, index): Transition => {
+    const from = headline.todoKeyword;
+    const logs = logSettings(ctx, headline);
+    const recorded = picksSet(action) ? NO_LOGGING : logs;
+    const change = transition(ctx, headline, from, states[index] ?? null, recorded, options);
+    return change.nowDone && repeats(ctx, headline)
+      ? { ...change, back: stateAfterRepeat(ctx, headline, from) }
+      : change;
+  });
+  const problem = changed
+    .filter(({ back }) => back !== undefined)
+    .map(({ headline }) => repeatProblem(ctx, headline))
+    .find((found) => found !== null);
+  if (problem) return { changes: [], message: problem };
+
+  const moved = setStates(
+    ctx,
+    new Map(changed.map(({ headline, to }) => [headline, to])),
+    changed.flatMap((change) => closedChanges(ctx, change, options)),
+  );
+  const stopped = changed.some(({ headline, to }) => stopsClock(ctx, headline, to))
+    ? sequence(ctx, moved, stopClock)
+    : moved;
+  const repeated = changed.reduce(
+    (before, { headline, back }) =>
+      back === undefined
+        ? before
+        : onEntry(ctx, before, headline, (after, entry) =>
+            repeatEntry(after, entry, back, logSettings(ctx, headline)),
+          ),
+    stopped,
+  );
+  const pending = pendingLog(ctx, changed);
+  if (pending === null) return repeated;
+  const { headline, ...line } = pending;
+  return onEntry(ctx, repeated, headline, (_after, entry) => ({
+    changes: [],
+    note: { ...line, time: ctx.now, at: entry.begin },
+  }));
+};
+
+/** `todo` with the log line it makes left in the result's `note`, for a command that has more to do before it is stored. */
+export const todoUnlogged = (
+  ctx: CommandContext,
+  action: TodoAction = "cycle",
+  options: TodoOptions = {},
+): EditResult | undefined => {
+  const headlines = targetHeadlines(ctx);
+  if (!options.cancelRepeater || headlines.length === 0) {
+    return changeStates(ctx, action, options);
+  }
+  const changes = headlines.flatMap((headline) => cancelRepeater(ctx, headline));
+  return sequence(ctx, { changes }, (after) => changeStates(after, action, options));
+};
+
+/**
+ * `org-todo`: changes the TODO state of the entry the cursor is in, or with a
+ * selection of every heading in it. Keeps the CLOSED stamp and the parents'
+ * statistics cookies in step, stops the clock that runs in an entry it marks
+ * done, starts a repeating task over, and logs the change. A log line that
+ * takes a note comes back as the result's `note`. As in Org one call logs one
+ * line, also with several headings selected. Undefined before the first
+ * heading.
+ */
+export const todo = (
+  ctx: CommandContext,
+  action: TodoAction = "cycle",
+  options: TodoOptions = {},
+): EditResult | undefined => {
+  const result = todoUnlogged(ctx, action, options);
+  return result && settleLog(ctx, result);
 };
 
 const onHeadingLine = (ctx: CommandContext): boolean =>

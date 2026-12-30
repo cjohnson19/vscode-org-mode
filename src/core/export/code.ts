@@ -111,6 +111,32 @@ export const formatCode = (
     )
     .join("\n") + "\n";
 
+/**
+ * `org-export-format-code-default`: line numbers two blanks before the code,
+ * and the labels of code references six columns after the widest line.
+ */
+export const formatCodeDefault = (block: ExportNode, info: Info): string => {
+  const { code, references } = unravelCode(block);
+  const lines = code.split("\n");
+  const start = linesBefore(block, info);
+  const numberWidth = start === null ? 0 : String(lines.length + start).length;
+  const numberText = (number: number | null): string =>
+    number === null ? "" : `${String(number).padStart(numberWidth)}  `;
+  const widest =
+    Math.max(...lines.map((line) => [...line].length)) + numberText(start).length;
+  return formatCode(
+    code,
+    (line, number, reference) => {
+      const numbered = numberText(number) + line;
+      return reference === null
+        ? numbered
+        : `${numbered}${" ".repeat(6 + widest - [...numbered].length)}(${reference})`;
+    },
+    start,
+    block.retainLabels ? references : new Map(),
+  );
+};
+
 const lineCount = (text: string): number => {
   if (text === "") return 0;
   return text.split("\n").length - (text.endsWith("\n") ? 1 : 0);

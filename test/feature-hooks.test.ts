@@ -28,10 +28,33 @@ suite("Agenda and capture use the full commands", () => {
   test("a TODO change from the agenda logs CLOSED and keeps the parent's count", () =>
     withSetting("logDone", "time", () => {
       const text = "* Project [0/1]\n** TODO Task\n";
-      const changes = agendaHooks.actions!.todo!(entry(text, 1), NOW);
+      const { changes } = agendaHooks.actions!.todo!(entry(text, 1), NOW);
       assert.strictEqual(
         applyChanges(text, changes),
         "* Project [1/1]\n** DONE Task\nCLOSED: [2026-12-28 Mon 09:30]\n",
+      );
+    }));
+
+  test("a TODO change from the agenda repeats the task", () => {
+    const text = "* TODO Task\nSCHEDULED: <2026-12-20 Sun ++1w>\n";
+    const { changes, message } = agendaHooks.actions!.todo!(entry(text, 0), NOW);
+    assert.strictEqual(
+      applyChanges(text, changes),
+      "* TODO Task\nSCHEDULED: <2027-01-03 Sun ++1w>\n" +
+        ":PROPERTIES:\n:LAST_REPEAT: [2026-12-28 Mon 09:30]\n:END:\n" +
+        '- State "DONE"       from "TODO"       [2026-12-28 Mon 09:30]\n',
+    );
+    assert.strictEqual(message, "Entry repeats: SCHEDULED: <2027-01-03 Sun ++1w> ");
+  });
+
+  test("a new date from the agenda is logged under org.logRedeadline", () =>
+    withSetting("logRedeadline", "time", () => {
+      const text = "* TODO Task\nDEADLINE: <2026-12-20 Sun>\n";
+      const stamp = agendaHooks.readDate!("2027-01-04", NOW);
+      const { changes } = agendaHooks.actions!.plan!(entry(text, 0), "DEADLINE", stamp);
+      assert.match(
+        applyChanges(text, changes),
+        /^\* TODO Task\nDEADLINE: <2027-01-04 Mon>\n- New deadline from "\[2026-12-20 Sun\]" on \[.*\]\n$/,
       );
     }));
 

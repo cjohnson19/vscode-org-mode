@@ -1,0 +1,217 @@
+=== results of a block that exports its code
+Before
+
+#+begin_src python
+print(1)
+#+end_src
+
+#+RESULTS:
+: 1
+
+After
+=== results of a block that exports both
+#+begin_src python :exports both
+print(1)
+#+end_src
+
+#+RESULTS:
+: 1
+
+After
+=== results of a block that exports only them
+Before
+
+#+NAME: named
+#+begin_src python :exports results
+print(1)
+#+end_src
+
+#+RESULTS: named
+| 1 | 2 |
+
+After
+=== results of a block that exports nothing
+Before
+#+begin_src python :exports none
+print(1)
+#+end_src
+
+#+RESULTS:
+#+begin_example
+1
+#+end_example
+
+
+After
+=== named results elsewhere
+#+RESULTS: calc
+| 1 |
+
+Text
+
+#+NAME: calc
+#+begin_src python
+print(1)
+#+end_src
+
+#+RESULTS:
+: kept, because the block has a name
+=== results with a caption and a link
+#+begin_src python
+plot()
+#+end_src
+
+#+CAPTION: Plot
+#+RESULTS:
+[[file:plot.png]]
+
+After
+=== results in a drawer and as a list
+#+begin_src python
+x
+#+end_src
+
+#+RESULTS:
+:results:
+Text
+:end:
+
+#+begin_src python
+y
+#+end_src
+
+#+RESULTS:
+- a
+- b
+
+Text
+=== results that are a paragraph
+#+begin_src python
+x
+#+end_src
+
+#+RESULTS:
+raw text stays
+
+After
+=== results with a hash
+#+begin_src python :cache yes
+x
+#+end_src
+
+#+RESULTS[3e2b7f0c1d]:
+: 1
+=== exports set for the file
+#+PROPERTY: header-args :exports results
+#+begin_src python
+x
+#+end_src
+
+#+RESULTS:
+: 1
+
+#+begin_src python :exports code
+y
+#+end_src
+
+#+RESULTS:
+: 2
+=== exports set for a subtree
+* One
+:PROPERTIES:
+:header-args: :exports both
+:END:
+#+begin_src python
+x
+#+end_src
+
+#+RESULTS:
+: 1
+* Two
+:PROPERTIES:
+:header-args:python: :exports none
+:END:
+Text
+#+begin_src python
+x
+#+end_src
+** Three
+#+begin_src sh
+y
+#+end_src
+
+#+RESULTS:
+: 2
+=== exports on a header line
+#+HEADER: :exports results
+#+begin_src python
+x
+#+end_src
+
+#+RESULTS:
+: 1
+=== blocks in a list
+- item
+  #+begin_src python
+  x
+  #+end_src
+
+  #+RESULTS:
+  : 1
+
+  more
+- next
+  #+begin_src python :exports none
+  x
+  #+end_src
+- last
+=== blocks under an archived heading
+#+OPTIONS: arch:t
+* One :ARCHIVE:
+#+begin_src python :exports none
+x
+#+end_src
+
+#+begin_src python
+x
+#+end_src
+
+#+RESULTS:
+: 1
+=== an unknown value of exports
+#+begin_src python :exports maybe
+x
+#+end_src
+
+#+RESULTS:
+: 1
+=== hidden block at the end
+Text
+
+#+begin_src python :exports none
+x
+#+end_src
+
+=== results in a subtree | subtree
+* One
+#+begin_src python
+x
+#+end_src
+
+#+RESULTS:
+: 1
+* Two‸
+#+begin_src python
+y
+#+end_src
+
+#+RESULTS:
+: 2
+
+After
+=== block text that looks like an exports argument
+#+begin_example
+#+begin_src python :exports none
+x
+#+end_src
+#+end_example

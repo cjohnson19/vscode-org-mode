@@ -20,9 +20,11 @@ import {
 } from "./core/babel/blocks";
 import {
   EditableBlock,
+  blockOffset,
   bodyRange,
   editContents,
   editLanguage,
+  editSelection,
   editableBlockAt,
   writeBack,
 } from "./core/babel/edit-special";
@@ -37,9 +39,9 @@ import { TangledFile, tangle } from "./core/babel/tangle";
 import { TextChange } from "./core/edit";
 import { SrcBlock } from "./core/element-types";
 import { headlineAt } from "./core/entry";
-import { lineAt } from "./core/source";
 import { editorConfig, parsedDocument } from "./org-document";
 import { editFile } from "./org-workspace";
+import { pickByKey } from "./pick-by-key";
 
 const temporary = new TemporaryDirectory();
 
@@ -251,19 +253,17 @@ async function tangleDocument(editor: vscode.TextEditor): Promise<void> {
   }
 }
 
+/**
+ * Org's menu of block types, each chosen by its one key. SPC asks for a
+ * type by name, as it does in Org beside TAB and RET, which a pick list
+ * keeps for itself.
+ */
 async function chooseStructureType(): Promise<string | undefined> {
-  const other = "Other…";
-  const picked = await vscode.window.showQuickPick(
-    [
-      ...STRUCTURE_TEMPLATES.map(({ key, type }) => ({ label: type, description: key })),
-      { label: other, description: "TAB" },
-    ],
-    { placeHolder: "Select a structure type" },
-  );
-  if (picked === undefined) return undefined;
-  return picked.label === other
-    ? vscode.window.showInputBox({ prompt: "Structure type" })
-    : picked.label;
+  const picked = await pickByKey<string | null>("Select a structure type", [
+    ...STRUCTURE_TEMPLATES.map(({ key, type }) => ({ label: type, key, value: type })),
+    { label: "Write the block's name", key: " ", value: null },
+  ]);
+  return picked === null ? vscode.window.showInputBox({ prompt: "Structure type" }) : picked;
 }
 
 async function insertTemplate(editor: vscode.TextEditor, type?: string): Promise<boolean> {
@@ -351,6 +351,14 @@ const followEdits = (event: vscode.TextDocumentChangeEvent): void => {
     });
 };
 
+/** An edit document's text with the line ends Org's blocks are written with. */
+const editText = (document: vscode.TextDocument, range?: vscode.Range): string =>
+  document.getText(range).replace(/\r\n/g, "\n");
+
+/** How far into `editText` a position is. */
+const editOffset = (document: vscode.TextDocument, position: vscode.Position): number =>
+  editText(document, new vscode.Range(new vscode.Position(0, 0), position)).length;
+
 /** Writes an edit document's text back into its block. False when the block is gone. */
 async function writeBackSession(
   document: vscode.TextDocument,
@@ -363,7 +371,7 @@ async function writeBackSession(
     reportError("The block being edited is no longer where it was; its text was not written back.");
     return false;
   }
-  const change = writeBack(doc, block, document.getText().replace(/\r\n/g, "\n"));
+  const change = writeBack(doc, block, editText(document));
   const { start, end } = bodyRange(doc.src, block);
   if (doc.src.text.slice(start, end) === change.text) return true;
   const edit = new vscode.WorkspaceEdit();
@@ -401,15 +409,13 @@ async function editSpecial(editor: vscode.TextEditor): Promise<boolean> {
     anchor: block.postAffiliated,
     closing: false,
   });
-  const line = Math.max(
-    0,
-    Math.min(
-      lineAt(doc.src, cursor) - lineAt(doc.src, block.postAffiliated) - 1,
-      edit.lineCount - 1,
-    ),
-  );
+  const { anchor, active } = editSelection(doc, block, {
+    anchor: document.offsetAt(editor.selection.anchor),
+    active: cursor,
+  });
   const shown = await vscode.window.showTextDocument(edit, vscode.ViewColumn.Beside);
-  shown.selection = new vscode.Selection(line, 0, line, 0);
+  shown.selection = new vscode.Selection(edit.positionAt(anchor), edit.positionAt(active));
+  shown.revealRange(shown.selection);
   updateEditingContext(shown);
   return true;
 }
@@ -420,27 +426,45 @@ const forgetSession = (document: vscode.TextDocument): void => {
   updateEditingContext(vscode.window.activeTextEditor);
 };
 
-const showOrgDocument = async (session: EditSession): Promise<void> => {
+/** Shows the session's Org document with the cursor where `cursorIn` says, if the block is still there. */
+const showOrgDocument = async (
+  session: EditSession,
+  cursorIn: (doc: BabelDocument, block: EditableBlock) => number,
+): Promise<void> => {
   const org = await vscode.workspace.openTextDocument(session.org);
   const visible = vscode.window.visibleTextEditors.find((editor) => editor.document === org);
-  await vscode.window.showTextDocument(org, visible?.viewColumn);
+  const shown = await vscode.window.showTextDocument(org, visible?.viewColumn);
+  const doc = babelDocument(org);
+  const block = blockOfSession(doc, session);
+  if (block === undefined) return;
+  const cursor = org.positionAt(cursorIn(doc, block));
+  shown.selection = new vscode.Selection(cursor, cursor);
+  shown.revealRange(shown.selection);
 };
 
-/** `org-edit-src-exit`: writes the code back into its block and closes the edit document. */
+/**
+ * `org-edit-src-exit`: writes the code back into its block, closes the edit
+ * document and puts the cursor where it was in the code.
+ */
 async function editSrcExit(): Promise<boolean> {
   const editor = vscode.window.activeTextEditor;
   const session = editor && sessions.get(editor.document.uri.toString());
   if (!editor || !session) return false;
   if (!(await writeBackSession(editor.document, session))) return false;
+  const contents = editText(editor.document);
+  const cursor = editOffset(editor.document, editor.selection.active);
   session.closing = true;
   await editor.document.save();
   await vscode.commands.executeCommand("workbench.action.closeActiveEditor");
   forgetSession(editor.document);
-  await showOrgDocument(session);
+  await showOrgDocument(session, (doc, block) => blockOffset(doc, block, contents, cursor));
   return true;
 }
 
-/** `org-edit-src-abort`: closes the edit document and leaves the block as it was. */
+/**
+ * `org-edit-src-abort`: closes the edit document and leaves the block as it
+ * was, with the cursor at the start of its body.
+ */
 async function editSrcAbort(): Promise<boolean> {
   const editor = vscode.window.activeTextEditor;
   const session = editor && sessions.get(editor.document.uri.toString());
@@ -448,7 +472,7 @@ async function editSrcAbort(): Promise<boolean> {
   session.closing = true;
   await vscode.commands.executeCommand("workbench.action.revertAndCloseActiveEditor");
   forgetSession(editor.document);
-  await showOrgDocument(session);
+  await showOrgDocument(session, (doc, block) => bodyRange(doc.src, block).start);
   return true;
 }
 

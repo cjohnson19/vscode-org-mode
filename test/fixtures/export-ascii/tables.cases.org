@@ -1,0 +1,170 @@
+=== table without rules
+| a | b |
+| c | d |
+=== table with a header
+| Name  | Value |
+|-------+-------|
+| alpha |     1 |
+| beta  |    22 |
+=== table with rules all around
+|---+---|
+| a | b |
+|---+---|
+| c | d |
+|---+---|
+=== table with several groups
+| h1 | h2 |
+|----+----|
+| a  | b  |
+| c  | d  |
+|----+----|
+| e  | f  |
+=== column groups
+| / | <  |    | >  | <> |
+| # | a  | b  | c  | d  |
+|---+----+----+----+----|
+| # | 1  | 2  | 3  | 4  |
+=== column group on the first and last column
+| <  | >  |
+| a  | b  |
+|----+----|
+| 1  | 2  |
+| /  | <  | > |
+=== column groups without rules
+| / | < | > | < |
+|   | a | b | c |
+=== alignment
+| left | right | center |
+|------+-------+--------|
+| <l>  | <r>   | <c>    |
+| a    | b     | c      |
+| long text | long text | long text |
+=== numbers align right
+| item | count |
+|------+-------|
+| a    |     1 |
+| bb   |   200 |
+| ccc  |    30 |
+=== width cookies widen | org-ascii-table-widen-columns=t
+| <5>  | <r3> |
+| a long cell | b |
+| short | cc |
+=== width cookies narrow | org-ascii-table-widen-columns=nil
+| <6>  | <r3> | <c10> |
+| a long cell | another long cell | c |
+| short | cc | centered |
+=== empty cells
+| a |   | c |
+|   | b |   |
+|   |   |   |
+=== rows of different lengths
+| a | b | c |
+| d |
+| e | f |
+=== wide characters in a table
+| 名前   | 値 |
+|--------+----|
+| 日本語 |  1 |
+| abc    | 22 |
+=== markup and links in cells
+| *bold* | =code= | [[https://orgmode.org][Org]] |
+| a_b    | \alpha | x^2                          |
+=== caption below
+#+CAPTION: The caption of the table
+| a | b |
+=== caption above | org-ascii-caption-above=t
+#+CAPTION: The caption of the table
+| a | b |
+
+#+CAPTION: The caption of the code
+#+begin_src sh
+echo
+#+end_src
+=== long caption is filled
+#+CAPTION: The caption of this table is long enough to be broken over more than one line of the text.
+| a | b |
+=== captions are numbered
+#+CAPTION: First
+| a |
+
+| not counted |
+
+#+CAPTION: Second
+| b |
+
+#+CAPTION: Code
+#+begin_src sh
+echo
+#+end_src
+=== table in a list and a quote
+- item
+  | a | b |
+  |---+---|
+  | c | d |
+#+begin_quote
+| e | f |
+#+end_quote
+=== centered table
+#+begin_center
+| a | b |
+|---+---|
+| c | d |
+#+end_center
+=== table to the right
+#+BEGIN_JUSTIFYRIGHT
+#+CAPTION: Right
+| a | b |
+#+END_JUSTIFYRIGHT
+=== table.el table
++-----+-----+
+| a   | b   |
++-----+-----+
+| c   | d   |
++-----+-----+
+=== indented table.el table with a caption
+  #+CAPTION: Drawn
+  +---+
+  | a |
+  +---+
+=== table with a formula line
+| 1 | 2 |
+| 3 | 4 |
+#+TBLFM: $2=$1+1
+=== table without vertical lines is not too wide
+| aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa | bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb |
+=== short captions in the lists
+#+TOC: tables
+#+TOC: listings
+
+#+CAPTION[Short one]: A long caption
+| a |
+
+#+CAPTION[Short *code*]: A long caption for the code
+#+begin_src sh
+echo
+#+end_src
+
+#+CAPTION[]: Empty short
+| b |
+
+#+CAPTION[Short a]: Long a
+#+CAPTION[Short b]: Long b
+| c |
+
+#+CAPTION: No short
+#+CAPTION[Short second]: Long second
+| d |
+=== list of tables and listings
+#+TOC: tables
+#+TOC: listings
+
+#+CAPTION: First table
+| a |
+
+#+CAPTION: A table whose caption is long enough to be broken over more than one line in the list of tables above.
+| b |
+
+#+CAPTION: First listing
+#+begin_src sh
+echo
+#+end_src

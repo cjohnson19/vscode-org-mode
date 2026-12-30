@@ -10,18 +10,24 @@ import {
   applyChanges,
   createContext,
   minimalChange,
+  shiftLineStart,
 } from "./edit";
 import { Headline } from "./element-types";
 import { PlanningKind, headlineAt, planningOf, setPlanning } from "./entry";
 import { matchAll } from "./iterate";
+import { LogNote, settleLog } from "./log-note";
+import { logPlanning } from "./log-settings";
+import { CLOCK_PREFIX } from "./patterns";
 import { PreferFuture, ReadDateResult, describeReadDate, readDate } from "./read-date";
 import { lineAt, lineEnd } from "./source";
 import {
   DAY_NAMES,
   LocalDateTime,
   TimeOfDay,
+  Timestamp,
   dayNumber,
   formatTime,
+  formatTimestamp,
   normalizeDateTime,
   weekday,
 } from "./timestamp";
@@ -144,7 +150,7 @@ const stampText = (
 };
 
 /** The date and time in a stamp, midnight when it has no time. */
-const stampTime = (text: string): LocalDateTime | null => {
+export const stampTime = (text: string): LocalDateTime | null => {
   const match = STAMP_FIELDS.exec(text);
   return match === null
     ? null
@@ -260,8 +266,13 @@ const changedStamp = (text: string, change: StampChange): string => {
 const CLOCK_LINE =
   /^([ \t]*CLOCK: *)([[<][^\]>]+[\]>])(-+)([[<][^\]>]+[\]>])([ \t]*=>.*)?/i;
 
-const minutesOf = (time: LocalDateTime): number =>
+/** Minutes since 1970, for comparing and subtracting wall-clock times. */
+export const minutesOf = (time: LocalDateTime): number =>
   dayNumber(time) * 1440 + time.hour * 60 + time.minute;
+
+/** The stamp `text` with `field` moved by exactly `amount`, in Org's standard form. */
+export const movedStamp = (text: string, amount: number, field: StampField): string =>
+  changedStamp(text, { amount, field, part: field, minuteStep: null });
 
 const unchanged: StampChange = { amount: 0, field: "day", part: "day", minuteStep: null };
 
@@ -269,7 +280,7 @@ const unchanged: StampChange = { amount: 0, field: "day", part: "day", minuteSte
  * `org-clock-update-time-maybe': a closed CLOCK line with both stamps in
  * standard form and its duration worked out again; any other line as it is.
  */
-const clockLineUpdated = (line: string): string => {
+export const clockLineUpdated = (line: string): string => {
   const match = CLOCK_LINE.exec(line);
   if (match === null) return line;
   const [whole, head, first, dashes, second, total] = match;
@@ -376,6 +387,66 @@ export const timestampDownDay = (ctx: CommandContext, count = 1): EditResult | u
 /** C-c C-c on a timestamp: rewrites it in standard form, fixing the day name and a CLOCK line's total. */
 export const normalizeTimestamp = (ctx: CommandContext): EditResult | undefined =>
   changeTimestamp(ctx, 0, "day");
+
+/** What Org takes a step of each field to last, in minutes, when it turns a change into steps. */
+const FIELD_MINUTES: Record<StampField, number> = {
+  minute: 1,
+  hour: 60,
+  day: 1440,
+  month: 1440 * 31,
+  year: 1440 * 365.2,
+};
+
+const isField = (part: StampPart): part is StampField =>
+  typeof part === "string" && part in FIELD_MINUTES;
+
+/**
+ * `org-clock-timestamps-change': on a CLOCK line moves the stamp at the
+ * cursor as S-up and S-down do and the line's other stamp by as much, so the
+ * time clocked stays what it was. Undefined off a CLOCK line or its stamps.
+ */
+const changeClockTimestamps = (
+  ctx: CommandContext,
+  direction: 1 | -1,
+): EditResult | undefined => {
+  const { start, text, column } = cursorLine(ctx);
+  const stamp = CLOCK_PREFIX.test(text) ? stampAtColumn(text, column) : null;
+  if (stamp === null) return undefined;
+  const one = changeTimestamp(ctx, direction, null, { rounded: true });
+  const stamps = stampsIn(text);
+  const part = partAt(stamp, column);
+  if (one === undefined || stamps.length < 2 || !isField(part)) return one;
+  const [moved] = applyChanges(ctx.src.text, one.changes).slice(start).split("\n", 1);
+  const onSecond = stamps[1].begin <= column;
+  const [first, second] = stampsIn(moved);
+  const [changed, other] = onSecond ? [second, first] : [first, second];
+  const minutes =
+    minutesOf(stampTime(changed.text) as LocalDateTime) -
+    minutesOf(stampTime(stamp.text) as LocalDateTime);
+  const follower = changedStamp(other.text, {
+    amount: Math.round(minutes / FIELD_MINUTES[part]),
+    field: part,
+    part,
+    minuteStep: null,
+  });
+  const updated = clockLineUpdated(
+    moved.slice(0, other.begin) + follower + moved.slice(other.end),
+  );
+  const cursor = (one.cursor ?? ctx.cursor) - start;
+  return {
+    changes: text === updated ? [] : [minimalChange(start, text, updated)],
+    cursor:
+      start + (onSecond ? cursor + follower.length - other.text.length : cursor),
+  };
+};
+
+/** C-S-UP on a CLOCK line. */
+export const clockTimestampsUp = (ctx: CommandContext): EditResult | undefined =>
+  changeClockTimestamps(ctx, 1);
+
+/** C-S-DOWN on a CLOCK line. */
+export const clockTimestampsDown = (ctx: CommandContext): EditResult | undefined =>
+  changeClockTimestamps(ctx, -1);
 
 /** What the date prompt starts from. */
 export interface TimestampPrompt {
@@ -569,7 +640,54 @@ const PLANNING_REPEATER = /[.+-]+[0-9]+[hdwmy](?:[/ ][-+]?[0-9]+[hdwmy])?/;
 interface Planned {
   change: TextChange;
   message: string;
+  log: PlanningLog | null;
 }
+
+type PlanningLog = Omit<LogNote, "at" | "time"> & { headline: Headline };
+
+/**
+ * What `org-log-reschedule' and `org-log-redeadline' have recorded when the
+ * entry's date gives way to `stamp`, or with null is removed. A first date
+ * and one that stays the same are not logged.
+ */
+const planningLog = (
+  ctx: CommandContext,
+  headline: Headline,
+  kind: PlanningDateKind,
+  stamp: string | null,
+): PlanningLog | null => {
+  const previous = plannedStamp(headline, kind);
+  const how = logPlanning(ctx, kind);
+  if (previous === null || how === null || previous === stamp) return null;
+  const subject = kind === "DEADLINE" ? "deadline" : "schedule";
+  const purpose = stamp === null ? (`del${subject}` as const) : (`re${subject}` as const);
+  return { purpose, state: stamp, previous, how, headline };
+};
+
+/** `result` with the last of `logs`, which is all Org has room for, written or asked for. */
+const withPlanningLog = (
+  ctx: CommandContext,
+  result: EditResult,
+  logs: (PlanningLog | null)[],
+): EditResult => {
+  const [last] = logs.filter((log) => log !== null).slice(-1);
+  if (!last) return result;
+  const { headline, ...log } = last;
+  const at = shiftLineStart(result.changes, headline.begin);
+  return settleLog(ctx, { ...result, note: { ...log, time: ctx.now, at } });
+};
+
+/** `changes`, made elsewhere to give `headline` the date `stamp`, with what Org logs of it. */
+export const loggedPlanning = (
+  ctx: CommandContext,
+  headline: Headline,
+  kind: PlanningDateKind,
+  stamp: Timestamp | null,
+  changes: TextChange[],
+): EditResult => {
+  const bare = stamp && formatTimestamp({ ...stamp, repeater: null, warning: null });
+  return withPlanningLog(ctx, { changes }, [planningLog(ctx, headline, kind, bare)]);
+};
 
 const planEntry = (
   ctx: CommandContext,
@@ -580,11 +698,13 @@ const planEntry = (
   const old = plannedStamp(headline, kind);
   const read = reading(ctx, answer, promptFor(ctx, old));
   const repeater = old === null ? undefined : PLANNING_REPEATER.exec(old)?.[0];
-  const stamp = stampText(read.dateTime, {
-    withTime: read.time !== null,
-    inactive: false,
-    extra: endTimeExtra(read.endTime) + (repeater ? ` ${repeater}` : ""),
-  });
+  const stampWith = (cookie: string): string =>
+    stampText(read.dateTime, {
+      withTime: read.time !== null,
+      inactive: false,
+      extra: endTimeExtra(read.endTime) + cookie,
+    });
+  const stamp = stampWith(repeater ? ` ${repeater}` : "");
   const before = ctx.src.text;
   const unclosed = applyChanges(before, setPlanning(ctx.src, headline, "CLOSED", null));
   const reparsed = createContext(unclosed, { config: ctx.config });
@@ -602,6 +722,7 @@ const planEntry = (
       after.slice(headline.begin, regionEnd + after.length - before.length),
     ),
     message: `${kind === "DEADLINE" ? "Deadline on" : "Scheduled to"} ${stamp}`,
+    log: planningLog(ctx, headline, kind, stampWith("")),
   };
 };
 
@@ -620,10 +741,14 @@ export const setPlanningDate = (
   );
   return planned.length === 0
     ? undefined
-    : {
-        changes: planned.map(({ change }) => change),
-        message: planned[planned.length - 1].message,
-      };
+    : withPlanningLog(
+        ctx,
+        {
+          changes: planned.map(({ change }) => change),
+          message: planned[planned.length - 1].message,
+        },
+        planned.map(({ log }) => log),
+      );
 };
 
 /**
@@ -638,10 +763,14 @@ export const removePlanningDate = (ctx: CommandContext, kind: PlanningDateKind):
   const last = entries[entries.length - 1];
   const removed = deadline ? "Entry no longer has a deadline." : "Entry is no longer scheduled.";
   const absent = deadline ? "Entry had no deadline to remove" : "Entry was not scheduled";
-  return {
-    changes: entries
-      .filter(dated)
-      .flatMap((headline) => setPlanning(ctx.src, headline, kind, null)),
-    message: last !== undefined && dated(last) ? removed : absent,
-  };
+  return withPlanningLog(
+    ctx,
+    {
+      changes: entries
+        .filter(dated)
+        .flatMap((headline) => setPlanning(ctx.src, headline, kind, null)),
+      message: last !== undefined && dated(last) ? removed : absent,
+    },
+    entries.map((headline) => planningLog(ctx, headline, kind, null)),
+  );
 };

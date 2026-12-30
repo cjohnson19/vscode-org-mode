@@ -3,6 +3,7 @@ import * as fs from "fs";
 import * as os from "os";
 import * as path from "path";
 import * as vscode from "vscode";
+import { trackedClock } from "../src/clock-state";
 import { formatDayLine } from "../src/core/agenda/calendar";
 import {
   addDays,
@@ -276,6 +277,34 @@ suite("Agenda", function () {
     assert.match(read(first), /:LOGBOOK:\nCLOCK: \[[^\]]+\]\n:END:\n/);
     await run("org.agendaClockOut");
     assert.match(read(first), /CLOCK: \[[^\]]+\]--\[[^\]]+\] => +\d+:\d\d\n/);
+  });
+
+  test("marking the clocked entry done from the agenda stops its clock", async () => {
+    const { first } = await freshFiles();
+    await run("org.todoList");
+    moveTo("Alpha");
+    await run("org.agendaClockIn");
+    await run("org.agendaTodo");
+    assert.match(read(first), /\* NEXT Alpha\n[^*]*CLOCK: \[[^\]]+\]\n/);
+    moveTo("Alpha");
+    await run("org.agendaTodo");
+    assert.match(
+      read(first),
+      /\* DONE Alpha\n[^*]*CLOCK: \[[^\]]+\]--\[[^\]]+\] => +\d+:\d\d\n/,
+    );
+    assert.strictEqual(trackedClock(), undefined);
+  });
+
+  test("clocking out stops the clock that runs, not an open CLOCK line left behind", async () => {
+    const { first, second } = await freshFiles();
+    const stale = "* Stale\nCLOCK: [2020-01-01 Wed 10:00]\n";
+    fs.appendFileSync(first, stale);
+    await run("org.todoList");
+    moveTo("Gamma");
+    await run("org.agendaClockIn");
+    await run("org.agendaClockOut");
+    assert.match(read(second), /CLOCK: \[[^\]]+\]--\[[^\]]+\] => +\d+:\d\d\n/);
+    assert.ok(read(first).endsWith(stale));
   });
 
   test("the view follows edits made in the files", async () => {

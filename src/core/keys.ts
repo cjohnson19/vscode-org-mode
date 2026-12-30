@@ -1,6 +1,8 @@
 import { toggleCheckboxAtItem } from "./checkboxes";
 import { CommandContext, CoreCommand, andThen, firstOf } from "./edit";
 import {
+  cycleBulletBackward,
+  cycleBulletForward,
   indentItem,
   indentItemTree,
   insertCheckboxItem,
@@ -8,6 +10,7 @@ import {
   moveItemDown,
   moveItemUp,
   nextItem,
+  onItemBullet,
   onItemLine,
   outdentItem,
   outdentItemTree,
@@ -31,7 +34,7 @@ import {
   promoteSubtree,
 } from "./structure";
 import {
-  alignTable,
+  alignTableAfterFormulas,
   deleteTableColumn,
   insertTableColumn,
   insertTableRow,
@@ -41,6 +44,7 @@ import {
   moveTableRowDown,
   moveTableRowUp,
 } from "./table-commands";
+import { applyFormulaLine, recalculateTableFromStart } from "./table-recalc";
 import { tableAt } from "./table-state";
 import {
   normalizeTimestamp,
@@ -169,23 +173,38 @@ export const shiftDown: CoreCommand = shiftVertical(
   nextItem,
 );
 
+/**
+ * Cycles bullets where the shifted arrows do so: anywhere on an item's line
+ * when they never select, and only on its bullet when they usually do.
+ */
+const atBullet = (command: CoreCommand): CoreCommand =>
+  unlessShiftSelect("always", (ctx) => {
+    const selects = ctx.config.get<ShiftSelect>("supportShiftSelect", true);
+    return (selects ? onItemBullet(ctx) : onItemLine(ctx)) ? command(ctx) : undefined;
+  });
+
 /** S-LEFT. */
 export const shiftLeft: CoreCommand = firstOf(
   (ctx) => timestampDownDay(ctx),
   unlessShiftSelect("always", todoLeft),
+  atBullet(cycleBulletBackward),
 );
 
 /** S-RIGHT. */
 export const shiftRight: CoreCommand = firstOf(
   (ctx) => timestampUpDay(ctx),
   unlessShiftSelect("always", todoRight),
+  atBullet(cycleBulletForward),
 );
 
-/** C-c C-c on a timestamp, a statistics cookie or a table. */
+/** C-c C-c on a line of table formulas, a timestamp, a statistics cookie or a table. */
 export const ctrlCCtrlCInText: CoreCommand = firstOf(
+  applyFormulaLine,
   normalizeTimestamp,
-  updateStatisticsAtCookie,
-  alignTable,
+  // Org knows no cookies in a table field: C-c C-c there is for the table.
+  (ctx) => (tableAt(ctx) ? undefined : updateStatisticsAtCookie(ctx)),
+  recalculateTableFromStart,
+  alignTableAfterFormulas,
 );
 
 /** C-c C-c on the first line of an item: toggles its box, or repairs the list when it has none. */

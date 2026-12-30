@@ -24,11 +24,6 @@ export const closeTag = (tag: string, attributes: string, info: Info): string =>
 export const encode = (text: string): string =>
   text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
-/** `org-trim`. */
-export const trim = (text: string): string => text.replace(/^[ \t\n\r]+|[ \t\n\r]+$/g, "");
-
-export const isBlank = (text: string | null): boolean => text === null || trim(text) === "";
-
 const SPECIAL_STRINGS: Array<[RegExp, string]> = [
   [/\\-/g, "&#x00ad;"],
   [/---([^-])/g, "&#x2014;$1"],
@@ -36,17 +31,24 @@ const SPECIAL_STRINGS: Array<[RegExp, string]> = [
   [/\.\.\./g, "&#x2026;"],
 ];
 
+/** `org-html-convert-special-strings`. */
+export const convertSpecialStrings = (text: string): string =>
+  SPECIAL_STRINGS.reduce(
+    (output, [pattern, replacement]) => output.replace(pattern, replacement),
+    text,
+  );
+
+/** The quotes of `output`, the text of `node` after encoding, as HTML entities. */
+export const smartQuotes = (output: string, info: Info, node?: ExportNode): string =>
+  node !== undefined && isOn(info.options.withSmartQuotes)
+    ? activateSmartQuotes(output, node, info, HTML_SMART_QUOTES)
+    : output;
+
 /** `org-html-plain-text`. */
 export const plainText = (text: string, info: Info, node?: ExportNode): string => {
-  const quoted =
-    node !== undefined && isOn(info.options.withSmartQuotes)
-      ? activateSmartQuotes(encode(text), node, info, HTML_SMART_QUOTES)
-      : encode(text);
+  const quoted = smartQuotes(encode(text), info, node);
   const special = isOn(info.options.withSpecialStrings)
-    ? SPECIAL_STRINGS.reduce(
-        (output, [pattern, replacement]) => output.replace(pattern, replacement),
-        quoted,
-      )
+    ? convertSpecialStrings(quoted)
     : quoted;
   return isOn(info.options.preserveBreaks)
     ? special.replace(/(?:\\\\)?[ \t]*\n/g, `${closeTag("br", "", info)}\n`)
@@ -55,4 +57,4 @@ export const plainText = (text: string, info: Info, node?: ExportNode): string =
 
 /** `org-html--translate`: `text` in the language of the document. */
 export const translated = (text: string, info: Info): string =>
-  translate(text, textOf(info.options.language));
+  translate(text, textOf(info.options.language), "html");

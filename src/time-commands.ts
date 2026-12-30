@@ -28,7 +28,7 @@ interface DateArgs {
  * Org's date prompt as an input box: the line under it shows how the answer
  * so far is read. Undefined when the box is dismissed.
  */
-function askForDate(
+export function askForDate(
   title: string,
   initialInput: string,
   preview: (answer: string) => string,

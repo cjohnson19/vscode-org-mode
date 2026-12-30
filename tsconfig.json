@@ -5,9 +5,11 @@
         "outDir": "out",
         "types": ["node", "mocha"],
         "lib": [
-            "es6"
+            "es6",
+            "es2020.bigint"
         ],
         "sourceMap": true,
+        "skipLibCheck": true,
         "rootDir": "."
     },
     "exclude": [

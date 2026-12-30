@@ -1,0 +1,197 @@
+{
+  "source block": {
+    "ascii": ",----\n| def f():\n|     return 1\n| \n`----\n",
+    "latin1": ",----\n| def f():\n|     return 1\n| \n`----\n",
+    "utf-8": "┌────\n│ def f():\n│     return 1\n│ \n└────\n"
+  },
+  "source block with a caption": {
+    "ascii": ",----\n| def f():\n|     return 1\n`----\nListing 1: The function\n",
+    "latin1": ",----\n| def f():\n|     return 1\n`----\nListing 1: The function\n",
+    "utf-8": "┌────\n│ def f():\n│     return 1\n└────\nListing 1: The function\n"
+  },
+  "source block with numbers and references": {
+    "ascii": ",----\n| 1  (save-excursion\n| 2     (goto-char (point-min))\n`----\n,----\n| 12  (more)\n`----\n",
+    "latin1": ",----\n| 1  (save-excursion\n| 2     (goto-char (point-min))\n`----\n,----\n| 12  (more)\n`----\n",
+    "utf-8": "┌────\n│ 1  (save-excursion\n│ 2     (goto-char (point-min))\n└────\n┌────\n│ 12  (more)\n└────\n"
+  },
+  "source block labels kept": {
+    "ascii": ",----\n| 1  (one)      (a)\n| 2  (two)\n`----\n",
+    "latin1": ",----\n| 1  (one)      (a)\n| 2  (two)\n`----\n",
+    "utf-8": "┌────\n│ 1  (one)      (a)\n│ 2  (two)\n└────\n"
+  },
+  "empty source block": {
+    "ascii": ",----\n\n`----\nText.\n",
+    "latin1": ",----\n\n`----\nText.\n",
+    "utf-8": "┌────\n\n└────\nText.\n"
+  },
+  "indented source block": {
+    "ascii": ",----\n|   echo indented\n| echo\n`----\n",
+    "latin1": ",----\n|   echo indented\n| echo\n`----\n",
+    "utf-8": "┌────\n│   echo indented\n│ echo\n└────\n"
+  },
+  "source block with tabs and wide characters": {
+    "ascii": ",----\n|         tab\n| 日本語\tx\n`----\n",
+    "latin1": ",----\n|         tab\n| 日本語\tx\n`----\n",
+    "utf-8": "┌────\n│         tab\n│ 日本語\tx\n└────\n"
+  },
+  "example block": {
+    "ascii": ",----\n|   indented\n|     more\n| \n| last\n`----\n",
+    "latin1": ",----\n|   indented\n|     more\n| \n| last\n`----\n",
+    "utf-8": "┌────\n│   indented\n│     more\n│ \n│ last\n└────\n"
+  },
+  "empty example block": {
+    "ascii": ",----\n\n`----\n",
+    "latin1": ",----\n\n`----\n",
+    "utf-8": "┌────\n\n└────\n"
+  },
+  "fixed width": {
+    "ascii": ",----\n| fixed\n|   width\n| \n| last\n`----\n",
+    "latin1": ",----\n| fixed\n|   width\n| \n| last\n`----\n",
+    "utf-8": "┌────\n│ fixed\n│   width\n│ \n│ last\n└────\n"
+  },
+  "quote block": {
+    "ascii": "      A quote on two lines.\n\n      With a second paragraph.\nAfter.\n",
+    "latin1": "      A quote on two lines.\n\n      With a second paragraph.\nAfter.\n",
+    "utf-8": "      A quote on two lines.\n\n      With a second paragraph.\nAfter.\n"
+  },
+  "quote margin": {
+    "ascii": "  A quote that is long enough to be broken over more than one line\n  with a quote margin of two columns.\nterm\n  description\n  verse\n",
+    "latin1": "  A quote that is long enough to be broken over more than one line\n  with a quote margin of two columns.\nterm\n  description\n  verse\n",
+    "utf-8": "  A quote that is long enough to be broken over more than one line\n  with a quote margin of two columns.\nterm\n  description\n  verse\n"
+  },
+  "nested quote blocks": {
+    "ascii": "      Outer.  #+begin_quote Inner.\n#+end_quote\n",
+    "latin1": "      Outer.  #+begin_quote Inner.\n#+end_quote\n",
+    "utf-8": "      Outer.  #+begin_quote Inner.\n#+end_quote\n"
+  },
+  "quote with a list and code": {
+    "ascii": "      - one\n      - two\n\n      ,----\n      | echo\n      `----\n",
+    "latin1": "      - one\n      - two\n\n      ,----\n      | echo\n      `----\n",
+    "utf-8": "      • one\n      • two\n\n      ┌────\n      │ echo\n      └────\n"
+  },
+  "empty quote and center blocks": {
+    "ascii": "Text.\n",
+    "latin1": "Text.\n",
+    "utf-8": "Text.\n"
+  },
+  "verse block": {
+    "ascii": "      Roses are red\n         Violets *are* blue\n\n      A line that is longer than the text width is not broken, since a verse keeps its lines as they are.\n",
+    "latin1": "      Roses are red\n         Violets *are* blue\n\n      A line that is longer than the text width is not broken, since a verse keeps its lines as they are.\n",
+    "utf-8": "      Roses are red\n         Violets *are* blue\n\n      A line that is longer than the text width is not broken, since a verse keeps its lines as they are.\n"
+  },
+  "verse block with a line break": {
+    "ascii": "      First\n      second\n",
+    "latin1": "      First\n      second\n",
+    "utf-8": "      First\n      second\n"
+  },
+  "centered verse": {
+    "ascii": "                             Short\n                             A longer line\n",
+    "latin1": "                             Short\n                             A longer line\n",
+    "utf-8": "                             Short\n                             A longer line\n"
+  },
+  "center block": {
+    "ascii": "                            Centered /text/.\n\n                                 ,----\n                                 | code\n                                 `----\n\n------------------------------------------------------------------------\n",
+    "latin1": "                            Centered /text/.\n\n                                 ,----\n                                 | code\n                                 `----\n\n------------------------------------------------------------------------\n",
+    "utf-8": "                            Centered /text/.\n\n                                 ┌────\n                                 │ code\n                                 └────\n\n――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――\n"
+  },
+  "right block": {
+    "ascii": "                                                                  Right.\n\n                                                                  ,----\n                                                                  | echo\n                                                                  `----\n\n                                                                 ,----\n                                                                 | fixed\n                                                                 `----\n\n\n- item\n",
+    "latin1": "                                                                  Right.\n\n                                                                  ,----\n                                                                  | echo\n                                                                  `----\n\n                                                                 ,----\n                                                                 | fixed\n                                                                 `----\n\n\n- item\n",
+    "utf-8": "                                                                  Right.\n\n                                                                  ┌────\n                                                                  │ echo\n                                                                  └────\n\n                                                                 ┌────\n                                                                 │ fixed\n                                                                 └────\n\n\n• item\n"
+  },
+  "special block": {
+    "ascii": "A *note* in a special block.\nLower case does not justify.\n",
+    "latin1": "A *note* in a special block.\nLower case does not justify.\n",
+    "utf-8": "A *note* in a special block.\nLower case does not justify.\n"
+  },
+  "export blocks and keywords": {
+    "ascii": "ascii keyword\n  raw ascii\n    block\n",
+    "latin1": "ascii keyword\n  raw ascii\n    block\n",
+    "utf-8": "ascii keyword\n  raw ascii\n    block\n"
+  },
+  "ascii keyword centered": {
+    "ascii": "                            centered keyword\n                             centered block\n",
+    "latin1": "                            centered keyword\n                             centered block\n",
+    "utf-8": "                            centered keyword\n                             centered block\n"
+  },
+  "horizontal rule": {
+    "ascii": "Above.\n------------------------------------------------------------------------\nBelow.\n",
+    "latin1": "Above.\n------------------------------------------------------------------------\nBelow.\n",
+    "utf-8": "Above.\n――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――\nBelow.\n"
+  },
+  "horizontal rule with a width": {
+    "ascii": "                               ----------\n------------------------------------------------------------------------\n",
+    "latin1": "                               ----------\n------------------------------------------------------------------------\n",
+    "utf-8": "                               ――――――――――\n――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――\n"
+  },
+  "horizontal rule under a heading and in a list": {
+    "ascii": "1 One\n=====\n\n  ----------------------------------------------------------------------\n  - item\n    --------------------------------------------------------------------\n",
+    "latin1": "1 One\n=====\n\n  ----------------------------------------------------------------------\n  - item\n    --------------------------------------------------------------------\n",
+    "utf-8": "1 One\n═════\n\n  ――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――\n  • item\n    ――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――\n"
+  },
+  "drawers": {
+    "ascii": "Inside the drawer.\n",
+    "latin1": "Inside the drawer.\n",
+    "utf-8": "Inside the drawer.\n"
+  },
+  "planning clock and properties": {
+    "ascii": "1 TODO Task\n===========\n\n  DEADLINE: <2026-03-04 Wed>  SCHEDULED: <2026-03-01 Sun>\n  CUSTOM_ID: task\n  Effort: 1:00\n  EMPTY: \n  CLOCK: [2026-03-01 Sun 10:00]--[2026-03-01 Sun 11:30]  =>  1:30\n  CLOCK: [2026-03-01 Sun 12:00]\n  Body.\n\n\n2 DONE Closed\n=============\n\n  CLOSED: [2026-03-02 Mon 09:00]\n",
+    "latin1": "1 TODO Task\n===========\n\n  DEADLINE: <2026-03-04 Wed>  SCHEDULED: <2026-03-01 Sun>\n  CUSTOM_ID: task\n  Effort: 1:00\n  EMPTY: \n  CLOCK: [2026-03-01 Sun 10:00]--[2026-03-01 Sun 11:30]  =>  1:30\n  CLOCK: [2026-03-01 Sun 12:00]\n  Body.\n\n\n2 DONE Closed\n=============\n\n  CLOSED: [2026-03-02 Mon 09:00]\n",
+    "utf-8": "1 TODO Task\n═══════════\n\n  DEADLINE: <2026-03-04 Wed>  SCHEDULED: <2026-03-01 Sun>\n  CUSTOM_ID: task\n  Effort: 1:00\n  EMPTY: \n  CLOCK: [2026-03-01 Sun 10:00]--[2026-03-01 Sun 11:30]  =>  1:30\n  CLOCK: [2026-03-01 Sun 12:00]\n  Body.\n\n\n2 DONE Closed\n═════════════\n\n  CLOSED: [2026-03-02 Mon 09:00]\n"
+  },
+  "planning centered": {
+    "ascii": "1 Task\n======\n\n  SCHEDULED: <2026-03-01 Sun>\n",
+    "latin1": "1 Task\n======\n\n  SCHEDULED: <2026-03-01 Sun>\n",
+    "utf-8": "1 Task\n══════\n\n  SCHEDULED: <2026-03-01 Sun>\n"
+  },
+  "latex": {
+    "ascii": "Inline \\(a+b\\) and $c$.\n\n\\begin{equation}\n  x = 1\n\\end{equation}\n",
+    "latin1": "Inline \\(a+b\\) and $c$.\n\n\\begin{equation}\n  x = 1\n\\end{equation}\n",
+    "utf-8": "Inline \\(a+b\\) and $c$.\n\n\\begin{equation}\n  x = 1\n\\end{equation}\n"
+  },
+  "latex off": {
+    "ascii": "Inline here.\n\nAfter.\n",
+    "latin1": "Inline here.\n\nAfter.\n",
+    "utf-8": "Inline here.\n\nAfter.\n"
+  },
+  "comments": {
+    "ascii": "Above.\n\nBelow.\n\nEnd.\n",
+    "latin1": "Above.\n\nBelow.\n\nEnd.\n",
+    "utf-8": "Above.\n\nBelow.\n\nEnd.\n"
+  },
+  "paragraphs keep their blank lines": {
+    "ascii": "One.  Two after one line.\n\n\n\nThree after three.\n,----\n| x\n`----\nFour.\n",
+    "latin1": "One.  Two after one line.\n\n\n\nThree after three.\n,----\n| x\n`----\nFour.\n",
+    "utf-8": "One.  Two after one line.\n\n\n\nThree after three.\n┌────\n│ x\n└────\nFour.\n"
+  },
+  "indented lines": {
+    "ascii": "First paragraph of the section is not indented, however long it is and\nhowever many lines it takes.\n\n   Second paragraph is indented by three, and is long enough to be\n   broken over more than one line.\n\n   Third was indented already.\n\n\n1 Heading\n=========\n\n  First under the heading.\n\n     Second under the heading.\n  - First in an item.\n\n       Second in an item.\n",
+    "latin1": "First paragraph of the section is not indented, however long it is and\nhowever many lines it takes.\n\n   Second paragraph is indented by three, and is long enough to be\n   broken over more than one line.\n\n   Third was indented already.\n\n\n1 Heading\n=========\n\n  First under the heading.\n\n     Second under the heading.\n  - First in an item.\n\n       Second in an item.\n",
+    "utf-8": "First paragraph of the section is not indented, however long it is and\nhowever many lines it takes.\n\n   Second paragraph is indented by three, and is long enough to be\n   broken over more than one line.\n\n   Third was indented already.\n\n\n1 Heading\n═════════\n\n  First under the heading.\n\n     Second under the heading.\n  • First in an item.\n\n       Second in an item.\n"
+  },
+  "paragraph spacing": {
+    "ascii": "One.\nTwo.\nThree.\n,----\n| x\n`----\n\nFour.\n",
+    "latin1": "One.\nTwo.\nThree.\n,----\n| x\n`----\n\nFour.\n",
+    "utf-8": "One.\nTwo.\nThree.\n┌────\n│ x\n└────\n\nFour.\n"
+  },
+  "paragraph spacing of two": {
+    "ascii": "One.  Two.\n\n\nThree.\n- item one\n\n\n  item two\n",
+    "latin1": "One.  Two.\n\n\nThree.\n- item one\n\n\n  item two\n",
+    "utf-8": "One.  Two.\n\n\nThree.\n• item one\n\n\n  item two\n"
+  },
+  "toc keyword": {
+    "ascii": "1 One\n=====\n\n  Table of Contents\n  _________________\n\n  1. One\n  .. 1. Two\n  2. Four\n\n\n1.1 Two\n~~~~~~~\n\n1.1.1 Three\n-----------\n\n\n2 Four\n======\n",
+    "latin1": "1 One\n=====\n\n  Table of Contents\n  _________________\n\n  1. One\n  .. 1. Two\n  2. Four\n\n\n1.1 Two\n~~~~~~~\n\n1.1.1 Three\n-----------\n\n\n2 Four\n======\n",
+    "utf-8": "1 One\n═════\n\n  Table of Contents\n  ─────────────────\n\n  1. One\n  .. 1. Two\n  2. Four\n\n\n1.1 Two\n───────\n\n1.1.1 Three\n╌╌╌╌╌╌╌╌╌╌╌\n\n\n2 Four\n══════\n"
+  },
+  "local toc keyword": {
+    "ascii": "1 One\n=====\n\n  .. 1. Two                                                        :tag:\n  ..... 1. Three\n  .. 2. Two again\n\n\n1.1 Two                                                            :tag:\n~~~~~~~\n\n1.1.1 Three\n-----------\n\n\n1.2 Two again\n~~~~~~~~~~~~~\n\n\n2 Four\n======\n",
+    "latin1": "1 One\n=====\n\n  .. 1. Two                                                        :tag:\n  ..... 1. Three\n  .. 2. Two again\n\n\n1.1 Two                                                            :tag:\n~~~~~~~\n\n1.1.1 Three\n-----------\n\n\n1.2 Two again\n~~~~~~~~~~~~~\n\n\n2 Four\n======\n",
+    "utf-8": "1 One\n═════\n\n  .. 1. Two                                                        :tag:\n  ..... 1. Three\n  .. 2. Two again\n\n\n1.1 Two                                                            :tag:\n───────\n\n1.1.1 Three\n╌╌╌╌╌╌╌╌╌╌╌\n\n\n1.2 Two again\n─────────────\n\n\n2 Four\n══════\n"
+  },
+  "toc keyword in a list and centered": {
+    "ascii": "1 One\n=====\n\n  - item\n    Table of Contents\n    _________________\n\n    1. One\n    2. A second heading with a longer title                        :tag:\n  Table of Contents\n  _________________\n\n  1. One\n  2. A second heading with a longer title                          :tag:\n\n\n2 A second heading with a longer title                             :tag:\n======================================\n",
+    "latin1": "1 One\n=====\n\n  - item\n    Table of Contents\n    _________________\n\n    1. One\n    2. A second heading with a longer title                        :tag:\n  Table of Contents\n  _________________\n\n  1. One\n  2. A second heading with a longer title                          :tag:\n\n\n2 A second heading with a longer title                             :tag:\n======================================\n",
+    "utf-8": "1 One\n═════\n\n  • item\n    Table of Contents\n    ─────────────────\n\n    1. One\n    2. A second heading with a longer title                        :tag:\n  Table of Contents\n  ─────────────────\n\n  1. One\n  2. A second heading with a longer title                          :tag:\n\n\n2 A second heading with a longer title                             :tag:\n══════════════════════════════════════\n"
+  }
+}

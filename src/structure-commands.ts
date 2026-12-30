@@ -32,6 +32,8 @@ const COMMANDS: Record<string, CoreCommand> = {
   "org.outdentItemTree": lists.outdentItemTree,
   "org.nextItem": lists.nextItem,
   "org.previousItem": lists.previousItem,
+  "org.cycleListBullet": lists.cycleBulletForward,
+  "org.cycleListBulletBackward": lists.cycleBulletBackward,
   "org.listRepair": lists.repairList,
 };
 

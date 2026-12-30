@@ -1,0 +1,176 @@
+{
+  "at the cursor: ‸": {
+    "output": ":NOTE:\n‸\n:END:\n"
+  },
+  "at the cursor: ‸⏎": {
+    "output": ":NOTE:\n‸\n:END:\n\n"
+  },
+  "at the cursor: ‸⏎text⏎": {
+    "output": ":NOTE:\n‸\n:END:\n\ntext\n"
+  },
+  "at the cursor: text‸": {
+    "output": "text\n:NOTE:\n‸\n:END:\n"
+  },
+  "at the cursor: te‸xt⏎": {
+    "output": "te\n:NOTE:\n‸\n:END:\nxt\n"
+  },
+  "at the cursor: a⏎‸b⏎": {
+    "output": "a\n:NOTE:\n‸\n:END:\nb\n"
+  },
+  "at the cursor: * A⏎‸": {
+    "output": "* A\n:NOTE:\n‸\n:END:\n"
+  },
+  "at the cursor: * A‸⏎body⏎": {
+    "output": "* A\n:NOTE:\n‸\n:END:\n\nbody\n"
+  },
+  "at the cursor: - item‸⏎  more⏎": {
+    "output": "- item\n:NOTE:\n‸\n:END:\n\n  more\n"
+  },
+  "at the cursor:   in‸dented⏎": {
+    "output": "  in\n:NOTE:\n‸\n:END:\ndented\n"
+  },
+  "around: ⁁a⏎b‸⏎c⏎": {
+    "output": ":NOTE:\na\nb‸\n:END:\nc\n"
+  },
+  "around: a⏎b⁁b⏎c‸c⏎d⏎": {
+    "output": "a\n:NOTE:\nbb\nc‸\n:END:\nc\nd\n"
+  },
+  "around: ⁁a⏎b⏎‸c⏎": {
+    "output": ":NOTE:\na\nb‸\n:END:\nc\n"
+  },
+  "around: * A⏎⁁a⏎⏎b⏎‸* B⏎": {
+    "output": "* A\n:NOTE:\na\n\nb‸\n:END:\n* B\n"
+  },
+  "around: * A⏎⁁a⏎⏎b⏎⏎⏎‸": {
+    "output": "* A\n:NOTE:\na\n\nb‸\n:END:\n\n\n"
+  },
+  "around: ⁁⏎⏎a⏎⏎‸b⏎": {
+    "output": "\n\n:NOTE:\na‸\n:END:\n\nb\n"
+  },
+  "around: ⁁a‸": {
+    "output": ":NOTE:\na‸\n:END:"
+  },
+  "around: ‸a⏎b⁁⏎": {
+    "output": ":NOTE:\na\nb‸\n:END:\n"
+  },
+  "around: ⁁  a⏎  b‸⏎": {
+    "output": ":NOTE:\n  a\n  b‸\n:END:\n"
+  },
+  "around: ⁁  a⏎    b⏎  c‸⏎": {
+    "output": ":NOTE:\n  a\n    b\n  c‸\n:END:\n"
+  },
+  "around: x⏎⁁  a⏎    b⏎  c‸⏎": {
+    "output": "x\n:NOTE:\n  a\n    b\n  c‸\n:END:\n"
+  },
+  "around:     x⏎⁁  a⏎    b⏎  c‸⏎": {
+    "output": "    x\n    :NOTE:\n  a\n    b\n  c\n   ‸ :END:\n"
+  },
+  "around: - item⏎⁁  a⏎  b‸⏎": {
+    "output": "- item\n:NOTE:\n  a\n  b‸\n:END:\n"
+  },
+  "around: - item⏎⁁  a⏎  b‸⏎- c⏎": {
+    "output": "- item\n:NOTE:\n  a\n  b‸\n:END:\n- c\n"
+  },
+  "around: - item⏎⏎⁁  a⏎⏎  b‸⏎": {
+    "output": "- item\n\n:NOTE:\n  a\n\n  b‸\n:END:\n"
+  },
+  "around: ⁁- a⏎- b‸⏎": {
+    "output": ":NOTE:\n- a\n- b‸\n:END:\n"
+  },
+  "around: ⁁- a⏎  text‸⏎- b⏎": {
+    "output": ":NOTE:\n- a\n  text‸\n:END:\n- b\n"
+  },
+  "around: - a⏎⁁  - b⏎  - c‸⏎": {
+    "output": "- a\n:NOTE:\n  - b\n  - c‸\n:END:\n"
+  },
+  "around: ⁁| a | b |⏎| c | d |‸⏎": {
+    "output": ":NOTE:\n| a | b |\n| c | d |‸\n:END:\n"
+  },
+  "around: ⁁#+begin_src sh⏎  ls⏎#+end_src‸⏎": {
+    "output": ":NOTE:\n#+begin_src sh\n  ls\n#+end_src‸\n:END:\n"
+  },
+  "around: ⁁#+begin_example⏎  a⏎#+end_example‸⏎after⏎": {
+    "output": ":NOTE:\n#+begin_example\n  a\n#+end_example‸\n:END:\nafter\n"
+  },
+  "around: ⁁  #+begin_src sh⏎    ls⏎  #+end_src‸⏎": {
+    "output": ":NOTE:\n  #+begin_src sh\n    ls\n  #+end_src‸\n:END:\n"
+  },
+  "around: ⁁a‸ b⏎": {
+    "output": ":NOTE:\na‸\n:END:\n b\n"
+  },
+  "around: * A⏎⁁SCHEDULED: <2024-01-01 Mon>⏎text‸⏎": {
+    "output": "* A\n:NOTE:\nSCHEDULED: <2024-01-01 Mon>\ntext‸\n:END:\n"
+  },
+  "around: * A⏎:PROPERTIES:⏎:P: 1⏎:END:⏎⁁text‸⏎": {
+    "output": "* A\n:PROPERTIES:\n:P: 1\n:END:\n:NOTE:\ntext‸\n:END:\n"
+  },
+  "around:   #+begin_quote⏎⁁a⏎b‸⏎  #+end_quote⏎": {
+    "output": "  #+begin_quote\n  :NOTE:\na\nb\n ‸ :END:\n  #+end_quote\n"
+  },
+  "around:   #+begin_quote⏎    x⏎⏎⁁a⏎b‸⏎  #+end_quote⏎": {
+    "output": "  #+begin_quote\n    x\n\n    :NOTE:\na\nb\n   ‸ :END:\n  #+end_quote\n"
+  },
+  "around:     - x⏎    - y⏎⁁a‸⏎": {
+    "output": "    - x\n    - y\n    :NOTE:\na\n   ‸ :END:\n"
+  },
+  "around: [fn:1] x⏎⏎⏎⁁a‸⏎": {
+    "output": "[fn:1] x\n\n\n:NOTE:\na‸\n:END:\n"
+  },
+  "around: [fn:1] x⏎⁁a‸⏎": {
+    "output": "[fn:1] x\n:NOTE:\na‸\n:END:\n"
+  },
+  "around:   p⏎⏎[fn:1] x⏎⏎⏎⁁a‸⏎": {
+    "output": "  p\n\n[fn:1] x\n\n\n  :NOTE:\na\n ‸ :END:\n"
+  },
+  "around:   | a |⏎⁁a‸⏎b⏎": {
+    "output": "  | a |\n  :NOTE:\na\n ‸ :END:\nb\n"
+  },
+  "around: * A⏎  SCHEDULED: <2024-01-01 Mon>⏎⁁text‸⏎": {
+    "output": "* A\n  SCHEDULED: <2024-01-01 Mon>\n  :NOTE:\ntext\n ‸ :END:\n"
+  },
+  "around: ⁁\ta⏎\tb‸⏎": {
+    "output": ":NOTE:\n\ta\n\tb‸\n:END:\n"
+  },
+  "around:     x⏎⏎⁁a⏎:LOGBOOK:⏎l⏎:END:⏎b‸⏎": {
+    "output": "    x\n\n    :NOTE:\na\n:LOGBOOK:\nl\n:END:\nb‸\n:END:\n"
+  },
+  "around: ‸  a⏎  b⁁⏎": {
+    "output": ":NOTE:\na\nb‸\n:END:\n"
+  },
+  "around:   x⏎‸a⏎b⁁⏎": {
+    "output": "  x\n  :NOTE:\n  a\n  b\n ‸ :END:\n"
+  },
+  "around:   x⏎a⁁a⏎b‸⏎": {
+    "output": "  x\n  :NOTE:\n  aa\nb\n ‸ :END:\n"
+  },
+  "around: - item⏎‸  a⏎  b⁁⏎": {
+    "output": "- item\n:NOTE:\na\nb‸\n:END:\n"
+  },
+  "around with a headline: ‸a⏎* B⁁⏎": {
+    "output": "‸a\n* B\n",
+    "error": "Drawers cannot contain headlines"
+  },
+  "around with a headline: a⏎‸* B⁁⏎": {
+    "output": "a\n‸* B\n",
+    "error": "Drawers cannot contain headlines"
+  },
+  "around with a headline: x⏎‸a⏎⏎* B⏎c⁁⏎": {
+    "output": "x\n‸a\n\n* B\nc\n",
+    "error": "Drawers cannot contain headlines"
+  },
+  "bad name: a‸⏎": {
+    "output": "a‸\n",
+    "error": "Invalid drawer name"
+  },
+  "bad name: ⁁a‸⏎": {
+    "output": "a‸\n",
+    "error": "Invalid drawer name"
+  },
+  "empty name: a‸⏎": {
+    "output": "a‸\n",
+    "error": "Invalid drawer name"
+  },
+  "odd name: a‸⏎": {
+    "output": "a\n:my-drawer_2:\n‸\n:END:\n\n"
+  }
+}

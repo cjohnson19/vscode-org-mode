@@ -84,6 +84,46 @@
                 "title": "Org: Update Clock Total"
             },
             {
+                "command": "org.clockCancel",
+                "title": "Org: Clock Cancel"
+            },
+            {
+                "command": "org.clockGoto",
+                "title": "Org: Clock Goto"
+            },
+            {
+                "command": "org.clockGotoRecent",
+                "title": "Org: Clock Goto Recent Task"
+            },
+            {
+                "command": "org.clockInRecent",
+                "title": "Org: Clock In Recent Task"
+            },
+            {
+                "command": "org.clockInLast",
+                "title": "Org: Clock In Last"
+            },
+            {
+                "command": "org.clockDisplay",
+                "title": "Org: Clock Display"
+            },
+            {
+                "command": "org.clockRemoveOverlays",
+                "title": "Org: Clock Remove Overlays"
+            },
+            {
+                "command": "org.clockTimestampsUp",
+                "title": "Org: Clock Timestamps Up"
+            },
+            {
+                "command": "org.clockTimestampsDown",
+                "title": "Org: Clock Timestamps Down"
+            },
+            {
+                "command": "org.clockMenu",
+                "title": "Org: Clock Menu"
+            },
+            {
                 "command": "org.incrementContext",
                 "title": "Org: Increment Context"
             },
@@ -136,6 +176,34 @@
                 "title": "Org: Cycle Global Visibility"
             },
             {
+                "command": "org.sparseTree",
+                "title": "Org: Sparse Tree"
+            },
+            {
+                "command": "org.occur",
+                "title": "Org: Sparse Tree of Regexp Matches"
+            },
+            {
+                "command": "org.showTodoTree",
+                "title": "Org: Sparse Tree of TODO Entries"
+            },
+            {
+                "command": "org.matchSparseTree",
+                "title": "Org: Sparse Tree of Tags and Property Matches"
+            },
+            {
+                "command": "org.occurNextMatch",
+                "title": "Org: Next Sparse Tree Match"
+            },
+            {
+                "command": "org.occurPreviousMatch",
+                "title": "Org: Previous Sparse Tree Match"
+            },
+            {
+                "command": "org.removeOccurHighlights",
+                "title": "Org: Remove Sparse Tree Highlights"
+            },
+            {
                 "command": "org.setStartupVisibility",
                 "title": "Org: Set Startup Visibility"
             },
@@ -146,6 +214,26 @@
             {
                 "command": "org.todoSelect",
                 "title": "Org: Select TODO State"
+            },
+            {
+                "command": "org.todoWithNote",
+                "title": "Org: Change TODO State With Note"
+            },
+            {
+                "command": "org.todoCancelRepeater",
+                "title": "Org: Change TODO State and Cancel Repeater"
+            },
+            {
+                "command": "org.addNote",
+                "title": "Org: Add Note"
+            },
+            {
+                "command": "org.noteFinish",
+                "title": "Org: Finish Note"
+            },
+            {
+                "command": "org.noteAbort",
+                "title": "Org: Abort Note"
             },
             {
                 "command": "org.todoNextSet",
@@ -460,6 +548,38 @@
                 "title": "Org: Move Subtree Down"
             },
             {
+                "command": "org.markSubtree",
+                "title": "Org: Mark Subtree"
+            },
+            {
+                "command": "org.copySubtree",
+                "title": "Org: Copy Subtree"
+            },
+            {
+                "command": "org.cutSubtree",
+                "title": "Org: Cut Subtree"
+            },
+            {
+                "command": "org.pasteSubtree",
+                "title": "Org: Paste Subtree"
+            },
+            {
+                "command": "org.sort",
+                "title": "Org: Sort"
+            },
+            {
+                "command": "org.insertDrawer",
+                "title": "Org: Insert Drawer"
+            },
+            {
+                "command": "org.toggleHeading",
+                "title": "Org: Toggle Heading"
+            },
+            {
+                "command": "org.toggleItem",
+                "title": "Org: Toggle Item"
+            },
+            {
                 "command": "org.nextVisibleHeading",
                 "title": "Org: Next Visible Heading"
             },
@@ -524,6 +644,14 @@
                 "title": "Org: List Repair"
             },
             {
+                "command": "org.cycleListBullet",
+                "title": "Org: Cycle List Bullet"
+            },
+            {
+                "command": "org.cycleListBulletBackward",
+                "title": "Org: Cycle List Bullet Backward"
+            },
+            {
                 "command": "org.tableAlign",
                 "title": "Org: Align Table"
             },
@@ -586,6 +714,34 @@
             {
                 "command": "org.tableHlineAndMove",
                 "title": "Org: Insert Table Horizontal Line And Move"
+            },
+            {
+                "command": "org.tableRecalculateLine",
+                "title": "Org: Recalculate Table Line"
+            },
+            {
+                "command": "org.tableRecalculate",
+                "title": "Org: Recalculate Table"
+            },
+            {
+                "command": "org.tableIterate",
+                "title": "Org: Iterate Table"
+            },
+            {
+                "command": "org.tableRecalculateBufferTables",
+                "title": "Org: Recalculate Buffer Tables"
+            },
+            {
+                "command": "org.tableIterateBufferTables",
+                "title": "Org: Iterate Buffer Tables"
+            },
+            {
+                "command": "org.tableRotateRecalcMarks",
+                "title": "Org: Rotate Table Recalculation Marks"
+            },
+            {
+                "command": "org.tableSum",
+                "title": "Org: Sum Table Column Or Rectangle"
             },
             {
                 "command": "org.tab",
@@ -656,8 +812,16 @@
                 "title": "Org: Shift Right"
             },
             {
+                "command": "org.ctrlCMinus",
+                "title": "Org: Ctrl-C Minus"
+            },
+            {
                 "command": "org.ctrlCCtrlC",
                 "title": "Org: Ctrl-C Ctrl-C"
+            },
+            {
+                "command": "org.ctrlCStar",
+                "title": "Org: Ctrl-C Star"
             },
             {
                 "command": "org.babelExecuteSrcBlock",
@@ -714,6 +878,26 @@
             {
                 "command": "org.exportHtmlToBuffer",
                 "title": "Org: Export To HTML Buffer"
+            },
+            {
+                "command": "org.exportMarkdownToFile",
+                "title": "Org: Export To Markdown File"
+            },
+            {
+                "command": "org.exportMarkdownToFileAndOpen",
+                "title": "Org: Export To Markdown File And Open"
+            },
+            {
+                "command": "org.exportMarkdownToBuffer",
+                "title": "Org: Export To Markdown Buffer"
+            },
+            {
+                "command": "org.exportAsciiToFile",
+                "title": "Org: Export To Plain Text File"
+            },
+            {
+                "command": "org.exportAsciiToBuffer",
+                "title": "Org: Export To Plain Text Buffer"
             }
         ],
         "languages": [
@@ -771,20 +955,75 @@
                     ],
                     "description": "TODO keywords in the order they cycle, written as on a #+TODO: line: \"|\" separates the states that count as done (without it the last keyword is the done state), and \"WAIT(w)\" gives a keyword a selection key. A file's own #+TODO: lines take precedence."
                 },
-                "org.addLeftZero": {
-                    "type": "boolean",
+                "org.clockIntoDrawer": {
+                    "type": [
+                        "boolean",
+                        "integer",
+                        "string"
+                    ],
                     "default": true,
-                    "description": "Add left zero to single-digit dates and months."
+                    "description": "Where an entry's CLOCK lines go. true puts them in the LOGBOOK drawer, or in the drawer org.logIntoDrawer names; a name puts them in a drawer of that name; a number makes the drawer once the entry has that many clock lines; false leaves them under the heading. An entry's CLOCK_INTO_DRAWER property takes precedence."
                 },
-                "org.clockInOutSeparator": {
-                    "type": "string",
-                    "default": "--",
-                    "description": "Clock in and clock out separator"
+                "org.clockOutRemoveZeroTimeClocks": {
+                    "type": "boolean",
+                    "default": false,
+                    "description": "On clocking out, remove the CLOCK line when no time was spent."
                 },
-                "org.clockTotalSeparator": {
+                "org.clockOutWhenDone": {
+                    "type": [
+                        "boolean",
+                        "array"
+                    ],
+                    "items": {
+                        "type": "string"
+                    },
+                    "default": true,
+                    "description": "Stop the clock when the entry it runs on moves to a done state, or to one of the TODO keywords listed here."
+                },
+                "org.clockInSwitchToState": {
                     "type": "string",
-                    "default": " =>  ",
-                    "description": "Clock total separator"
+                    "default": "",
+                    "description": "The TODO keyword an entry moves to when the clock starts on it; empty leaves the state alone."
+                },
+                "org.clockOutSwitchToState": {
+                    "type": "string",
+                    "default": "",
+                    "description": "The TODO keyword an entry moves to when its clock is stopped; empty leaves the state alone."
+                },
+                "org.clockDisplayDefaultRange": {
+                    "type": "string",
+                    "enum": [
+                        "today",
+                        "yesterday",
+                        "thisweek",
+                        "lastweek",
+                        "thismonth",
+                        "lastmonth",
+                        "thisyear",
+                        "lastyear",
+                        "untilnow",
+                        "all"
+                    ],
+                    "default": "thisyear",
+                    "description": "The time that counts when clocked totals are shown on the headings."
+                },
+                "org.clockHistoryLength": {
+                    "type": "integer",
+                    "default": 5,
+                    "minimum": 1,
+                    "description": "How many recently clocked tasks are remembered, to clock in on again or go to."
+                },
+                "org.clockModeLineTotal": {
+                    "type": "string",
+                    "enum": [
+                        "auto",
+                        "all",
+                        "today",
+                        "repeat",
+                        "current"
+                    ],
+                    "default": "auto",
+                    "description": "What the clock in the status bar adds to the running time: every clock of the task (all), those of today, those since the task last repeated, or nothing (current). auto means since the last repeat for a repeating task and all otherwise. An entry's CLOCK_MODELINE_TOTAL property takes precedence."
                 },
                 "org.externalLinkSchemes": {
                     "type": "array",
@@ -799,6 +1038,29 @@
                         "doi"
                     ],
                     "description": "Non-URL link schemes (no `://`) that should be opened externally instead of treated as in-document search text. URL-shaped links (`scheme://…`) are always external and don't need to be listed."
+                },
+                "org.showContextDetail": {
+                    "type": "string",
+                    "enum": [
+                        "minimal",
+                        "local",
+                        "ancestors",
+                        "ancestors-full",
+                        "lineage",
+                        "tree",
+                        "canonical"
+                    ],
+                    "enumDescriptions": [
+                        "The heading, and its entry when the match is in it.",
+                        "The heading, its entry and the next heading.",
+                        "Like minimal, with the headings above.",
+                        "The whole subtree and the headings above.",
+                        "Like ancestors, with the headings next to the match's own and the first heading below it.",
+                        "Like ancestors, with the headings right below each heading shown.",
+                        "Like tree, with the entries of the headings above."
+                    ],
+                    "default": "ancestors",
+                    "description": "How much of the outline a sparse tree shows around each match, as `org-fold-show-context-detail` does."
                 },
                 "org.startupFolded": {
                     "type": "string",
@@ -836,7 +1098,63 @@
                         "note"
                     ],
                     "default": "none",
-                    "description": "What to record when a task moves to a done state: \"time\" adds a CLOSED timestamp under the heading. \"note\" does the same; closing notes are not supported yet. A file's #+STARTUP: logdone or nologdone takes precedence."
+                    "description": "What to record when a task moves to a done state: \"time\" adds a CLOSED timestamp under the heading, and \"note\" also asks for a closing note. An entry's LOGGING property and a file's #+STARTUP: logdone, lognotedone or nologdone take precedence."
+                },
+                "org.logRepeat": {
+                    "type": "string",
+                    "enum": [
+                        "none",
+                        "time",
+                        "note"
+                    ],
+                    "default": "time",
+                    "description": "What to log when a repeating task is marked done and starts over: \"time\" adds a line with the state and the time, and \"note\" also asks for a note. Both record the time in the LAST_REPEAT property. An entry's LOGGING property and a file's #+STARTUP: logrepeat, lognoterepeat or nologrepeat take precedence."
+                },
+                "org.logReschedule": {
+                    "type": "string",
+                    "enum": [
+                        "none",
+                        "time",
+                        "note"
+                    ],
+                    "default": "none",
+                    "description": "What to log when a scheduled date is changed or removed: \"time\" adds a line with the old date, and \"note\" also asks for a note. A file's #+STARTUP: logreschedule, lognotereschedule or nologreschedule takes precedence."
+                },
+                "org.logRedeadline": {
+                    "type": "string",
+                    "enum": [
+                        "none",
+                        "time",
+                        "note"
+                    ],
+                    "default": "none",
+                    "description": "What to log when a deadline is changed or removed: \"time\" adds a line with the old date, and \"note\" also asks for a note. A file's #+STARTUP: logredeadline, lognoteredeadline or nologredeadline takes precedence."
+                },
+                "org.logNoteClockOut": {
+                    "type": "boolean",
+                    "default": false,
+                    "description": "Ask for a note on the work done when the clock is stopped. A file's #+STARTUP: lognoteclock-out or nolognoteclock-out takes precedence."
+                },
+                "org.todoRepeatToState": {
+                    "type": [
+                        "boolean",
+                        "string"
+                    ],
+                    "default": false,
+                    "description": "The state a repeating task goes back to when it is marked done: false for the first state of its sequence, true for the state it had, or a TODO keyword. An entry's REPEAT_TO_STATE property takes precedence."
+                },
+                "org.logIntoDrawer": {
+                    "type": [
+                        "boolean",
+                        "string"
+                    ],
+                    "default": false,
+                    "description": "The drawer an entry's log lines go in: true for LOGBOOK, or a drawer name; false puts them under the heading. An entry's LOG_INTO_DRAWER property and a file's #+STARTUP: logdrawer or nologdrawer take precedence."
+                },
+                "org.logStatesOrderReversed": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Put a new log line above the older ones. A file's #+STARTUP: logstatesreversed or nologstatesreversed takes precedence."
                 },
                 "org.useFastTodoSelection": {
                     "type": "boolean",
@@ -1195,6 +1513,30 @@
                     "default": true,
                     "description": "Whether moving to the next table field skips horizontal lines."
                 },
+                "org.tableDurationCustomFormat": {
+                    "enum": [
+                        "seconds",
+                        "minutes",
+                        "hours",
+                        "days",
+                        "hh:mm"
+                    ],
+                    "default": "hours",
+                    "description": "How a table formula with the `t` flag writes a duration: as a number of seconds, minutes, hours or days, or as hours and minutes."
+                },
+                "org.tableDurationHourZeroPadding": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Whether a table formula writes the hours of a duration with two digits, 08:32:34 rather than 8:32:34."
+                },
+                "org.tableFormulaConstants": {
+                    "type": "object",
+                    "additionalProperties": {
+                        "type": "string"
+                    },
+                    "default": {},
+                    "description": "Constants for table formulas, by name: `{\"c\": \"299792458.\"}` lets a formula say `$c`. A `#+CONSTANTS:` line in the file comes first."
+                },
                 "org.supportShiftSelect": {
                     "enum": [
                         false,
@@ -1253,6 +1595,43 @@
                     "type": "string",
                     "default": "",
                     "description": "Export options for every document, written as on an #+OPTIONS line (for example \"toc:nil num:nil\"). A document overrides them with its own lines."
+                },
+                "org.exportMarkdownHeadlineStyle": {
+                    "type": "string",
+                    "enum": [
+                        "atx",
+                        "setext",
+                        "mixed"
+                    ],
+                    "default": "atx",
+                    "description": "How Markdown export writes headings: \"atx\" with number signs, \"setext\" underlined for the first two levels and as list items below, \"mixed\" underlined for the first two levels and with number signs below (org-md-headline-style)."
+                },
+                "org.exportMarkdownToplevelHlevel": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "default": 1,
+                    "description": "Heading level Markdown export gives the top-level headings of a document (org-md-toplevel-hlevel)."
+                },
+                "org.exportAsciiCharset": {
+                    "type": "string",
+                    "enum": [
+                        "ascii",
+                        "latin1",
+                        "utf-8"
+                    ],
+                    "default": "ascii",
+                    "description": "Characters plain text export may use when the export does not say: only ASCII, Latin-1, or all of Unicode with box-drawing rules and typographic quotes (org-ascii-charset). The dispatcher entries name their charset themselves."
+                },
+                "org.exportAsciiTextWidth": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "default": 72,
+                    "description": "Columns plain text export fills text to, margins included (org-ascii-text-width)."
+                },
+                "org.exportAsciiLinksToNotes": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Whether plain text export lists the destinations of described links after each section instead of writing them in the text (org-ascii-links-to-notes)."
                 }
             }
         },
@@ -1314,6 +1693,36 @@
                 "when": "editorLangId == 'org'"
             },
             {
+                "command": "org.clockCancel",
+                "key": "ctrl+alt+o ctrl+x ctrl+q",
+                "when": "editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockGoto",
+                "key": "ctrl+alt+o ctrl+x ctrl+j",
+                "when": "editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockInLast",
+                "key": "ctrl+alt+o ctrl+x ctrl+x",
+                "when": "editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockDisplay",
+                "key": "ctrl+alt+o ctrl+x ctrl+d",
+                "when": "editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockTimestampsUp",
+                "key": "ctrl+shift+up",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atClock && org.atTimestamp && !editorHasSelection"
+            },
+            {
+                "command": "org.clockTimestampsDown",
+                "key": "ctrl+shift+down",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atClock && org.atTimestamp && !editorHasSelection"
+            },
+            {
                 "command": "org.bold",
                 "key": "ctrl+alt+o b",
                 "when": "editorLangId == 'org'"
@@ -1346,27 +1755,27 @@
             {
                 "command": "org.tab",
                 "key": "tab",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atTable && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible"
             },
             {
                 "command": "org.tab",
                 "key": "tab",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible"
             },
             {
                 "command": "org.tab",
                 "key": "tab",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atFoldable && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atFoldable && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible"
             },
             {
                 "command": "org.shiftTab",
                 "key": "shift+tab",
-                "when": "editorTextFocus && editorLangId == 'org' && !org.atSrcBody && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && !org.atSrcBody && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible"
             },
             {
                 "command": "org.return",
                 "key": "enter",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atTable && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible"
             },
             {
                 "command": "org.metaReturn",
@@ -1491,52 +1900,72 @@
             {
                 "command": "org.shiftUp",
                 "key": "shift+up",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atTimestamp && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTimestamp"
             },
             {
                 "command": "org.shiftUp",
                 "key": "shift+up",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && config.org.supportShiftSelect != 'always' && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && config.org.supportShiftSelect != 'always'"
             },
             {
                 "command": "org.shiftUp",
                 "key": "shift+up",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atItemLine && !config.org.supportShiftSelect && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atItemLine && !config.org.supportShiftSelect"
             },
             {
                 "command": "org.shiftDown",
                 "key": "shift+down",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atTimestamp && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTimestamp"
             },
             {
                 "command": "org.shiftDown",
                 "key": "shift+down",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && config.org.supportShiftSelect != 'always' && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && config.org.supportShiftSelect != 'always'"
             },
             {
                 "command": "org.shiftDown",
                 "key": "shift+down",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atItemLine && !config.org.supportShiftSelect && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atItemLine && !config.org.supportShiftSelect"
             },
             {
                 "command": "org.shiftLeft",
                 "key": "shift+left",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atTimestamp && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTimestamp"
             },
             {
                 "command": "org.shiftLeft",
                 "key": "shift+left",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && config.org.supportShiftSelect != 'always' && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && config.org.supportShiftSelect != 'always'"
+            },
+            {
+                "command": "org.shiftLeft",
+                "key": "shift+left",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atItemBullet && config.org.supportShiftSelect != 'always'"
+            },
+            {
+                "command": "org.shiftLeft",
+                "key": "shift+left",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atItemLine && !config.org.supportShiftSelect"
             },
             {
                 "command": "org.shiftRight",
                 "key": "shift+right",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atTimestamp && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTimestamp"
             },
             {
                 "command": "org.shiftRight",
                 "key": "shift+right",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && config.org.supportShiftSelect != 'always' && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && config.org.supportShiftSelect != 'always'"
+            },
+            {
+                "command": "org.shiftRight",
+                "key": "shift+right",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atItemBullet && config.org.supportShiftSelect != 'always'"
+            },
+            {
+                "command": "org.shiftRight",
+                "key": "shift+right",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atItemLine && !config.org.supportShiftSelect"
             },
             {
                 "command": "org.cycleAgendaFiles",
@@ -1582,6 +2011,26 @@
                 "command": "org.todo",
                 "mac": "ctrl+c ctrl+t",
                 "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.addNote",
+                "key": "ctrl+alt+o ctrl+z",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.addNote",
+                "mac": "ctrl+c ctrl+z",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.noteAbort",
+                "key": "ctrl+alt+o ctrl+k",
+                "when": "editorTextFocus && editorLangId == 'org' && org.noteActive"
+            },
+            {
+                "command": "org.noteAbort",
+                "mac": "ctrl+c ctrl+k",
+                "when": "editorTextFocus && editorLangId == 'org' && org.noteActive"
             },
             {
                 "command": "org.schedule",
@@ -1704,6 +2153,66 @@
                 "when": "editorTextFocus && editorLangId == 'org'"
             },
             {
+                "command": "org.markSubtree",
+                "key": "ctrl+alt+o shift+2",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.markSubtree",
+                "mac": "ctrl+c shift+2",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.copySubtree",
+                "key": "ctrl+alt+o ctrl+x alt+w",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.copySubtree",
+                "mac": "ctrl+c ctrl+x alt+w",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.cutSubtree",
+                "key": "ctrl+alt+o ctrl+x ctrl+w",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.cutSubtree",
+                "mac": "ctrl+c ctrl+x ctrl+w",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.pasteSubtree",
+                "key": "ctrl+alt+o ctrl+x ctrl+y",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.pasteSubtree",
+                "mac": "ctrl+c ctrl+x ctrl+y",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.sort",
+                "key": "ctrl+alt+o shift+6",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.sort",
+                "mac": "ctrl+c shift+6",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.insertDrawer",
+                "key": "ctrl+alt+o ctrl+x d",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.insertDrawer",
+                "mac": "ctrl+c ctrl+x d",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
                 "command": "org.insertLink",
                 "key": "ctrl+alt+o ctrl+l",
                 "when": "editorTextFocus && editorLangId == 'org'"
@@ -1784,6 +2293,36 @@
                 "when": "editorTextFocus && editorLangId == 'org'"
             },
             {
+                "command": "org.sparseTree",
+                "key": "ctrl+alt+o /",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.sparseTree",
+                "mac": "ctrl+c /",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.matchSparseTree",
+                "key": "ctrl+alt+o \\",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.matchSparseTree",
+                "mac": "ctrl+c \\",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.occurNextMatch",
+                "key": "alt+g n",
+                "when": "editorTextFocus && editorLangId == 'org' && org.sparseTreeActive"
+            },
+            {
+                "command": "org.occurPreviousMatch",
+                "key": "alt+g p",
+                "when": "editorTextFocus && editorLangId == 'org' && org.sparseTreeActive"
+            },
+            {
                 "command": "org.clockin",
                 "mac": "ctrl+c ctrl+x ctrl+i",
                 "when": "editorTextFocus && editorLangId == 'org'"
@@ -1796,6 +2335,26 @@
             {
                 "command": "org.updateclock",
                 "mac": "ctrl+c ctrl+y",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockCancel",
+                "mac": "ctrl+c ctrl+x ctrl+q",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockGoto",
+                "mac": "ctrl+c ctrl+x ctrl+j",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockInLast",
+                "mac": "ctrl+c ctrl+x ctrl+x",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.clockDisplay",
+                "mac": "ctrl+c ctrl+x ctrl+d",
                 "when": "editorTextFocus && editorLangId == 'org'"
             },
             {
@@ -1819,6 +2378,16 @@
                 "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
             },
             {
+                "command": "org.ctrlCMinus",
+                "key": "ctrl+alt+o -",
+                "when": "editorTextFocus && editorLangId == 'org' && !org.atTable"
+            },
+            {
+                "command": "org.ctrlCMinus",
+                "mac": "ctrl+c -",
+                "when": "editorTextFocus && editorLangId == 'org' && !org.atTable"
+            },
+            {
                 "command": "org.tableHlineAndMove",
                 "key": "ctrl+alt+o enter",
                 "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
@@ -1826,6 +2395,31 @@
             {
                 "command": "org.tableHlineAndMove",
                 "mac": "ctrl+c enter",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
+            },
+            {
+                "command": "org.ctrlCStar",
+                "key": "ctrl+alt+o shift+8",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.ctrlCStar",
+                "mac": "ctrl+c shift+8",
+                "when": "editorTextFocus && editorLangId == 'org'"
+            },
+            {
+                "command": "org.tableRotateRecalcMarks",
+                "key": "ctrl+shift+3",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
+            },
+            {
+                "command": "org.tableSum",
+                "key": "ctrl+alt+o shift+=",
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
+            },
+            {
+                "command": "org.tableSum",
+                "mac": "ctrl+c shift+=",
                 "when": "editorTextFocus && editorLangId == 'org' && org.atTable"
             },
             {
@@ -2201,6 +2795,14 @@
         "menus": {
             "commandPalette": [
                 {
+                    "command": "org.noteFinish",
+                    "when": "org.noteActive"
+                },
+                {
+                    "command": "org.noteAbort",
+                    "when": "org.noteActive"
+                },
+                {
                     "command": "org.agendaRedo",
                     "when": "editorLangId == 'org-agenda'"
                 },
@@ -2323,6 +2925,7 @@
         "fix": "eslint --fix src --ext .ts",
         "test": "npm run compile && vscode-test",
         "test-core": "npm run compile && mocha --ui tdd \"out/test/core/**/*.test.js\"",
+        "test-keys": "npm run compile && mocha --ui tdd --exit \"out/test/ui/**/*.ui.js\"",
         "generate-syntax": "node syntaxes/populate-syntax.js",
         "generate-oracle": "node scripts/org-element-oracle.js generate",
         "diff-oracle": "npm run compile && node scripts/org-element-oracle.js diff",
@@ -2342,6 +2945,7 @@
         "codecov": "^3.1.0",
         "eslint": "^8.57.0",
         "mocha": "^6.0.1",
+        "playwright-core": "^1.66.1",
         "typescript": "^5.4.3",
         "vscode-coverage-test-runner": "^1.0.0",
         "vscode-test": "^1.6.1",

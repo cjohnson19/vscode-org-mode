@@ -186,6 +186,32 @@ const repairInputs = [
   "1) a\n1) b‸\n",
   "- a\n  text\n * b‸\n   text\n"
 ];
+const bulletInputs = [
+  ...["-", "+", "1.", "1)", "3)", "[@4]"].map((bullet) =>
+    bullet === "[@4]" ? "4. [@4] a‸\n5. b\n" : `${bullet} a\n${bullet} b‸\n`),
+  ...["-", "+", "*", "1.", "1)"].map((bullet) => `text\n  ${bullet} a‸\n    more\n  ${bullet} b\n`),
+  "- a\n  - b‸\n    body\n    - c\n- d\n",
+  "- a‸\n  - b\n    body\n    1. c\n- d\n",
+  "- t :: a\n- u :: b‸\n",
+  "- t :: a\n- plain‸\n",
+  "  * t :: a‸\n",
+  "- term :: a\n- other term :: b‸\n",
+  "- term :: a\n- plain‸\n",
+  "  + [ ] term ::‸\n",
+  "+ term :: a\n+ u :: b‸\n",
+  "‸- a\n- b\n",
+  "+‸ a\n+ b\n",
+  "1‸. a\n2. b\n",
+  "10‸. [@10] a\n11. b\n",
+  " ‸ - a\n",
+  "-   a‸b\n-   c\n",
+  "- ‸\n",
+  "-‸",
+  "- [ ] a‸\n- [X] b\n",
+  "8. [@8] a‸\n9. b\n   more\n10. c\n    more\n",
+  "- a\n  body‸\n",
+  "text‸\n",
+];
 const blankVar = (value) => ({ "org-blank-before-new-entry": `'((heading . auto) (plain-list-item . ${value}))` });
 const g = (label, command, form, inputs, extra = {}) => ({ label, command, form, inputs, ...extra });
 module.exports = [
@@ -203,5 +229,7 @@ module.exports = [
   g("M-S-LEFT", "outdentItemTree", "(org-outdent-item-tree)", shiftInputs),
   g("S-DOWN", "nextItem", "(org-next-item)", motionInputs),
   g("S-UP", "previousItem", "(org-previous-item)", motionInputs),
+  g("C-c -", "cycleBulletForward", "(org-cycle-list-bullet)", bulletInputs),
+  g("C-c - back", "cycleBulletBackward", "(org-cycle-list-bullet 'previous)", bulletInputs),
   g("repair", "repairList", "(org-list-repair)", repairInputs)
 ];

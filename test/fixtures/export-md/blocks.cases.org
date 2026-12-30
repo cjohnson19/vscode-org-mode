@@ -1,0 +1,179 @@
+=== source block
+#+OPTIONS: toc:nil
+#+begin_src python
+def f():
+    return `1`
+
+#+end_src
+=== source block with numbers and references
+#+OPTIONS: toc:nil
+#+begin_src emacs-lisp -n -r
+(save-excursion                 (ref:sc)
+   (goto-char (point-min))      (ref:jump)
+#+end_src
+#+begin_src emacs-lisp +n 10
+(more)
+#+end_src
+=== source block labels kept
+#+OPTIONS: toc:nil
+#+begin_src emacs-lisp -n -k -r
+(one)   (ref:a)
+(two)
+#+end_src
+=== coderef links break
+#+OPTIONS: toc:nil broken-links:mark
+#+begin_src emacs-lisp -r
+(one)   (ref:a)
+#+end_src
+See [[(a)]] and [[(a)][line (a)]].
+=== example blocks and fixed width
+#+OPTIONS: toc:nil
+#+begin_example
+  indented
+    more
+#+end_example
+
+: fixed
+:   width
+=== example block in a list
+#+OPTIONS: toc:nil
+- Item
+  #+begin_example
+  code
+  #+end_example
+  After.
+- Next
+=== quote block
+#+OPTIONS: toc:nil
+#+begin_quote
+A quote
+on two lines.
+
+With a second paragraph.
+#+end_quote
+After.
+=== nested quote blocks
+#+OPTIONS: toc:nil
+#+begin_quote
+Outer.
+#+begin_quote
+Inner.
+#+end_quote
+#+end_quote
+=== quote with a list and code
+#+OPTIONS: toc:nil
+#+begin_quote
+- one
+- two
+
+#+begin_src sh
+echo
+#+end_src
+#+end_quote
+=== verse center and special blocks
+#+OPTIONS: toc:nil
+#+begin_verse
+Roses are red
+   Violets *are* blue
+#+end_verse
+
+#+begin_center
+Centered /text/.
+#+end_center
+
+#+begin_note
+A *note* with `backquote`.
+#+end_note
+=== table
+#+OPTIONS: toc:nil
+#+CAPTION: Caption with *bold*
+#+NAME: tab
+| Name   | Value |
+|--------+-------|
+| a_b    |     1 |
+| *bold* |     2 |
+
+See [[tab]].
+=== drawers and dynamic blocks
+#+OPTIONS: toc:nil
+:NOTE:
+Inside the drawer.
+:END:
+
+#+BEGIN: clocktable
+| a |
+#+END:
+=== unordered list
+#+OPTIONS: toc:nil
+- one
+- two
+  continued
+- three
+
+  second paragraph
+=== ordered list
+#+OPTIONS: toc:nil
+1. one
+2. two
+10. [@10] ten
+11. eleven
+=== ordered list with parentheses and letters
+#+OPTIONS: toc:nil
+1) one
+2) two
+   a. inner
+   b. inner two
+=== descriptive list and checkboxes
+#+OPTIONS: toc:nil
+- term :: definition
+- [X] done :: checked term
+- [ ] todo
+- [-] partial
+- *bold term* :: with `mark`
+=== nested lists
+#+OPTIONS: toc:nil
+- one
+  - inner one
+  - inner two
+    1. deep
+- two
+
+  - after a paragraph
+  - more
+
+  trailing paragraph
+- three
+  - last sublist
+=== list item with blocks
+#+OPTIONS: toc:nil
+1. First
+
+   #+begin_src sh
+   echo one
+   #+end_src
+
+2. Second
+   #+begin_quote
+   Quoted.
+   #+end_quote
+=== list with a wide number
+#+OPTIONS: toc:nil
+99. [@99] ninety-nine
+100. hundred
+1000. [@1000] thousand
+=== empty item
+#+OPTIONS: toc:nil
+- 
+- two
+=== paragraphs are separated by one blank line
+#+OPTIONS: toc:nil
+One.
+Two after one line.
+
+
+
+Three after three.
+#+begin_example
+x
+#+end_example
+Four.

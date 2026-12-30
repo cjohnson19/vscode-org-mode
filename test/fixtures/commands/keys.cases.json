@@ -450,6 +450,54 @@
     }
   },
   {
+    "name": "S-LEFT: item bullet",
+    "command": "shiftLeft",
+    "form": "(org-shiftleft)",
+    "input": "‸- a\n- b\n",
+    "vars": {
+      "org-support-shift-select": "t"
+    },
+    "config": {
+      "supportShiftSelect": true
+    }
+  },
+  {
+    "name": "S-LEFT: indented item bullet",
+    "command": "shiftLeft",
+    "form": "(org-shiftleft)",
+    "input": "text\n  ‸+ a\n",
+    "vars": {
+      "org-support-shift-select": "t"
+    },
+    "config": {
+      "supportShiftSelect": true
+    }
+  },
+  {
+    "name": "S-LEFT: item, shift select off",
+    "command": "shiftLeft",
+    "form": "(org-shiftleft)",
+    "input": "- a\n- b‸\n",
+    "vars": {
+      "org-support-shift-select": "nil"
+    },
+    "config": {
+      "supportShiftSelect": false
+    }
+  },
+  {
+    "name": "S-LEFT: item body, shift select off",
+    "command": "shiftLeft",
+    "form": "(org-shiftleft)",
+    "input": "- <2026-12-28 Mon> a‸\n",
+    "vars": {
+      "org-support-shift-select": "nil"
+    },
+    "config": {
+      "supportShiftSelect": false
+    }
+  },
+  {
     "name": "S-RIGHT: timestamp",
     "command": "shiftRight",
     "form": "(org-shiftright)",
@@ -502,6 +550,54 @@
     "config": {
       "supportShiftSelect": true
     }
+  },
+  {
+    "name": "S-RIGHT: item bullet",
+    "command": "shiftRight",
+    "form": "(org-shiftright)",
+    "input": "1‸. a\n2. b\n",
+    "vars": {
+      "org-support-shift-select": "t"
+    },
+    "config": {
+      "supportShiftSelect": true
+    }
+  },
+  {
+    "name": "S-RIGHT: item, shift select off",
+    "command": "shiftRight",
+    "form": "(org-shiftright)",
+    "input": "- a\n- b‸\n",
+    "vars": {
+      "org-support-shift-select": "nil"
+    },
+    "config": {
+      "supportShiftSelect": false
+    }
+  },
+  {
+    "name": "C-c -: table",
+    "command": "ctrlCMinus",
+    "form": "(org-ctrl-c-minus)",
+    "input": "| a‸ | b |\n"
+  },
+  {
+    "name": "C-c -: table in an item",
+    "command": "ctrlCMinus",
+    "form": "(org-ctrl-c-minus)",
+    "input": "- a\n  | x‸ | y |\n"
+  },
+  {
+    "name": "C-c -: item",
+    "command": "ctrlCMinus",
+    "form": "(org-ctrl-c-minus)",
+    "input": "- a‸\n- b\n"
+  },
+  {
+    "name": "C-c -: numbered item",
+    "command": "ctrlCMinus",
+    "form": "(org-ctrl-c-minus)",
+    "input": "1. a\n2. b‸\n"
   },
   {
     "name": "C-c C-c: unchecked box",

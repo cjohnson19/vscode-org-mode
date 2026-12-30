@@ -1,0 +1,107 @@
+{
+  "unordered list": {
+    "ascii": "- one\n- two continued on a second line\n- three\n\n  second paragraph\n",
+    "latin1": "- one\n- two continued on a second line\n- three\n\n  second paragraph\n",
+    "utf-8": "• one\n• two continued on a second line\n• three\n\n  second paragraph\n"
+  },
+  "bullets of an unordered list": {
+    "ascii": "- minus\n+ plus\n\nText.\n\n* star\n* star again\n",
+    "latin1": "- minus\n+ plus\n\nText.\n\n* star\n* star again\n",
+    "utf-8": "• minus\n⁃ plus\n\nText.\n\n‣ star\n‣ star again\n"
+  },
+  "ordered list": {
+    "ascii": "1. one\n2. two\n3. three\n",
+    "latin1": "1. one\n2. two\n3. three\n",
+    "utf-8": "1. one\n2. two\n3. three\n"
+  },
+  "ordered list with parentheses": {
+    "ascii": "1) one\n2) two\n",
+    "latin1": "1) one\n2) two\n",
+    "utf-8": "1) one\n2) two\n"
+  },
+  "ordered list is renumbered": {
+    "ascii": "1. three\n2. one\n3. seven\n",
+    "latin1": "1. three\n2. one\n3. seven\n",
+    "utf-8": "1. three\n2. one\n3. seven\n"
+  },
+  "ordered list with counters": {
+    "ascii": "1. one\n5. five\n6. six\n20. twenty\n21. twenty-one\n",
+    "latin1": "1. one\n5. five\n6. six\n20. twenty\n21. twenty-one\n",
+    "utf-8": "1. one\n5. five\n6. six\n20. twenty\n21. twenty-one\n"
+  },
+  "alphabetical list": {
+    "ascii": "a. first b. second\n",
+    "latin1": "a. first b. second\n",
+    "utf-8": "a. first b. second\n"
+  },
+  "wide numbers": {
+    "ascii": "9. nine\n10. ten is long enough to be broken over more than one line, and the\n    next lines line up under it.\n11. eleven\n",
+    "latin1": "9. nine\n10. ten is long enough to be broken over more than one line, and the\n    next lines line up under it.\n11. eleven\n",
+    "utf-8": "9. nine\n10. ten is long enough to be broken over more than one line, and the\n    next lines line up under it.\n11. eleven\n"
+  },
+  "two blanks after the bullet": {
+    "ascii": "- wide\n1. number\n",
+    "latin1": "- wide\n1. number\n",
+    "utf-8": "• wide\n1. number\n"
+  },
+  "nested lists": {
+    "ascii": "- one\n  - inner one\n  - inner two\n    1. deep\n    2. deeper item that is long enough to be broken over more than one\n       line at this depth of nesting.\n- two\n\n  - after a paragraph\n  - more\n\n  trailing paragraph\n- three\n  - last sublist\n",
+    "latin1": "- one\n  - inner one\n  - inner two\n    1. deep\n    2. deeper item that is long enough to be broken over more than one\n       line at this depth of nesting.\n- two\n\n  - after a paragraph\n  - more\n\n  trailing paragraph\n- three\n  - last sublist\n",
+    "utf-8": "• one\n  • inner one\n  • inner two\n    1. deep\n    2. deeper item that is long enough to be broken over more than one\n       line at this depth of nesting.\n• two\n\n  • after a paragraph\n  • more\n\n  trailing paragraph\n• three\n  • last sublist\n"
+  },
+  "checkboxes": {
+    "ascii": "- [X] done\n- [ ] todo\n- [-] partial\n  - [X] inner done\n  - [ ] inner todo\n1. [X] numbered and checked, long enough to be broken over more than one\n   line so the lines line up.\n",
+    "latin1": "- [X] done\n- [ ] todo\n- [-] partial\n  - [X] inner done\n  - [ ] inner todo\n1. [X] numbered and checked, long enough to be broken over more than one\n   line so the lines line up.\n",
+    "utf-8": "• ☑ done\n• ☐ todo\n• ☒ partial\n  • ☑ inner done\n  • ☐ inner todo\n1. ☑ numbered and checked, long enough to be broken over more than one\n   line so the lines line up.\n"
+  },
+  "description list": {
+    "ascii": "term\n      definition\nanother term\n      a definition that is long enough to be broken over more than one\n      line of the list.\n*bold term*\n      with `code'\nno description\n\nterm with [a link]\n      text\n\n\n[a link] <https://orgmode.org>\n",
+    "latin1": "term\n      definition\nanother term\n      a definition that is long enough to be broken over more than one\n      line of the list.\n*bold term*\n      with `code'\nno description\n\nterm with [a link]\n      text\n\n\n[a link] <https://orgmode.org>\n",
+    "utf-8": "term\n      definition\nanother term\n      a definition that is long enough to be broken over more than one\n      line of the list.\n*bold term*\n      with `code'\nno description\n\nterm with [a link]\n      text\n\n\n[a link] <https://orgmode.org>\n"
+  },
+  "description list with checkboxes": {
+    "ascii": "[X] done[X] \n      checked term\n[ ] todo[ ] \n      unchecked\n",
+    "latin1": "[X] done[X] \n      checked term\n[ ] todo[ ] \n      unchecked\n",
+    "utf-8": "☑ done☑ \n      checked term\n☐ todo☐ \n      unchecked\n"
+  },
+  "description with more than a paragraph": {
+    "ascii": "term\n      first paragraph\n\n      second paragraph\nother\n      ,----\n      | code\n      `----\nlist\n      - inner\n",
+    "latin1": "term\n      first paragraph\n\n      second paragraph\nother\n      ,----\n      | code\n      `----\nlist\n      - inner\n",
+    "utf-8": "term\n      first paragraph\n\n      second paragraph\nother\n      ┌────\n      │ code\n      └────\nlist\n      • inner\n"
+  },
+  "item that starts with a block": {
+    "ascii": "- \n  ,----\n  | code\n  `----\n- #+begin_quote quoted #+end_quote\n1. | a | b |\n",
+    "latin1": "- \n  ,----\n  | code\n  `----\n- #+begin_quote quoted #+end_quote\n1. | a | b |\n",
+    "utf-8": "• \n  ┌────\n  │ code\n  └────\n• #+begin_quote quoted #+end_quote\n1. | a | b |\n"
+  },
+  "empty items": {
+    "ascii": "- \n\n- two\n1. \n",
+    "latin1": "- \n\n- two\n1. \n",
+    "utf-8": "• \n\n• two\n1. \n"
+  },
+  "item with blocks": {
+    "ascii": "1. First\n\n   ,----\n   | echo one\n   `----\n\n2. Second\n         Quoted in an item.\n   After the quote.\n",
+    "latin1": "1. First\n\n   ,----\n   | echo one\n   `----\n\n2. Second\n         Quoted in an item.\n   After the quote.\n",
+    "utf-8": "1. First\n\n   ┌────\n   │ echo one\n   └────\n\n2. Second\n         Quoted in an item.\n   After the quote.\n"
+  },
+  "list margin": {
+    "ascii": "Text.\n   - one\n     - inner item that is long enough to be broken over more than one\n       line of the list with its margin.\n   - two\n",
+    "latin1": "Text.\n   - one\n     - inner item that is long enough to be broken over more than one\n       line of the list with its margin.\n   - two\n",
+    "utf-8": "Text.\n   • one\n     • inner item that is long enough to be broken over more than one\n       line of the list with its margin.\n   • two\n"
+  },
+  "list in a quote": {
+    "ascii": "      - one\n      - two is long enough to be broken over more than one line of\n        the list in the quote block.\n",
+    "latin1": "      - one\n      - two is long enough to be broken over more than one line of\n        the list in the quote block.\n",
+    "utf-8": "      • one\n      • two is long enough to be broken over more than one line of\n        the list in the quote block.\n"
+  },
+  "list under a low level heading": {
+    "ascii": "1 One\n=====\n\n* 1.1 Low\n\n  - item is long enough to be broken over more than one line under the\n    low level heading with a bullet.\n",
+    "latin1": "1 One\n=====\n\n§ 1.1 Low\n\n  - item is long enough to be broken over more than one line under the\n    low level heading with a bullet.\n",
+    "utf-8": "1 One\n═════\n\n◊ 1.1 Low\n\n  • item is long enough to be broken over more than one line under the\n    low level heading with a bullet.\n"
+  },
+  "wide characters in items": {
+    "ascii": "- 日本語の項目\n- 説明\n",
+    "latin1": "- 日本語の項目\n- 説明\n",
+    "utf-8": "• 日本語の項目\n• 説明\n"
+  }
+}

@@ -1,17 +1,24 @@
 import { AgendaHooks } from "./agenda-commands";
-import { EntryTarget } from "./core/agenda/actions";
+import { clockOffset, dropClock } from "./clock-state";
+import {
+  EntryActions,
+  EntryEdit,
+  EntryTarget,
+  defaultEntryActions,
+} from "./core/agenda/actions";
 import { CommandContext } from "./core/edit";
 import { priority } from "./core/priority";
 import { PreferFuture, readDate } from "./core/read-date";
 import { setTags } from "./core/tags";
 import { LocalDateTime, Timestamp, localDateTime, timestampOf } from "./core/timestamp";
+import { loggedPlanning } from "./core/timestamp-commands";
 import { todo } from "./core/todo";
 import { DateAnswer } from "./core/capture-template";
 import { editorConfig } from "./org-document";
 
 // The agenda and capture were built against narrow seams with simple
 // defaults. This puts the full commands behind them: Org's date reader, and
-// the TODO, priority and tag changes that log, keep cookies and align tags.
+// the TODO, date, priority and tag changes that log, keep cookies and align tags.
 
 const entryContext = (target: EntryTarget, now: LocalDateTime): CommandContext => ({
   src: target.src,
@@ -21,7 +28,24 @@ const entryContext = (target: EntryTarget, now: LocalDateTime): CommandContext =
   cursor: target.headline.begin,
   selection: { start: target.headline.begin, end: target.headline.begin },
   now,
+  clock: target.file === undefined ? undefined : clockOffset(target.file, target.src),
 });
+
+/** `org-todo' from the agenda, which stops the clock of an entry it marks done. */
+const changeTodo = (target: EntryTarget, now: LocalDateTime): EntryEdit => {
+  const result = todo(entryContext(target, now));
+  if (result?.clock === null) dropClock();
+  return result ?? { changes: [] };
+};
+
+const changePlan: EntryActions["plan"] = (target, kind, stamp) =>
+  loggedPlanning(
+    entryContext(target, localDateTime(new Date())),
+    target.headline,
+    kind,
+    stamp,
+    defaultEntryActions.plan(target, kind, stamp).changes,
+  );
 
 const read = (input: string, now: LocalDateTime) => {
   const config = editorConfig();
@@ -39,7 +63,8 @@ const agendaDate = (input: string, now: LocalDateTime): Timestamp => {
 export const agendaHooks: AgendaHooks = {
   readDate: agendaDate,
   actions: {
-    todo: (target, now) => todo(entryContext(target, now))?.changes ?? [],
+    todo: changeTodo,
+    plan: changePlan,
     priority: (target, direction) =>
       priority(entryContext(target, localDateTime(new Date())), direction)?.changes ?? [],
     tags: (target, tags) =>

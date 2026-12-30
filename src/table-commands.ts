@@ -1,5 +1,10 @@
 import * as vscode from "vscode";
-import { registerCoreCommand, runCoreCommand } from "./core-command";
+import {
+  applyResult,
+  commandContext,
+  registerCoreCommand,
+  runCoreCommand,
+} from "./core-command";
 import { CoreCommand } from "./core/edit";
 import {
   alignTable,
@@ -15,6 +20,7 @@ import {
   nextTableField,
   nextTableRow,
   previousTableField,
+  rotateTableMarks,
   tableRuleAndMove,
 } from "./core/table-commands";
 import {
@@ -23,6 +29,14 @@ import {
   createTable,
   isTableSize,
 } from "./core/table-create";
+import {
+  iterateBufferTables,
+  iterateTable,
+  recalculateBufferTables,
+  recalculateTable,
+  recalculateTableLine,
+} from "./core/table-recalc";
+import { sumTable } from "./core/table-sum";
 import { editorConfig } from "./org-document";
 
 const COMMANDS: [string, CoreCommand][] = [
@@ -40,6 +54,12 @@ const COMMANDS: [string, CoreCommand][] = [
   ["org.tableMoveRowDown", moveTableRowDown],
   ["org.tableInsertHline", insertTableRule],
   ["org.tableHlineAndMove", tableRuleAndMove],
+  ["org.tableRecalculateLine", recalculateTableLine],
+  ["org.tableRecalculate", recalculateTable],
+  ["org.tableIterate", iterateTable],
+  ["org.tableRecalculateBufferTables", recalculateBufferTables],
+  ["org.tableIterateBufferTables", iterateBufferTables],
+  ["org.tableRotateRecalcMarks", rotateTableMarks],
 ];
 
 interface SeparatorItem extends vscode.QuickPickItem {
@@ -145,8 +165,17 @@ const registerEditorCommand = (
   );
 };
 
+/** C-c +: tells the total and copies it, as Org puts it in the kill ring. */
+async function sum(editor: vscode.TextEditor): Promise<boolean> {
+  const result = sumTable(commandContext(editor));
+  if (result === undefined) return false;
+  if (result.total !== undefined) await vscode.env.clipboard.writeText(result.total);
+  return applyResult(editor, result);
+}
+
 export function registerTables(context: vscode.ExtensionContext): void {
   COMMANDS.forEach(([id, command]) => registerCoreCommand(context, id, command));
   registerEditorCommand(context, "org.tableCreate", createOrConvert);
   registerEditorCommand(context, "org.tableConvertRegion", convertRegion);
+  registerEditorCommand(context, "org.tableSum", sum);
 }

@@ -1,0 +1,286 @@
+=== source block
+#+begin_src python
+def f():
+    return 1
+
+#+end_src
+=== source block with a caption
+#+CAPTION: The function
+#+NAME: f
+#+begin_src python
+def f():
+    return 1
+#+end_src
+=== source block with numbers and references
+#+begin_src emacs-lisp -n -r
+(save-excursion                 (ref:sc)
+   (goto-char (point-min))      (ref:jump)
+#+end_src
+#+begin_src emacs-lisp +n 10
+(more)
+#+end_src
+=== source block labels kept
+#+begin_src emacs-lisp -n -k
+(one)   (ref:a)
+(two)
+#+end_src
+=== empty source block
+#+begin_src sh
+#+end_src
+Text.
+=== indented source block
+  #+begin_src sh
+    echo indented
+  echo
+  #+end_src
+=== source block with tabs and wide characters
+#+begin_src text
+	tab
+日本語	x
+#+end_src
+=== example block
+#+begin_example
+  indented
+    more
+
+last
+#+end_example
+=== empty example block
+#+begin_example
+#+end_example
+=== fixed width
+: fixed
+:   width
+:
+: last
+=== quote block
+#+begin_quote
+A quote
+on two lines.
+
+With a second paragraph.
+#+end_quote
+After.
+=== quote margin | org-ascii-quote-margin=2
+#+begin_quote
+A quote that is long enough to be broken over more than one line with a quote margin of two columns.
+#+end_quote
+- term :: description
+#+begin_verse
+verse
+#+end_verse
+=== nested quote blocks
+#+begin_quote
+Outer.
+#+begin_quote
+Inner.
+#+end_quote
+#+end_quote
+=== quote with a list and code
+#+begin_quote
+- one
+- two
+
+#+begin_src sh
+echo
+#+end_src
+#+end_quote
+=== empty quote and center blocks
+#+begin_quote
+#+end_quote
+#+begin_center
+#+end_center
+Text.
+=== verse block
+#+begin_verse
+Roses are red
+   Violets *are* blue
+
+A line that is longer than the text width is not broken, since a verse keeps its lines as they are.
+#+end_verse
+=== verse block with a line break
+#+begin_verse
+First\\
+second
+#+end_verse
+=== centered verse
+#+begin_center
+#+begin_verse
+Short
+A longer line
+#+end_verse
+#+end_center
+=== center block
+#+begin_center
+Centered /text/.
+
+#+begin_example
+code
+#+end_example
+
+-----
+#+end_center
+=== right block
+#+BEGIN_JUSTIFYRIGHT
+Right.
+
+#+begin_src sh
+echo
+#+end_src
+
+: fixed
+
+- item
+#+END_JUSTIFYRIGHT
+=== special block
+#+begin_note
+A *note* in a special block.
+#+end_note
+#+begin_justifyright
+Lower case does not justify.
+#+end_justifyright
+=== export blocks and keywords
+#+ASCII: ascii keyword
+#+HTML: <hr/>
+
+#+begin_export ascii
+  raw ascii
+    block
+#+end_export
+
+#+begin_export html
+<div>html</div>
+#+end_export
+=== ascii keyword centered
+#+begin_center
+#+ASCII: centered keyword
+#+begin_export ascii
+centered block
+#+end_export
+#+end_center
+=== horizontal rule
+Above.
+-----
+Below.
+=== horizontal rule with a width
+#+ATTR_ASCII: :width 10
+-----
+#+ATTR_ASCII: :width wide
+-----
+=== horizontal rule under a heading and in a list
+* One
+-----
+- item
+  -----
+=== drawers
+:NOTE:
+Inside the drawer.
+:END:
+=== planning clock and properties
+#+OPTIONS: p:t c:t prop:t d:t
+* TODO Task
+DEADLINE: <2026-03-04 Wed> SCHEDULED: <2026-03-01 Sun>
+:PROPERTIES:
+:CUSTOM_ID: task
+:Effort: 1:00
+:EMPTY:
+:END:
+:LOGBOOK:
+CLOCK: [2026-03-01 Sun 10:00]--[2026-03-01 Sun 11:30] =>  1:30
+CLOCK: [2026-03-01 Sun 12:00]
+:END:
+Body.
+* DONE Closed
+CLOSED: [2026-03-02 Mon 09:00]
+=== planning centered
+#+OPTIONS: p:t
+* Task
+SCHEDULED: <2026-03-01 Sun>
+=== latex
+Inline \(a+b\) and $c$.
+
+\begin{equation}
+  x = 1
+\end{equation}
+=== latex off
+#+OPTIONS: tex:nil
+Inline \(a+b\) here.
+
+\begin{equation}
+x
+\end{equation}
+After.
+=== comments
+Above.
+# A comment
+Below.
+
+#+begin_comment
+Hidden.
+#+end_comment
+End.
+=== paragraphs keep their blank lines
+One.
+Two after one line.
+
+
+
+Three after three.
+#+begin_example
+x
+#+end_example
+Four.
+=== indented lines | org-ascii-indented-line-width=3
+First paragraph of the section is not indented, however long it is and however many lines it takes.
+
+Second paragraph is indented by three, and is long enough to be broken over more than one line.
+
+   Third was indented already.
+* Heading
+First under the heading.
+
+Second under the heading.
+- First in an item.
+
+  Second in an item.
+=== paragraph spacing | org-ascii-paragraph-spacing=0
+One.
+
+Two.
+
+
+Three.
+#+begin_example
+x
+#+end_example
+
+Four.
+=== paragraph spacing of two | org-ascii-paragraph-spacing=2
+One.
+Two.
+
+Three.
+- item one
+
+  item two
+=== toc keyword
+* One
+#+TOC: headlines 2
+** Two
+*** Three
+* Four
+=== local toc keyword
+* One
+#+TOC: headlines local
+** Two :tag:
+*** Three
+** Two again
+* Four
+=== toc keyword in a list and centered
+* One
+- item
+  #+TOC: headlines 1
+#+begin_center
+#+TOC: headlines 1
+#+end_center
+* A second heading with a longer title :tag:

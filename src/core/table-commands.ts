@@ -9,6 +9,7 @@ import {
   offsetAtColumn,
 } from "./table";
 import { fixFormulas } from "./table-formulas";
+import { marked } from "./table-recalc";
 import {
   DATA_LINE,
   Point,
@@ -19,6 +20,7 @@ import {
   closeAtEnd,
   columnNumber,
   dataLineNumber,
+  editOf,
   fieldStart,
   insertLine,
   lineAtPoint,
@@ -432,10 +434,73 @@ const ruleAndMove =
       : moved;
   };
 
+// `org-recalc-marks`, in the order C-# goes through them.
+const MARKS: [string, string][] = [
+  [" ", "Unmarked: no special line, no automatic recalculation"],
+  ["#", "Automatically recalculate this line upon TAB, RET, and C-c C-c in the line"],
+  ["*", "Recalculate only when entire table is recalculated with `C-u C-c *'"],
+  ["!", "Column name definition line.  Reference in formula as $name."],
+  ["$", "Parameter definition line name=value.  Reference in formula as $name."],
+  ["_", "Names for values in row below this one."],
+  ["^", "Names for values in row above this one."],
+];
+
+// A first field that holds more than a mark: the table has no column of marks yet.
+const UNMARKED_TABLE = /^[ \t]*\|[^-|][^|]*[^#!$*_^| \t][^|]*\|/m;
+const MARK_FIELD = /^([ \t]*\|) *([#!$*^_ ]) *(?=\|)/;
+
+/**
+ * `org-table-rotate-recalc-marks`: the next mark in the first field of the
+ * line, in a new first column when the table has none for marks.
+ */
+const rotateMarks: Step = (state) => {
+  if (!DATA_LINE.test(lineAtPoint(state))) return stop(state, "Not at a table data line");
+  const { line } = state.point;
+  const number = columnNumber(lineAtPoint(state), state.point.column);
+  const unmarked = UNMARKED_TABLE.test(`${state.lines.join("\n")}\n`);
+  const prepared = unmarked
+    ? insertColumn({ ...state, point: { line, column: fieldStart(lineAtPoint(state), 1) } })
+    : state;
+  const text = prepared.lines[line];
+  const current = MARK_FIELD.exec(text)?.[2];
+  const at = MARKS.findIndex(([mark]) => mark === current);
+  const [mark, note] = current === undefined ? MARKS[1] : MARKS[(at + 1) % MARKS.length];
+  const marked = text.replace(/^([ \t]*\|)[^|\r\n]*/, `$1 ${mark.replace("$", "$$$$")} `);
+  const lines = prepared.lines.map((old, index) => (index === line ? marked : old));
+  const rotated = { ...prepared, lines, message: note };
+  // Org aligns only when the line has changed its length.
+  const settled = marked.length === text.length ? rotated : align(rotated);
+  const field = unmarked ? number + 1 : number;
+  return {
+    ...settled,
+    point: { line, column: field === 0 ? 0 : fieldStart(settled.lines[line], field) },
+  };
+};
+
+/** A command that first applies the formulas to a line marked for it. */
+const afterFormulas =
+  (step: Step): CoreCommand =>
+  (ctx) => {
+    const table = tableAt(ctx);
+    return (
+      table && editOf(ctx.src, table.block, run(marked(ctx, table.block), step)(table.state))
+    );
+  };
+
 export const alignTable = tableCommand(align);
-export const nextTableField = tableCommand(nextField);
-export const previousTableField = tableCommand(previousField);
-export const nextTableRow = tableCommand(nextRow);
+/** C-c C-c in a table: aligns it, after the formulas of a line marked for them. */
+export const alignTableAfterFormulas = afterFormulas((state) => {
+  const aligned = align(state);
+  const { line, column } = aligned.point;
+  const text = lineAtPoint(aligned);
+  // Inside a rule Org comes back no further than its first bar.
+  const pastLastBar = lineAtPoint(state).slice(state.point.column).trim() === "";
+  if (DATA_LINE.test(text) || pastLastBar) return aligned;
+  return { ...aligned, point: { line, column: Math.min(column, text.indexOf("|") + 1) } };
+});
+export const nextTableField = afterFormulas(nextField);
+export const previousTableField = afterFormulas(previousField);
+export const nextTableRow = afterFormulas(nextRow);
 export const insertTableColumn = tableCommand(insertColumn);
 export const deleteTableColumn = tableCommand(deleteColumn);
 export const moveTableColumnLeft = tableCommand(moveColumn(true));
@@ -449,6 +514,7 @@ export const insertTableRule = tableCommand(insertRule(false));
 export const insertTableRuleAbove = tableCommand(insertRule(true));
 export const tableRuleAndMove = tableCommand(ruleAndMove(false));
 export const tableRuleAndMoveSameColumn = tableCommand(ruleAndMove(true));
+export const rotateTableMarks = tableCommand(rotateMarks);
 
 /**
  * RET in a table as `org-return` has it: the next row, except before the

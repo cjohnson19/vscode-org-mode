@@ -1,0 +1,126 @@
+// Generated from the :utf-8 forms of `org-export-smart-quotes-alist` of Org
+// 9.7.11; do not edit by hand.
+
+import { QuoteTable } from "./smart-quotes";
+
+export const UTF8_SMART_QUOTES: Record<string, QuoteTable> = {
+  ar: {
+    "primary-opening": "«",
+    "primary-closing": "»",
+    "secondary-opening": "‹",
+    "secondary-closing": "›",
+    "apostrophe": "’",
+  },
+  da: {
+    "primary-opening": "»",
+    "primary-closing": "«",
+    "secondary-opening": "›",
+    "secondary-closing": "‹",
+    "apostrophe": "’",
+  },
+  de: {
+    "primary-opening": "„",
+    "primary-closing": "“",
+    "secondary-opening": "‚",
+    "secondary-closing": "‘",
+    "apostrophe": "’",
+  },
+  el: {
+    "primary-opening": "«",
+    "primary-closing": "»",
+    "secondary-opening": "“",
+    "secondary-closing": "”",
+    "apostrophe": "’",
+  },
+  en: {
+    "primary-opening": "“",
+    "primary-closing": "”",
+    "secondary-opening": "‘",
+    "secondary-closing": "’",
+    "apostrophe": "’",
+  },
+  es: {
+    "primary-opening": "«",
+    "primary-closing": "»",
+    "secondary-opening": "“",
+    "secondary-closing": "”",
+    "apostrophe": "’",
+  },
+  fa: {
+    "primary-opening": "«",
+    "primary-closing": "»",
+    "secondary-opening": "‹",
+    "secondary-closing": "›",
+    "apostrophe": "’",
+  },
+  fr: {
+    "primary-opening": "« ",
+    "primary-closing": " »",
+    "secondary-opening": "“",
+    "secondary-closing": "”",
+    "apostrophe": "’",
+  },
+  is: {
+    "primary-opening": "„",
+    "primary-closing": "“",
+    "secondary-opening": "‚",
+    "secondary-closing": "‘",
+    "apostrophe": "’",
+  },
+  it: {
+    "primary-opening": "“",
+    "primary-closing": "”",
+    "secondary-opening": "‘",
+    "secondary-closing": "’",
+    "apostrophe": "’",
+  },
+  no: {
+    "primary-opening": "«",
+    "primary-closing": "»",
+    "secondary-opening": "‘",
+    "secondary-closing": "’",
+    "apostrophe": "’",
+  },
+  nb: {
+    "primary-opening": "«",
+    "primary-closing": "»",
+    "secondary-opening": "‘",
+    "secondary-closing": "’",
+    "apostrophe": "’",
+  },
+  nn: {
+    "primary-opening": "«",
+    "primary-closing": "»",
+    "secondary-opening": "‘",
+    "secondary-closing": "’",
+    "apostrophe": "’",
+  },
+  ro: {
+    "primary-opening": "„",
+    "primary-closing": "”",
+    "secondary-opening": "«",
+    "secondary-closing": "»",
+    "apostrophe": "’",
+  },
+  ru: {
+    "primary-opening": "«",
+    "primary-closing": "»",
+    "secondary-opening": "„",
+    "secondary-closing": "“",
+    "apostrophe": "’",
+  },
+  sl: {
+    "primary-opening": "«",
+    "primary-closing": "»",
+    "secondary-opening": "„",
+    "secondary-closing": "“",
+    "apostrophe": "’",
+  },
+  sv: {
+    "primary-opening": "”",
+    "primary-closing": "”",
+    "secondary-opening": "’",
+    "secondary-closing": "’",
+    "apostrophe": "’",
+  },
+};

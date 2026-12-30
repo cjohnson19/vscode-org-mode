@@ -1,6 +1,7 @@
 import * as os from "os";
 import * as vscode from "vscode";
 import { dirname, resolve } from "path";
+import { emacsLinkType, linkTargetAt, linkTargets } from "./core/link-targets";
 import { findEntryById } from "./link-commands";
 import { parsedDocument } from "./org-document";
 import { getExternalLinkSchemes } from "./utils";
@@ -23,8 +24,6 @@ export type Link = {
   options?: LinkSearchOption;
 };
 
-const BRACKET_LINK_RE = /\[\[([^\]\n]+?)\](?:\[([^\]\n]+?)\])?\]/;
-const BRACKET_LINK_RE_G = /\[\[([^\]\n]+?)\](?:\[([^\]\n]+?)\])?\]/g;
 const HEADING_LINE_RE = /^(\*+)[ \t]+(.*)$/;
 const HEADING_PREFIX_RE = /^\*+[ \t]/;
 const NAME_LINE_RE = /^[ \t]*#\+NAME:[ \t]+(.+?)[ \t]*$/i;
@@ -298,18 +297,17 @@ export async function openLink(
   await dispatchLink(doc, body);
 }
 
-function linkBodyAtCursor(editor: vscode.TextEditor): string | undefined {
-  const range = editor.document.getWordRangeAtPosition(
-    editor.selection.active,
-    BRACKET_LINK_RE,
-  );
-  if (!range) return undefined;
-  return editor.document.getText(range).match(BRACKET_LINK_RE)?.[1];
-}
+const linkBodyAtCursor = ({ document, selection }: vscode.TextEditor): string | undefined =>
+  linkTargetAt(parsedDocument(document), document.offsetAt(selection.active))?.target;
 
 async function dispatchLink(sourceDoc: vscode.TextDocument, body: string) {
   if (body.startsWith(ID_LINK_PREFIX)) {
     await openIdLink(sourceDoc, body.slice(ID_LINK_PREFIX.length));
+    return;
+  }
+  const emacsType = emacsLinkType(body, getExternalLinkSchemes());
+  if (emacsType !== undefined) {
+    vscode.window.showInformationMessage(`Links of type "${emacsType}" only open in Emacs`);
     return;
   }
   const link = linkProperties(body);
@@ -405,33 +403,14 @@ async function resolveTargetDoc(
 
 export class OrgDocumentLinkProvider implements vscode.DocumentLinkProvider {
   provideDocumentLinks(doc: vscode.TextDocument): vscode.DocumentLink[] {
-    return lineIndices(doc).flatMap((lineNum) =>
-      bracketMatchesOnLine(doc.lineAt(lineNum).text).map((m) => {
-        const body = m[1];
-        const range = new vscode.Range(
-          lineNum,
-          m.index,
-          lineNum,
-          m.index + m[0].length,
-        );
-        const args = encodeURIComponent(JSON.stringify([body]));
-        const target = vscode.Uri.parse(`command:org.openLink?${args}`);
-        const link = new vscode.DocumentLink(range, target);
-        link.tooltip = `Open ${body}`;
-        return link;
-      }),
-    );
+    return linkTargets(parsedDocument(doc)).map(({ start, end, target }) => {
+      const args = encodeURIComponent(JSON.stringify([target]));
+      const link = new vscode.DocumentLink(
+        new vscode.Range(doc.positionAt(start), doc.positionAt(end)),
+        vscode.Uri.parse(`command:org.openLink?${args}`),
+      );
+      link.tooltip = `Open ${target}`;
+      return link;
+    });
   }
-}
-
-function bracketMatchesOnLine(line: string): RegExpExecArray[] {
-  // Reusing the module-level global regex requires resetting lastIndex; safe
-  // because JS is single-threaded and nobody else holds a reference mid-exec.
-  BRACKET_LINK_RE_G.lastIndex = 0;
-  const out: RegExpExecArray[] = [];
-  let m: RegExpExecArray | null;
-  while ((m = BRACKET_LINK_RE_G.exec(line)) !== null) {
-    out.push(m);
-  }
-  return out;
 }

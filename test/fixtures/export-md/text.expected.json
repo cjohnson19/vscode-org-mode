@@ -1,0 +1,95 @@
+{
+  "emphasis": {
+    "md": "\n# Table of Contents\n\n\n\n**bold** *italic* <span class=\"underline\">underline</span> <del>strike</del> `verbatim` `code` and **bold *nested***.\n\n"
+  },
+  "characters Markdown gives a meaning": {
+    "md": "\n# Table of Contents\n\n\n\nA \\* star, an \\_ underscore, a \\` backquote and a \\\\ backslash. 2\\*3\\*4 and snake<sub>case</sub>.\n\n"
+  },
+  "hash at the start of a paragraph": {
+    "md": "\n# Table of Contents\n\n\n\n\\#hashtag starts here\n\\#and here\n\n"
+  },
+  "hash after a line break inside emphasis": {
+    "md": "\n# Table of Contents\n\n\n\nSome **bold\n\\#not a heading** text.\n\n"
+  },
+  "exclamation mark before a bracket": {
+    "md": "\n# Table of Contents\n\n\n\nWow\\![1] and \\![not an image] and [link](https://orgmode.org)!\n\n"
+  },
+  "backquotes in code": {
+    "md": "\n# Table of Contents\n\n\n\n``a`b`` and `` `start `` and `` end` `` and `` ``two`` `` and `plain`.\n\n"
+  },
+  "inline source": {
+    "md": "Text `` x = `1` `` here.\n\n"
+  },
+  "line breaks": {
+    "md": "First line  \nsecond line   \nthird.\n\n"
+  },
+  "preserved breaks": {
+    "md": "First line  \nsecond line  \nthird.  \n\n"
+  },
+  "special strings": {
+    "md": "Dashes &#x2013; and &#x2014; and dots&#x2026; and a soft\\&#x00ad;hyphen.\n\n"
+  },
+  "special strings off": {
+    "md": "Dashes -- and --- and dots...\n\n"
+  },
+  "smart quotes": {
+    "md": "&ldquo;Double&rdquo; and &rsquo;single&rsquo; quotes, it&rsquo;s &ldquo;nested &lsquo;inner&rsquo; here&rdquo;.\n\n"
+  },
+  "smart quotes in german": {
+    "md": "&bdquo;Zitat&ldquo; und &rsquo;einfach&rsquo;.\n\n"
+  },
+  "entities": {
+    "md": "&alpha;, &rarr;, &nbsp;x, &copy; and &Agrave;.\n\n"
+  },
+  "sub and superscripts": {
+    "md": "H<sub>2O</sub> and E=mc<sup>2</sup> and a<sub>sub script</sub> and x<sup>super</sup>.\n\n"
+  },
+  "latex fragments": {
+    "md": "Inline $a+b$ and $c$ and display $$x^2$$ and $$y$$ and &alpha;&beta;.\n\n"
+  },
+  "latex environment": {
+    "md": "\\begin{equation}\n\\label{org41eb156}\n  x = 1\n\\end{equation}\n\n\\begin{align}\n  a &= b\n\\end{align}\n\n"
+  },
+  "latex off": {
+    "md": "Inline here.\n\n"
+  },
+  "latex verbatim": {
+    "md": "Inline \\\\(a\\_b\\\\) here.\n\n"
+  },
+  "export snippets": {
+    "md": "A b <b>html</b> c d .\n\n"
+  },
+  "export blocks and keywords": {
+    "md": "<!-- md keyword -->\n\n<!-- markdown keyword -->\n\n<hr class=\"html\"/>\n\n- raw *md*\n  nested\n\nraw markdown\n\n<div>html</div>\n\n"
+  },
+  "timestamps": {
+    "md": "On <span class=\"timestamp-wrapper\"><span class=\"timestamp\">&lt;2026-03-04 Wed&gt; </span></span> and <span class=\"timestamp-wrapper\"><span class=\"timestamp\">[2026-03-04 Wed 10:00]&#x2013;[2026-03-05 Thu 11:00]</span></span>.\n\n"
+  },
+  "statistics cookie and targets": {
+    "md": "Progress <code>[2/3]</code> <a id=\"orgca6242b\"></a> and a <a id=\"orgd83ad53\">radio target</a> then <a href=\"#orgd83ad53\">radio target</a> again.\n\n"
+  },
+  "footnotes": {
+    "md": "First<sup><a id=\"fnr.a\" class=\"footref\" href=\"#fn.a\" role=\"doc-backlink\">1</a></sup> and inline<sup><a id=\"fnr.2\" class=\"footref\" href=\"#fn.2\" role=\"doc-backlink\">2</a></sup> and named inline<sup><a id=\"fnr.b\" class=\"footref\" href=\"#fn.b\" role=\"doc-backlink\">3</a></sup> and again<sup><a id=\"fnr.a.1\" class=\"footref\" href=\"#fn.a\" role=\"doc-backlink\">1</a></sup>.\n\n\n# Footnotes\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> A definition\nwith two lines.\n\nAnd a second paragraph.\n\n<sup><a id=\"fn.2\" href=\"#fnr.2\">2</a></sup> An **inline** note.\n\n<sup><a id=\"fn.3\" href=\"#fnr.3\">3</a></sup> Named.\n"
+  },
+  "footnote in a footnote": {
+    "md": "Text<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup>.\n\n\n# Footnotes\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> Outer<sup><a id=\"fnr.2\" class=\"footref\" href=\"#fn.2\" role=\"doc-backlink\">2</a></sup>.\n\n<sup><a id=\"fn.2\" href=\"#fnr.2\">2</a></sup> Inner.\n"
+  },
+  "footnote formats": {
+    "md": "Text<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup>.\n\n\n# Footnotes\n\n<div>[<a id=\"fn.1\" href=\"#fnr.1\">1</a>] Note.\n</div>"
+  },
+  "footnote section on its own lines": {
+    "md": "Text<sup><a id=\"fnr.1\" class=\"footref\" href=\"#fn.1\" role=\"doc-backlink\">1</a></sup> and more<sup><a id=\"fnr.2\" class=\"footref\" href=\"#fn.2\" role=\"doc-backlink\">2</a></sup>.\n\n\n# Footnotes\n\n\n\n<sup><a id=\"fn.1\" href=\"#fnr.1\">1</a></sup> Note.\n\n<sup><a id=\"fn.2\" href=\"#fnr.2\">2</a></sup> Another.\n\n"
+  },
+  "property with an empty value": {
+    "md": "\n\n# Task\n\n    EMPTY: \n    \n    Effort: 1:00\n\nBody.\n\n"
+  },
+  "paragraph with removed objects": {
+    "md": "One\ntwo.\n\n"
+  },
+  "horizontal rule and comments": {
+    "md": "Above.\n\n---\n\nBelow.\n\nEnd.\n\n"
+  },
+  "planning clock and properties": {
+    "md": "\n\n# Task\n\n<p><span class=\"timestamp-wrapper\"><span class=\"timestamp-kwd\">DEADLINE:</span> <span class=\"timestamp\">&lt;2026-03-04 Wed&gt; </span> <span class=\"timestamp-kwd\">SCHEDULED:</span> <span class=\"timestamp\">&lt;2026-03-01 Sun&gt;</span></span></p>\n\n    CUSTOM_ID: task\n    \n    Effort: 1:00\n\n<p>\n<span class=\"timestamp-wrapper\">\n<span class=\"timestamp-kwd\">CLOCK:</span> <span class=\"timestamp\">[2026-03-01 Sun 10:00]--[2026-03-01 Sun 11:30] </span> <span class=\"timestamp\">(1:30)</span>\n</span>\n</p>\n\nBody.\n\n"
+  }
+}

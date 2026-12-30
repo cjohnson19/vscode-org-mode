@@ -2,6 +2,7 @@ import * as vscode from "vscode";
 import { applyResult, commandContext, registerCoreCommand } from "./core-command";
 import { CheckboxMode, toggleCheckbox } from "./core/checkboxes";
 import { CommandContext, CoreCommand, EditResult } from "./core/edit";
+import { addNote } from "./core/log-note";
 import { PriorityAction, priority, priorityChoices } from "./core/priority";
 import {
   deleteEntryProperty,
@@ -18,7 +19,7 @@ import { repeatable } from "./core/repeat";
 import { entryAtCursor, ownerAtCursor } from "./core/selection";
 import { updateStatistics } from "./core/statistics";
 import { parseTags, setTags, tagCandidates, tagsAtCursor } from "./core/tags";
-import { TodoAction, hasFastKeys, todo, todoChoices } from "./core/todo";
+import { TodoAction, TodoOptions, hasFastKeys, todo, todoChoices } from "./core/todo";
 import { parsedDocument } from "./org-document";
 import { pickByKey } from "./pick-by-key";
 
@@ -69,7 +70,7 @@ const pickTodoState = (ctx: CommandContext): Promise<TodoAction | undefined> =>
  * command cycles, or asks when the file's keywords declare selection keys.
  */
 const changeTodo =
-  (alwaysAsk: boolean): Handler =>
+  (alwaysAsk: boolean, options: TodoOptions = {}): Handler =>
   async (editor, state) => {
     const ctx = commandContext(editor);
     const asks =
@@ -84,7 +85,7 @@ const changeTodo =
     if (action === undefined) return false;
     return run(
       editor,
-      repeatable("org.todo", (current, repeated) => todo(current, action, { repeated })),
+      repeatable("org.todo", (current, repeated) => todo(current, action, { ...options, repeated })),
       NO_ENTRY,
     );
   };
@@ -94,6 +95,7 @@ const pickPriority = (ctx: CommandContext): Promise<PriorityAction | undefined> 
     ...priorityChoices(ctx).map((value) => ({
       label: `[#${value}]`,
       key: value.length === 1 ? value.toLowerCase() : null,
+      alias: value,
       value: { value },
     })),
     { label: "Remove priority", key: " ", value: "remove" as const },
@@ -306,6 +308,9 @@ const fixed =
 export function registerTasks(context: vscode.ExtensionContext): void {
   register(context, "org.todo", changeTodo(false));
   register(context, "org.todoSelect", changeTodo(true));
+  register(context, "org.todoWithNote", changeTodo(false, { note: true }));
+  register(context, "org.todoCancelRepeater", changeTodo(false, { cancelRepeater: true }));
+  register(context, "org.addNote", fixed(addNote));
   register(context, "org.todoNextSet", fixed((ctx) => todo(ctx, "nextset")));
   register(context, "org.todoPreviousSet", fixed((ctx) => todo(ctx, "previousset")));
   register(context, "org.priority", changePriority);

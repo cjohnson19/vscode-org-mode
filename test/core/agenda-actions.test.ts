@@ -5,7 +5,6 @@ import {
   parseIsoDate,
   plannedStamp,
   replanned,
-  runningClockHeadline,
 } from "../../src/core/agenda/actions";
 import { TextChange, applyChanges, createContext } from "../../src/core/edit";
 import { headlineAt } from "../../src/core/entry";
@@ -34,7 +33,7 @@ suite("agenda remote actions", () => {
     ];
     steps.slice(0, -1).forEach((text, index) =>
       assert.strictEqual(
-        apply(text, actions.todo(target(text, "Task"), NOW)),
+        apply(text, actions.todo(target(text, "Task"), NOW).changes),
         steps[index + 1],
       ),
     );
@@ -82,7 +81,7 @@ suite("agenda remote actions", () => {
     assert.ok(date);
     const scheduled = apply(
       text,
-      actions.plan(target(text, "Task"), "SCHEDULED", date),
+      actions.plan(target(text, "Task"), "SCHEDULED", date).changes,
     );
     assert.strictEqual(
       scheduled,
@@ -94,14 +93,14 @@ suite("agenda remote actions", () => {
         target(scheduled!, "Task"),
         "DEADLINE",
         parseIsoDate("2027-01-10 17:30", NOW),
-      ),
+      ).changes,
     );
     assert.strictEqual(
       both,
       "* TODO Task\nDEADLINE: <2027-01-10 Sun 17:30> SCHEDULED: <2027-01-08 Fri>\nBody\n",
     );
     assert.strictEqual(
-      apply(both!, actions.plan(target(both!, "Task"), "SCHEDULED", null)),
+      apply(both!, actions.plan(target(both!, "Task"), "SCHEDULED", null).changes),
       "* TODO Task\nDEADLINE: <2027-01-10 Sun 17:30>\nBody\n",
     );
   });
@@ -118,7 +117,7 @@ suite("agenda remote actions", () => {
           target(text, "Task"),
           "DEADLINE",
           replanned(plannedStamp(headline, "DEADLINE"), date),
-        ),
+        ).changes,
       ),
       "* TODO Task\nDEADLINE: <2027-02-01 Mon +1w -2d>\n",
     );
@@ -177,42 +176,5 @@ suite("agenda remote actions", () => {
   test("shifting needs a timestamp at the position", () => {
     const text = "* TODO Task\n";
     assert.strictEqual(actions.shiftDate(target(text, "Task"), 0, 1, NOW), null);
-  });
-
-  test("clocking in makes the LOGBOOK drawer after planning and properties", () => {
-    const text =
-      "* TODO Task\nSCHEDULED: <2027-01-05 Tue>\n:PROPERTIES:\n:Effort: 1:00\n:END:\nBody\n* Next\n";
-    assert.strictEqual(
-      apply(text, actions.clockIn(target(text, "Task"), NOW)),
-      "* TODO Task\nSCHEDULED: <2027-01-05 Tue>\n:PROPERTIES:\n:Effort: 1:00\n:END:\n" +
-        ":LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nBody\n* Next\n",
-    );
-  });
-
-  test("clocking in again puts the new clock first in the drawer", () => {
-    const text =
-      "* Task\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\n";
-    assert.strictEqual(
-      apply(text, actions.clockIn(target(text, "Task"), NOW)),
-      "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n" +
-        "CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\n",
-    );
-  });
-
-  test("clocking out closes the running clock with its duration", () => {
-    const text =
-      "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 07:35]\n:END:\n* Other\nCLOCK: [2027-01-05 Tue 08:00]\n";
-    const { src, tree } = target(text, "Task");
-    assert.strictEqual(runningClockHeadline(src, tree)?.rawValue, "Task");
-    assert.strictEqual(
-      apply(text, actions.clockOut(target(text, "Task"), NOW)),
-      "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 07:35]--[2027-01-05 Tue 09:05] =>  1:30\n:END:\n" +
-        "* Other\nCLOCK: [2027-01-05 Tue 08:00]\n",
-    );
-  });
-
-  test("clocking out needs a running clock in the entry itself", () => {
-    const text = "* Task\nBody\n** Child\nCLOCK: [2027-01-05 Tue 08:00]\n";
-    assert.strictEqual(actions.clockOut(target(text, "Task"), NOW), null);
   });
 });

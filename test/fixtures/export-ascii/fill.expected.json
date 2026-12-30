@@ -1,0 +1,357 @@
+{
+  "short paragraph stays on one line": {
+    "ascii": "A short paragraph.\n",
+    "latin1": "A short paragraph.\n",
+    "utf-8": "A short paragraph.\n"
+  },
+  "paragraph is filled to the text width": {
+    "ascii": "This paragraph is long enough that it has to be broken over more than\none line of seventy-two columns, and then some more words follow so that\na third line is needed as well.\n",
+    "latin1": "This paragraph is long enough that it has to be broken over more than\none line of seventy-two columns, and then some more words follow so that\na third line is needed as well.\n",
+    "utf-8": "This paragraph is long enough that it has to be broken over more than\none line of seventy-two columns, and then some more words follow so that\na third line is needed as well.\n"
+  },
+  "existing line breaks are joined": {
+    "ascii": "One line.  Another line that goes on and on, until the paragraph has\nenough words to be wider than the text width of the export.\n",
+    "latin1": "One line.  Another line that goes on and on, until the paragraph has\nenough words to be wider than the text width of the export.\n",
+    "utf-8": "One line.  Another line that goes on and on, until the paragraph has\nenough words to be wider than the text width of the export.\n"
+  },
+  "line of exactly the text width": {
+    "ascii": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\n",
+    "latin1": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\n",
+    "utf-8": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\n"
+  },
+  "line one column over the text width": {
+    "ascii": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\nbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\n",
+    "latin1": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\nbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\n",
+    "utf-8": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\nbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\n"
+  },
+  "blank exactly at the text width": {
+    "ascii": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\nb c\n",
+    "latin1": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\nb c\n",
+    "utf-8": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\nb c\n"
+  },
+  "word longer than the text width": {
+    "ascii": "Before\naaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\nafter it.\n",
+    "latin1": "Before\naaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\nafter it.\n",
+    "utf-8": "Before\naaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\nafter it.\n"
+  },
+  "long word first": {
+    "ascii": "<https://example.org/a/very/long/address/that/cannot/be/broken/anywhere/at/all/index.html>\nand text.\n",
+    "latin1": "<https://example.org/a/very/long/address/that/cannot/be/broken/anywhere/at/all/index.html>\nand text.\n",
+    "utf-8": "<https://example.org/a/very/long/address/that/cannot/be/broken/anywhere/at/all/index.html>\nand text.\n"
+  },
+  "several long words": {
+    "ascii": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\nbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\ncc\n",
+    "latin1": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\nbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\ncc\n",
+    "utf-8": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\nbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\ncc\n"
+  },
+  "two blanks after a sentence are kept": {
+    "ascii": "One sentence.  Another sentence.  A third?  Yes!  Done.\n",
+    "latin1": "One sentence.  Another sentence.  A third?  Yes!  Done.\n",
+    "utf-8": "One sentence.  Another sentence.  A third?  Yes!  Done.\n"
+  },
+  "one blank after a period is kept": {
+    "ascii": "One sentence. Another sentence. A third? Yes! Done.\n",
+    "latin1": "One sentence. Another sentence. A third? Yes! Done.\n",
+    "utf-8": "One sentence. Another sentence. A third? Yes! Done.\n"
+  },
+  "many blanks are squeezed": {
+    "ascii": "One two three.  Four.  Five six.\n",
+    "latin1": "One two three.  Four.  Five six.\n",
+    "utf-8": "One two three.  Four.  Five six.\n"
+  },
+  "sentence end at a line end gets two blanks": {
+    "ascii": "First sentence.  Second sentence?  Third one!  Fourth \"quoted.\"  Fifth\n(in parentheses.)  Last.\n",
+    "latin1": "First sentence.  Second sentence?  Third one!  Fourth \"quoted.\"  Fifth\n(in parentheses.)  Last.\n",
+    "utf-8": "First sentence.  Second sentence?  Third one!  Fourth \"quoted.\"  Fifth\n(in parentheses.)  Last.\n"
+  },
+  "sentence end with trailing blanks": {
+    "ascii": "First sentence.  Second sentence.  Third.\n",
+    "latin1": "First sentence.  Second sentence.  Third.\n",
+    "utf-8": "First sentence.  Second sentence.  Third.\n"
+  },
+  "no break after a period and one blank": {
+    "ascii": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Dr. Smith\ne.g. this goes on.\n",
+    "latin1": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Dr. Smith\ne.g. this goes on.\n",
+    "utf-8": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Dr. Smith\ne.g. this goes on.\n"
+  },
+  "break after a period and two blanks": {
+    "ascii": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa end.\nNext sentence here.\n",
+    "latin1": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa end.\nNext sentence here.\n",
+    "utf-8": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa end.\nNext sentence here.\n"
+  },
+  "abbreviations near the line end": {
+    "ascii": "The quick brown fox jumps over the lazy dog, i.e. the dog that was lazy,\ne.g. Rex vs. Spot etc. and so on.\n",
+    "latin1": "The quick brown fox jumps over the lazy dog, i.e. the dog that was lazy,\ne.g. Rex vs. Spot etc. and so on.\n",
+    "utf-8": "The quick brown fox jumps over the lazy dog, i.e. the dog that was lazy,\ne.g. Rex vs. Spot etc. and so on.\n"
+  },
+  "colons and semicolons": {
+    "ascii": "First: second; third: fourth; fifth, sixth.\n",
+    "latin1": "First: second; third: fourth; fifth, sixth.\n",
+    "utf-8": "First: second; third: fourth; fifth, sixth.\n"
+  },
+  "ellipsis and question marks": {
+    "ascii": "Wait...  What?!  No...  really?  yes.\n",
+    "latin1": "Wait...  What?!  No...  really?  yes.\n",
+    "utf-8": "Wait…  What?!  No…  really?  yes.\n"
+  },
+  "tabs between words": {
+    "ascii": "One two three. Four five.\n",
+    "latin1": "One two three. Four five.\n",
+    "utf-8": "One two three. Four five.\n"
+  },
+  "indented second line": {
+    "ascii": "First line of the paragraph is here and it is fairly long already so the\n  second line was indented by two blanks in the source, and the filled\n  lines follow it.\n",
+    "latin1": "First line of the paragraph is here and it is fairly long already so the\n  second line was indented by two blanks in the source, and the filled\n  lines follow it.\n",
+    "utf-8": "First line of the paragraph is here and it is fairly long already so the\n  second line was indented by two blanks in the source, and the filled\n  lines follow it.\n"
+  },
+  "indented third line only": {
+    "ascii": "First line.  Second line.  Third line is indented by four and the\nparagraph goes on long enough to be filled over lines.\n",
+    "latin1": "First line.  Second line.  Third line is indented by four and the\nparagraph goes on long enough to be filled over lines.\n",
+    "utf-8": "First line.  Second line.  Third line is indented by four and the\nparagraph goes on long enough to be filled over lines.\n"
+  },
+  "indented first line": {
+    "ascii": "   The first line starts with three blanks, and the paragraph goes on\nlong enough to be filled over more than one line of text.\n",
+    "latin1": "   The first line starts with three blanks, and the paragraph goes on\nlong enough to be filled over more than one line of text.\n",
+    "utf-8": "   The first line starts with three blanks, and the paragraph goes on\nlong enough to be filled over more than one line of text.\n"
+  },
+  "all lines indented": {
+    "ascii": "Every line of this paragraph is indented by two blanks, and the\nparagraph goes on long enough to be filled over lines.\n",
+    "latin1": "Every line of this paragraph is indented by two blanks, and the\nparagraph goes on long enough to be filled over lines.\n",
+    "utf-8": "Every line of this paragraph is indented by two blanks, and the\nparagraph goes on long enough to be filled over lines.\n"
+  },
+  "greater than as a prefix": {
+    "ascii": "> quoted like mail, and long enough to be broken into two lines by the\n  filling of the export.\n",
+    "latin1": "> quoted like mail, and long enough to be broken into two lines by the\n  filling of the export.\n",
+    "utf-8": "> quoted like mail, and long enough to be broken into two lines by the\n  filling of the export.\n"
+  },
+  "greater than on every line": {
+    "ascii": "> quoted like mail on the first line and then the quoting goes on on the\n> second line, and on a third.\n",
+    "latin1": "> quoted like mail on the first line and then the quoting goes on on the\n> second line, and on a third.\n",
+    "utf-8": "> quoted like mail on the first line and then the quoting goes on on the\n> second line, and on a third.\n"
+  },
+  "prefix on the second line only": {
+    "ascii": "First line without any prefix, which goes on for long enough to fill the\nline > second line with a prefix and more words to make it long enough\nto be filled again.\n",
+    "latin1": "First line without any prefix, which goes on for long enough to fill the\nline > second line with a prefix and more words to make it long enough\nto be filled again.\n",
+    "utf-8": "First line without any prefix, which goes on for long enough to fill the\nline > second line with a prefix and more words to make it long enough\nto be filled again.\n"
+  },
+  "different prefixes": {
+    "ascii": "> first > second line that goes on for long enough to be broken over\n>more than one line in the end\n",
+    "latin1": "> first > second line that goes on for long enough to be broken over\n>more than one line in the end\n",
+    "utf-8": "> first > second line that goes on for long enough to be broken over\n>more than one line in the end\n"
+  },
+  "exclamation mark and percent prefixes": {
+    "ascii": "! warning text that is long enough to be broken into two lines by the\n  filling of the export\n",
+    "latin1": "! warning text that is long enough to be broken into two lines by the\n  filling of the export\n",
+    "utf-8": "! warning text that is long enough to be broken into two lines by the\n  filling of the export\n"
+  },
+  "emphasis at the start of a paragraph": {
+    "ascii": "*Bold* words start this paragraph, which goes on long enough to be\n broken into two lines.\n",
+    "latin1": "*Bold* words start this paragraph, which goes on long enough to be\n broken into two lines.\n",
+    "utf-8": "*Bold* words start this paragraph, which goes on long enough to be\n broken into two lines.\n"
+  },
+  "bullet characters as text": {
+    "ascii": "• a bullet character starts the paragraph which goes on long enough to\n  be broken into lines\n",
+    "latin1": "• a bullet character starts the paragraph which goes on long enough to\n  be broken into lines\n",
+    "utf-8": "• a bullet character starts the paragraph which goes on long enough to\n  be broken into lines\n"
+  },
+  "dash at the start": {
+    "ascii": "– an en dash starts the paragraph which goes on long enough to be broken\n  into two lines, yes\n",
+    "latin1": "– an en dash starts the paragraph which goes on long enough to be broken\n  into two lines, yes\n",
+    "utf-8": "– an en dash starts the paragraph which goes on long enough to be broken\n  into two lines, yes\n"
+  },
+  "hash in the middle of a line start": {
+    "ascii": "Text #hashtag starts the second line and the paragraph goes on long\nenough to be broken into lines\n",
+    "latin1": "Text #hashtag starts the second line and the paragraph goes on long\nenough to be broken into lines\n",
+    "utf-8": "Text #hashtag starts the second line and the paragraph goes on long\nenough to be broken into lines\n"
+  },
+  "line break": {
+    "ascii": "First line\nsecond line that is long enough to be filled on its own, because the\nline break ends a paragraph for filling.\nthird.\n",
+    "latin1": "First line\nsecond line that is long enough to be filled on its own, because the\nline break ends a paragraph for filling.\nthird.\n",
+    "utf-8": "First line\nsecond line that is long enough to be filled on its own, because the\nline break ends a paragraph for filling.\nthird.\n"
+  },
+  "line break at the end": {
+    "ascii": "Text with a break at its end\n",
+    "latin1": "Text with a break at its end\n",
+    "utf-8": "Text with a break at its end\n"
+  },
+  "line break with blanks": {
+    "ascii": "First\n  second line, indented\n",
+    "latin1": "First\n  second line, indented\n",
+    "utf-8": "First\n  second line, indented\n"
+  },
+  "two line breaks in a row": {
+    "ascii": "First third\n",
+    "latin1": "First third\n",
+    "utf-8": "First third\n"
+  },
+  "preserved breaks": {
+    "ascii": "Short line\nanother short line\na line that is long enough to be broken by the filling of the export\nalthough breaks are preserved\n  indented line\nlast\n",
+    "latin1": "Short line\nanother short line\na line that is long enough to be broken by the filling of the export\nalthough breaks are preserved\n  indented line\nlast\n",
+    "utf-8": "Short line\nanother short line\na line that is long enough to be broken by the filling of the export\nalthough breaks are preserved\n  indented line\nlast\n"
+  },
+  "preserved breaks with sentence ends": {
+    "ascii": "First.\nSecond.  Third.\n",
+    "latin1": "First.\nSecond.  Third.\n",
+    "utf-8": "First.\nSecond.  Third.\n"
+  },
+  "wide characters": {
+    "ascii": "日本語のテキストは幅が二倍の文字で書かれていますから、行の長さは文字の数\nではなく幅で数えられます。これは二つ目の文です。\n",
+    "latin1": "日本語のテキストは幅が二倍の文字で書かれていますから、行の長さは文字の数\nではなく幅で数えられます。これは二つ目の文です。\n",
+    "utf-8": "日本語のテキストは幅が二倍の文字で書かれていますから、行の長さは文字の数\nではなく幅で数えられます。これは二つ目の文です。\n"
+  },
+  "wide characters with breaks in the source": {
+    "ascii": "日本語のテキストは改行されても空白なしでつながります。English words\nfollow and日本語に戻ります。\n",
+    "latin1": "日本語のテキストは改行されても空白なしでつながります。English words\nfollow and日本語に戻ります。\n",
+    "utf-8": "日本語のテキストは改行されても空白なしでつながります。English words\nfollow and日本語に戻ります。\n"
+  },
+  "wide and narrow characters": {
+    "ascii": "Emacs は日本語の text と English の文章を mix して fill することができま\nす、たとえばこの line のように。\n",
+    "latin1": "Emacs は日本語の text と English の文章を mix して fill することができま\nす、たとえばこの line のように。\n",
+    "utf-8": "Emacs は日本語の text と English の文章を mix して fill することができま\nす、たとえばこの line のように。\n"
+  },
+  "kinsoku keeps punctuation off the line start": {
+    "ascii": "ああああああああああああああああああああああああああああああああああああ、\nいいいいいいい。\n",
+    "latin1": "ああああああああああああああああああああああああああああああああああああ、\nいいいいいいい。\n",
+    "utf-8": "ああああああああああああああああああああああああああああああああああああ、\nいいいいいいい。\n"
+  },
+  "kinsoku keeps brackets off the line end": {
+    "ascii": "ああああああああああああああああああああああああああああああああああ「い\nいい」ううう。\n",
+    "latin1": "ああああああああああああああああああああああああああああああああああ「い\nいい」ううう。\n",
+    "utf-8": "ああああああああああああああああああああああああああああああああああ「い\nいい」ううう。\n"
+  },
+  "chinese text": {
+    "ascii": "中文文本使用全角字符书写，因此行的长度是按宽度而不是按字符数计算的。这是\n第二句话，后面还有更多的文字来填满一行。\n",
+    "latin1": "中文文本使用全角字符书写，因此行的长度是按宽度而不是按字符数计算的。这是\n第二句话，后面还有更多的文字来填满一行。\n",
+    "utf-8": "中文文本使用全角字符书写，因此行的长度是按宽度而不是按字符数计算的。这是\n第二句话，后面还有更多的文字来填满一行。\n"
+  },
+  "korean text": {
+    "ascii": "한국어 텍스트는 단어 사이에 공백이 있으므로 영어처럼 채워집니다. 이것은\n두 번째 문장이며 줄을 채울 만큼 깁니다.\n",
+    "latin1": "한국어 텍스트는 단어 사이에 공백이 있으므로 영어처럼 채워집니다. 이것은\n두 번째 문장이며 줄을 채울 만큼 깁니다.\n",
+    "utf-8": "한국어 텍스트는 단어 사이에 공백이 있으므로 영어처럼 채워집니다. 이것은\n두 번째 문장이며 줄을 채울 만큼 깁니다.\n"
+  },
+  "fullwidth sentence end": {
+    "ascii": "これは文です。  これは次の文です。次の行。\n",
+    "latin1": "これは文です。  これは次の文です。次の行。\n",
+    "utf-8": "これは文です。  これは次の文です。次の行。\n"
+  },
+  "accented and combining characters": {
+    "ascii": "Ünïcödé wörds wíth àccénts and combining é marks: café naïve façade\nrésumé coöperate, long enough to fill a line.\n",
+    "latin1": "Ünïcödé wörds wíth àccénts and combining é marks: café naïve façade\nrésumé coöperate, long enough to fill a line.\n",
+    "utf-8": "Ünïcödé wörds wíth àccénts and combining é marks: café naïve façade\nrésumé coöperate, long enough to fill a line.\n"
+  },
+  "emoji": {
+    "ascii": "Smile 😀 and wave 👋 and a flag 🇫🇷 then enough words to make this\nparagraph longer than one line of text.\n",
+    "latin1": "Smile 😀 and wave 👋 and a flag 🇫🇷 then enough words to make this\nparagraph longer than one line of text.\n",
+    "utf-8": "Smile 😀 and wave 👋 and a flag 🇫🇷 then enough words to make this\nparagraph longer than one line of text.\n"
+  },
+  "non-breaking space": {
+    "ascii": "A non-breaking space is not a place to break the line, however long the\nparagraph gets to be.\n",
+    "latin1": "A non-breaking space is not a place to break the line, however long the\nparagraph gets to be.\n",
+    "utf-8": "A non-breaking space is not a place to break the line, however long the\nparagraph gets to be.\n"
+  },
+  "narrow text width": {
+    "ascii": "This paragraph is filled to\nthirty columns, which makes\nfor many short lines.\nSentence two.\n",
+    "latin1": "This paragraph is filled to\nthirty columns, which makes\nfor many short lines.\nSentence two.\n",
+    "utf-8": "This paragraph is filled to\nthirty columns, which makes\nfor many short lines.\nSentence two.\n"
+  },
+  "very narrow text width": {
+    "ascii": "Extraordinarily\nlong words\ndo not\nfit.  A b\nc d e f g\nh i j k l\nm.\n",
+    "latin1": "Extraordinarily\nlong words\ndo not\nfit.  A b\nc d e f g\nh i j k l\nm.\n",
+    "utf-8": "Extraordinarily\nlong words\ndo not\nfit.  A b\nc d e f g\nh i j k l\nm.\n"
+  },
+  "wide text width": {
+    "ascii": "This paragraph is filled to a hundred columns, which makes for long lines, and needs many words to\nget to a second line at all.\n",
+    "latin1": "This paragraph is filled to a hundred columns, which makes for long lines, and needs many words to\nget to a second line at all.\n",
+    "utf-8": "This paragraph is filled to a hundred columns, which makes for long lines, and needs many words to\nget to a second line at all.\n"
+  },
+  "paragraph in a list item": {
+    "ascii": "- This item holds a paragraph that is long enough to be broken over more\n  than one line of the list.  It has a second source line.\n- Short.\n",
+    "latin1": "- This item holds a paragraph that is long enough to be broken over more\n  than one line of the list.  It has a second source line.\n- Short.\n",
+    "utf-8": "• This item holds a paragraph that is long enough to be broken over more\n  than one line of the list.  It has a second source line.\n• Short.\n"
+  },
+  "paragraph in a nested item": {
+    "ascii": "- Outer\n  - Inner item holds a paragraph that is long enough to be broken over\n    more than one line of the list.\n    1. Numbered item, deeper still, holds a paragraph that is long\n       enough to be broken over lines.\n",
+    "latin1": "- Outer\n  - Inner item holds a paragraph that is long enough to be broken over\n    more than one line of the list.\n    1. Numbered item, deeper still, holds a paragraph that is long\n       enough to be broken over lines.\n",
+    "utf-8": "• Outer\n  • Inner item holds a paragraph that is long enough to be broken over\n    more than one line of the list.\n    1. Numbered item, deeper still, holds a paragraph that is long\n       enough to be broken over lines.\n"
+  },
+  "second paragraph of an item": {
+    "ascii": "- First paragraph.\n\n  Second paragraph of the item, long enough to be broken over more than\n  one line of the list item.\n",
+    "latin1": "- First paragraph.\n\n  Second paragraph of the item, long enough to be broken over more than\n  one line of the list item.\n",
+    "utf-8": "• First paragraph.\n\n  Second paragraph of the item, long enough to be broken over more than\n  one line of the list item.\n"
+  },
+  "paragraph in a description": {
+    "ascii": "term\n      The description of the term is long enough to be broken over more\n      than one line, surely.\nanother term\n      Short.\n",
+    "latin1": "term\n      The description of the term is long enough to be broken over more\n      than one line, surely.\nanother term\n      Short.\n",
+    "utf-8": "term\n      The description of the term is long enough to be broken over more\n      than one line, surely.\nanother term\n      Short.\n"
+  },
+  "paragraph in a quote": {
+    "ascii": "      A quotation that is long enough to be broken over more than\n      one line of the quote block, which is narrower.\n",
+    "latin1": "      A quotation that is long enough to be broken over more than\n      one line of the quote block, which is narrower.\n",
+    "utf-8": "      A quotation that is long enough to be broken over more than\n      one line of the quote block, which is narrower.\n"
+  },
+  "paragraph in a nested quote": {
+    "ascii": "      Outer quotation text.  #+begin_quote An inner quotation that\n      is long enough to be broken over more than one line of the\n      inner block.\n#+end_quote\n",
+    "latin1": "      Outer quotation text.  #+begin_quote An inner quotation that\n      is long enough to be broken over more than one line of the\n      inner block.\n#+end_quote\n",
+    "utf-8": "      Outer quotation text.  #+begin_quote An inner quotation that\n      is long enough to be broken over more than one line of the\n      inner block.\n#+end_quote\n"
+  },
+  "paragraph under a heading": {
+    "ascii": "1 Heading\n=========\n\n  A paragraph under a heading is filled to two columns less, because of\n  the inner margin of sections.\n\n\n1.1 Deeper\n~~~~~~~~~~\n\n  A paragraph under a deeper heading is filled to the same width as the\n  one above, not narrower.\n",
+    "latin1": "1 Heading\n=========\n\n  A paragraph under a heading is filled to two columns less, because of\n  the inner margin of sections.\n\n\n1.1 Deeper\n~~~~~~~~~~\n\n  A paragraph under a deeper heading is filled to the same width as the\n  one above, not narrower.\n",
+    "utf-8": "1 Heading\n═════════\n\n  A paragraph under a heading is filled to two columns less, because of\n  the inner margin of sections.\n\n\n1.1 Deeper\n──────────\n\n  A paragraph under a deeper heading is filled to the same width as the\n  one above, not narrower.\n"
+  },
+  "paragraph under a low level heading": {
+    "ascii": "1 Heading\n=========\n\n* 1.1 Low\n\n  A paragraph under a low level heading is filled to two columns less\n  for each level below the limit.\n\n\n  + 1.1.1 Lower\n\n    A paragraph under a lower heading is filled to two columns less\n    again, and is long enough to show it.\n",
+    "latin1": "1 Heading\n=========\n\n§ 1.1 Low\n\n  A paragraph under a low level heading is filled to two columns less\n  for each level below the limit.\n\n\n  ¶ 1.1.1 Lower\n\n    A paragraph under a lower heading is filled to two columns less\n    again, and is long enough to show it.\n",
+    "utf-8": "1 Heading\n═════════\n\n◊ 1.1 Low\n\n  A paragraph under a low level heading is filled to two columns less\n  for each level below the limit.\n\n\n  ◊ 1.1.1 Lower\n\n    A paragraph under a lower heading is filled to two columns less\n    again, and is long enough to show it.\n"
+  },
+  "centered paragraph": {
+    "ascii": "                             Centered text.\n\nA centered paragraph that is long enough to be broken over more than one\n                    line, each of which is centered.\n",
+    "latin1": "                             Centered text.\n\nA centered paragraph that is long enough to be broken over more than one\n                    line, each of which is centered.\n",
+    "utf-8": "                             Centered text.\n\nA centered paragraph that is long enough to be broken over more than one\n                    line, each of which is centered.\n"
+  },
+  "centered paragraph with a prefix character": {
+    "ascii": "*                    Bold* starts a centered line.\n\n>                         quoted and centered\n",
+    "latin1": "*                    Bold* starts a centered line.\n\n>                         quoted and centered\n",
+    "utf-8": "*                    Bold* starts a centered line.\n\n>                         quoted and centered\n"
+  },
+  "right justified paragraph": {
+    "ascii": "                                                           To the right.\n\nA paragraph to the right that is long enough to be broken over more than\n                                             one line, each flush right.\n",
+    "latin1": "                                                           To the right.\n\nA paragraph to the right that is long enough to be broken over more than\n                                             one line, each flush right.\n",
+    "utf-8": "                                                           To the right.\n\nA paragraph to the right that is long enough to be broken over more than\n                                             one line, each flush right.\n"
+  },
+  "left justified inside centered": {
+    "ascii": "Left again.\n                               Centered.\n",
+    "latin1": "Left again.\n                               Centered.\n",
+    "utf-8": "Left again.\n                               Centered.\n"
+  },
+  "centered paragraph in a list": {
+    "ascii": "- Item\n                           Centered in an item.\n",
+    "latin1": "- Item\n                           Centered in an item.\n",
+    "utf-8": "• Item\n                           Centered in an item.\n"
+  },
+  "centered line as wide as the text": {
+    "ascii": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\naaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\n",
+    "latin1": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\naaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\n",
+    "utf-8": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\naaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\n"
+  },
+  "centered with a line break": {
+    "ascii": "                                 First\n                              second line\n",
+    "latin1": "                                 First\n                              second line\n",
+    "utf-8": "                                 First\n                              second line\n"
+  },
+  "paragraph with objects that export to nothing": {
+    "ascii": "Text with snippets for another back-end and a\n",
+    "latin1": "Text with snippets for another back-end and a\n",
+    "utf-8": "Text with snippets for another back-end and a\n"
+  },
+  "footnote definition is filled": {
+    "ascii": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] The definition of the footnote is long enough to be broken over more\nthan one line at the end.  Its second line is indented.\n",
+    "latin1": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] The definition of the footnote is long enough to be broken over more\nthan one line at the end.  Its second line is indented.\n",
+    "utf-8": "Text[1].\n\n\n\nFootnotes\n─────────\n\n[1] The definition of the footnote is long enough to be broken over more\nthan one line at the end.  Its second line is indented.\n"
+  },
+  "inline footnote is filled": {
+    "ascii": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] An inline definition that is long enough to be broken over more than\none line at the very end.\n",
+    "latin1": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] An inline definition that is long enough to be broken over more than\none line at the very end.\n",
+    "utf-8": "Text[1].\n\n\n\nFootnotes\n─────────\n\n[1] An inline definition that is long enough to be broken over more than\none line at the very end.\n"
+  }
+}

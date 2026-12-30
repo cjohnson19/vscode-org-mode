@@ -2,21 +2,29 @@ import * as fs from "fs";
 import * as os from "os";
 import * as path from "path";
 import * as vscode from "vscode";
+import { asciiBackend } from "./core/export/ascii";
 import { Backend, BackendAction, ExportError } from "./core/export/data";
 import { ExportSettings, exportAs, exportFileName } from "./core/export/export";
 import { htmlBackend } from "./core/export/html";
+import { mdBackend } from "./core/export/md";
+import { Options } from "./core/export/options";
 import { SetupReader } from "./core/export/setup-files";
 import { localDateTime } from "./core/timestamp";
 import { editorConfig } from "./org-document";
 
 /** The back-ends the dispatcher offers; a new one only has to be added here. */
-const BACKENDS: Backend[] = [htmlBackend];
+const BACKENDS: Backend[] = [htmlBackend, mdBackend, asciiBackend];
 
 /** The scope toggles of the dispatcher, as in `org-export-dispatch`. */
 export interface ExportScope {
   bodyOnly?: boolean;
   subtree?: boolean;
   visibleOnly?: boolean;
+}
+
+/** What a plain text command takes besides the scope: `ascii`, `latin1` or `utf-8`. */
+interface TextScope extends ExportScope {
+  charset?: string;
 }
 
 /**
@@ -59,6 +67,7 @@ async function modifiedAt(uri: vscode.Uri): Promise<Date | null> {
 async function settingsOf(
   editor: vscode.TextEditor,
   scope: ExportScope,
+  options: Options,
 ): Promise<ExportSettings> {
   const { document, selection } = editor;
   const modified = await modifiedAt(document.uri);
@@ -67,7 +76,9 @@ async function settingsOf(
     subtreeAt: scope.subtree ? document.offsetAt(selection.active) : null,
     hiddenLines: scope.visibleOnly ? hiddenLines(editor) : [],
     config: editorConfig(document.uri),
+    options,
     now: localDateTime(new Date()),
+    home: os.homedir(),
     readSetupFile: setupReader(document),
     file: document.isUntitled
       ? null
@@ -78,13 +89,29 @@ async function settingsOf(
   };
 }
 
-/** Where the export of `document` goes: beside it, or where the user says for an unsaved one. */
+/** `file-equal-p`: true for two names of one file on disk. */
+const isSameFile = (a: string, b: string): boolean => {
+  const [first, second] = [a, b].map((name) => fs.statSync(name, { throwIfNoEntry: false }));
+  return (
+    first !== undefined &&
+    second !== undefined &&
+    first.dev === second.dev &&
+    first.ino === second.ino
+  );
+};
+
+/**
+ * Where the export of `document` goes: beside it, or where the user says for an
+ * unsaved one. An export never replaces the file it comes from: its name gets
+ * the extension a second time.
+ */
 async function outputUri(
   document: vscode.TextDocument,
   backend: Backend,
   settings: ExportSettings,
 ): Promise<vscode.Uri | undefined> {
-  const named = exportFileName(document.getText(), settings.subtreeAt, settings.config);
+  const given = exportFileName(document.getText(), settings.subtreeAt, settings.config);
+  const named = given === null ? null : expandHome(given);
   if (document.isUntitled && (named === null || !path.isAbsolute(named))) {
     return vscode.window.showSaveDialog({
       filters: { [backend.name.toUpperCase()]: [backend.extension] },
@@ -92,21 +119,32 @@ async function outputUri(
   }
   const directory = path.dirname(document.uri.fsPath);
   const base = named ?? path.basename(document.uri.fsPath, path.extname(document.uri.fsPath));
-  return vscode.Uri.file(path.resolve(directory, `${base}.${backend.extension}`));
+  const output = path.resolve(directory, `${base}.${backend.extension}`);
+  return vscode.Uri.file(
+    isSameFile(output, document.uri.fsPath) ? `${output}.${backend.extension}` : output,
+  );
 }
+
+/** Shows a written file: a page in the browser, text in an editor as `org-open-file` does. */
+const openResult = (uri: vscode.Uri, backend: Backend): Thenable<unknown> =>
+  backend.languageId === "html"
+    ? vscode.env.openExternal(uri)
+    : vscode.window.showTextDocument(uri, { viewColumn: vscode.ViewColumn.Beside });
 
 /**
  * Exports the document of `editor` and puts the result where `target` says.
- * Returns the text for a new editor and the path of the file otherwise;
- * undefined when Org would abort the export, after saying why.
+ * `options` are those of the dispatcher entry, above the settings. Returns
+ * the text for a new editor and the path of the file otherwise; undefined
+ * when Org would abort the export, after saying why.
  */
 export async function runExport(
   editor: vscode.TextEditor,
   backend: Backend,
   target: BackendAction["target"],
   scope: ExportScope = {},
+  options: Options = {},
 ): Promise<string | undefined> {
-  const settings = await settingsOf(editor, scope);
+  const settings = await settingsOf(editor, scope, options);
   try {
     const output = exportAs(editor.document.getText(), backend, settings);
     if (target === "buffer") {
@@ -121,7 +159,7 @@ export async function runExport(
     if (uri === undefined) return undefined;
     await vscode.workspace.fs.writeFile(uri, Buffer.from(output, "utf8"));
     vscode.window.setStatusBarMessage(`Wrote ${uri.fsPath}`, 5000);
-    if (target === "open") await vscode.env.openExternal(uri);
+    if (target === "open") await openResult(uri, backend);
     return uri.fsPath;
   } catch (error) {
     if (!(error instanceof ExportError)) throw error;
@@ -164,15 +202,35 @@ const dispatchItems = (scope: ExportScope): DispatchItem[] => [
   ),
 ];
 
+const runItem = (
+  editor: vscode.TextEditor,
+  { backend, action }: NonNullable<DispatchItem["run"]>,
+  scope: ExportScope,
+): Promise<string | undefined> =>
+  runExport(editor, backend, action.target, scope, action.options);
+
+/** What the dispatcher takes when called with its answer: the keys of an entry and the scope. */
+interface DispatchRequest extends ExportScope {
+  keys?: string;
+}
+
 /**
  * `org-export-dispatch` as a quick pick. Typing the keys of an action, such
  * as `ho`, runs it at once; choosing a toggle flips it and keeps the pick
- * open.
+ * open. Called with `keys`, as from a key binding, it runs that entry
+ * without asking.
  */
-function dispatch(editor: vscode.TextEditor): Promise<string | undefined> {
+function dispatch(
+  editor: vscode.TextEditor,
+  { keys, ...scope }: DispatchRequest = {},
+): Promise<string | undefined> {
+  if (keys !== undefined) {
+    const entry = dispatchItems(scope).find((item) => item.keys === keys)?.run;
+    return entry ? runItem(editor, entry, scope) : Promise.resolve(undefined);
+  }
   return new Promise((resolve) => {
     const pick = vscode.window.createQuickPick<DispatchItem>();
-    const state: { scope: ExportScope; chosen?: DispatchItem["run"] } = { scope: {} };
+    const state: { scope: ExportScope; chosen?: DispatchItem["run"] } = { scope };
     const choose = (item: DispatchItem | undefined) => {
       if (item?.toggle) {
         state.scope = { ...state.scope, [item.toggle]: !state.scope[item.toggle] };
@@ -193,20 +251,32 @@ function dispatch(editor: vscode.TextEditor): Promise<string | undefined> {
     pick.onDidAccept(() => choose(pick.selectedItems[0]));
     pick.onDidHide(() => {
       pick.dispose();
-      resolve(
-        state.chosen &&
-          runExport(editor, state.chosen.backend, state.chosen.action.target, state.scope),
-      );
+      resolve(state.chosen && runItem(editor, state.chosen, state.scope));
     });
     pick.show();
   });
 }
 
-const COMMANDS: Array<{ id: string; target: BackendAction["target"] }> = [
-  { id: "org.exportHtmlToBuffer", target: "buffer" },
-  { id: "org.exportHtmlToFile", target: "file" },
-  { id: "org.exportHtmlToFileAndOpen", target: "open" },
+interface ExportCommand {
+  id: string;
+  backend: Backend;
+  target: BackendAction["target"];
+}
+
+const COMMANDS: ExportCommand[] = [
+  { id: "org.exportHtmlToBuffer", backend: htmlBackend, target: "buffer" },
+  { id: "org.exportHtmlToFile", backend: htmlBackend, target: "file" },
+  { id: "org.exportHtmlToFileAndOpen", backend: htmlBackend, target: "open" },
+  { id: "org.exportMarkdownToBuffer", backend: mdBackend, target: "buffer" },
+  { id: "org.exportMarkdownToFile", backend: mdBackend, target: "file" },
+  { id: "org.exportMarkdownToFileAndOpen", backend: mdBackend, target: "open" },
+  { id: "org.exportAsciiToBuffer", backend: asciiBackend, target: "buffer" },
+  { id: "org.exportAsciiToFile", backend: asciiBackend, target: "file" },
 ];
+
+/** The charset a plain text command was called with; without one the setting decides. */
+const charsetOption = ({ charset }: TextScope): Options =>
+  charset === undefined ? {} : { asciiCharset: charset };
 
 const inActiveEditor =
   <T>(run: (editor: vscode.TextEditor) => Promise<T>) =>
@@ -217,10 +287,14 @@ const inActiveEditor =
 
 export function registerExport(context: vscode.ExtensionContext): void {
   context.subscriptions.push(
-    vscode.commands.registerCommand("org.exportDispatch", inActiveEditor(dispatch)),
-    ...COMMANDS.map(({ id, target }) =>
-      vscode.commands.registerCommand(id, (scope: ExportScope = {}) =>
-        inActiveEditor((editor) => runExport(editor, htmlBackend, target, scope))(),
+    vscode.commands.registerCommand("org.exportDispatch", (request?: DispatchRequest) =>
+      inActiveEditor((editor) => dispatch(editor, request))(),
+    ),
+    ...COMMANDS.map(({ id, backend, target }) =>
+      vscode.commands.registerCommand(id, (scope: TextScope = {}) =>
+        inActiveEditor((editor) =>
+          runExport(editor, backend, target, scope, charsetOption(scope)),
+        )(),
       ),
     ),
   );

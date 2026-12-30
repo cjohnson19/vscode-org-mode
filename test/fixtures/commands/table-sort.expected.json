@@ -1,0 +1,202 @@
+{
+  "a: | n | v |⏎|---+---|⏎| c‸ | 1 |⏎| a | 2 |⏎| b | 3 |⏎|---+---|⏎| z | 4 |⏎| y | 5 |⏎": {
+    "output": "| n | v |\n|---+---|\n| a‸ | 2 |\n| b | 3 |\n| c | 1 |\n|---+---|\n| z | 4 |\n| y | 5 |\n"
+  },
+  "a: | n | v |⏎|---+---|⏎| c | 3 |⏎| a | 1‸ |⏎| b | 2 |⏎": {
+    "output": "| n | v |\n|---+---|\n| a | 1 |\n| b | 2‸ |\n| c | 3 |\n"
+  },
+  "a: | b‸ |⏎| a |⏎|---|⏎| d |⏎| c |⏎": {
+    "output": "| a‸ |\n| b |\n|---|\n| d |\n| c |\n"
+  },
+  "a: |---|⏎| b |⏎| ‸a |⏎": {
+    "output": "|---|\n| a |\n| ‸b |\n"
+  },
+  "a: text⏎| b | 2 |⏎| a‸ | 1 |⏎text⏎": {
+    "output": "text\n| a | 1 |\n| b‸ | 2 |\ntext\n"
+  },
+  "a:   | b | 2 |⏎  | a | ‸1 |⏎": {
+    "output": "  | a | 1 |\n  | b | ‸2 |\n"
+  },
+  "a: ‸| b | 2 |⏎| a | 1 |⏎": {
+    "output": "‸| a | 1 |\n| b | 2 |\n"
+  },
+  "a:   ‸| b | 2 |⏎  | a | 1 |⏎": {
+    "output": "  ‸| a | 1 |\n  | b | 2 |\n"
+  },
+  "a: | b | 2 |‸⏎| a | 1 |⏎": {
+    "output": "| b | 2 |‸\n| a | 1 |\n",
+    "error": "Not in table data field"
+  },
+  "a: | b | 2 |⏎|--‸-+---|⏎| a | 1 |⏎": {
+    "output": "| b | 2 |\n|--‸-+---|\n| a | 1 |\n",
+    "error": "Not in table data field"
+  },
+  "a: | d | 1 |⏎‸| c | 4 |⏎| b | 3⁁ |⏎| a | 2 |⏎": {
+    "output": "| d | 1 |\n‸| b | 3 |\n| c | 4 |\n| a | 2 |\n"
+  },
+  "a: | d | 1 |⏎‸| c | 4 |⏎| b | 3 |⏎⁁| a | 2 |⏎| 0 | 0 |⏎": {
+    "output": "| d | 1 |\n‸| a | 2 |\n| b | 3 |\n| c | 4 |\n| 0 | 0 |\n"
+  },
+  "a: ‸| c | 1 |⏎|---+---|⏎| b | 2 |⏎| a⁁ | 3 |⏎": {
+    "output": "‸| a | 3 |\n|---+---|\n| b | 2 |\n| c | 1 |\n"
+  },
+  "a: | b‸ | 1 |⏎| a | 2 |": {
+    "output": "| a‸ | 2 |\n| b | 1 |"
+  },
+  "a: | b |⏎| a‸ |": {
+    "output": "| a |\n| b‸ |"
+  },
+  "a: | b‸ | 2 |⏎| a |⏎|  | 1 |⏎": {
+    "output": "|  ‸| 1 |\n| a |\n| b | 2 |\n"
+  },
+  "a: | b |  ‸ |⏎| a | 1 |⏎": {
+    "output": "| b |  ‸ |\n| a | 1 |\n"
+  },
+  "a: | b | 1 |⏎| a | 2‸": {
+    "output": "| b | 1 |\n| a | 2‸",
+    "error": "Not in table data field"
+  },
+  "a: | b‸   | 1 |⏎|a|2|⏎#+TBLFM: $2=1⏎": {
+    "output": "|a|‸2|\n| b   | 1 |\n#+TBLFM: $2=1\n"
+  },
+  "a: | ! | n |⏎| # | b‸ |⏎| # | a |⏎": {
+    "output": "| # | a |\n| # | b‸ |\n| ! | n |\n"
+  },
+  "a: - x⏎  | b‸ |⏎  | a |⏎": {
+    "output": "- x\n  | a‸ |\n  | b |\n"
+  },
+  "a: | b‸b |⏎| aaaa |⏎": {
+    "output": "| a‸aaa |\n| bb |\n"
+  },
+  "a: | é‸ |⏎| f |⏎| e |⏎": {
+    "output": "| e‸ |\n| f |\n| é |\n"
+  },
+  "a: | ‸b | x |⏎| a | x |⏎|  | x |⏎| *bold* | x |⏎| [[x][link]] | x |⏎| =c= | x |⏎| 10 | x |⏎| 9 | x |⏎| a | x |⏎| ~z | x |⏎| é | x |⏎": {
+    "output": "| ‸ | x |\n| 10 | x |\n| 9 | x |\n| a | x |\n| a | x |\n| b | x |\n| *bold* | x |\n| =c= | x |\n| [[x][link]] | x |\n| ~z | x |\n| é | x |\n"
+  },
+  "a: | ‸b | x |⏎| A | x |⏎| a | x |⏎| B | x |⏎": {
+    "output": "| ‸A | x |\n| B | x |\n| a | x |\n| b | x |\n"
+  },
+  "A: | n | v |⏎|---+---|⏎| c‸ | 1 |⏎| a | 2 |⏎| b | 3 |⏎|---+---|⏎| z | 4 |⏎| y | 5 |⏎": {
+    "output": "| n | v |\n|---+---|\n| c‸ | 1 |\n| b | 3 |\n| a | 2 |\n|---+---|\n| z | 4 |\n| y | 5 |\n"
+  },
+  "A: | n | v |⏎|---+---|⏎| c | 3 |⏎| a | 1‸ |⏎| b | 2 |⏎": {
+    "output": "| n | v |\n|---+---|\n| c | 3 |\n| b | 2‸ |\n| a | 1 |\n"
+  },
+  "A: | b‸ |⏎| a |⏎|---|⏎| d |⏎| c |⏎": {
+    "output": "| b‸ |\n| a |\n|---|\n| d |\n| c |\n"
+  },
+  "A: |---|⏎| b |⏎| ‸a |⏎": {
+    "output": "|---|\n| b |\n| ‸a |\n"
+  },
+  "A: text⏎| b | 2 |⏎| a‸ | 1 |⏎text⏎": {
+    "output": "text\n| b | 2 |\n| a‸ | 1 |\ntext\n"
+  },
+  "A:   | b | 2 |⏎  | a | ‸1 |⏎": {
+    "output": "  | b | 2 |\n  | a | ‸1 |\n"
+  },
+  "A: ‸| b | 2 |⏎| a | 1 |⏎": {
+    "output": "‸| b | 2 |\n| a | 1 |\n"
+  },
+  "A:   ‸| b | 2 |⏎  | a | 1 |⏎": {
+    "output": "  ‸| b | 2 |\n  | a | 1 |\n"
+  },
+  "A: | b | 2 |‸⏎| a | 1 |⏎": {
+    "output": "| b | 2 |‸\n| a | 1 |\n",
+    "error": "Not in table data field"
+  },
+  "A: | b | 2 |⏎|--‸-+---|⏎| a | 1 |⏎": {
+    "output": "| b | 2 |\n|--‸-+---|\n| a | 1 |\n",
+    "error": "Not in table data field"
+  },
+  "A: | d | 1 |⏎‸| c | 4 |⏎| b | 3⁁ |⏎| a | 2 |⏎": {
+    "output": "| d | 1 |\n‸| c | 4 |\n| b | 3 |\n| a | 2 |\n"
+  },
+  "A: | d | 1 |⏎‸| c | 4 |⏎| b | 3 |⏎⁁| a | 2 |⏎| 0 | 0 |⏎": {
+    "output": "| d | 1 |\n‸| c | 4 |\n| b | 3 |\n| a | 2 |\n| 0 | 0 |\n"
+  },
+  "A: ‸| c | 1 |⏎|---+---|⏎| b | 2 |⏎| a⁁ | 3 |⏎": {
+    "output": "‸| c | 1 |\n|---+---|\n| b | 2 |\n| a | 3 |\n"
+  },
+  "A: | b‸ | 1 |⏎| a | 2 |": {
+    "output": "| b‸ | 1 |\n| a | 2 |"
+  },
+  "A: | b |⏎| a‸ |": {
+    "output": "| b |\n| a‸ |"
+  },
+  "A: | b‸ | 2 |⏎| a |⏎|  | 1 |⏎": {
+    "output": "| b‸ | 2 |\n| a |\n|  | 1 |\n"
+  },
+  "A: | b |  ‸ |⏎| a | 1 |⏎": {
+    "output": "| a | 1‸ |\n| b |   |\n"
+  },
+  "A: | b | 1 |⏎| a | 2‸": {
+    "output": "| b | 1 |\n| a | 2‸",
+    "error": "Not in table data field"
+  },
+  "A: | b‸   | 1 |⏎|a|2|⏎#+TBLFM: $2=1⏎": {
+    "output": "| b‸   | 1 |\n|a|2|\n#+TBLFM: $2=1\n"
+  },
+  "A: | ! | n |⏎| # | b‸ |⏎| # | a |⏎": {
+    "output": "| ! | n |\n| # | b‸ |\n| # | a |\n"
+  },
+  "A: - x⏎  | b‸ |⏎  | a |⏎": {
+    "output": "- x\n  | b‸ |\n  | a |\n"
+  },
+  "A: | b‸b |⏎| aaaa |⏎": {
+    "output": "| b‸b |\n| aaaa |\n"
+  },
+  "A: | é‸ |⏎| f |⏎| e |⏎": {
+    "output": "| é‸ |\n| f |\n| e |\n"
+  },
+  "A: | ‸b | x |⏎| a | x |⏎|  | x |⏎| *bold* | x |⏎| [[x][link]] | x |⏎| =c= | x |⏎| 10 | x |⏎| 9 | x |⏎| a | x |⏎| ~z | x |⏎| é | x |⏎": {
+    "output": "| ‸é | x |\n| ~z | x |\n| [[x][link]] | x |\n| =c= | x |\n| *bold* | x |\n| b | x |\n| a | x |\n| a | x |\n| 9 | x |\n| 10 | x |\n|  | x |\n"
+  },
+  "A: | ‸b | x |⏎| A | x |⏎| a | x |⏎| B | x |⏎": {
+    "output": "| ‸b | x |\n| a | x |\n| B | x |\n| A | x |\n"
+  },
+  "A: | a | 1 |⏎| ⁁c | 2 |⏎| b | 3 |⏎| d‸ | 4 |⏎| 0 | 5 |⏎": {
+    "output": "| d | 4 |\n| ‸c | 2 |\n| b | 3 |\n| a | 1 |\n| 0 | 5 |\n"
+  },
+  "A: | d | 1 |⏎| a | ‸4 |⏎| b | 9⁁ |⏎| a | 2 |⏎": {
+    "output": "| d | 1 |\n| a | ‸| b | 9 |\n4 |\n| a | 2 |\n"
+  },
+  "a with case: | ‸b | x |⏎| a | x |⏎|  | x |⏎| *bold* | x |⏎| [[x][link]] | x |⏎| =c= | x |⏎| 10 | x |⏎| 9 | x |⏎| a | x |⏎| ~z | x |⏎| é | x |⏎| b | x |⏎| A | x |⏎| a | x |⏎| B | x |⏎": {
+    "output": "| ‸ | x |\n| 10 | x |\n| 9 | x |\n| A | x |\n| B | x |\n| a | x |\n| a | x |\n| a | x |\n| b | x |\n| b | x |\n| *bold* | x |\n| =c= | x |\n| [[x][link]] | x |\n| ~z | x |\n| é | x |\n"
+  },
+  "A with case: | ‸b | x |⏎| a | x |⏎|  | x |⏎| *bold* | x |⏎| [[x][link]] | x |⏎| =c= | x |⏎| 10 | x |⏎| 9 | x |⏎| a | x |⏎| ~z | x |⏎| é | x |⏎| b | x |⏎| A | x |⏎| a | x |⏎| B | x |⏎": {
+    "output": "| ‸é | x |\n| ~z | x |\n| [[x][link]] | x |\n| =c= | x |\n| *bold* | x |\n| b | x |\n| b | x |\n| a | x |\n| a | x |\n| a | x |\n| B | x |\n| A | x |\n| 9 | x |\n| 10 | x |\n|  | x |\n"
+  },
+  "n: | ‸10 | x |⏎| 9 | x |⏎| -3 | x |⏎| 2.5 | x |⏎| x | x |⏎|  | x |⏎| 1e2 | x |⏎|  7a | x |⏎| 0.5 | x |⏎| $4 | x |⏎| 1,000 | x |⏎": {
+    "output": "| ‸-3 | x |\n| x | x |\n|  | x |\n| $4 | x |\n| 0.5 | x |\n| 1,000 | x |\n| 2.5 | x |\n|  7a | x |\n| 9 | x |\n| 10 | x |\n| 1e2 | x |\n"
+  },
+  "n: | b | 10‸ |⏎| a | 9 |⏎": {
+    "output": "| a | 9 ‸|\n| b | 10 |\n"
+  },
+  "N: | ‸10 | x |⏎| 9 | x |⏎| -3 | x |⏎| 2.5 | x |⏎| x | x |⏎|  | x |⏎| 1e2 | x |⏎|  7a | x |⏎| 0.5 | x |⏎| $4 | x |⏎| 1,000 | x |⏎": {
+    "output": "| ‸1e2 | x |\n| 10 | x |\n| 9 | x |\n|  7a | x |\n| 2.5 | x |\n| 1,000 | x |\n| 0.5 | x |\n| x | x |\n|  | x |\n| $4 | x |\n| -3 | x |\n"
+  },
+  "N: | b | 10‸ |⏎| a | 9 |⏎": {
+    "output": "| b | 10‸ |\n| a | 9 |\n"
+  },
+  "t: | ‸<2024-01-02 Tue> | x |⏎| [2023-01-02 Mon 10:00] | x |⏎| <2024-01-02 Tue 09:00> | x |⏎| 10:30 | x |⏎| 9:05 | x |⏎| 1:00:30 | x |⏎| x 2:15 y | x |⏎| text | x |⏎|  | x |⏎| 1d | x |⏎| 2h 30min | x |⏎| 1h | x |⏎| 90min | x |⏎| 3d 1:00 | x |⏎| 1.5h | x |⏎| 1w | x |⏎| 0:59 | x |⏎| 7 | x |⏎| at <2022-05-05 Thu> then | x |⏎| 2h30min | x |⏎| 1m | x |⏎| 1y | x |⏎| 5 min | x |⏎| 10:3 | x |⏎": {
+    "output": "| ‸text | x |\n|  | x |\n| 7 | x |\n| 10:3 | x |\n| 5 min | x |\n| 0:59 | x |\n| 1h | x |\n| 1:00:30 | x |\n| 90min | x |\n| 1.5h | x |\n| x 2:15 y | x |\n| 2h 30min | x |\n| 2h30min | x |\n| 9:05 | x |\n| 10:30 | x |\n| 1d | x |\n| 3d 1:00 | x |\n| 1w | x |\n| 1m | x |\n| 1y | x |\n| at <2022-05-05 Thu> then | x |\n| [2023-01-02 Mon 10:00] | x |\n| <2024-01-02 Tue> | x |\n| <2024-01-02 Tue 09:00> | x |\n"
+  },
+  "T: | ‸<2024-01-02 Tue> | x |⏎| [2023-01-02 Mon 10:00] | x |⏎| <2024-01-02 Tue 09:00> | x |⏎| 10:30 | x |⏎| 9:05 | x |⏎| 1:00:30 | x |⏎| x 2:15 y | x |⏎| text | x |⏎|  | x |⏎| 1d | x |⏎| 2h 30min | x |⏎| 1h | x |⏎| 90min | x |⏎| 3d 1:00 | x |⏎| 1.5h | x |⏎| 1w | x |⏎| 0:59 | x |⏎| 7 | x |⏎| at <2022-05-05 Thu> then | x |⏎| 2h30min | x |⏎| 1m | x |⏎| 1y | x |⏎| 5 min | x |⏎| 10:3 | x |⏎": {
+    "output": "| ‸<2024-01-02 Tue 09:00> | x |\n| <2024-01-02 Tue> | x |\n| [2023-01-02 Mon 10:00] | x |\n| at <2022-05-05 Thu> then | x |\n| 1y | x |\n| 1m | x |\n| 1w | x |\n| 3d 1:00 | x |\n| 1d | x |\n| 10:30 | x |\n| 9:05 | x |\n| 2h 30min | x |\n| 2h30min | x |\n| x 2:15 y | x |\n| 90min | x |\n| 1.5h | x |\n| 1:00:30 | x |\n| 1h | x |\n| 0:59 | x |\n| 5 min | x |\n| text | x |\n|  | x |\n| 7 | x |\n| 10:3 | x |\n"
+  },
+  "sort dispatch: | b‸ |⏎| a |⏎": {
+    "output": "| a‸ |\n| b |\n"
+  },
+  "sort dispatch: - b‸⏎- a⏎": {
+    "output": "‸- a\n- b\n",
+    "message": "Sorting items...done"
+  },
+  "sort dispatch: * P‸⏎** b⏎** a⏎": {
+    "output": "‸* P\n** a\n** b\n",
+    "message": "Sorting entries...done"
+  },
+  "sort dispatch: - x⏎  | b‸ |⏎  | a |⏎": {
+    "output": "- x\n  | a‸ |\n  | b |\n"
+  }
+}

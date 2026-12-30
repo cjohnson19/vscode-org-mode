@@ -1,0 +1,86 @@
+{
+  "emphasis off": {
+    "md": "\n# Table of Contents\n\n\n\nSome \\*bold\\* and /italic/ and \\_under\\_ and +strike+ and `code` and `verb`.\n\n"
+  },
+  "entities off": {
+    "md": "\n# Table of Contents\n\n\n\nAn \\\\alpha and \\\\beta{} here.\n\n"
+  },
+  "sub superscript off": {
+    "md": "\n# Table of Contents\n\n\n\nH\\_2O and x^2 and a\\_{b}.\n\n"
+  },
+  "sub superscript braces only": {
+    "md": "\n# Table of Contents\n\n\n\nH\\_2O and x<sup>2</sup> and a<sub>b</sub> and c\\_d.\n\n"
+  },
+  "special strings off": {
+    "md": "\n# Table of Contents\n\n\n\nAn en--dash and em---dash and dots... and <span class=\"timestamp-wrapper\"><span class=\"timestamp\">&lt;2026-03-04 Wed&gt;&#x2013;&lt;2026-03-05 Thu&gt;</span></span>.\n\n"
+  },
+  "preserve breaks": {
+    "md": "\n# Table of Contents\n\n\n\nLine one  \nline two  \nline three  \n\n-   item one  \n    continued\n\n"
+  },
+  "footnotes off": {
+    "md": "\n# Table of Contents\n\n\n\nText and inline.\n\n"
+  },
+  "tables off": {
+    "md": "\n# Table of Contents\n\n\n\nBefore\n\nAfter\n\n"
+  },
+  "fixed width off": {
+    "md": "\n# Table of Contents\n\n\n\nBefore\n\nAfter\n\n"
+  },
+  "timestamps off": {
+    "md": "\n# Table of Contents\n\n\n\nInline <span class=\"timestamp-wrapper\"><span class=\"timestamp\">&lt;2026-03-04 Wed&gt; </span></span> stays.\n\n"
+  },
+  "active timestamps only": {
+    "md": "\n# Table of Contents\n\n\n\n<span class=\"timestamp-wrapper\"><span class=\"timestamp\">&lt;2026-03-04 Wed&gt;</span></span>\n\n"
+  },
+  "inactive timestamps only": {
+    "md": "\n# Table of Contents\n\n\n\n\n\n<span class=\"timestamp-wrapper\"><span class=\"timestamp\">[2026-03-05 Thu]</span></span>\n\n"
+  },
+  "drawers all": {
+    "md": "\n# Table of Contents\n\n\n\n-   Note\n\nText\n\n"
+  },
+  "drawers none": {
+    "md": "\n# Table of Contents\n\n\n\nAfter.\n\n"
+  },
+  "drawers listed": {
+    "md": "\n# Table of Contents\n\n\n\nText\n\n"
+  },
+  "drawers excluded": {
+    "md": "\n# Table of Contents\n\n\n\n-   Note\n\n"
+  },
+  "clocks and planning": {
+    "md": "\n# Table of Contents\n\n1.  [Task](#org7a5738b)\n\n\n\n<a id=\"org7a5738b\"></a>\n\n# Task\n\n<p><span class=\"timestamp-wrapper\"><span class=\"timestamp-kwd\">DEADLINE:</span> <span class=\"timestamp\">&lt;2026-03-10 Tue&gt;</span></span></p>\n\n<p>\n<span class=\"timestamp-wrapper\">\n<span class=\"timestamp-kwd\">CLOCK:</span> <span class=\"timestamp\">[2026-03-04 Wed 10:00]--[2026-03-04 Wed 11:15] </span> <span class=\"timestamp\">(1:15)</span>\n</span>\n</p>\n\n"
+  },
+  "latex off": {
+    "md": "\n# Table of Contents\n\n\n\nMath and gone.\n\nAfter.\n\n"
+  },
+  "latex verbatim": {
+    "md": "\n# Table of Contents\n\n\n\nMath $x < y$ and \\\\(y\\\\) kept.\n\n\\\\begin{equation}\nz < 1\n\\\\end{equation}\n\n"
+  },
+  "broken links marked": {
+    "md": "\n# Table of Contents\n\n\n\nGo [BROKEN LINK: nowhere] and [BROKEN LINK: missing] now.\n\n"
+  },
+  "broken links ignored": {
+    "md": "\n# Table of Contents\n\n\n\nGo and now.\n\n"
+  },
+  "several option lines": {
+    "md": "\n\n# One\n\n1.  Two\n\n"
+  },
+  "options later line wins": {
+    "md": "\n# Table of Contents\n\n\n\nA **bold** word.\n\n"
+  },
+  "headline levels zero": {
+    "md": "\n1.  One\n\n    Text.\n    \n    1.  Two\n\n"
+  },
+  "title in body only": {
+    "md": "\n# Table of Contents\n\n\n\nBody.\n\n"
+  },
+  "html5 doctype in body": {
+    "md": "\n# Table of Contents\n\n\n\nLine  \nbreak and\n\n---\n\n![img](a.png)\n\n"
+  },
+  "html5 fancy": {
+    "md": "\n# Table of Contents\n\n1.  [Head](#orga5c5d90)\n\n\n\n<a id=\"orga5c5d90\"></a>\n\n# Head\n\n<aside id=\"orge4be725\">\n<p>\nAside text.\n</p>\n</aside>\n\n<div class=\"other\" id=\"org5ee99a6\">\n<p>\nOther.\n</p>\n\n</div>\n\n![img](a.png \"Cap\")\n\n"
+  },
+  "exports header": {
+    "md": "\n# Table of Contents\n\n\n\n    echo shown\n\nAfter.\n\n"
+  }
+}

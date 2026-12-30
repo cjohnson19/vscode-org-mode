@@ -99,7 +99,7 @@ const NUMBER =
   /^(?:[<>]?[-+^.0-9]*[0-9][-+^.0-9eEdDx()%:]*|[<>]?[-+]?0x[0-9a-f.]+|[<>]?[-+]?[0-9]+#[0-9a-z.]+|nan|[-+u]?inf)$/i;
 const ALIGNMENT_COOKIE = /^<([lrc])[0-9]*>$/i;
 
-interface Column {
+export interface Column {
   width: number;
   /** "l", "r" or "c"; anything else pads on the right like "l". */
   alignment: string;
@@ -132,7 +132,8 @@ const columnOf = (
   };
 };
 
-const alignField = (
+/** `org-table--align-field`: a field padded to its column, with a blank on either side. */
+export const alignField = (
   field: string,
   { width, alignment }: Column,
   options: TableOptions,
@@ -143,23 +144,30 @@ const alignField = (
   return ` ${" ".repeat(before)}${field}${" ".repeat(spaces - before)} `;
 };
 
+const columnsOf = (
+  table: TableRow[],
+  ruleOnlyColumns: number,
+  options: TableOptions,
+): Column[] => {
+  const rows = table.filter((row): row is string[] => row !== "hline");
+  return rows.length === 0
+    ? Array.from({ length: ruleOnlyColumns }, () => ({
+        width: 1,
+        alignment: "l",
+      }))
+    : Array.from(
+        { length: Math.max(...rows.map((row) => row.length)) },
+        (_, index) => columnOf(rows, index, options),
+      );
+};
+
 const layout = (
   table: TableRow[],
   opening: string,
   ruleOnlyColumns: number,
   options: TableOptions,
+  columns = columnsOf(table, ruleOnlyColumns, options),
 ): string[] => {
-  const rows = table.filter((row): row is string[] => row !== "hline");
-  const columns =
-    rows.length === 0
-      ? Array.from({ length: ruleOnlyColumns }, () => ({
-          width: 1,
-          alignment: "l",
-        }))
-      : Array.from(
-          { length: Math.max(...rows.map((row) => row.length)) },
-          (_, index) => columnOf(rows, index, options),
-        );
   const rule = columns.map(({ width }) => "-".repeat(width + 2)).join("+");
   return table.map(
     (row) =>
@@ -180,13 +188,27 @@ const layout = (
 export const alignLines = (
   lines: string[],
   options: TableOptions = DEFAULT_TABLE_OPTIONS,
+  columns?: Column[],
 ): string[] => {
   if (lines.length === 0) return [];
   const opening = /^[ \t]*\|/.exec(lines[0])?.[0] ?? "|";
   // A table of nothing but rules gets its column count from its first line.
   const ruleOnlyColumns = lines[0].split("+").length;
-  return layout(lines.map(parseRow), opening, ruleOnlyColumns, options);
+  return layout(lines.map(parseRow), opening, ruleOnlyColumns, options, columns);
 };
+
+/**
+ * The widths and alignments `org-table-align` gives the columns. Passed back
+ * to `alignLines`, they lay a table out as it was last aligned, which is how
+ * Org justifies a field it changes in a table that is already aligned.
+ */
+export const tableColumns = (
+  lines: string[],
+  options: TableOptions = DEFAULT_TABLE_OPTIONS,
+): Column[] =>
+  lines.length === 0
+    ? []
+    : columnsOf(lines.map(parseRow), lines[0].split("+").length, options);
 
 /** Writes rows of fields as the lines of an aligned table. */
 export const formatTable = (

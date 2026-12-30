@@ -1557,6 +1557,202 @@
     "output": "‸  - a\n  - b\n",
     "error": "On first item"
   },
+  "C-c -: - a⏎- b‸⏎": {
+    "output": "+ a\n+ b‸\n"
+  },
+  "C-c -: + a⏎+ b‸⏎": {
+    "output": "1. a\n2. b‸\n"
+  },
+  "C-c -: 1. a⏎1. b‸⏎": {
+    "output": "1) a\n2) b‸\n"
+  },
+  "C-c -: 1) a⏎1) b‸⏎": {
+    "output": "- a\n- b‸\n"
+  },
+  "C-c -: 3) a⏎3) b‸⏎": {
+    "output": "- a\n- b‸\n"
+  },
+  "C-c -: 4. [@4] a‸⏎5. b⏎": {
+    "output": "4) [@4] a‸\n5) b\n"
+  },
+  "C-c -: text⏎  - a‸⏎    more⏎  - b⏎": {
+    "output": "text\n  + a‸\n    more\n  + b\n"
+  },
+  "C-c -: text⏎  + a‸⏎    more⏎  + b⏎": {
+    "output": "text\n  * a‸\n    more\n  * b\n"
+  },
+  "C-c -: text⏎  * a‸⏎    more⏎  * b⏎": {
+    "output": "text\n  1. a‸\n     more\n  2. b\n"
+  },
+  "C-c -: text⏎  1. a‸⏎    more⏎  1. b⏎": {
+    "output": "text\n  1) a‸\n    more\n  2) b\n"
+  },
+  "C-c -: text⏎  1) a‸⏎    more⏎  1) b⏎": {
+    "output": "text\n  - a‸\n   more\n  - b\n"
+  },
+  "C-c -: - a⏎  - b‸⏎    body⏎    - c⏎- d⏎": {
+    "output": "- a\n  + b‸\n    body\n    - c\n- d\n"
+  },
+  "C-c -: - a‸⏎  - b⏎    body⏎    1. c⏎- d⏎": {
+    "output": "+ a‸\n  - b\n    body\n    1. c\n+ d\n"
+  },
+  "C-c -: - t :: a⏎- u :: b‸⏎": {
+    "output": "+ t :: a\n+ u :: b‸\n"
+  },
+  "C-c -: - t :: a⏎- plain‸⏎": {
+    "output": "+ t :: a\n+ plain‸\n"
+  },
+  "C-c -:   * t :: a‸⏎": {
+    "output": "  1. t :: a‸\n"
+  },
+  "C-c -: - term :: a⏎- other term :: b‸⏎": {
+    "output": "+ term :: a\n+ other term :: b‸\n"
+  },
+  "C-c -: - term :: a⏎- plain‸⏎": {
+    "output": "+ term :: a\n+ plain‸\n"
+  },
+  "C-c -:   + [ ] term ::‸⏎": {
+    "output": "  * [ ] term ::‸\n"
+  },
+  "C-c -: + term :: a⏎+ u :: b‸⏎": {
+    "output": "1. term :: a\n2. u :: b‸\n"
+  },
+  "C-c -: ‸- a⏎- b⏎": {
+    "output": "‸+ a\n+ b\n"
+  },
+  "C-c -: +‸ a⏎+ b⏎": {
+    "output": "1‸. a\n2. b\n"
+  },
+  "C-c -: 1‸. a⏎2. b⏎": {
+    "output": "1‸) a\n2) b\n"
+  },
+  "C-c -: 10‸. [@10] a⏎11. b⏎": {
+    "output": "10‸) [@10] a\n11) b\n"
+  },
+  "C-c -:  ‸ - a⏎": {
+    "output": " ‸ + a\n"
+  },
+  "C-c -: -   a‸b⏎-   c⏎": {
+    "output": "+ a‸b\n+ c\n"
+  },
+  "C-c -: - ‸⏎": {
+    "output": "+ ‸\n"
+  },
+  "C-c -: -‸": {
+    "output": "+ ‸"
+  },
+  "C-c -: - [ ] a‸⏎- [X] b⏎": {
+    "output": "+ [ ] a‸\n+ [X] b\n"
+  },
+  "C-c -: 8. [@8] a‸⏎9. b⏎   more⏎10. c⏎    more⏎": {
+    "output": "8) [@8] a‸\n9) b\n   more\n10) c\n    more\n"
+  },
+  "C-c -: - a⏎  body‸⏎": {
+    "output": "- a\n  body‸\n",
+    "error": "Not at an item"
+  },
+  "C-c -: text‸⏎": {
+    "output": "text‸\n",
+    "error": "Not at an item"
+  },
+  "C-c - back: - a⏎- b‸⏎": {
+    "output": "1) a\n2) b‸\n"
+  },
+  "C-c - back: + a⏎+ b‸⏎": {
+    "output": "- a\n- b‸\n"
+  },
+  "C-c - back: 1. a⏎1. b‸⏎": {
+    "output": "+ a\n+ b‸\n"
+  },
+  "C-c - back: 1) a⏎1) b‸⏎": {
+    "output": "1. a\n2. b‸\n"
+  },
+  "C-c - back: 3) a⏎3) b‸⏎": {
+    "output": "1. a\n2. b‸\n"
+  },
+  "C-c - back: 4. [@4] a‸⏎5. b⏎": {
+    "output": "+ [@4] a‸\n+ b\n"
+  },
+  "C-c - back: text⏎  - a‸⏎    more⏎  - b⏎": {
+    "output": "text\n  1) a‸\n     more\n  2) b\n"
+  },
+  "C-c - back: text⏎  + a‸⏎    more⏎  + b⏎": {
+    "output": "text\n  - a‸\n    more\n  - b\n"
+  },
+  "C-c - back: text⏎  * a‸⏎    more⏎  * b⏎": {
+    "output": "text\n  + a‸\n    more\n  + b\n"
+  },
+  "C-c - back: text⏎  1. a‸⏎    more⏎  1. b⏎": {
+    "output": "text\n  * a‸\n   more\n  * b\n"
+  },
+  "C-c - back: text⏎  1) a‸⏎    more⏎  1) b⏎": {
+    "output": "text\n  1. a‸\n    more\n  2. b\n"
+  },
+  "C-c - back: - a⏎  - b‸⏎    body⏎    - c⏎- d⏎": {
+    "output": "- a\n  1) b‸\n     body\n     - c\n- d\n"
+  },
+  "C-c - back: - a‸⏎  - b⏎    body⏎    1. c⏎- d⏎": {
+    "output": "1) a‸\n   - b\n     body\n     1. c\n2) d\n"
+  },
+  "C-c - back: - t :: a⏎- u :: b‸⏎": {
+    "output": "1) t :: a\n2) u :: b‸\n"
+  },
+  "C-c - back: - t :: a⏎- plain‸⏎": {
+    "output": "1) t :: a\n2) plain‸\n"
+  },
+  "C-c - back:   * t :: a‸⏎": {
+    "output": "  + t :: a‸\n"
+  },
+  "C-c - back: - term :: a⏎- other term :: b‸⏎": {
+    "output": "+ term :: a\n+ other term :: b‸\n"
+  },
+  "C-c - back: - term :: a⏎- plain‸⏎": {
+    "output": "1) term :: a\n2) plain‸\n"
+  },
+  "C-c - back:   + [ ] term ::‸⏎": {
+    "output": "  - [ ] term ::‸\n"
+  },
+  "C-c - back: + term :: a⏎+ u :: b‸⏎": {
+    "output": "- term :: a\n- u :: b‸\n"
+  },
+  "C-c - back: ‸- a⏎- b⏎": {
+    "output": "‸1) a\n2) b\n"
+  },
+  "C-c - back: +‸ a⏎+ b⏎": {
+    "output": "-‸ a\n- b\n"
+  },
+  "C-c - back: 1‸. a⏎2. b⏎": {
+    "output": "+‸ a\n+ b\n"
+  },
+  "C-c - back: 10‸. [@10] a⏎11. b⏎": {
+    "output": "+ ‸[@10] a\n+ b\n"
+  },
+  "C-c - back:  ‸ - a⏎": {
+    "output": " ‸ 1) a\n"
+  },
+  "C-c - back: -   a‸b⏎-   c⏎": {
+    "output": "1) a‸b\n2) c\n"
+  },
+  "C-c - back: - ‸⏎": {
+    "output": "1) ‸\n"
+  },
+  "C-c - back: -‸": {
+    "output": "1) ‸"
+  },
+  "C-c - back: - [ ] a‸⏎- [X] b⏎": {
+    "output": "1) [ ] a‸\n2) [X] b\n"
+  },
+  "C-c - back: 8. [@8] a‸⏎9. b⏎   more⏎10. c⏎    more⏎": {
+    "output": "+ [@8] a‸\n+ b\n  more\n+ c\n  more\n"
+  },
+  "C-c - back: - a⏎  body‸⏎": {
+    "output": "- a\n  body‸\n",
+    "error": "Not at an item"
+  },
+  "C-c - back: text‸⏎": {
+    "output": "text‸\n",
+    "error": "Not at an item"
+  },
   "repair: 1. a⏎1. b‸⏎5. c⏎": {
     "output": "1. a\n2. b‸\n3. c\n"
   },

@@ -1,0 +1,41 @@
+{
+  "web links": {
+    "md": "<https://orgmode.org> and [Org **mode**](https://orgmode.org) and <https://plain.example.org> and <https://angle.example.org>.\n\n"
+  },
+  "file links": {
+    "md": "<notes.md> [notes](notes.md) [other](dir/Other.md) <file:///abs/path.md> [rel](./rel.txt) <archive.org.gpg> <paper.pdf>.\n\n"
+  },
+  "images": {
+    "md": "![img](img/pic.png) and ![img](https://example.org/a.jpg) and ![img](/abs/pic.svg).\n\n![img](fig.png \"A **caption**\")\n\n[described image](fig.png) and [![img](logo.png)](https://orgmode.org).\n\n"
+  },
+  "mail and other types": {
+    "md": "[Mail](mailto:me@example.org) <news:comp.emacs> https://doi.org/10.1000/182 https://doi.org/10.1000/182 [Info](info:org#Top) <info:emacs> [run](shell:ls) <elisp:(message \"hi\")>.\n\n"
+  },
+  "links to named elements": {
+    "md": "Paragraph one.\n\n    echo\n\nParagraph two.\n\nSee [1](#org5e9d34e), [2](#org3992feb), [1](#orgc197c3a) and [the code](#orgc197c3a) and <a id=\"org5cb6346\"></a> and [there](#org5cb6346).\n\n"
+  },
+  "links to headlines": {
+    "md": "\n\n<a id=\"one\"></a>\n\n# First\n\n\n# Second\n\n\n## Sub\n\nSee [1](#one), [1](#one), [2.1](#org3d4ef03), [the sub](#org3d4ef03) and [2](#orge6d5291).\n\n"
+  },
+  "links to unnumbered headlines": {
+    "md": "\n\n# First **bold**\n\n\n# Second\n\nSee [First **bold**](#orgf7f6aa3) and [2nd](#org231f11d).\n\n"
+  },
+  "radio links": {
+    "md": "A <a id=\"org0b4f5e1\">radio</a> target and a <a href=\"#org0b4f5e1\">radio</a> link.\n\n"
+  },
+  "link abbreviations": {
+    "md": "[repo](https://github.com/org/mode) and <https://github.com/x>.\n\n"
+  },
+  "broken link marked": {
+    "md": "See [BROKEN LINK: nowhere] and [BROKEN LINK: missing].\n\n"
+  },
+  "broken link dropped": {
+    "md": "See and end.\n\n"
+  },
+  "link with an empty description": {
+    "md": "[x](https://orgmode.org).\n\n"
+  },
+  "angle and plain links in a title": {
+    "md": "\n# Table of Contents\n\n1.  [See https://orgmode.org and GNU](#org4f4b71e)\n\n\n<a id=\"org4f4b71e\"></a>\n\n# See <https://orgmode.org> and [GNU](https://gnu.org)\n\n"
+  }
+}

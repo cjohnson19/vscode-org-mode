@@ -1,7 +1,9 @@
 import * as assert from "assert";
 import * as os from "os";
+import * as path from "path";
 import * as vscode from "vscode";
 import {
+  OrgDocumentLinkProvider,
   linkProperties,
   openLink,
   optionRange,
@@ -9,6 +11,7 @@ import {
   Link,
   LinkSearchOption,
 } from "../src/link-functions";
+import { closeEditors, openFile, removeDir, tempDir, writeFile } from "./support/temp-files";
 
 async function openOrgDoc(content: string): Promise<vscode.TextDocument> {
   return vscode.workspace.openTextDocument({ language: "org", content });
@@ -408,5 +411,58 @@ suite("openLink cursor placement", () => {
 
     await openLink(editor, undefined as unknown as vscode.TextEditorEdit, "*Target");
     assert.strictEqual(vscode.window.activeTextEditor?.selection.active.line, 1);
+  });
+});
+
+suite("following links without brackets", () => {
+  teardown(closeEditors);
+
+  const follow = async (content: string, needle: string) => {
+    const dir = tempDir();
+    writeFile(dir, "target.org", "* One\n* Two\n");
+    const file = writeFile(dir, "source.org", content);
+    await openFile(file, content.indexOf(needle) + 1);
+    const opened = new Promise<vscode.TextEditor>((resolve) => {
+      const subscription = vscode.window.onDidChangeTextEditorSelection(({ textEditor }) => {
+        if (!textEditor.document.fileName.endsWith("target.org")) return;
+        subscription.dispose();
+        resolve(textEditor);
+      });
+    });
+    await vscode.commands.executeCommand("org.openLink");
+    const editor = await opened;
+    removeDir(dir);
+    return [path.basename(editor.document.fileName), editor.selection.active.line];
+  };
+
+  test("a plain file link opens the file at its search option", async () =>
+    assert.deepStrictEqual(await follow("see file:target.org::2 now\n", "file:"), [
+      "target.org",
+      1,
+    ]));
+
+  test("an angle link may have spaces in it", async () =>
+    assert.deepStrictEqual(
+      await follow("see <file:target.org::*Two> now\n", "target"),
+      ["target.org", 1],
+    ));
+
+  test("a link in a property is followed too", async () =>
+    assert.deepStrictEqual(
+      await follow("* A\n:PROPERTIES:\n:SEE: file:target.org::*Two\n:END:\n", "file:"),
+      ["target.org", 1],
+    ));
+
+  test("the link provider offers bracket, angle and plain links", async () => {
+    const doc = await openOrgDoc("[[*A][a]] <file:b c.org> https://d.org/x.\n=file:no.org=\n");
+    const links = new OrgDocumentLinkProvider().provideDocumentLinks(doc);
+    assert.deepStrictEqual(
+      links.map(({ range, tooltip }) => [doc.getText(range), tooltip]),
+      [
+        ["[[*A][a]]", "Open *A"],
+        ["<file:b c.org>", "Open file:b c.org"],
+        ["https://d.org/x", "Open https://d.org/x"],
+      ],
+    );
   });
 });

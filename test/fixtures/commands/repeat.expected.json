@@ -1,0 +1,1294 @@
+{
+  "scheduled <2027-01-05 Tue +1d>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-06 Wed +1d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-06 Wed +1d> "
+  },
+  "scheduled <2026-12-01 Tue +1w>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "scheduled <2026-12-01 Tue +2w>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-15 Tue +2w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-15 Tue +2w> "
+  },
+  "scheduled <2027-01-31 Sun +1m>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-03-03 Wed +1m>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-03-03 Wed +1m> "
+  },
+  "scheduled <2024-02-29 Thu +1y>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2025-03-01 Sat +1y>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2025-03-01 Sat +1y> "
+  },
+  "scheduled <2027-01-10 Sun +1d>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-11 Mon +1d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-11 Mon +1d> "
+  },
+  "scheduled <2026-12-01 Tue 10:00 +1w>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue 10:00 +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue 10:00 +1w> "
+  },
+  "scheduled <2026-12-01 Tue 10:00-11:30 +1w>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue 10:00-11:30 +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue 10:00-11:30 +1w> "
+  },
+  "scheduled <2027-01-05 Tue 08:00 +3h>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue 11:00 +3h>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-05 Tue 11:00 +3h> "
+  },
+  "scheduled <2027-01-05 Tue 23:00 +3h>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-06 Wed 02:00 +3h>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-06 Wed 02:00 +3h> "
+  },
+  "scheduled <2027-01-05 Tue 08:00-09:30 +20h>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-06 Wed 04:00-05:30 +20h>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-06 Wed 04:00-05:30 +20h> "
+  },
+  "scheduled <2026-12-01 Tue ++1w>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-12 Tue ++1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-12 Tue ++1w> "
+  },
+  "scheduled <2027-01-05 Tue ++1w>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-12 Tue ++1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-12 Tue ++1w> "
+  },
+  "scheduled <2027-01-05 Tue 08:00 ++1w>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-12 Tue 08:00 ++1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-12 Tue 08:00 ++1w> "
+  },
+  "scheduled <2027-01-05 Tue 23:00 ++1w>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-12 Tue 23:00 ++1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-12 Tue 23:00 ++1w> "
+  },
+  "scheduled <2027-01-20 Wed ++1w>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-27 Wed ++1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-27 Wed ++1w> "
+  },
+  "scheduled <2026-10-31 Sat ++1m>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-02-01 Mon ++1m>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-02-01 Mon ++1m> "
+  },
+  "scheduled <2026-08-31 Mon ++1m>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-02-01 Mon ++1m>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-02-01 Mon ++1m> "
+  },
+  "scheduled <2020-02-29 Sat ++1y>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-03-01 Mon ++1y>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-03-01 Mon ++1y> "
+  },
+  "scheduled <2026-12-30 Wed ++1d>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-06 Wed ++1d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-06 Wed ++1d> "
+  },
+  "scheduled <2025-01-01 Wed ++1d>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-06 Wed ++1d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-06 Wed ++1d> "
+  },
+  "scheduled <2027-01-05 Tue 08:00 ++1h>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue 10:00 ++1h>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-05 Tue 10:00 ++1h> "
+  },
+  "scheduled <2027-01-05 Tue 08:05 ++1h>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue 10:05 ++1h>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-05 Tue 10:05 ++1h> "
+  },
+  "scheduled <2027-01-05 Tue 12:00 ++1h>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue 13:00 ++1h>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-05 Tue 13:00 ++1h> "
+  },
+  "scheduled <2027-01-04 Mon 08:00-08:30 ++5h>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue 14:00-14:30 ++5h>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-05 Tue 14:00-14:30 ++5h> "
+  },
+  "scheduled <2026-12-01 Tue .+1w>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-12 Tue .+1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-12 Tue .+1w> "
+  },
+  "scheduled <2027-01-05 Tue .+1d>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-06 Wed .+1d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-06 Wed .+1d> "
+  },
+  "scheduled <2027-01-20 Wed .+1d>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-06 Wed .+1d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-06 Wed .+1d> "
+  },
+  "scheduled <2026-12-31 Thu .+1m>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-02-05 Fri .+1m>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-02-05 Fri .+1m> "
+  },
+  "scheduled <2026-12-01 Tue 10:00 .+2d>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-07 Thu 10:00 .+2d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-07 Thu 10:00 .+2d> "
+  },
+  "scheduled <2027-01-04 Mon 08:00 .+3h>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue 12:05 .+3h>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-05 Tue 12:05 .+3h> "
+  },
+  "scheduled <2027-01-05 Tue 12:30 .+3h>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue 12:05 .+3h>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-05 Tue 12:05 .+3h> "
+  },
+  "scheduled <2027-01-05 Tue 08:00-08:30 .+3h>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue 12:05-12:35 .+3h>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-05 Tue 12:05-12:35 .+3h> "
+  },
+  "scheduled <2026-12-01 Tue .+2d/4d>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-07 Thu .+2d/4d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-07 Thu .+2d/4d> "
+  },
+  "scheduled <2026-12-01 Tue +1w -3d>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w -3d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w -3d> "
+  },
+  "scheduled <2026-12-01 Tue +1w --3d>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "scheduled <2026-12-01 Tue ++1w --3d>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-12 Tue ++1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-12 Tue ++1w> "
+  },
+  "scheduled <2026-12-01 Tue .+1w --3d -2d>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-12 Tue .+1w -2d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-12 Tue .+1w -2d> "
+  },
+  "scheduled <2026-12-01 Tue +0d>": {
+    "output": "* DONE Task‸\nSCHEDULED: <2026-12-01 Tue +0d>\n",
+    "message": "TODO state changed to DONE"
+  },
+  "scheduled <2026-12-01 Tue ++0d>": {
+    "output": "* DONE Task‸\nSCHEDULED: <2026-12-01 Tue ++0d>\n",
+    "message": "TODO state changed to DONE"
+  },
+  "scheduled <2026-12-01 Tue .+0d>": {
+    "output": "* DONE Task‸\nSCHEDULED: <2026-12-01 Tue .+0d>\n",
+    "message": "TODO state changed to DONE"
+  },
+  "scheduled <2026-12-01 Tue +10d>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-11 Fri +10d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-11 Fri +10d> "
+  },
+  "scheduled <2026-12-01 Tue -3d>": {
+    "output": "* DONE Task‸\nSCHEDULED: <2026-12-01 Tue -3d>\n",
+    "message": "TODO state changed to DONE"
+  },
+  "scheduled <2026-12-01 Tue>": {
+    "output": "* DONE Task‸\nSCHEDULED: <2026-12-01 Tue>\n",
+    "message": "TODO state changed to DONE"
+  },
+  "scheduled <2026-12-01 +1w>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "scheduled <2026-12-01 Di +1w>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "scheduled <2026-12-01 Tue  +1w>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue  +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue  +1w> "
+  },
+  "scheduled <2026-12-01 Tue +1w >": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue> "
+  },
+  "scheduled <2026-12-01 Tue 9:00 +1w>": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue 09:00 +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue 09:00 +1w> "
+  },
+  "scheduled [2026-12-01 Tue +1w]": {
+    "output": "* DONE Task‸\nSCHEDULED: [2026-12-01 Tue +1w]\n",
+    "message": "TODO state changed to DONE"
+  },
+  "deadline <2026-12-01 Tue +1w -3d>": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-08 Tue +1w -3d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-08 Tue +1w -3d> "
+  },
+  "time later in the day": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-06 Wed 20:00 ++1d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 23:59]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 23:59]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-06 Wed 20:00 ++1d> "
+  },
+  "hours without a time": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +3h>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n",
+    "error": "Cannot repeat in 3 hour(s) because no hour has been set",
+    "message": "TODO state changed to TODO"
+  },
+  "a long stamp": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue 10:00-11:00 .+1w/2w --2d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n",
+    "error": "Not at a timestamp",
+    "message": "TODO state changed to TODO"
+  },
+  "scheduled and deadline": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w> DEADLINE: <2026-12-10 Thu +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> DEADLINE: <2026-12-10 Thu +1w> "
+  },
+  "scheduled and deadline, no log": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w> DEADLINE: <2026-12-10 Thu +1w>\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> DEADLINE: <2026-12-10 Thu +1w> "
+  },
+  "deadline and scheduled": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-10 Thu +1w> SCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-10 Thu +1w> SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "deadline and scheduled, no log": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-10 Thu +1w> SCHEDULED: <2026-12-08 Tue +1w>\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-10 Thu +1w> SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "scheduled without a repeater goes": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-10 Thu +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-10 Thu +1w> "
+  },
+  "scheduled without a repeater goes, no log": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-10 Thu +1w>\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-10 Thu +1w> "
+  },
+  "scheduled last without a repeater goes": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-10 Thu +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-10 Thu +1w> "
+  },
+  "scheduled last without a repeater goes, no log": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-10 Thu +1w>\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-10 Thu +1w> "
+  },
+  "scheduled alone without a repeater goes": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nMeet <2026-12-08 Tue +1w>\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "scheduled alone without a repeater goes, no log": {
+    "output": "* TODO Task‸\nMeet <2026-12-08 Tue +1w>\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "deadline without a repeater stays": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-02 Wed> SCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "deadline without a repeater stays, no log": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-02 Wed> SCHEDULED: <2026-12-08 Tue +1w>\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "closed goes": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "closed goes, no log": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "in the heading": {
+    "output": "* TODO Task <2026-12-08 Tue +1w>‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "in the heading, no log": {
+    "output": "* TODO Task <2026-12-08 Tue +1w>‸\nbody\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "in the heading after a cursor": {
+    "output": "* TODO Ta‸sk <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "in the heading after a cursor, no log": {
+    "output": "* TODO Ta‸sk <2026-12-08 Tue +1w>\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "in the body": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nMeet <2026-12-08 Tue +1w> and <2026-12-02 Wed> and <2027-01-07 Thu ++1w>\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> Plain: <2027-01-07 Thu ++1w> "
+  },
+  "in the body, no log": {
+    "output": "* TODO Task‸\nMeet <2026-12-08 Tue +1w> and <2026-12-02 Wed> and <2027-01-07 Thu ++1w>\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> Plain: <2027-01-07 Thu ++1w> "
+  },
+  "in a list and a table": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n- <2026-12-08 Tue +1w>\n| <2026-12-08 Tue +1w> | x |\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> Plain: <2026-12-08 Tue +1w> "
+  },
+  "in a list and a table, no log": {
+    "output": "* TODO Task‸\n- <2026-12-08 Tue +1w>\n| <2026-12-08 Tue +1w> | x |\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> Plain: <2026-12-08 Tue +1w> "
+  },
+  "a range": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n<2026-12-08 Tue +1w>--<2026-12-09 Wed +1w>\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> Plain: <2026-12-09 Wed +1w> "
+  },
+  "a range, no log": {
+    "output": "* TODO Task‸\n<2026-12-08 Tue +1w>--<2026-12-09 Wed +1w>\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> Plain: <2026-12-09 Wed +1w> "
+  },
+  "in a property": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:WHEN: <2026-12-08 Tue +1w>\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "in a property, no log": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:WHEN: <2026-12-08 Tue +1w>\n:END:\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "in an example block": {
+    "output": "* DONE Task‸\n#+begin_example\n<2026-12-01 Tue +1w>\n#+end_example\n",
+    "message": "TODO state changed to DONE"
+  },
+  "in an example block, no log": {
+    "output": "* DONE Task‸\n#+begin_example\n<2026-12-01 Tue +1w>\n#+end_example\n",
+    "message": "TODO state changed to DONE"
+  },
+  "in a comment": {
+    "output": "* DONE Task‸\n# <2026-12-01 Tue +1w>\n",
+    "message": "TODO state changed to DONE"
+  },
+  "in a comment, no log": {
+    "output": "* DONE Task‸\n# <2026-12-01 Tue +1w>\n",
+    "message": "TODO state changed to DONE"
+  },
+  "in verbatim text": {
+    "output": "* DONE Task‸\n=<2026-12-01 Tue +1w>= ~<2026-12-01 Tue +1w>~\n",
+    "message": "TODO state changed to DONE"
+  },
+  "in verbatim text, no log": {
+    "output": "* DONE Task‸\n=<2026-12-01 Tue +1w>= ~<2026-12-01 Tue +1w>~\n",
+    "message": "TODO state changed to DONE"
+  },
+  "in a comment beside a scheduled date": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n# <2026-12-01 Tue +1w>\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "in a comment beside a scheduled date, no log": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n# <2026-12-01 Tue +1w>\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "in a child": {
+    "output": "* DONE Task‸\n** Child\n<2026-12-01 Tue +1w>\n",
+    "message": "TODO state changed to DONE"
+  },
+  "in a child, no log": {
+    "output": "* DONE Task‸\n** Child\n<2026-12-01 Tue +1w>\n",
+    "message": "TODO state changed to DONE"
+  },
+  "in a parent": {
+    "output": "* Parent\n<2026-12-01 Tue +1w>\n** DONE Task‸\n",
+    "message": "TODO state changed to DONE"
+  },
+  "in a parent, no log": {
+    "output": "* Parent\n<2026-12-01 Tue +1w>\n** DONE Task‸\n",
+    "message": "TODO state changed to DONE"
+  },
+  "first one repeats zero times": {
+    "output": "* DONE Task‸\nSCHEDULED: <2026-12-01 Tue +0w>\n<2026-12-01 Tue +1w>\n",
+    "message": "TODO state changed to DONE"
+  },
+  "first one repeats zero times, no log": {
+    "output": "* DONE Task‸\nSCHEDULED: <2026-12-01 Tue +0w>\n<2026-12-01 Tue +1w>\n",
+    "message": "TODO state changed to DONE"
+  },
+  "later one repeats zero times": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n<2026-12-01 Tue +0w>\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> Plain: <2026-12-01 Tue +0w> "
+  },
+  "later one repeats zero times, no log": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n<2026-12-01 Tue +0w>\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> Plain: <2026-12-01 Tue +0w> "
+  },
+  "indented planning": {
+    "output": "* TODO Task‸\n  SCHEDULED: <2026-12-08 Tue +1w>\n  :PROPERTIES:\n  :LAST_REPEAT: [2027-01-05 Tue 09:05]\n  :END:\n  - State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n  body\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "indented planning, no log": {
+    "output": "* TODO Task‸\n  SCHEDULED: <2026-12-08 Tue +1w>\n  body\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "before a heading": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n* Next\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "before a heading, no log": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n* Next\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "a list body": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n- one\n- two\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "a list body, no log": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n- one\n- two\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "a property drawer": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:K: v\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "a property drawer, no log": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:K: v\n:END:\nbody\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "an earlier repeat": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n- State \"DONE\"       from \"TODO\"       [2026-12-01 Tue 08:00]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "an earlier repeat, no log": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2026-12-01 Tue 08:00]\n:END:\n- State \"DONE\"       from \"TODO\"       [2026-12-01 Tue 08:00]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "from the body": {
+    "output": "* TODO Task\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbo‸dy\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "from the body, no log": {
+    "output": "* TODO Task\nSCHEDULED: <2026-12-08 Tue +1w>\nbo‸dy\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "cursor at the start of the body": {
+    "output": "* TODO Task\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n‸- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "cursor at the start of the body, no log": {
+    "output": "* TODO Task\nSCHEDULED: <2026-12-08 Tue +1w>\n‸body\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "cursor in the keyword": {
+    "output": "* TODO ‸Task\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "cursor in the keyword, no log": {
+    "output": "* TODO ‸Task\nSCHEDULED: <2026-12-08 Tue +1w>\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "cursor before the stamp": {
+    "output": "* TODO Task\nSCHEDULED:‸ <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "cursor before the stamp, no log": {
+    "output": "* TODO Task\nSCHEDULED:‸ <2026-12-08 Tue +1w>\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "cursor at the stamp": {
+    "output": "* TODO Task\nSCHEDULED: <2026-12-08 Tue +1w>‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "cursor at the stamp, no log": {
+    "output": "* TODO Task\nSCHEDULED: <2026-12-08 Tue +1w>‸\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "cursor in the stamp": {
+    "output": "* TODO Task\nSCHEDULED: <2026-12-08 Tue +1w>‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "cursor in the stamp, no log": {
+    "output": "* TODO Task\nSCHEDULED: <2026-12-08 Tue +1w>‸\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "cursor after the stamp": {
+    "output": "* TODO Task\nSCHEDULED: <2026-12-08 Tue +1w>‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "cursor after the stamp, no log": {
+    "output": "* TODO Task\nSCHEDULED: <2026-12-08 Tue +1w>‸\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "cursor in a stamp in the body": {
+    "output": "* TODO Task\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nMeet <2027-01-12 Tue ++1w>‸ there\n",
+    "message": "Entry repeats: Plain: <2027-01-12 Tue ++1w> "
+  },
+  "cursor in a stamp in the body, no log": {
+    "output": "* TODO Task\nMeet <2027-01-12 Tue ++1w>‸ there\n",
+    "message": "Entry repeats: Plain: <2027-01-12 Tue ++1w> "
+  },
+  "tags": {
+    "output": "* TODO Task‸                                                               :a:\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "tags, no log": {
+    "output": "* TODO Task‸                                                               :a:\nSCHEDULED: <2026-12-08 Tue +1w>\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "priority": {
+    "output": "* TODO [#A] Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "priority, no log": {
+    "output": "* TODO [#A] Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "parent's cookie": {
+    "output": "* Parent [0/2]\n** TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n** TODO Other\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "parent's cookie, no log": {
+    "output": "* Parent [0/2]\n** TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n** TODO Other\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "planning on the last line": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "planning on the last line, no log": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "a stamp without a repeater": {
+    "output": "* DONE Task‸\nCLOSED: [2027-01-05 Tue 09:05] SCHEDULED: <2026-12-01 Tue>\n",
+    "message": "TODO state changed to DONE"
+  },
+  "not a done state": {
+    "output": "#+TODO: TODO WAIT | DONE\n* WAIT Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+    "message": "TODO state changed to WAIT"
+  },
+  "done to done": {
+    "output": "#+TODO: TODO | DONE DROPPED\n* DROPPED Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+    "message": "TODO state changed to DROPPED"
+  },
+  "from no state": {
+    "output": "* Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"\"           [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "by cycling": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "by going right": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "to the head of the sequence": {
+    "output": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"WAIT\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "logs the done state it reached": {
+    "output": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DROPPED\"    from \"WAIT\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "second sequence": {
+    "output": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n#+TODO: BUG OPEN | FIXED\n* BUG Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"FIXED\"      from \"OPEN\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "to the state in REPEAT_TO_STATE": {
+    "output": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* NEXT Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:REPEAT_TO_STATE: NEXT\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "REPEAT_TO_STATE is not a keyword": {
+    "output": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:REPEAT_TO_STATE: NOPE\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"WAIT\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "REPEAT_TO_STATE is not inherited": {
+    "output": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* P\n:PROPERTIES:\n:REPEAT_TO_STATE: NEXT\n:END:\n** TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "REPEAT_TO_STATE is a done state": {
+    "output": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* DROPPED Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:REPEAT_TO_STATE: DROPPED\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "to the previous state": {
+    "output": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* WAIT Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"WAIT\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "to the previous state from none": {
+    "output": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"\"           [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "to a state from the settings": {
+    "output": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* NEXT Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"WAIT\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "property over the settings": {
+    "output": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:REPEAT_TO_STATE: TODO\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"WAIT\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "types go back to the type": {
+    "output": "#+TYP_TODO: Fred Sara | DONE\n* Sara Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"Sara\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "log: none but a clock": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "log: note": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05] \\\\\n  went well\nbody\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> ",
+    "value": "# Insert note for state change from \"TODO\" to \"DONE\".\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "log: note abandoned": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> ",
+    "value": "# Insert note for state change from \"TODO\" to \"DONE\".\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "log: in a drawer": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "log: with closed on": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "log: done note": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- CLOSING NOTE [2027-01-05 Tue 09:05] \\\\\n  fine\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> ",
+    "value": "# Insert note for closed todo item.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "log: done note over a repeat note": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- CLOSING NOTE [2027-01-05 Tue 09:05] \\\\\n  fine\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> ",
+    "value": "# Insert note for closed todo item.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "log: state marker": {
+    "output": "#+TODO: TODO(!) WAIT(@) | DONE(!) DROPPED(@)\n* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "log: state marker without a repeat log": {
+    "output": "#+TODO: TODO(!) WAIT(@) | DONE(!) DROPPED(@)\n* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "log: state marker made a note": {
+    "output": "#+TODO: TODO(!) WAIT(@) | DONE(!) DROPPED(@)\n* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05] \\\\\n  why\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> ",
+    "value": "# Insert note for state change from \"TODO\" to \"DONE\".\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "log: state note": {
+    "output": "#+TODO: TODO(!) WAIT(@) | DONE(!) DROPPED(@)\n* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DROPPED\"    from \"TODO\"       [2027-01-05 Tue 09:05] \\\\\n  why\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> ",
+    "value": "# Insert note for state change from \"TODO\" to \"DROPPED\".\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "log: state note from no state": {
+    "output": "#+TODO: TODO(!) WAIT(@) | DONE(!) DROPPED(@)\n* Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DROPPED\"    from              [2027-01-05 Tue 09:05] \\\\\n  why\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> ",
+    "value": "# Insert note for state change from \"\" to \"DROPPED\".\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "log: forced note": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05] \\\\\n  why\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> ",
+    "value": "# Insert note for state change from \"TODO\" to \"DONE\".\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "log: #+STARTUP nologrepeat": {
+    "output": "#+STARTUP: nologrepeat\n* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "log: #+STARTUP lognoterepeat": {
+    "output": "#+STARTUP: lognoterepeat\n* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05] \\\\\n  hm\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> ",
+    "value": "# Insert note for state change from \"TODO\" to \"DONE\".\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "log: #+STARTUP logrepeat": {
+    "output": "#+STARTUP: logrepeat\n* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "log: LOGGING nil": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LOGGING: nil\n:END:\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "log: LOGGING logrepeat": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LOGGING: logrepeat\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "log: LOGGING lognoterepeat": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LOGGING: lognoterepeat\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05] \\\\\n  local\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> ",
+    "value": "# Insert note for state change from \"TODO\" to \"DONE\".\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "log: LOGGING logs the way back": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LOGGING: TODO(!) DONE(@)\n:END:\n- State \"TODO\"       from \"DONE\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "log: LOGGING logs the way back and repeats": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LOGGING: TODO(!) DONE(!) logrepeat\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"TODO\"       from \"DONE\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "log: LOGGING logs the way back, repeat note": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LOGGING: TODO(!) lognoterepeat\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"TODO\"       from \"DONE\"       [2027-01-05 Tue 09:05] \\\\\n  local\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> ",
+    "value": "# Insert note for state change from \"DONE\" to \"TODO\".\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "log: LOGGING with closed and the way back": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LOGGING: logdone TODO(!)\n:END:\n- State \"TODO\"       from \"DONE\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "region: each repeats, one is logged": {
+    "output": "* TODO A\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n* TODO B\nDEADLINE: <2026-12-10 Thu +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\nbody\n* DONE C\n‸* D\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-10 Thu +1w> "
+  },
+  "region: a marker logs the last": {
+    "output": "#+TODO: TODO(!) WAIT(@) | DONE(!) DROPPED(@)\n* TODO A\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n* TODO B\nDEADLINE: <2026-12-10 Thu +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n‸- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n* D\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-10 Thu +1w> "
+  },
+  "region: parent and child": {
+    "output": "* TODO A [0/1]\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n** TODO B\nDEADLINE: <2026-12-10 Thu +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n‸* D\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-10 Thu +1w> "
+  },
+  "clock: stops and repeats": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:05] =>  1:05\n:END:\nbody\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "clock: stops and logs in the drawer": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:05] =>  1:05\n:END:\nbody\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "clock: stops without a log": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:05] =>  1:05\n:END:\nbody\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "clock: left running": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]\n:END:\nbody\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "cancel: scheduled": {
+    "output": "* DONE Task‸\nSCHEDULED: <2026-12-01 Tue +0w>\n",
+    "message": "TODO state changed to DONE"
+  },
+  "cancel: deadline": {
+    "output": "* DONE Task‸\nDEADLINE: <2026-12-03 Thu +0w>\n",
+    "message": "TODO state changed to DONE"
+  },
+  "cancel: only the first stamp": {
+    "output": "* DONE Task‸\nDEADLINE: <2026-12-03 Thu +0w> SCHEDULED: <2026-12-01 Tue +1w>\n",
+    "message": "TODO state changed to DONE"
+  },
+  "cancel: catch-up": {
+    "output": "* DONE Task‸\nSCHEDULED: <2026-12-01 Tue ++0w -2d>\n",
+    "message": "TODO state changed to DONE"
+  },
+  "cancel: body": {
+    "output": "* DONE Task‸\n<2026-12-01 Tue .+0w>\n",
+    "message": "TODO state changed to DONE"
+  },
+  "cancel: first stamp does not repeat": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-10 Thu +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-10 Thu +1w> "
+  },
+  "cancel: no stamp": {
+    "output": "* DONE Task‸\nbody +3d\n",
+    "message": "TODO state changed to DONE"
+  },
+  "deadline <2027-01-05 Tue 09:05 ++1h>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-01-05 Tue 10:05 ++1h>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-01-05 Tue 10:05 ++1h> "
+  },
+  "deadline <2027-01-05 Tue 09:06 ++1h>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-01-05 Tue 10:06 ++1h>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-01-05 Tue 10:06 ++1h> "
+  },
+  "deadline <2027-01-05 Tue 09:04 ++1h>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-01-05 Tue 10:04 ++1h>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-01-05 Tue 10:04 ++1h> "
+  },
+  "deadline <2027-01-05 Tue 09:05 .+1h>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-01-05 Tue 10:05 .+1h>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-01-05 Tue 10:05 .+1h> "
+  },
+  "deadline <2027-01-05 Tue 09:05 +1h>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-01-05 Tue 10:05 +1h>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-01-05 Tue 10:05 +1h> "
+  },
+  "deadline <2027-01-05 Tue 00:00 ++1d>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-01-06 Wed 00:00 ++1d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-01-06 Wed 00:00 ++1d> "
+  },
+  "deadline <2027-01-05 Tue 23:59 ++1d>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-01-06 Wed 23:59 ++1d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-01-06 Wed 23:59 ++1d> "
+  },
+  "deadline <2027-01-06 Wed ++1d>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-01-07 Thu ++1d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-01-07 Thu ++1d> "
+  },
+  "deadline <2027-01-06 Wed .+1d>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-01-06 Wed .+1d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-01-06 Wed .+1d> "
+  },
+  "deadline <2027-01-06 Wed +1d>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-01-07 Thu +1d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-01-07 Thu +1d> "
+  },
+  "deadline <2027-01-05 Tue ++2w>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-01-19 Tue ++2w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-01-19 Tue ++2w> "
+  },
+  "deadline <2026-01-05 Mon ++1y>": {
+    "output": "* TODO Task‸\nDEADLINE: <2028-01-05 Wed ++1y>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2028-01-05 Wed ++1y> "
+  },
+  "deadline <2026-01-31 Sat ++1m>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-02-03 Wed ++1m>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-02-03 Wed ++1m> "
+  },
+  "deadline <2026-03-31 Tue +1m>": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-05-01 Fri +1m>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2026-05-01 Fri +1m> "
+  },
+  "deadline <2027-01-29 Fri .+1m>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-02-05 Fri .+1m>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-02-05 Fri .+1m> "
+  },
+  "deadline <2027-01-31 Sun .+1m>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-02-05 Fri .+1m>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-02-05 Fri .+1m> "
+  },
+  "deadline <2024-02-29 Thu ++1y>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-03-01 Mon ++1y>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-03-01 Mon ++1y> "
+  },
+  "deadline <2024-02-29 Thu .+1y>": {
+    "output": "* TODO Task‸\nDEADLINE: <2028-01-05 Wed .+1y>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2028-01-05 Wed .+1y> "
+  },
+  "deadline <2026-12-31 Thu +1d>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-01-01 Fri +1d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-01-01 Fri +1d> "
+  },
+  "deadline <2026-12-31 Thu 23:30 +1h>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-01-01 Fri 00:30 +1h>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-01-01 Fri 00:30 +1h> "
+  },
+  "deadline <2027-01-05 Tue 10:00-11:00 ++1d>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-01-06 Wed 10:00-11:00 ++1d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-01-06 Wed 10:00-11:00 ++1d> "
+  },
+  "deadline <2027-01-05 Tue 23:00-23:30 +2h>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-01-06 Wed 01:00-01:30 +2h>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-01-06 Wed 01:00-01:30 +2h> "
+  },
+  "deadline <2027-01-05 Tue 23:00-23:30 .+2h>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-01-05 Tue 11:05 .+2h>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-01-05 Tue 11:05 .+2h> "
+  },
+  "deadline <2026-12-01 Tue +1w -1d>": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-08 Tue +1w -1d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-08 Tue +1w -1d> "
+  },
+  "deadline <2026-12-01 Tue ++1w -1w>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-01-12 Tue ++1w -1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-01-12 Tue ++1w -1w> "
+  },
+  "deadline <2026-12-01 Tue .+1w/2w>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-01-12 Tue .+1w/2w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-01-12 Tue .+1w/2w> "
+  },
+  "deadline <2026-12-01 Tue +1w/2w -1d>": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-08 Tue +1w/2w -1d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-08 Tue +1w/2w -1d> "
+  },
+  "deadline <2026-12-01 Tue 10:00 +1w --1d>": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-08 Tue 10:00 +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-08 Tue 10:00 +1w> "
+  },
+  "deadline <2026-12-01 Tue +12m>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-12-01 Wed +12m>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-12-01 Wed +12m> "
+  },
+  "deadline <2026-12-01 Tue +100d>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-03-11 Thu +100d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-03-11 Thu +100d> "
+  },
+  "deadline <2026-12-01 Tue ++100d>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-03-11 Thu ++100d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-03-11 Thu ++100d> "
+  },
+  "deadline <2026-12-01 Tue +2y>": {
+    "output": "* TODO Task‸\nDEADLINE: <2028-12-01 Fri +2y>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2028-12-01 Fri +2y> "
+  },
+  "deadline <2026-12-01 Tue  10:00 +1w>": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-08 Tue 10:00 +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-08 Tue 10:00 +1w> "
+  },
+  "deadline <2026-12-01 tue +1w>": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-08 Tue +1w> "
+  },
+  "deadline <2026-12-01 Tue 7:30 ++1d>": {
+    "output": "* TODO Task‸\nDEADLINE: <2027-01-06 Wed 07:30 ++1d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2027-01-06 Wed 07:30 ++1d> "
+  },
+  "deadline <2026-12-01 Tue 07:30AM +1d>": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-02 Wed 07:30 +1d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-02 Wed 07:30 +1d> "
+  },
+  "deadline <2026-12-01 Tue +1d +1w>": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-02 Wed +1d +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-02 Wed +1d +1w> "
+  },
+  "deadline <2026-12-01 Tue +1w>--<2026-12-03 Thu>": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-08 Tue +1w>--<2026-12-03 Thu>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-08 Tue +1w> "
+  },
+  "deadline <2026-12-01 Mardi +1w>": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-08 Tue +1w> "
+  },
+  "deadline <2026-12-01 火 +1w>": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-08 Tue +1w> "
+  },
+  "at midnight": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-06 Wed ++1d>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 00:00]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 00:00]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-06 Wed ++1d> "
+  },
+  "hours from just before midnight": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-06 Wed 01:59 .+2h>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 23:59]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 23:59]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-06 Wed 01:59 .+2h> "
+  },
+  "hours caught up just before midnight": {
+    "output": "* TODO Task‸\nSCHEDULED: <2027-01-06 Wed 01:00 ++2h>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 23:59]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 23:59]\n",
+    "message": "Entry repeats: SCHEDULED: <2027-01-06 Wed 01:00 ++2h> "
+  },
+  "place: deep heading, indented planning and properties": {
+    "output": "*** TODO Task‸\n    SCHEDULED: <2026-12-08 Tue +1w>\n    :PROPERTIES:\n    :K: v\n    :LAST_REPEAT: [2027-01-05 Tue 09:05]\n    :END:\n    - State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n    body\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: deep heading, indented planning and properties, drawer": {
+    "output": "*** TODO Task‸\n    SCHEDULED: <2026-12-08 Tue +1w>\n    :PROPERTIES:\n    :K: v\n    :LAST_REPEAT: [2027-01-05 Tue 09:05]\n    :END:\n    :LOGBOOK:\n    - State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n    :END:\n    body\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: planning indented with a tab": {
+    "output": "* TODO Task‸\n\tSCHEDULED: <2026-12-08 Tue +1w>\n        :PROPERTIES:\n        :LAST_REPEAT: [2027-01-05 Tue 09:05]\n        :END:\n        - State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: planning indented with a tab, drawer": {
+    "output": "* TODO Task‸\n\tSCHEDULED: <2026-12-08 Tue +1w>\n        :PROPERTIES:\n        :LAST_REPEAT: [2027-01-05 Tue 09:05]\n        :END:\n        :LOGBOOK:\n        - State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n        :END:\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: LAST_REPEAT before another property": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:OTHER: x\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: LAST_REPEAT before another property, drawer": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:OTHER: x\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: last_repeat in lower case": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: last_repeat in lower case, drawer": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: in a drawer": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:NOTES:\n<2026-12-08 Tue +1w>\n:END:\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: in a drawer, drawer": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\n:NOTES:\n<2026-12-08 Tue +1w>\n:END:\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: in a quote block": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n#+begin_quote\n<2026-12-08 Tue +1w>\n#+end_quote\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: in a quote block, drawer": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\n#+begin_quote\n<2026-12-08 Tue +1w>\n#+end_quote\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: in a verse block": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n#+begin_verse\n<2026-12-08 Tue +1w>\n#+end_verse\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: in a verse block, drawer": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\n#+begin_verse\n<2026-12-08 Tue +1w>\n#+end_verse\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: in a center block": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n#+begin_center\n<2026-12-08 Tue +1w>\n#+end_center\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: in a center block, drawer": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\n#+begin_center\n<2026-12-08 Tue +1w>\n#+end_center\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: in a source block": {
+    "output": "* DONE Task‸\n#+begin_src org\n<2026-12-01 Tue +1w>\n#+end_src\n",
+    "message": "TODO state changed to DONE"
+  },
+  "place: in a source block, drawer": {
+    "output": "* DONE Task‸\n#+begin_src org\n<2026-12-01 Tue +1w>\n#+end_src\n",
+    "message": "TODO state changed to DONE"
+  },
+  "place: in an item's tag": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n- <2026-12-08 Tue +1w> :: desc\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: in an item's tag, drawer": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\n- <2026-12-08 Tue +1w> :: desc\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: in a nested item": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n- a\n  - <2026-12-08 Tue +1w>\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: in a nested item, drawer": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\n- a\n  - <2026-12-08 Tue +1w>\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: in a footnote": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n[fn:1] <2026-12-08 Tue +1w>\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: in a footnote, drawer": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\n[fn:1] <2026-12-08 Tue +1w>\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: in a keyword": {
+    "output": "* DONE Task‸\n#+FOO: <2026-12-01 Tue +1w>\n",
+    "message": "TODO state changed to DONE"
+  },
+  "place: in a keyword, drawer": {
+    "output": "* DONE Task‸\n#+FOO: <2026-12-01 Tue +1w>\n",
+    "message": "TODO state changed to DONE"
+  },
+  "place: in a fixed-width line": {
+    "output": "* DONE Task‸\n: <2026-12-01 Tue +1w>\n",
+    "message": "TODO state changed to DONE"
+  },
+  "place: in a fixed-width line, drawer": {
+    "output": "* DONE Task‸\n: <2026-12-01 Tue +1w>\n",
+    "message": "TODO state changed to DONE"
+  },
+  "place: in a link's description": {
+    "output": "* DONE Task‸\n[[https://x.org][<2026-12-01 Tue +1w>]]\n",
+    "message": "TODO state changed to DONE"
+  },
+  "place: in a link's description, drawer": {
+    "output": "* DONE Task‸\n[[https://x.org][<2026-12-01 Tue +1w>]]\n",
+    "message": "TODO state changed to DONE"
+  },
+  "place: in bold text": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n*<2026-12-08 Tue +1w>*\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: in bold text, drawer": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\n*<2026-12-08 Tue +1w>*\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: in a clock line": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nCLOCK: <2026-12-08 Tue +1w>\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: in a clock line, drawer": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\nCLOCK: <2026-12-08 Tue +1w>\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: in a logged note": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:LOGBOOK:\n- Rescheduled from \"[2026-11-01 Sun +1w]\" on [2026-12-01 Tue 08:00]\n- note <2026-12-08 Tue +1w>\n:END:\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: in a logged note, drawer": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n- Rescheduled from \"[2026-11-01 Sun +1w]\" on [2026-12-01 Tue 08:00]\n- note <2026-12-08 Tue +1w>\n:END:\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: in a heading with tags": {
+    "output": "* TODO <2026-12-08 Tue +1w> Task‸                                        :a:b:\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: in a heading with tags, drawer": {
+    "output": "* TODO <2026-12-08 Tue +1w> Task‸                                        :a:b:\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: two dates after closed": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-10 Thu +1w> SCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-10 Thu +1w> SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: two dates after closed, drawer": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-10 Thu +1w> SCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-10 Thu +1w> SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: scheduled without a repeater, deadline on the next line": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nDEADLINE: <2026-12-10 Thu +1w>\n",
+    "message": "Entry repeats: Plain: <2026-12-10 Thu +1w> "
+  },
+  "place: scheduled without a repeater, deadline on the next line, drawer": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\nDEADLINE: <2026-12-10 Thu +1w>\n",
+    "message": "Entry repeats: Plain: <2026-12-10 Thu +1w> "
+  },
+  "place: the word SCHEDULED in the body": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-10 Thu +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nSCHEDULED: <2026-12-01 Tue>\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-10 Thu +1w> "
+  },
+  "place: the word SCHEDULED in the body, drawer": {
+    "output": "* TODO Task‸\nDEADLINE: <2026-12-10 Thu +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\nSCHEDULED: <2026-12-01 Tue>\n",
+    "message": "Entry repeats: DEADLINE: <2026-12-10 Thu +1w> "
+  },
+  "place: multi-byte heading and body": {
+    "output": "* TODO Tâche 😀‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\ncorps é 日本\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: multi-byte heading and body, drawer": {
+    "output": "* TODO Tâche 😀‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\ncorps é 日本\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: multi-byte text before": {
+    "output": "😀 é\n* TODO Tâche 😀‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: multi-byte text before, drawer": {
+    "output": "😀 é\n* TODO Tâche 😀‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: a blank line before the body": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: a blank line before the body, drawer": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\n\nbody\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: body on the last line": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: body on the last line, drawer": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\nbody",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: a child that repeats too": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n** TODO Child\nSCHEDULED: <2026-12-01 Tue +1d>\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: a child that repeats too, drawer": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\n** TODO Child\nSCHEDULED: <2026-12-01 Tue +1d>\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: a log drawer": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2026-12-01 Tue 08:00]\n:END:\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: a log drawer, drawer": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n- State \"DONE\"       from \"TODO\"       [2026-12-01 Tue 08:00]\n:END:\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: properties and a log drawer": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2026-12-01 Tue 08:00]\n:END:\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: properties and a log drawer, drawer": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n- State \"DONE\"       from \"TODO\"       [2026-12-01 Tue 08:00]\n:END:\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: cursor at the start of the planning line": {
+    "output": "* TODO Task\n‸SCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: cursor at the start of the planning line, drawer": {
+    "output": "* TODO Task\n‸SCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: cursor on a blank line after the planning line": {
+    "output": "* TODO Task\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n‸\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: cursor on a blank line after the planning line, drawer": {
+    "output": "* TODO Task\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n‸:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\n\nbody\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: cursor on the empty last line": {
+    "output": "* TODO Task\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n‸- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: cursor on the empty last line, drawer": {
+    "output": "* TODO Task\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n‸:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: cursor in a property": {
+    "output": "* TODO Task\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:K: ‸v\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: cursor in a property, drawer": {
+    "output": "* TODO Task\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:K: ‸v\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: cursor behind the keyword": {
+    "output": "* TODO ‸Task\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: cursor behind the keyword, drawer": {
+    "output": "* TODO ‸Task\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: cursor at the start of the heading": {
+    "output": "‸* TODO Task\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: cursor at the start of the heading, drawer": {
+    "output": "‸* TODO Task\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: cursor in the stars": {
+    "output": "*‸* TODO Task\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: cursor in the stars, drawer": {
+    "output": "*‸* TODO Task\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: in a caption": {
+    "output": "* TODO Task‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n#+CAPTION: <2026-12-08 Tue +1w>\n| a |\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: heading on the last line, drawer": {
+    "output": "* TODO Task <2026-12-08 Tue +1w>‸\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Entry repeats: Plain: <2026-12-08 Tue +1w> "
+  },
+  "place: no log, cursor at the start of the body": {
+    "output": "* TODO Task\nSCHEDULED: <2026-12-08 Tue +1w>\n‸body\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: closed on, drawer": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "place: done note in a drawer": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\n- CLOSING NOTE [2027-01-05 Tue 09:05] \\\\\n  n\n:END:\nbody\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> ",
+    "value": "# Insert note for closed todo item.\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "place: multi-byte repeat note": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05] \\\\\n  日本 😀\nbody\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> ",
+    "value": "# Insert note for state change from \"TODO\" to \"DONE\".\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "to the previous state, which is none": {
+    "output": "* Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"\"           [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "to a state from the settings that is no keyword": {
+    "output": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"WAIT\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "repeat_to_state in lower case": {
+    "output": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* NEXT Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:repeat_to_state: NEXT\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"WAIT\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "REPEAT_TO_STATE is nil": {
+    "output": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* NEXT Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:REPEAT_TO_STATE: nil\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"WAIT\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "REPEAT_TO_STATE without a value": {
+    "output": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:REPEAT_TO_STATE:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"WAIT\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "only done keywords": {
+    "output": "#+TODO: | DONE\n* Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"\"           [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "types, from no state": {
+    "output": "#+TYP_TODO: Fred Sara | DONE\n* Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"\"           [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "done state of a second sequence, from no state": {
+    "output": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n#+TODO: BUG | FIXED\n* Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"FIXED\"      from \"\"           [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "the way back is not logged by the file's markers": {
+    "output": "#+TODO: TODO(!) | DONE\n* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "leaving marker of the done state": {
+    "output": "#+TODO: TODO | DONE(/!)\n* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "note marker of the done state": {
+    "output": "#+TODO: TODO | DONE(@)\n* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05] \\\\\n  n\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> ",
+    "value": "# Insert note for state change from \"TODO\" to \"DONE\".\n# Finish with C-c C-c, or cancel with C-c C-k.\n\n"
+  },
+  "by number": {
+    "output": "* TODO Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  },
+  "by going left from no state": {
+    "output": "* Task‸\nSCHEDULED: <2026-12-08 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"\"           [2027-01-05 Tue 09:05]\n",
+    "message": "Entry repeats: SCHEDULED: <2026-12-08 Tue +1w> "
+  }
+}

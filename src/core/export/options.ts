@@ -17,12 +17,14 @@ export interface OptionSpec {
   keyword?: string;
   /** The `#+OPTIONS:` item that sets it. */
   item?: string;
+  /** The `org.*` editor setting that sets it, where Org has a variable. */
+  setting?: string;
   fallback: Lisp | null;
   behavior?: Behavior;
 }
 
-export const CREATOR =
-  '<a href="https://www.gnu.org/software/emacs/">Emacs</a> 30.2 (<a href="https://orgmode.org">Org</a> mode 9.7.11)';
+/** `org-export-creator-string`. */
+export const CREATOR = "Emacs 30.2 (Org mode 9.7.11)";
 
 export const item = (property: string, name: string, fallback: Lisp): OptionSpec => ({
   property,
@@ -36,6 +38,13 @@ export const keyword = (
   fallback: Lisp | null,
   behavior: Behavior = "first",
 ): OptionSpec => ({ property, keyword: name, fallback, behavior });
+
+/** An option no line of a document sets: Org keeps it in a variable. */
+export const variable = (
+  property: string,
+  fallback: Lisp | null,
+  setting?: string,
+): OptionSpec => ({ property, fallback, ...(setting === undefined ? {} : { setting }) });
 
 export const CORE_OPTIONS: OptionSpec[] = [
   keyword("author", "AUTHOR", null, "parse"),
@@ -82,12 +91,14 @@ export const CORE_OPTIONS: OptionSpec[] = [
 
 const TOKEN = /\(|\)|"(?:[^"\\]|\\.)*"|[^\s()"]+/g;
 
+const ESCAPES: Record<string, string> = { n: "\n", t: "\t" };
+
 const atom = (token: string): Lisp => {
   if (token === "nil") return false;
   if (token === "t") return true;
   if (/^[-+]?\d+(?:\.\d+)?$/.test(token)) return Number(token);
   return token.startsWith('"')
-    ? token.slice(1, -1).replace(/\\(.)/g, "$1")
+    ? token.slice(1, -1).replace(/\\(.)/g, (_match, char: string) => ESCAPES[char] ?? char)
     : token;
 };
 

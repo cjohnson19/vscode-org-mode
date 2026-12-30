@@ -47,11 +47,19 @@ export const combinePlists = (...plists: Plist[]): Plist =>
     [],
   );
 
-/** `org-export-get-caption`: the caption lines in a row, a space between them. */
-export const getCaption = (node: ExportNode): ExportNode[] =>
-  node.caption
+const captionLines = (lines: ExportNode[][]): ExportNode[] =>
+  lines
     .filter((line) => line.length > 0)
     .reduce<ExportNode[]>(
       (acc, line) => (acc.length > 0 ? [...acc, textNode(" "), ...line] : line),
       [],
     );
+
+/** `org-export-get-caption`: the caption lines in a row, a space between them. */
+export const getCaption = (node: ExportNode): ExportNode[] => captionLines(node.caption);
+
+/** The caption for a list of tables or listings: the short one where a line gives it. */
+export const getListCaption = (node: ExportNode): ExportNode[] => {
+  const short = captionLines(node.shortCaption);
+  return short.length > 0 ? short : getCaption(node);
+};

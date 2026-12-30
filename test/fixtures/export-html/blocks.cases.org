@@ -221,7 +221,7 @@ Careful!
 #+begin_aside
 Aside
 #+end_aside
-=== empty blocks
+=== empty blocks | md:differs
 #+begin_quote
 #+end_quote
 
@@ -328,7 +328,7 @@ two
 === diary sexp and babel call
 %%(diary-anniversary 1 1 2000)
 Text.
-=== table.el table | differs
+=== table.el table | differs | md:differs
 +---+---+
 | a | b |
 +---+---+
@@ -369,3 +369,10 @@ one
 	   three
             
   #+end_example
+=== empty verse block | differs | md:differs
+Before
+
+#+begin_verse
+#+end_verse
+
+After

@@ -1,0 +1,307 @@
+{
+  "paragraphs": {
+    "ascii": "First paragraph on two lines.\n\nSecond paragraph.\n\n\nThird after two blank lines.\n",
+    "latin1": "First paragraph on two lines.\n\nSecond paragraph.\n\n\nThird after two blank lines.\n",
+    "utf-8": "First paragraph on two lines.\n\nSecond paragraph.\n\n\nThird after two blank lines.\n"
+  },
+  "indented paragraph": {
+    "ascii": "Indented by two on both lines.\n\n  Four here two here.\n",
+    "latin1": "Indented by two on both lines.\n\n  Four here two here.\n",
+    "utf-8": "Indented by two on both lines.\n\n  Four here two here.\n"
+  },
+  "unordered list": {
+    "ascii": "- one\n- two continued\n- three\n",
+    "latin1": "- one\n- two continued\n- three\n",
+    "utf-8": "• one\n• two continued\n• three\n"
+  },
+  "ordered list": {
+    "ascii": "1. one\n2. two\n3) three\n",
+    "latin1": "1. one\n2. two\n3) three\n",
+    "utf-8": "1. one\n2. two\n3) three\n"
+  },
+  "ordered list with counter": {
+    "ascii": "1. one\n5. five\n6. six\n",
+    "latin1": "1. one\n5. five\n6. six\n",
+    "utf-8": "1. one\n5. five\n6. six\n"
+  },
+  "description list": {
+    "ascii": "term\n      definition\nanother *term*\n      other definition on two lines\n\n      no description\n",
+    "latin1": "term\n      definition\nanother *term*\n      other definition on two lines\n\n      no description\n",
+    "utf-8": "term\n      definition\nanother *term*\n      other definition on two lines\n\n      no description\n"
+  },
+  "nested lists": {
+    "ascii": "- top\n  - nested one\n  - nested two\n    1. deep\n- back text after\n\n  second paragraph\n",
+    "latin1": "- top\n  - nested one\n  - nested two\n    1. deep\n- back text after\n\n  second paragraph\n",
+    "utf-8": "• top\n  • nested one\n  • nested two\n    1. deep\n• back text after\n\n  second paragraph\n"
+  },
+  "checkboxes": {
+    "ascii": "- [X] done\n- [ ] open\n- [-] partial\n  - [X] sub\n  - [ ] sub\n1. [X] numbered\n",
+    "latin1": "- [X] done\n- [ ] open\n- [-] partial\n  - [X] sub\n  - [ ] sub\n1. [X] numbered\n",
+    "utf-8": "• ☑ done\n• ☐ open\n• ☒ partial\n  • ☑ sub\n  • ☐ sub\n1. ☑ numbered\n"
+  },
+  "description list with checkbox": {
+    "ascii": "[X] term[X] \n      definition\n[ ] other[ ] \n      thing\n",
+    "latin1": "[X] term[X] \n      definition\n[ ] other[ ] \n      thing\n",
+    "utf-8": "☑ term☑ \n      definition\n☐ other☐ \n      thing\n"
+  },
+  "list with blocks": {
+    "ascii": "- item with code:\n  ,----\n  | echo hi\n  `----\n- item with quote\n        quoted\n",
+    "latin1": "- item with code:\n  ,----\n  | echo hi\n  `----\n- item with quote\n        quoted\n",
+    "utf-8": "• item with code:\n  ┌────\n  │ echo hi\n  └────\n• item with quote\n        quoted\n"
+  },
+  "list items with two paragraphs": {
+    "ascii": "- first\n\n  second\n- other\n",
+    "latin1": "- first\n\n  second\n- other\n",
+    "utf-8": "• first\n\n  second\n• other\n"
+  },
+  "simple table": {
+    "ascii": " a  b \n c  d \n",
+    "latin1": " a  b \n c  d \n",
+    "utf-8": "━━━━━━\n a  b \n c  d \n━━━━━━\n"
+  },
+  "table with header": {
+    "ascii": " Name   Qty \n------------\n apple    3 \n pear    12 \n",
+    "latin1": " Name   Qty \n------------\n apple    3 \n pear    12 \n",
+    "utf-8": "━━━━━━━━━━━━\n Name   Qty \n────────────\n apple    3 \n pear    12 \n━━━━━━━━━━━━\n"
+  },
+  "table with groups": {
+    "ascii": " H1  H2 \n--------\n a    1 \n b    2 \n--------\n c    3 \n",
+    "latin1": " H1  H2 \n--------\n a    1 \n b    2 \n--------\n c    3 \n",
+    "utf-8": "━━━━━━━━\n H1  H2 \n────────\n a    1 \n b    2 \n────────\n c    3 \n━━━━━━━━\n"
+  },
+  "table alignment cookies": {
+    "ascii": " a  b  c \n 1  2  3 \n",
+    "latin1": " a  b  c \n 1  2  3 \n",
+    "utf-8": "━━━━━━━━━\n a  b  c \n 1  2  3 \n━━━━━━━━━\n"
+  },
+  "table column groups": {
+    "ascii": "| a  b  c | d |\n| 1  2  3 | 4 |\n",
+    "latin1": "| a  b  c | d |\n| 1  2  3 | 4 |\n",
+    "utf-8": "┍━━━━━━━━━┯━━━┑\n│ a  b  c │ d │\n│ 1  2  3 │ 4 │\n┕━━━━━━━━━┷━━━┙\n"
+  },
+  "table special rows": {
+    "ascii": "------\n x  1 \n y  2 \n",
+    "latin1": "------\n x  1 \n y  2 \n",
+    "utf-8": "━━━━━━\n x  1 \n y  2 \n━━━━━━\n"
+  },
+  "table with empty cells and markup": {
+    "ascii": " *bold*       [link] \n         `c'  x_1    \n\n\n[link] <https://orgmode.org>\n",
+    "latin1": " *bold*       [link] \n         `c'  x_1    \n\n\n[link] <https://orgmode.org>\n",
+    "utf-8": "━━━━━━━━━━━━━━━━━━━━━\n *bold*       [link] \n         `c'  x_1    \n━━━━━━━━━━━━━━━━━━━━━\n\n\n[link] <https://orgmode.org>\n"
+  },
+  "table caption and name": {
+    "ascii": " a  b \nTable 1: A /table/ caption\n\nSee 1 and [the table].\n\n\n[the table] See table 1\n",
+    "latin1": " a  b \nTable 1: A /table/ caption\n\nSee 1 and [the table].\n\n\n[the table] See table 1\n",
+    "utf-8": "━━━━━━\n a  b \n━━━━━━\nTable 1: A /table/ caption\n\nSee 1 and [the table].\n\n\n[the table] See table 1\n"
+  },
+  "table attributes": {
+    "ascii": " a  b \n",
+    "latin1": " a  b \n",
+    "utf-8": "━━━━━━\n a  b \n━━━━━━\n"
+  },
+  "table starting with rule": {
+    "ascii": "------\n a  b \n------\n",
+    "latin1": "------\n a  b \n------\n",
+    "utf-8": "━━━━━━\n a  b \n━━━━━━\n"
+  },
+  "table numbers": {
+    "ascii": " 1  a  1.5e3 \n 2  b    n/a \n    c     -4 \n",
+    "latin1": " 1  a  1.5e3 \n 2  b    n/a \n    c     -4 \n",
+    "utf-8": "━━━━━━━━━━━━━\n 1  a  1.5e3 \n 2  b    n/a \n    c     -4 \n━━━━━━━━━━━━━\n"
+  },
+  "src block": {
+    "ascii": ",----\n| def f(x):\n|     return x < 1 & True\n`----\n",
+    "latin1": ",----\n| def f(x):\n|     return x < 1 & True\n`----\n",
+    "utf-8": "┌────\n│ def f(x):\n│     return x < 1 & True\n└────\n"
+  },
+  "src block without language": {
+    "ascii": ",----\n| plain\n`----\n",
+    "latin1": ",----\n| plain\n`----\n",
+    "utf-8": "┌────\n│ plain\n└────\n"
+  },
+  "src block indentation": {
+    "ascii": ",----\n| (defun f ()\n|   nil)\n| \n| (f)\n`----\n",
+    "latin1": ",----\n| (defun f ()\n|   nil)\n| \n| (f)\n`----\n",
+    "utf-8": "┌────\n│ (defun f ()\n│   nil)\n│ \n│ (f)\n└────\n"
+  },
+  "src block preserve indentation": {
+    "ascii": ",----\n|     int x;\n|   int y;\n`----\n",
+    "latin1": ",----\n|     int x;\n|   int y;\n`----\n",
+    "utf-8": "┌────\n│     int x;\n│   int y;\n└────\n"
+  },
+  "src block line numbers": {
+    "ascii": ",----\n| 1  int a;\n| 2  int b;\n`----\n\n,----\n| 3  int c;\n`----\n\n,----\n| 10  int d;\n`----\n",
+    "latin1": ",----\n| 1  int a;\n| 2  int b;\n`----\n\n,----\n| 3  int c;\n`----\n\n,----\n| 10  int d;\n`----\n",
+    "utf-8": "┌────\n│ 1  int a;\n│ 2  int b;\n└────\n\n┌────\n│ 3  int c;\n└────\n\n┌────\n│ 10  int d;\n└────\n"
+  },
+  "src block coderefs": {
+    "ascii": ",----\n| 1  (save-excursion\n| 2     (goto-char (point-min)))\n`----\n\nIn line 1 we save, in line 2 we jump.\n",
+    "latin1": ",----\n| 1  (save-excursion\n| 2     (goto-char (point-min)))\n`----\n\nIn line 1 we save, in line 2 we jump.\n",
+    "utf-8": "┌────\n│ 1  (save-excursion\n│ 2     (goto-char (point-min)))\n└────\n\nIn line 1 we save, in line 2 we jump.\n"
+  },
+  "src block coderefs kept": {
+    "ascii": ",----\n| (one)      (a)\n| (two)\n`----\n\nSee a.\n",
+    "latin1": ",----\n| (one)      (a)\n| (two)\n`----\n\nSee a.\n",
+    "utf-8": "┌────\n│ (one)      (a)\n│ (two)\n└────\n\nSee a.\n"
+  },
+  "src block named with caption": {
+    "ascii": ",----\n| echo hello\n`----\nListing 1: Say hello\n\nSee 1.\n",
+    "latin1": ",----\n| echo hello\n`----\nListing 1: Say hello\n\nSee 1.\n",
+    "utf-8": "┌────\n│ echo hello\n└────\nListing 1: Say hello\n\nSee 1.\n"
+  },
+  "src block with escaped lines": {
+    "ascii": ",----\n| * Not a heading\n| #+begin_src c\n| #+end_src\n| ,* doubly\n`----\n",
+    "latin1": ",----\n| * Not a heading\n| #+begin_src c\n| #+end_src\n| ,* doubly\n`----\n",
+    "utf-8": "┌────\n│ * Not a heading\n│ #+begin_src c\n│ #+end_src\n│ ,* doubly\n└────\n"
+  },
+  "example block": {
+    "ascii": ",----\n| <b> not bold & raw\n|   indented\n`----\n",
+    "latin1": ",----\n| <b> not bold & raw\n|   indented\n`----\n",
+    "utf-8": "┌────\n│ <b> not bold & raw\n│   indented\n└────\n"
+  },
+  "example block with switches": {
+    "ascii": ",----\n| 5  five\n| 6  six\n`----\n",
+    "latin1": ",----\n| 5  five\n| 6  six\n`----\n",
+    "utf-8": "┌────\n│ 5  five\n│ 6  six\n└────\n"
+  },
+  "example attributes": {
+    "ascii": ",----\n| x\n`----\n",
+    "latin1": ",----\n| x\n`----\n",
+    "utf-8": "┌────\n│ x\n└────\n"
+  },
+  "fixed width": {
+    "ascii": ",----\n| fixed <width>\n|   indented\n| \n| last\n`----\n",
+    "latin1": ",----\n| fixed <width>\n|   indented\n| \n| last\n`----\n",
+    "utf-8": "┌────\n│ fixed <width>\n│   indented\n│ \n│ last\n└────\n"
+  },
+  "quote block": {
+    "ascii": "      Quoted /text/.\n\n      Second paragraph.\n",
+    "latin1": "      Quoted /text/.\n\n      Second paragraph.\n",
+    "utf-8": "      Quoted /text/.\n\n      Second paragraph.\n"
+  },
+  "center block": {
+    "ascii": "                                Centered\n",
+    "latin1": "                                Centered\n",
+    "utf-8": "                                Centered\n"
+  },
+  "verse block": {
+    "ascii": "      Roses are red,\n         Violets are *blue*.\n\n      Sugar is sweet.\n",
+    "latin1": "      Roses are red,\n         Violets are *blue*.\n\n      Sugar is sweet.\n",
+    "utf-8": "      Roses are red,\n         Violets are *blue*.\n\n      Sugar is sweet.\n"
+  },
+  "special block": {
+    "ascii": "Careful!\n\nAside\n",
+    "latin1": "Careful!\n\nAside\n",
+    "utf-8": "Careful!\n\nAside\n"
+  },
+  "empty blocks": {
+    "ascii": ",----\n\n`----\n",
+    "latin1": ",----\n\n`----\n",
+    "utf-8": "┌────\n\n└────\n"
+  },
+  "export blocks": {
+    "ascii": "",
+    "latin1": "",
+    "utf-8": ""
+  },
+  "html keyword": {
+    "ascii": "After.\n",
+    "latin1": "After.\n",
+    "utf-8": "After.\n"
+  },
+  "horizontal rule": {
+    "ascii": "Before\n------------------------------------------------------------------------\nAfter\n",
+    "latin1": "Before\n------------------------------------------------------------------------\nAfter\n",
+    "utf-8": "Before\n――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――\nAfter\n"
+  },
+  "comments": {
+    "ascii": "Before\n\nAfter\n\nEnd.\n",
+    "latin1": "Before\n\nAfter\n\nEnd.\n",
+    "utf-8": "Before\n\nAfter\n\nEnd.\n"
+  },
+  "comment between paragraphs": {
+    "ascii": "One.\n\nTwo.\n",
+    "latin1": "One.\n\nTwo.\n",
+    "utf-8": "One.\n\nTwo.\n"
+  },
+  "drawers": {
+    "ascii": "Inside drawer.\nAfter.\n",
+    "latin1": "Inside drawer.\nAfter.\n",
+    "utf-8": "Inside drawer.\nAfter.\n"
+  },
+  "latex environment": {
+    "ascii": "\\begin{equation}\nx = y < z\n\\end{equation}\n\n\\begin{align}\na &= b\n\\end{align}\n\nSee ???.\n",
+    "latin1": "\\begin{equation}\nx = y < z\n\\end{equation}\n\n\\begin{align}\na &= b\n\\end{align}\n\nSee ???.\n",
+    "utf-8": "\\begin{equation}\nx = y < z\n\\end{equation}\n\n\\begin{align}\na &= b\n\\end{align}\n\nSee ???.\n"
+  },
+  "keywords ignored": {
+    "ascii": "Text.\n",
+    "latin1": "Text.\n",
+    "utf-8": "Text.\n"
+  },
+  "named paragraph link": {
+    "ascii": "A named paragraph.\n\nSee ??? and [it].\n\n\n[it] Unknown reference\n",
+    "latin1": "A named paragraph.\n\nSee ??? and [it].\n\n\n[it] Unknown reference\n",
+    "utf-8": "A named paragraph.\n\nSee ??? and [it].\n\n\n[it] Unknown reference\n"
+  },
+  "dynamic block": {
+    "ascii": "Generated content.\n",
+    "latin1": "Generated content.\n",
+    "utf-8": "Generated content.\n"
+  },
+  "figure with attributes and caption": {
+    "ascii": "<file:a.png>\n\n<file:b.png>\n\n<file:c.png>\n\nRefer to 2.\n",
+    "latin1": "<file:a.png>\n\n<file:b.png>\n\n<file:c.png>\n\nRefer to 2.\n",
+    "utf-8": "<file:a.png>\n\n<file:b.png>\n\n<file:c.png>\n\nRefer to 2.\n"
+  },
+  "paragraph attributes": {
+    "ascii": "Styled paragraph.\n",
+    "latin1": "Styled paragraph.\n",
+    "utf-8": "Styled paragraph.\n"
+  },
+  "list attributes": {
+    "ascii": "- a\n- b\n",
+    "latin1": "- a\n- b\n",
+    "utf-8": "• a\n• b\n"
+  },
+  "quote attributes and name": {
+    "ascii": "      Text\n",
+    "latin1": "      Text\n",
+    "utf-8": "      Text\n"
+  },
+  "textarea": {
+    "ascii": ",----\n| one\n| two\n`----\n",
+    "latin1": ",----\n| one\n| two\n`----\n",
+    "utf-8": "┌────\n│ one\n│ two\n└────\n"
+  },
+  "diary sexp and babel call": {
+    "ascii": "Text.\n",
+    "latin1": "Text.\n",
+    "utf-8": "Text.\n"
+  },
+  "table.el table": {
+    "ascii": "+---+---+\n| a | b |\n+---+---+\n",
+    "latin1": "+---+---+\n| a | b |\n+---+---+\n",
+    "utf-8": "+---+---+\n| a | b |\n+---+---+\n"
+  },
+  "tabs in source and example blocks": {
+    "ascii": ",----\n| (let (bound\n|            (repl (if x\n|                      y)))\n| \n|   z)\n`----\n\n,----\n| one\n| \ttwo\n|   \t\n| \t\tthree\n`----\n\n,----\n| \tint x;\n`----\n",
+    "latin1": ",----\n| (let (bound\n|            (repl (if x\n|                      y)))\n| \n|   z)\n`----\n\n,----\n| one\n| \ttwo\n|   \t\n| \t\tthree\n`----\n\n,----\n| \tint x;\n`----\n",
+    "utf-8": "┌────\n│ (let (bound\n│            (repl (if x\n│                      y)))\n│ \n│   z)\n└────\n\n┌────\n│ one\n│ \ttwo\n│   \t\n│ \t\tthree\n└────\n\n┌────\n│ \tint x;\n└────\n"
+  },
+  "indented blocks with tabs": {
+    "ascii": ",----\n| int a;\n|       int b;\n`----\n\n,----\n| one\n|       two\n|  \n`----\n",
+    "latin1": ",----\n| int a;\n|       int b;\n`----\n\n,----\n| one\n|       two\n|  \n`----\n",
+    "utf-8": "┌────\n│ int a;\n│       int b;\n└────\n\n┌────\n│ one\n│       two\n│  \n└────\n"
+  },
+  "deep tabs in indented example": {
+    "ascii": ",----\n| one\n|       \ttwo\n|          three\n|           \n`----\n",
+    "latin1": ",----\n| one\n|       \ttwo\n|          three\n|           \n`----\n",
+    "utf-8": "┌────\n│ one\n│       \ttwo\n│          three\n│           \n└────\n"
+  },
+  "empty verse block": {
+    "ascii": "Before\n\nAfter\n",
+    "latin1": "Before\n\nAfter\n",
+    "utf-8": "Before\n\nAfter\n"
+  }
+}
