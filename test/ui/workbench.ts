@@ -42,7 +42,9 @@ export interface Workbench {
   /**
    * Shows `marked` (‸ is the cursor, ⁁ the other end of a selection) in a
    * new file named after `name`, with nothing else open, every earlier edit
-   * thrown away and the file of the call before removed.
+   * thrown away and the file of the call before removed. Without a ‸ the
+   * file is left as VS Code opens it: the cursor at the start, and what VS
+   * Code believed of the selection in the file before still believed.
    */
   open(marked: string, name?: string): Promise<EditorState>;
   /** Presses a key written in VS Code's syntax and says what its last chord did. */
@@ -211,12 +213,10 @@ async function connect(
     const { name: stem, ext } = path.parse(name);
     files.last = path.join(workspace, `${stem}-${files.opened}${ext}`);
     fs.writeFileSync(files.last, text);
-    const opened = await call<EditorState>("/open", {
-      file: files.last,
-      text,
-      cursor,
-      anchor: selection.start === cursor ? selection.end : selection.start,
-    });
+    const placed = marked.includes(POINT)
+      ? { cursor, anchor: selection.start === cursor ? selection.end : selection.start }
+      : {};
+    const opened = await call<EditorState>("/open", { file: files.last, text, ...placed });
     if ((await state()).file === opened.file && !(await overlaid())) return opened;
     if (attempts === 1) throw new Error(`${files.last} does not stay in front`);
     return openClear(name, marked, attempts - 1);

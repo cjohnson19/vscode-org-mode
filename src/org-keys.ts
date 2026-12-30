@@ -71,6 +71,14 @@ interface KeyCommand {
   fallback?: { command: string; args?: unknown };
   /** What to say when there is no fallback and nothing applied. */
   nothing?: string;
+  /**
+   * The key keeps the editor's meaning while text is selected: the fallback
+   * runs. The editor is asked here, and `editorHasSelection` is left out of
+   * the key's when clause, because VS Code works that out only when the
+   * selection changes: a file that opens with the cursor at its start
+   * inherits the answer of the file shown before it.
+   */
+  yieldsToSelection?: true;
 }
 
 const SPECIAL_CONTEXT =
@@ -81,6 +89,7 @@ const KEY_COMMANDS: KeyCommand[] = [
     id: "org.tab",
     handlers: [core(nextTableField), cycle],
     fallback: { command: "tab" },
+    yieldsToSelection: true,
   },
   {
     id: "org.shiftTab",
@@ -91,11 +100,14 @@ const KEY_COMMANDS: KeyCommand[] = [
         return true;
       },
     ],
+    fallback: { command: "outdent" },
+    yieldsToSelection: true,
   },
   {
     id: "org.return",
     handlers: [core(returnInTable)],
     fallback: { command: "type", args: { text: "\n" } },
+    yieldsToSelection: true,
   },
   { id: "org.metaReturn", handlers: [core(keys.metaReturn)] },
   { id: "org.shiftMetaReturn", handlers: [core(keys.shiftMetaReturn)] },
@@ -135,21 +147,25 @@ const KEY_COMMANDS: KeyCommand[] = [
     id: "org.shiftUp",
     handlers: [core(keys.shiftUp)],
     fallback: { command: "cursorUpSelect" },
+    yieldsToSelection: true,
   },
   {
     id: "org.shiftDown",
     handlers: [core(keys.shiftDown)],
     fallback: { command: "cursorDownSelect" },
+    yieldsToSelection: true,
   },
   {
     id: "org.shiftLeft",
     handlers: [core(keys.shiftLeft)],
     fallback: { command: "cursorLeftSelect" },
+    yieldsToSelection: true,
   },
   {
     id: "org.shiftRight",
     handlers: [core(keys.shiftRight)],
     fallback: { command: "cursorRightSelect" },
+    yieldsToSelection: true,
   },
   {
     id: "org.ctrlCStar",
@@ -176,10 +192,15 @@ const KEY_COMMANDS: KeyCommand[] = [
   },
 ];
 
-async function run({ handlers, fallback, nothing }: KeyCommand): Promise<boolean> {
+const hasSelection = (editor: vscode.TextEditor): boolean =>
+  editor.selections.some((selection) => !selection.isEmpty);
+
+async function run(command: KeyCommand): Promise<boolean> {
+  const { handlers, fallback, nothing } = command;
   const editor = vscode.window.activeTextEditor;
   if (!editor) return false;
-  if (await firstHandled(editor, handlers)) return true;
+  const yields = command.yieldsToSelection === true && hasSelection(editor);
+  if (!yields && (await firstHandled(editor, handlers))) return true;
   if (fallback) await vscode.commands.executeCommand(fallback.command, fallback.args);
   else if (nothing) say(nothing);
   return false;

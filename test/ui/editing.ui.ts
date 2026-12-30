@@ -14,7 +14,12 @@ type Step = string | { type: string } | { answer: string } | { press: string };
 
 interface Edit {
   name: string;
-  /** The text to start from, with ‸ the cursor and ⁁ the other end of a selection. */
+  /** A file shown and closed first, for what its selection leaves behind in VS Code. */
+  after?: string;
+  /**
+   * The text to start from, with ‸ the cursor and ⁁ the other end of a
+   * selection. Without a ‸ the file is left as VS Code opens it.
+   */
   text: string;
   steps: Step[];
   /** The text afterwards. Without a ‸ in it, where the cursor ends up is not checked. */
@@ -34,12 +39,59 @@ const CHANGE_WAIT = 300;
 const DATE = String.raw`\d{4}-\d\d-\d\d \w{3}`;
 const TIME = String.raw`\d\d:\d\d`;
 
+const SELECTED = "⁁* One\nBod‸y\n";
+
 const EDITS: Edit[] = [
   {
     name: "TAB folds a heading",
     text: "* O‸ne\nBody\n* Two\n",
     steps: ["TAB"],
     hides: [1],
+  },
+  {
+    name: "TAB folds a heading in a file opened after one with a selection",
+    after: SELECTED,
+    text: "* One\nBody\n* Two\n",
+    steps: ["TAB"],
+    hides: [1],
+  },
+  {
+    name: "S-RIGHT changes the TODO state in a file opened after one with a selection",
+    after: SELECTED,
+    text: "* TODO One\n",
+    steps: ["S-RIGHT"],
+    shows: "* DONE One\n",
+  },
+  {
+    name: "S-TAB folds a file opened after one with a selection",
+    after: SELECTED,
+    text: "* One\nBody\n** Sub\nMore\n* Two\nText\n",
+    steps: ["S-TAB"],
+    hides: [1, 2, 3, 5, 6],
+  },
+  {
+    name: "TAB indents the lines selected",
+    text: "⁁* One\n* Tw‸o\n",
+    steps: ["TAB"],
+    shows: "    * One\n    * Two\n",
+  },
+  {
+    name: "S-TAB outdents the lines selected",
+    text: "⁁    One\n    Tw‸o\n",
+    steps: ["S-TAB"],
+    shows: "One\nTwo\n",
+  },
+  {
+    name: "S-RIGHT on a heading goes on selecting",
+    text: "* TODO ⁁On‸e\n",
+    steps: ["S-RIGHT"],
+    shows: "* TODO ⁁One‸\n",
+  },
+  {
+    name: "RET in a table replaces what is selected",
+    text: "| a⁁bc‸d |\n",
+    steps: ["RET"],
+    shows: "| a\n‸d |\n",
   },
   {
     name: "TAB twice opens it again",
@@ -564,6 +616,7 @@ suite("What keys do in VS Code", function () {
   EDITS.forEach((edit) => {
     test(edit.name, async () => {
       const bench = workbench();
+      if (edit.after !== undefined) await bench.open(edit.after);
       const opened = await bench.open(edit.text);
       await inTurn(edit.steps, perform);
       const state = await bench.until((reached) => met(edit, reached));

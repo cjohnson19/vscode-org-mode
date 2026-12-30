@@ -57,18 +57,24 @@ async function reset() {
     return { tabs: openTabs(), dirty: vscode.workspace.textDocuments.filter(document => document.isDirty).length };
 }
 
+// VS Code only works out editorHasSelection when the selection changes, so
+// a new file with the cursor at its start inherits what the file before
+// left. Selecting everything first makes sure there is a change.
+function select(editor, cursor, anchor) {
+    const { document } = editor;
+    const active = document.positionAt(cursor);
+    editor.selection = new vscode.Selection(new vscode.Position(0, 0), document.positionAt(document.getText().length));
+    editor.selection = new vscode.Selection(document.positionAt(anchor), active);
+    editor.revealRange(new vscode.Range(active, active));
+}
+
+// Without a cursor the file is left as VS Code opens it.
 async function open({ file, text, cursor, anchor }) {
     await reset();
     const document = await vscode.workspace.openTextDocument(vscode.Uri.file(file));
     const editor = await vscode.window.showTextDocument(document, { preview: false });
     if (document.getText() !== text) throw new Error(`${file} does not hold the text written to it`);
-    const active = document.positionAt(cursor);
-    // VS Code only works out editorHasSelection when the selection changes, so
-    // a new file with the cursor at its start inherits what the file before
-    // left. Selecting everything first makes sure there is a change.
-    editor.selection = new vscode.Selection(new vscode.Position(0, 0), document.positionAt(text.length));
-    editor.selection = new vscode.Selection(document.positionAt(anchor), active);
-    editor.revealRange(new vscode.Range(active, active));
+    if (cursor !== undefined) select(editor, cursor, anchor);
     await settle();
     return state();
 }

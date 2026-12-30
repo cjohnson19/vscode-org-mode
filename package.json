@@ -1755,27 +1755,27 @@
             {
                 "command": "org.tab",
                 "key": "tab",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atTable && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible"
             },
             {
                 "command": "org.tab",
                 "key": "tab",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible"
             },
             {
                 "command": "org.tab",
                 "key": "tab",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atFoldable && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atFoldable && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible"
             },
             {
                 "command": "org.shiftTab",
                 "key": "shift+tab",
-                "when": "editorTextFocus && editorLangId == 'org' && !org.atSrcBody && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && !org.atSrcBody && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible"
             },
             {
                 "command": "org.return",
                 "key": "enter",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atTable && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTable && !suggestWidgetVisible && !inSnippetMode && !inlineSuggestionVisible"
             },
             {
                 "command": "org.metaReturn",
@@ -1900,72 +1900,72 @@
             {
                 "command": "org.shiftUp",
                 "key": "shift+up",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atTimestamp && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTimestamp"
             },
             {
                 "command": "org.shiftUp",
                 "key": "shift+up",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && config.org.supportShiftSelect != 'always' && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && config.org.supportShiftSelect != 'always'"
             },
             {
                 "command": "org.shiftUp",
                 "key": "shift+up",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atItemLine && !config.org.supportShiftSelect && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atItemLine && !config.org.supportShiftSelect"
             },
             {
                 "command": "org.shiftDown",
                 "key": "shift+down",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atTimestamp && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTimestamp"
             },
             {
                 "command": "org.shiftDown",
                 "key": "shift+down",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && config.org.supportShiftSelect != 'always' && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && config.org.supportShiftSelect != 'always'"
             },
             {
                 "command": "org.shiftDown",
                 "key": "shift+down",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atItemLine && !config.org.supportShiftSelect && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atItemLine && !config.org.supportShiftSelect"
             },
             {
                 "command": "org.shiftLeft",
                 "key": "shift+left",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atTimestamp && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTimestamp"
             },
             {
                 "command": "org.shiftLeft",
                 "key": "shift+left",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && config.org.supportShiftSelect != 'always' && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && config.org.supportShiftSelect != 'always'"
             },
             {
                 "command": "org.shiftLeft",
                 "key": "shift+left",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atItemBullet && config.org.supportShiftSelect != 'always' && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atItemBullet && config.org.supportShiftSelect != 'always'"
             },
             {
                 "command": "org.shiftLeft",
                 "key": "shift+left",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atItemLine && !config.org.supportShiftSelect && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atItemLine && !config.org.supportShiftSelect"
             },
             {
                 "command": "org.shiftRight",
                 "key": "shift+right",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atTimestamp && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atTimestamp"
             },
             {
                 "command": "org.shiftRight",
                 "key": "shift+right",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && config.org.supportShiftSelect != 'always' && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atHeading && config.org.supportShiftSelect != 'always'"
             },
             {
                 "command": "org.shiftRight",
                 "key": "shift+right",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atItemBullet && config.org.supportShiftSelect != 'always' && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atItemBullet && config.org.supportShiftSelect != 'always'"
             },
             {
                 "command": "org.shiftRight",
                 "key": "shift+right",
-                "when": "editorTextFocus && editorLangId == 'org' && org.atItemLine && !config.org.supportShiftSelect && !editorHasSelection"
+                "when": "editorTextFocus && editorLangId == 'org' && org.atItemLine && !config.org.supportShiftSelect"
             },
             {
                 "command": "org.cycleAgendaFiles",
