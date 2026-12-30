@@ -1,4 +1,5 @@
 import * as assert from "assert";
+import * as path from "path";
 import * as vscode from "vscode";
 import { clockStatusText, restoreClock } from "../src/clock-commands";
 import {
@@ -29,6 +30,13 @@ async function openText(content: string, offset = 0): Promise<vscode.TextEditor>
   editor.selection = new vscode.Selection(position, position);
   return editor;
 }
+
+/** Waits for what an event of the editor brings about, which may arrive a moment after the edit that caused it. */
+const eventually = async (holds: () => boolean, tries = 40): Promise<boolean> => {
+  if (holds() || tries === 0) return holds();
+  await new Promise((resolve) => setTimeout(resolve, 50));
+  return eventually(holds, tries - 1);
+};
 
 const STAMP = String.raw`\[\d{4}-\d\d-\d\d \w+ \d\d:\d\d\]`;
 const OPEN = new RegExp(`CLOCK: ${STAMP}\\n`);
@@ -242,6 +250,42 @@ suite("Clock", function () {
     await run("org.clockInRecent");
     await started;
     assert.strictEqual(trackedClock()?.heading, "Newer");
+  });
+
+  test("the clock history keeps as many tasks as org.clockHistoryLength says", async () => {
+    await setting("clockHistoryLength", 2);
+    try {
+      const editor = await openText("* One\n* Two\n* Three\n");
+      const clockInOn = async (heading: string): Promise<void> => {
+        const at = editor.document.positionAt(editor.document.getText().indexOf(heading));
+        editor.selection = new vscode.Selection(at, at);
+        await run("org.clockin");
+      };
+      await clockInOn("* One");
+      await clockInOn("* Two");
+      await clockInOn("* Three");
+      assert.deepStrictEqual(
+        clockHistory().map((task) => task.heading),
+        ["Three", "Two"],
+      );
+    } finally {
+      await setting("clockHistoryLength", undefined);
+    }
+  });
+
+  test("the clock stays with its file when that is renamed", async () => {
+    const file = writeFile(directory, "before.org", "* Moved\n");
+    await openFile(file);
+    await run("org.clockin");
+    const renamed = vscode.Uri.file(path.join(directory, "after.org"));
+    const rename = new vscode.WorkspaceEdit();
+    rename.renameFile(vscode.Uri.file(file), renamed);
+    assert.ok(await vscode.workspace.applyEdit(rename));
+    assert.ok(await eventually(() => trackedClock()?.uri === renamed.toString()));
+    await run("org.clockout");
+    assert.strictEqual(trackedClock(), undefined);
+    const document = await vscode.workspace.openTextDocument(renamed);
+    assert.match(document.getText(), CLOSED);
   });
 
   test("org.clockMenu offers clocking out first", async () => {

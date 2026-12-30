@@ -104,6 +104,14 @@ const followEdits = ({
   });
 };
 
+const followRenames = ({ files }: vscode.FileRenameEvent): void =>
+  sessions.forEach((session, key) => {
+    const renamed = files.find(
+      ({ oldUri }) => oldUri.toString() === session.uri.toString(),
+    );
+    if (renamed) sessions.set(key, { ...session, uri: renamed.newUri });
+  });
+
 export function registerLogNotes(context: vscode.ExtensionContext): void {
   const inNote = (command: (editor: vscode.TextEditor) => Promise<boolean>) => async () => {
     const editor = vscode.window.activeTextEditor;
@@ -116,6 +124,7 @@ export function registerLogNotes(context: vscode.ExtensionContext): void {
     vscode.commands.registerCommand("org.noteAbort", inNote(abortNote)),
     vscode.window.onDidChangeActiveTextEditor(markNoteEditor),
     vscode.workspace.onDidChangeTextDocument(followEdits),
+    vscode.workspace.onDidRenameFiles(followRenames),
     vscode.workspace.onDidCloseTextDocument((document) =>
       sessions.delete(document.uri.toString()),
     ),

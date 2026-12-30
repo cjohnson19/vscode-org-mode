@@ -1,5 +1,7 @@
 import * as assert from "assert";
+import * as path from "path";
 import * as vscode from "vscode";
+import { askForNote } from "../src/log-notes";
 import {
   closeEditors,
   openFile,
@@ -85,6 +87,40 @@ suite("Notes and repeating tasks", function () {
     await run("org.noteAbort");
     assert.strictEqual(active().document, document);
     assert.strictEqual(document.getText(), "* Task\n");
+  });
+
+  test("a note goes to its file when that was renamed meanwhile", async () => {
+    const { document } = await open("* Task\n");
+    await run("org.addNote");
+    await type("moved");
+    const renamed = vscode.Uri.file(path.join(dir, "note-renamed.org"));
+    const rename = new vscode.WorkspaceEdit();
+    rename.renameFile(document.uri, renamed);
+    assert.ok(await vscode.workspace.applyEdit(rename));
+    await vscode.window.showTextDocument(
+      vscode.workspace.textDocuments.find((other) => other.isUntitled)!,
+    );
+    await run("org.noteFinish");
+    assert.strictEqual(
+      withoutTimes(readFile(renamed.fsPath)),
+      "* Task\n- Note taken on [now] \\\\\n  moved\n",
+    );
+  });
+
+  test("a note whose file is gone stays in its editor", async () => {
+    await askForNote(vscode.Uri.file(path.join(dir, "never-there.org")), {
+      purpose: "note",
+      state: null,
+      previous: null,
+      time: { year: 2027, month: 1, day: 5, hour: 9, minute: 5 },
+      how: "note",
+      at: 0,
+    });
+    await type("kept");
+    assert.strictEqual(await run("org.noteFinish"), true);
+    assert.ok(inNoteEditor());
+    assert.ok(active().document.getText().endsWith("kept"));
+    await run("org.noteAbort");
   });
 
   test("org.todoWithNote asks for a note on the state change, and C-c C-c stores it", async () => {
