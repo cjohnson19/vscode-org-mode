@@ -33,7 +33,10 @@ export interface ExportNode {
   /** A headline's title or the tag of a list item. */
   secondary: ExportNode[];
   postBlank: number;
-  /** Plain text itself, or the literal text of a block, keyword, code or similar node. */
+  /**
+   * Plain text itself, or the literal text of a block, keyword, code, table.el
+   * table or similar node.
+   */
   value: string;
   /**
    * Keyword or property key, drawer name, special block type, entity name,
@@ -43,6 +46,8 @@ export interface ExportNode {
   name: string | null;
   /** One parsed `#+CAPTION:` per entry. */
   caption: ExportNode[][];
+  /** The `[short]` form of each caption line, empty where the line has none. */
+  shortCaption: ExportNode[][];
   /** `#+ATTR_BACKEND:` lines by upper-case back-end name. */
   attributes: Record<string, string[]>;
   level: number;
@@ -61,9 +66,14 @@ export interface ExportNode {
   /** Node properties of a headline by upper-case key; the stamps of a planning line. */
   properties: Record<string, string>;
   listType: "ordered" | "unordered" | "descriptive";
+  /** The bullet of an item with the blanks after it, as written. */
+  bullet: string;
   checkbox: "on" | "off" | "trans" | null;
   counter: number | null;
-  /** Lines between the first line of an item or footnote definition and its contents. */
+  /**
+   * Lines between the first line of an item or footnote definition and its
+   * contents, or the blank lines after a headline.
+   */
   preBlank: number;
   rowType: "standard" | "rule";
   /** Footnote label; null for an anonymous inline footnote. */
@@ -92,6 +102,7 @@ export const createNode = (
   key: "",
   name: null,
   caption: [],
+  shortCaption: [],
   attributes: {},
   level: 0,
   rawValue: "",
@@ -104,6 +115,7 @@ export const createNode = (
   footnoteSection: false,
   properties: {},
   listType: "unordered",
+  bullet: "",
   checkbox: null,
   counter: null,
   preBlank: 0,
@@ -227,15 +239,19 @@ const affiliated = (build: Build, element: OrgElement): Partial<ExportNode> => {
     .slice(lineAt(src, element.begin), lineAt(src, element.postAffiliated))
     .flatMap((line) => {
       const match = AFFILIATED_LINE.exec(line);
-      return match ? [{ key: match[1].toUpperCase(), value: match[3] }] : [];
+      return match
+        ? [{ key: match[1].toUpperCase(), short: match[2] ?? "", value: match[3] }]
+        : [];
     });
   if (element.begin === element.postAffiliated) return {};
   const name = lines.filter(({ key }) => NAME_KEYWORDS.includes(key)).pop();
+  const captions = lines.filter(({ key }) => key === "CAPTION");
   return {
     name: name ? name.value : null,
-    caption: lines
-      .filter(({ key }) => key === "CAPTION")
-      .map(({ value }) => parseSecondary(value, "keyword", build.options)),
+    caption: captions.map(({ value }) => parseSecondary(value, "keyword", build.options)),
+    shortCaption: captions.map(({ short }) =>
+      parseSecondary(short, "keyword", build.options),
+    ),
     attributes: lines
       .filter(({ key }) => key.startsWith("ATTR_"))
       .reduce<Record<string, string[]>>((acc, { key, value }) => {
@@ -315,11 +331,13 @@ const elementFields = (build: Build, element: OrgElement): Partial<ExportNode> =
         commented: element.commented,
         footnoteSection: element.rawValue === FOOTNOTE_SECTION,
         properties: headlineProperties(element),
+        preBlank: Math.max(0, preBlank(src, element) - 1),
       };
     case "plain-list":
       return { listType: element.listType };
     case "item":
       return {
+        bullet: element.bullet,
         checkbox: element.checkbox,
         counter: element.counter,
         preBlank: preBlank(src, element),
@@ -348,7 +366,10 @@ const elementFields = (build: Build, element: OrgElement): Partial<ExportNode> =
         properties: element.duration === null ? {} : { DURATION: element.duration },
       };
     case "table":
-      return { key: element.tableType };
+      return {
+        key: element.tableType,
+        value: element.tableType === "table.el" ? ownText(src, element) : "",
+      };
     case "table-row":
       return { rowType: element.rowType };
     case "fixed-width":

@@ -1,0 +1,409 @@
+=== table in a footnote with links
+Text[fn:1].
+
+[fn:1] Table:
+
+| a | [[https://example.org][site]] |
+|---+------|
+| [[https://example.org/long][b]] | c |
+=== paragraph and table links in a footnote
+See[fn:1] and [[https://a.org][a]].
+
+[fn:1] About [[https://b.org][b]] and [[https://a.org][a]].
+
+  Second paragraph of it, with [[https://c.org][c]], long enough that it has to be filled to the width of the text.
+=== inline footnote with a link
+One[fn::see [[https://a.org][here]] or there] and [[https://b.org][b]].
+
+* H
+Two[fn:x:named [[https://a.org][here]]] and again[fn:x].
+=== table of one rule
+|---|
+=== table of empty cells
+| | |
+| | |
+=== table with only special rows
+| / | < | > |
+| <l> | <r> |  |
+=== table with a marking column
+| ! | name | val |
+|---+------+-----|
+| # | a    |   1 |
+| * | b    |   2 |
+| ^ | x    |   y |
+|   | c    |  30 |
+=== cookies of one and two columns | org-ascii-table-widen-columns=nil
+| <1> | <2> | <3> |
+| a | bc | def |
+| abcd | abcd | abcd |
+=== cookie narrower than wide characters | org-ascii-table-widen-columns=nil
+| <4> | <r5> |
+| 日本語日本 | 日本語 |
+| abcdef | 日本語日本 |
+=== narrow width in nested quotes | org-ascii-text-width=20
+#+begin_quote
+one two three
+#+begin_quote
+four five six
+#+end_quote
+#+end_quote
+=== width smaller than the margins | org-ascii-text-width=14
+* Head
+- item one two
+  - nested item three four
+    - deep item five six
+      #+begin_quote
+      alpha beta gamma
+      #+end_quote
+=== centered in a width smaller than the margins | org-ascii-text-width=10
+#+begin_center
+#+begin_quote
+alpha beta gamma
+#+end_quote
+#+end_center
+=== description list with an item without a tag
+- a :: first
+- second
+- [X] c :: third
+  - x :: y
+=== description tag with markup and a link
+- *bold* =code= [[https://a.org][l]] :: Text that is long enough to be filled at the usual width of the text of a document.
+=== lower case justify blocks
+#+begin_justifyright
+right?
+#+end_justifyright
+
+#+BEGIN_JUSTIFYRIGHT
+right text
+#+begin_center
+centered inside
+#+end_center
+#+END_JUSTIFYRIGHT
+=== justified list table and code
+#+BEGIN_JUSTIFYRIGHT
+- one
+- two
+
+| a | b |
+
+#+begin_src sh
+ls
+#+end_src
+
+: fixed
+
+-----
+#+END_JUSTIFYRIGHT
+=== title in upper case | full
+#+TITLE: Straße ﬁn ǆ ŉ ΐ σας İstanbul ı ÿ
+#+OPTIONS: toc:nil
+x
+=== title with a footnote and a line break | full
+#+TITLE: Title[fn:1] with \\ and *bold*
+#+AUTHOR: A. *Bold* Author
+#+SUBTITLE: Sub [[https://a.org][link]]
+Text[fn:1].
+
+[fn:1] Note.
+=== title of several lines | full
+#+TITLE: First part
+#+TITLE: second part
+#+SUBTITLE: one
+#+SUBTITLE: two
+Text
+=== verse with indentation and blank lines
+#+begin_verse
+ One
+   two  three
+
+      four -- five...
+#+end_verse
+=== verse under a heading in an item
+* H
+- item
+  #+begin_verse
+  a line
+    another line
+  #+end_verse
+=== empty footnote and unused one
+Text[fn:1].
+
+[fn:1]
+
+[fn:2] Unused.
+=== footnote with several elements
+Text[fn:1][fn:2].
+
+[fn:1]
+#+begin_example
+x
+#+end_example
+
+[fn:2] - a
+- b
+
+
+After.
+=== heading with a footnote and tags
+* A heading[fn:1] with a link [[https://a.org][x]] :tag1:tag2:
+Body [[https://b.org][y]].
+** Sub [[https://c.org][z]] :sub:
+Body.
+
+[fn:1] Note.
+=== very long heading with tags
+* A heading that is so long that the tags after it have no place on the line :tagone:tagtwo:
+** Another heading that nearly fills the line of the text width :tagone:tagtwo:
+=== wide heading with tags | full
+* 日本語の見出し :仕事:
+Text
+* Émile naïve :café:
+=== levels off
+#+OPTIONS: H:0
+* One
+Text
+** Two
+More
+=== one level
+#+OPTIONS: H:1 num:t
+* One
+Text [[https://a.org][a]]
+
+Second paragraph
+** Two :x:
+More [[https://b.org][b]]
+*** Three
+Even more
+**** Four
+***** Five
+=== fifteen stars
+* One
+*************** Task
+Contents
+*************** END
+After
+=== only a heading
+* Heading
+=== only a heading without a title
+* 
+=== empty document | full
+=== only blank lines | full
+
+
+
+=== no newline at the end | full
+last line
+=== list of tables where there are none
+#+TOC: tables
+
+#+TOC: listings
+=== rule with odd widths
+#+ATTR_ASCII: :width 100
+-----
+
+#+ATTR_ASCII: :width 10
+-----
+
+#+ATTR_ASCII: :width ten
+-----
+=== markup over lines
+Some *bold
+text* and /italic that is
+broken/ here with =verbatim
+code= in it.
+=== entities next to text
+\alpha{}x \beta y \to \ndash \nbsp{}z \deg \copy \euro \_   w \Aacute \sum
+=== sub in super
+x^{a_{b}} y_1^2 H_{2}O a^*
+=== link descriptions
+[[https://a.org][ ]] [[https://a.org][https://a.org]] https://a.org <https://a.org> [[file:a.org::*Head][file link]] [[file:a.org]] [[mailto:x@y.z][mail]] [[mailto:x@y.z]]
+=== image with a caption
+#+CAPTION: A picture of [[https://a.org][it]]
+#+NAME: fig
+[[file:a.png]]
+
+See [[fig]] and [[fig][the figure]].
+=== link to a target in a list and a table
+- <<here>> item
+- other
+
+#+NAME: t
+| a |
+
+#+CAPTION: cap
+#+NAME: u
+| b |
+
+[[here]] [[here][desc]] [[t]] [[t][desc]] [[u]] [[u][desc]]
+=== blank lines between items
+- one
+
+- two
+
+  second paragraph
+
+
+- another list
+=== items with tables and code
+1. A table:
+   | a | b |
+   |---+---|
+   | 1 | 2 |
+2. | a |
+3. #+begin_src sh
+     ls
+   #+end_src
+4. text
+
+   #+begin_src sh -n
+   ls
+   pwd
+   #+end_src
+=== checkbox items in several lines | org-ascii-text-width=30
+- [X] an item with a checkbox that needs more lines
+  - [ ] a nested item with a checkbox that needs more lines
+  10. [-] a third level that has a checkbox and more lines
+=== line break in a caption and a cell
+#+CAPTION: one \\ two
+| a \\ | b |
+=== breaks kept everywhere
+#+OPTIONS: \n:t
+One
+two[fn:1]
+
+- item
+  more
+- [[https://a.org][a
+  b]]
+
+#+begin_quote
+q
+r
+#+end_quote
+
+[fn:1] Note
+ of two lines
+=== form feed and other blanks
+a b c
+
+x  y z
+=== special strings in several places
+#+OPTIONS: toc:t
+* A -- b --- c... \- d
+- a -- b :: c...
+
+| a -- b | c... |
+
+=a -- b= [2026-01-01 Thu]--[2026-01-02 Fri] <2026-01-01 Thu 10:00-11:00>
+=== smart quotes across objects
+#+OPTIONS: ':t
+"Hello" *"bold"* '"nested"' it's '90s "a [[https://a.org]["quoted" link]]" ("x")
+
+* "Title" it's
+- "tag" :: "text"
+
+| "a" | 'b' |
+=== done and todo tasks
+#+OPTIONS: tasks:todo pri:t todo:t
+* TODO [#A] Open
+SCHEDULED: <2026-01-01 Thu> DEADLINE: <2026-01-02 Fri>
+Text
+* DONE [#B] Closed
+CLOSED: [2026-01-01 Thu]
+Text
+* Plain
+=== planning properties and logbook shown
+#+OPTIONS: p:t prop:t c:t d:t
+* TODO Task
+SCHEDULED: <2026-01-01 Thu> DEADLINE: <2026-01-02 Fri +1w>
+:PROPERTIES:
+:Effort: 1:00
+:END:
+:LOGBOOK:
+- State "DONE" from "TODO" [2026-01-01 Thu 10:00]
+CLOCK: [2026-01-01 Thu 10:00]--[2026-01-01 Thu 11:30] =>  1:30
+CLOCK: [2026-01-01 Thu 12:00]
+:END:
+Text
+=== subtree with properties | subtree | full
+#+TITLE: File
+* One
+* Two‸ with [[https://a.org][link]] :tag:
+SCHEDULED: <2026-01-01 Thu>
+:PROPERTIES:
+:EXPORT_TITLE: Own title
+:EXPORT_AUTHOR: Someone
+:EXPORT_OPTIONS: toc:nil num:nil
+:END:
+Body[fn:1] with [[One]].
+** Child
+Text
+* Notes
+[fn:1] A note.
+=== long lines in example and fixed width
+: a line that is much longer than the text width of the document and must stay as it is here
+
+#+begin_center
+: a line that is much longer than the text width of the document and must stay as it is here
+#+end_center
+=== numbered code that continues
+#+begin_src sh +n 9
+a
+b
+#+end_src
+
+#+begin_src sh +n
+c (ref:c)
+d
+#+end_src
+
+See [[(c)]] and [[(c)][line (c)]].
+=== latex in several places
+#+OPTIONS: tex:t
+Inline \(a+b\) and $x$ and \[y\]
+
+\begin{equation}
+  x = 1
+\end{equation}
+=== comments between paragraphs and in lists
+one
+# comment
+two
+
+# comment
+
+# another
+
+three
+- a
+  # inside
+- b
+=== centered heading contents
+* H
+#+begin_center
+** not a heading
+| a | b |
+a paragraph
+#+end_center
+=== emphasis marks at the fill limit | org-ascii-text-width=24
+Alpha beta gamma delta *epsilon zeta* =eta theta iota= [[https://a.org][kappa lambda mu]] nu.
+=== paragraph with prefix characters | org-ascii-text-width=24
+- - not a list item because of this text
+- % percent sign paragraph that is long enough
+- | bar text that is not a table but long enough
+=== paragraph after a removed object
+{{{n}}} [3/4]
+text continues here.
+#+OPTIONS: stat:nil
+=== crossing footnotes | differs
+A[fn:1] B[fn:2].
+
+[fn:1] First[fn:2].
+
+[fn:2] Second[fn:1].
+=== list in a footnote definition with links
+A[fn:1].
+
+[fn:1] Text:
+- [[https://a.org][one]]
+- two

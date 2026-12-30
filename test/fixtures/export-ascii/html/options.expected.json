@@ -1,0 +1,142 @@
+{
+  "emphasis off": {
+    "ascii": "Some *bold* and /italic/ and _under_ and +strike+ and `code' and `verb'.\n",
+    "latin1": "Some *bold* and /italic/ and _under_ and +strike+ and `code' and `verb'.\n",
+    "utf-8": "Some *bold* and /italic/ and _under_ and +strike+ and `code' and `verb'.\n"
+  },
+  "entities off": {
+    "ascii": "An \\alpha and \\beta{} here.\n",
+    "latin1": "An \\alpha and \\beta{} here.\n",
+    "utf-8": "An \\alpha and \\beta{} here.\n"
+  },
+  "sub superscript off": {
+    "ascii": "H_2O and x^2 and a_{b}.\n",
+    "latin1": "H_2O and x^2 and a_{b}.\n",
+    "utf-8": "H_2O and x^2 and a_{b}.\n"
+  },
+  "sub superscript braces only": {
+    "ascii": "H_2O and x^{2} and a_{b} and c_d.\n",
+    "latin1": "H_2O and x^{2} and a_{b} and c_d.\n",
+    "utf-8": "H_2O and x^{2} and a_{b} and c_d.\n"
+  },
+  "special strings off": {
+    "ascii": "An en--dash and em---dash and dots... and <2026-03-04 Wed>--<2026-03-05\nThu>.\n",
+    "latin1": "An en--dash and em---dash and dots... and <2026-03-04 Wed>--<2026-03-05\nThu>.\n",
+    "utf-8": "An en--dash and em---dash and dots... and <2026-03-04 Wed>--<2026-03-05\nThu>.\n"
+  },
+  "preserve breaks": {
+    "ascii": "Line one\nline two\nline three\n\n- item one\n  continued\n",
+    "latin1": "Line one\nline two\nline three\n\n- item one\n  continued\n",
+    "utf-8": "Line one\nline two\nline three\n\n• item one\n  continued\n"
+  },
+  "footnotes off": {
+    "ascii": "Text and inline.\n",
+    "latin1": "Text and inline.\n",
+    "utf-8": "Text and inline.\n"
+  },
+  "tables off": {
+    "ascii": "Before\nAfter\n",
+    "latin1": "Before\nAfter\n",
+    "utf-8": "Before\nAfter\n"
+  },
+  "fixed width off": {
+    "ascii": "Before\nAfter\n",
+    "latin1": "Before\nAfter\n",
+    "utf-8": "Before\nAfter\n"
+  },
+  "timestamps off": {
+    "ascii": "Inline <2026-03-04 Wed> stays.\n",
+    "latin1": "Inline <2026-03-04 Wed> stays.\n",
+    "utf-8": "Inline <2026-03-04 Wed> stays.\n"
+  },
+  "active timestamps only": {
+    "ascii": "<2026-03-04 Wed>\n",
+    "latin1": "<2026-03-04 Wed>\n",
+    "utf-8": "<2026-03-04 Wed>\n"
+  },
+  "inactive timestamps only": {
+    "ascii": "\n\n[2026-03-05 Thu]\n",
+    "latin1": "\n\n[2026-03-05 Thu]\n",
+    "utf-8": "\n\n[2026-03-05 Thu]\n"
+  },
+  "drawers all": {
+    "ascii": "- Note\nText\n",
+    "latin1": "- Note\nText\n",
+    "utf-8": "• Note\nText\n"
+  },
+  "drawers none": {
+    "ascii": "After.\n",
+    "latin1": "After.\n",
+    "utf-8": "After.\n"
+  },
+  "drawers listed": {
+    "ascii": "Text\n",
+    "latin1": "Text\n",
+    "utf-8": "Text\n"
+  },
+  "drawers excluded": {
+    "ascii": "- Note\n",
+    "latin1": "- Note\n",
+    "utf-8": "• Note\n"
+  },
+  "clocks and planning": {
+    "ascii": "1 Task\n======\n\n  DEADLINE: <2026-03-10 Tue>\n  CLOCK: [2026-03-04 Wed 10:00]--[2026-03-04 Wed 11:15]  =>  1:15\n",
+    "latin1": "1 Task\n======\n\n  DEADLINE: <2026-03-10 Tue>\n  CLOCK: [2026-03-04 Wed 10:00]--[2026-03-04 Wed 11:15]  =>  1:15\n",
+    "utf-8": "1 Task\n══════\n\n  DEADLINE: <2026-03-10 Tue>\n  CLOCK: [2026-03-04 Wed 10:00]--[2026-03-04 Wed 11:15]  =>  1:15\n"
+  },
+  "latex off": {
+    "ascii": "Math and gone.\n\nAfter.\n",
+    "latin1": "Math and gone.\n\nAfter.\n",
+    "utf-8": "Math and gone.\n\nAfter.\n"
+  },
+  "latex verbatim": {
+    "ascii": "Math $x < y$ and \\(y\\) kept.\n\n\\begin{equation}\nz < 1\n\\end{equation}\n",
+    "latin1": "Math $x < y$ and \\(y\\) kept.\n\n\\begin{equation}\nz < 1\n\\end{equation}\n",
+    "utf-8": "Math $x < y$ and \\(y\\) kept.\n\n\\begin{equation}\nz < 1\n\\end{equation}\n"
+  },
+  "broken links marked": {
+    "ascii": "Go [BROKEN LINK: nowhere] and [BROKEN LINK: missing] now.\n",
+    "latin1": "Go [BROKEN LINK: nowhere] and [BROKEN LINK: missing] now.\n",
+    "utf-8": "Go [BROKEN LINK: nowhere] and [BROKEN LINK: missing] now.\n"
+  },
+  "broken links ignored": {
+    "ascii": "Go and now.\n",
+    "latin1": "Go and now.\n",
+    "utf-8": "Go and now.\n"
+  },
+  "several option lines": {
+    "ascii": "1 One\n=====\n\n* 1.1 Two\n",
+    "latin1": "1 One\n=====\n\n§ 1.1 Two\n",
+    "utf-8": "1 One\n═════\n\n◊ 1.1 Two\n"
+  },
+  "options later line wins": {
+    "ascii": "A *bold* word.\n",
+    "latin1": "A *bold* word.\n",
+    "utf-8": "A *bold* word.\n"
+  },
+  "headline levels zero": {
+    "ascii": "* 1 One\n\n  Text.\n\n\n  + 1.1 Two\n",
+    "latin1": "§ 1 One\n\n  Text.\n\n\n  ¶ 1.1 Two\n",
+    "utf-8": "◊ 1 One\n\n  Text.\n\n\n  ◊ 1.1 Two\n"
+  },
+  "title in body only": {
+    "ascii": "Body.\n",
+    "latin1": "Body.\n",
+    "utf-8": "Body.\n"
+  },
+  "html5 doctype in body": {
+    "ascii": "Line\nbreak and\n\n------------------------------------------------------------------------\n<file:a.png>\n",
+    "latin1": "Line\nbreak and\n\n------------------------------------------------------------------------\n<file:a.png>\n",
+    "utf-8": "Line\nbreak and\n\n――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――\n<file:a.png>\n"
+  },
+  "html5 fancy": {
+    "ascii": "1 Head\n======\n\n  Aside text.\n\n  Other.\n\n  <file:a.png>\n",
+    "latin1": "1 Head\n======\n\n  Aside text.\n\n  Other.\n\n  <file:a.png>\n",
+    "utf-8": "1 Head\n══════\n\n  Aside text.\n\n  Other.\n\n  <file:a.png>\n"
+  },
+  "exports header": {
+    "ascii": ",----\n| echo shown\n`----\nAfter.\n",
+    "latin1": ",----\n| echo shown\n`----\nAfter.\n",
+    "utf-8": "┌────\n│ echo shown\n└────\nAfter.\n"
+  }
+}

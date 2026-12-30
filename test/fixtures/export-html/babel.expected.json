@@ -1,0 +1,56 @@
+{
+  "results of a block that exports its code": {
+    "html": "<p>\nBefore\n</p>\n\n<div class=\"org-src-container\">\n<pre class=\"src src-python\">print(1)\n</pre>\n</div>\n\n<p>\nAfter\n</p>\n"
+  },
+  "results of a block that exports both": {
+    "html": "<div class=\"org-src-container\">\n<pre class=\"src src-python\">print(1)\n</pre>\n</div>\n\n<pre class=\"example\">\n1\n</pre>\n\n\n<p>\nAfter\n</p>\n"
+  },
+  "results of a block that exports only them": {
+    "html": "<p>\nBefore\n</p>\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-right\" />\n\n<col  class=\"org-right\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-right\">1</td>\n<td class=\"org-right\">2</td>\n</tr>\n</tbody>\n</table>\n\n<p>\nAfter\n</p>\n"
+  },
+  "results of a block that exports nothing": {
+    "html": "<p>\nBefore\nAfter\n</p>\n"
+  },
+  "named results elsewhere": {
+    "html": "<p>\nText\n</p>\n\n<div class=\"org-src-container\">\n<pre class=\"src src-python\" id=\"org2b8fe43\">print(1)\n</pre>\n</div>\n\n<pre class=\"example\">\nkept, because the block has a name\n</pre>\n"
+  },
+  "results with a caption and a link": {
+    "html": "<div class=\"org-src-container\">\n<pre class=\"src src-python\">plot()\n</pre>\n</div>\n\n<p>\nAfter\n</p>\n"
+  },
+  "results in a drawer and as a list": {
+    "html": "<div class=\"org-src-container\">\n<pre class=\"src src-python\">x\n</pre>\n</div>\n\n<div class=\"org-src-container\">\n<pre class=\"src src-python\">y\n</pre>\n</div>\n\n<p>\nText\n</p>\n"
+  },
+  "results that are a paragraph": {
+    "html": "<div class=\"org-src-container\">\n<pre class=\"src src-python\">x\n</pre>\n</div>\n<p>\nraw text stays\n</p>\n\n<p>\nAfter\n</p>\n"
+  },
+  "results with a hash": {
+    "html": "<div class=\"org-src-container\">\n<pre class=\"src src-python\">x\n</pre>\n</div>\n"
+  },
+  "exports set for the file": {
+    "html": "<pre class=\"example\">\n1\n</pre>\n\n\n<div class=\"org-src-container\">\n<pre class=\"src src-python\">y\n</pre>\n</div>\n"
+  },
+  "exports set for a subtree": {
+    "html": "<div id=\"table-of-contents\" role=\"doc-toc\">\n<h2>Table of Contents</h2>\n<div id=\"text-table-of-contents\" role=\"doc-toc\">\n<ul>\n<li><a href=\"#org9bf3012\">1. One</a></li>\n<li><a href=\"#orge394ac3\">2. Two</a>\n<ul>\n<li><a href=\"#org21d97c7\">2.1. Three</a></li>\n</ul>\n</li>\n</ul>\n</div>\n</div>\n<div id=\"outline-container-org9bf3012\" class=\"outline-2\">\n<h2 id=\"org9bf3012\"><span class=\"section-number-2\">1.</span> One</h2>\n<div class=\"outline-text-2\" id=\"text-1\">\n<div class=\"org-src-container\">\n<pre class=\"src src-python\">x\n</pre>\n</div>\n\n<pre class=\"example\">\n1\n</pre>\n</div>\n</div>\n<div id=\"outline-container-orge394ac3\" class=\"outline-2\">\n<h2 id=\"orge394ac3\"><span class=\"section-number-2\">2.</span> Two</h2>\n<div class=\"outline-text-2\" id=\"text-2\">\n<p>\nText\n</p>\n</div>\n<div id=\"outline-container-org21d97c7\" class=\"outline-3\">\n<h3 id=\"org21d97c7\"><span class=\"section-number-3\">2.1.</span> Three</h3>\n<div class=\"outline-text-3\" id=\"text-2-1\">\n<div class=\"org-src-container\">\n<pre class=\"src src-sh\">y\n</pre>\n</div>\n</div>\n</div>\n</div>\n"
+  },
+  "exports on a header line": {
+    "html": "<pre class=\"example\">\n1\n</pre>\n"
+  },
+  "blocks in a list": {
+    "html": "<ul class=\"org-ul\">\n<li><p>\nitem\n</p>\n<div class=\"org-src-container\">\n<pre class=\"src src-python\">x\n</pre>\n</div>\n\n<p>\nmore\n</p></li>\n<li>next</li>\n<li>last</li>\n</ul>\n"
+  },
+  "blocks under an archived heading": {
+    "html": "<div id=\"table-of-contents\" role=\"doc-toc\">\n<h2>Table of Contents</h2>\n<div id=\"text-table-of-contents\" role=\"doc-toc\">\n<ul>\n<li><a href=\"#org6ee394c\">1. One&#xa0;&#xa0;&#xa0;<span class=\"tag\"><span class=\"ARCHIVE\">ARCHIVE</span></span></a></li>\n</ul>\n</div>\n</div>\n<div id=\"outline-container-org6ee394c\" class=\"outline-2\">\n<h2 id=\"org6ee394c\"><span class=\"section-number-2\">1.</span> One&#xa0;&#xa0;&#xa0;<span class=\"tag\"><span class=\"ARCHIVE\">ARCHIVE</span></span></h2>\n<div class=\"outline-text-2\" id=\"text-1\">\n<div class=\"org-src-container\">\n<pre class=\"src src-python\">x\n</pre>\n</div>\n\n<div class=\"org-src-container\">\n<pre class=\"src src-python\">x\n</pre>\n</div>\n\n<pre class=\"example\">\n1\n</pre>\n</div>\n</div>\n"
+  },
+  "an unknown value of exports": {
+    "html": "<div class=\"org-src-container\">\n<pre class=\"src src-python\">x\n</pre>\n</div>\n\n<pre class=\"example\">\n1\n</pre>\n"
+  },
+  "hidden block at the end": {
+    "html": "<p>\nText\n</p>\n"
+  },
+  "results in a subtree": {
+    "html": "<div class=\"org-src-container\">\n<pre class=\"src src-python\">y\n</pre>\n</div>\n\n<p>\nAfter\n</p>\n"
+  },
+  "block text that looks like an exports argument": {
+    "html": "<pre class=\"example\" id=\"org80a11bf\">\n#+begin_src python :exports none\nx\n#+end_src\n</pre>\n"
+  }
+}

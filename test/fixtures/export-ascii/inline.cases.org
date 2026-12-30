@@ -1,0 +1,79 @@
+=== emphasis
+*bold* /italic/ _underline_ +strike+ =verbatim= ~code~ and *bold /nested/*.
+=== verbatim format | org-ascii-verbatim-format="<%s>"
+=verbatim= ~code~ and =a%sb=.
+=== entities
+\alpha, \rarr, \nbsp{}x, \copy, \Agrave{}, \euro, \laquo{}quote\raquo, \dots, \mdash, \deg, \frac12 and \unknownentity.
+=== special strings
+Dashes -- and --- and dots... and a soft\-hyphen, and ---- four.
+=== special strings off
+#+OPTIONS: -:nil
+Dashes -- and --- and dots... and a soft\-hyphen.
+=== smart quotes
+#+OPTIONS: ':t
+"Double" and 'single' quotes, it's "nested 'inner' here".
+=== smart quotes in german
+#+OPTIONS: ':t
+#+LANGUAGE: de
+"Zitat" und 'einfach'.
+=== smart quotes in french
+#+OPTIONS: ':t
+#+LANGUAGE: fr
+"Citation" et l'apostrophe.
+=== sub and superscripts
+H_2O and E=mc^2 and a_{sub script} and x^{super} and a_b^c.
+=== sub and superscripts off
+#+OPTIONS: ^:nil
+H_2O and x^2.
+=== timestamps
+On <2026-03-04 Wed> and [2026-03-04 Wed 10:00]--[2026-03-05 Thu 11:00] and <2026-03-04 Wed 10:00-11:00> and <2026-3-4> end.
+=== timestamps off
+#+OPTIONS: <:nil
+On <2026-03-04 Wed> end.
+=== statistics cookies and targets
+Progress [2/3] and [50%] <<anchor>> and a <<<radio target>>> then radio target again.
+=== export snippets
+A @@ascii:raw ascii@@ b @@html:<b>html</b>@@ c @@latex:\LaTeX@@ d.
+=== macros
+#+MACRO: greet Hello $1
+{{{greet(World)}}} on {{{date(%Y)}}} by {{{author}}}.
+=== line break in a heading and an item
+* Title \\
+- item \\
+  next
+- term \\ :: description
+=== non-ascii text in each charset
+Zürich, café, naïve, 日本語, “quotes”, — dash, … dots.
+=== german words in each charset | full
+#+LANGUAGE: de
+#+TITLE: Über
+#+OPTIONS: author:nil
+* Abschnitt
+Fußnote[fn:1] und [[*Abschnitt][Verweis]].
+
+#+CAPTION: Tabelle
+| a |
+
+#+CAPTION: Programm
+#+begin_src sh
+echo
+#+end_src
+
+[fn:1] Notiz.
+=== french words in each charset | full
+#+LANGUAGE: fr
+#+OPTIONS: author:nil broken-links:mark
+* Partie
+Note[fn:1] et [[*Partie][renvoi]] et [[nulle part][perdu]].
+
+#+CAPTION: Tableau
+| a |
+
+[fn:1] Une note.
+=== japanese words | full
+#+LANGUAGE: ja
+#+OPTIONS: author:nil
+* 節
+本文[fn:1]。
+
+[fn:1] 注。

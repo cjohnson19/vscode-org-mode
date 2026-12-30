@@ -27,7 +27,7 @@ const offsetOf = (editor: vscode.TextEditor, needle: string): vscode.Position =>
 suite("Export commands", () => {
   teardown(() => vscode.commands.executeCommand("workbench.action.closeAllEditors"));
 
-  test("the dispatcher and the HTML commands are registered", async () => {
+  test("the dispatcher and the export commands are registered", async () => {
     await showOrgText("Text.\n");
     const commands = await vscode.commands.getCommands(true);
     [
@@ -35,6 +35,11 @@ suite("Export commands", () => {
       "org.exportHtmlToBuffer",
       "org.exportHtmlToFile",
       "org.exportHtmlToFileAndOpen",
+      "org.exportMarkdownToBuffer",
+      "org.exportMarkdownToFile",
+      "org.exportMarkdownToFileAndOpen",
+      "org.exportAsciiToBuffer",
+      "org.exportAsciiToFile",
     ].forEach((id) => assert.ok(commands.includes(id), id));
   });
 
@@ -131,5 +136,225 @@ suite("Export commands", () => {
     } finally {
       await settings.update("exportAuthor", undefined, vscode.ConfigurationTarget.Global);
     }
+  });
+
+  test("exports the body to a new Markdown editor", async () => {
+    await showOrgText("#+OPTIONS: toc:nil\n* Heading\nSome *bold* text.\n");
+    const markdown = await run("org.exportMarkdownToBuffer", { bodyOnly: true });
+    assert.strictEqual(markdown, "\n\n# Heading\n\nSome **bold** text.\n\n");
+    const shown = vscode.window.activeTextEditor!.document;
+    assert.strictEqual(shown.languageId, "markdown");
+    assert.strictEqual(shown.getText(), markdown);
+  });
+
+  test("exports a Markdown file beside the document", async () => {
+    const editor = await showOrgFile("notes.org", "#+TITLE: My Notes\n\n* First\nBody text.\n");
+    const written = await run("org.exportMarkdownToFile");
+    assert.strictEqual(
+      written,
+      path.join(path.dirname(editor.document.uri.fsPath), "notes.md"),
+    );
+    assert.strictEqual(
+      fs.readFileSync(written!, "utf8"),
+      [
+        "",
+        "# Table of Contents",
+        "",
+        "1.  [First](#org0000001)",
+        "",
+        "",
+        "",
+        '<a id="org0000001"></a>',
+        "",
+        "# First",
+        "",
+        "Body text.",
+        "",
+        "",
+      ].join("\n"),
+    );
+  });
+
+  test("exports a Markdown file and opens it in an editor", async () => {
+    await showOrgFile("notes.org", "#+OPTIONS: toc:nil\nSome /text/.\n");
+    const written = await run("org.exportMarkdownToFileAndOpen");
+    assert.strictEqual(path.basename(written!), "notes.md");
+    const shown = vscode.window.activeTextEditor!.document;
+    assert.strictEqual(shown.uri.fsPath, vscode.Uri.file(written!).fsPath);
+    assert.strictEqual(shown.getText(), "Some *text*.\n\n");
+  });
+
+  test("the Markdown heading style comes from the settings", async () => {
+    const settings = vscode.workspace.getConfiguration("org");
+    await settings.update("exportMarkdownHeadlineStyle", "setext", vscode.ConfigurationTarget.Global);
+    await settings.update("exportMarkdownToplevelHlevel", 2, vscode.ConfigurationTarget.Global);
+    try {
+      await showOrgText("#+OPTIONS: toc:nil\n* Heading\nSome *bold* text.\n");
+      assert.strictEqual(
+        await run("org.exportMarkdownToBuffer", { bodyOnly: true }),
+        "\n\nHeading\n-------\n\nSome **bold** text.\n\n",
+      );
+    } finally {
+      await settings.update("exportMarkdownHeadlineStyle", undefined, vscode.ConfigurationTarget.Global);
+      await settings.update("exportMarkdownToplevelHlevel", undefined, vscode.ConfigurationTarget.Global);
+    }
+  });
+
+  const TEXT_SOURCE = "* Heading :tag:\nSome *bold* text and \\alpha.\n\n| a | b |\n|---+---|\n| c | d |\n";
+  const TAGGED = `1 Heading${" ".repeat(58)}:tag:`;
+  const ASCII_TEXT = [
+    TAGGED,
+    "=========",
+    "",
+    "  Some *bold* text and alpha.",
+    "",
+    "   a  b ",
+    "  ------",
+    "   c  d ",
+    "",
+  ].join("\n");
+  const UTF8_TEXT = [
+    TAGGED,
+    "═════════",
+    "",
+    "  Some *bold* text and α.",
+    "",
+    "  ━━━━━━",
+    "   a  b ",
+    "  ──────",
+    "   c  d ",
+    "  ━━━━━━",
+    "",
+  ].join("\n");
+
+  test("exports the body to a new plain text editor", async () => {
+    await showOrgText(TEXT_SOURCE);
+    const text = await run("org.exportAsciiToBuffer", { bodyOnly: true });
+    assert.strictEqual(text, ASCII_TEXT);
+    const shown = vscode.window.activeTextEditor!.document;
+    assert.strictEqual(shown.languageId, "plaintext");
+    assert.strictEqual(shown.getText(), text);
+  });
+
+  test("plain text export takes the charset it is called with", async () => {
+    await showOrgText(TEXT_SOURCE);
+    assert.strictEqual(
+      await run("org.exportAsciiToBuffer", { bodyOnly: true, charset: "utf-8" }),
+      UTF8_TEXT,
+    );
+  });
+
+  test("exports a plain text file with a title block beside the document", async () => {
+    const editor = await showOrgFile("notes.org", "#+TITLE: My Notes\n#+AUTHOR: Ada\n\n* First\nBody text.\n");
+    const written = await run("org.exportAsciiToFile");
+    assert.strictEqual(
+      written,
+      path.join(path.dirname(editor.document.uri.fsPath), "notes.txt"),
+    );
+    assert.strictEqual(
+      fs.readFileSync(written!, "utf8"),
+      [
+        `${" ".repeat(31)}__________`,
+        "",
+        `${" ".repeat(32)}MY NOTES`,
+        "",
+        `${" ".repeat(34)}Ada`,
+        `${" ".repeat(31)}__________`,
+        "",
+        "",
+        "Table of Contents",
+        "_________________",
+        "",
+        "1. First",
+        "",
+        "",
+        "1 First",
+        "=======",
+        "",
+        "  Body text.",
+        "",
+      ].join("\n"),
+    );
+  });
+
+  test("the plain text charset, width and link notes come from the settings", async () => {
+    const settings = vscode.workspace.getConfiguration("org");
+    const set = (key: string, value: unknown) =>
+      settings.update(key, value, vscode.ConfigurationTarget.Global);
+    await set("exportAsciiCharset", "utf-8");
+    await set("exportAsciiTextWidth", 20);
+    await set("exportAsciiLinksToNotes", false);
+    try {
+      await showOrgText("One two three -- four five six seven. See [[https://orgmode.org][Org]].\n");
+      assert.strictEqual(
+        await run("org.exportAsciiToBuffer", { bodyOnly: true }),
+        "One two three – four\nfive six seven. See\n[Org]\n(<https://orgmode.org>).\n",
+      );
+    } finally {
+      await set("exportAsciiCharset", undefined);
+      await set("exportAsciiTextWidth", undefined);
+      await set("exportAsciiLinksToNotes", undefined);
+    }
+  });
+
+  test("an export does not replace the file it comes from", async () => {
+    const source = "#+OPTIONS: toc:nil\nSome /text/.\n";
+    const editor = await showOrgFile("notes.txt", source);
+    await vscode.languages.setTextDocumentLanguage(editor.document, "org");
+    const written = await run("org.exportAsciiToFile", { bodyOnly: true });
+    assert.strictEqual(path.basename(written!), "notes.txt.txt");
+    assert.strictEqual(fs.readFileSync(editor.document.uri.fsPath, "utf8"), source);
+  });
+
+  test("exports the subtree at the cursor to Markdown and plain text", async () => {
+    const editor = await showOrgFile(
+      "notes.org",
+      "#+OPTIONS: toc:nil\n* One\nNot this.\n* Two\nOnly *this*.\n",
+    );
+    const select = async () => {
+      const shown = await vscode.window.showTextDocument(editor.document);
+      const at = offsetOf(shown, "Only");
+      shown.selection = new vscode.Selection(at, at);
+    };
+    await select();
+    assert.strictEqual(
+      await run("org.exportMarkdownToBuffer", { subtree: true }),
+      "Only **this**.\n\n",
+    );
+    await select();
+    assert.strictEqual(
+      await run("org.exportAsciiToBuffer", { subtree: true, bodyOnly: true }),
+      "Only *this*.\n",
+    );
+  });
+
+  test("the dispatcher runs an entry by its keys", async () => {
+    const dispatch = (keys: string) => run("org.exportDispatch", { keys, bodyOnly: true });
+    await showOrgText("#+OPTIONS: toc:nil\n* Heading\nSome *bold* text.\n");
+    assert.strictEqual(await dispatch("mM"), "\n\n# Heading\n\nSome **bold** text.\n\n");
+    assert.strictEqual(vscode.window.activeTextEditor!.document.languageId, "markdown");
+    await showOrgText(TEXT_SOURCE);
+    assert.strictEqual(await dispatch("tA"), ASCII_TEXT);
+    await showOrgText(TEXT_SOURCE);
+    assert.strictEqual(await dispatch("tL"), ASCII_TEXT);
+    await showOrgText(TEXT_SOURCE);
+    assert.strictEqual(await dispatch("tU"), UTF8_TEXT);
+    await showOrgText(TEXT_SOURCE);
+    assert.strictEqual(await dispatch("no such keys"), undefined);
+  });
+
+  test("the dispatcher writes Markdown and plain text files", async () => {
+    const editor = await showOrgFile("notes.org", "#+OPTIONS: toc:nil\nSome /text/ and \\alpha.\n");
+    const directory = path.dirname(editor.document.uri.fsPath);
+    const dispatch = async (keys: string) => {
+      await vscode.window.showTextDocument(editor.document);
+      const written = await run("org.exportDispatch", { keys, bodyOnly: true });
+      return [path.relative(directory, written!), fs.readFileSync(written!, "utf8")];
+    };
+    assert.deepStrictEqual(await dispatch("mm"), ["notes.md", "Some *text* and &alpha;.\n\n"]);
+    assert.deepStrictEqual(await dispatch("mo"), ["notes.md", "Some *text* and &alpha;.\n\n"]);
+    assert.deepStrictEqual(await dispatch("ta"), ["notes.txt", "Some /text/ and alpha.\n"]);
+    assert.deepStrictEqual(await dispatch("tl"), ["notes.txt", "Some /text/ and alpha.\n"]);
+    assert.deepStrictEqual(await dispatch("tu"), ["notes.txt", "Some /text/ and α.\n"]);
   });
 });

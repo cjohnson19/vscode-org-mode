@@ -70,11 +70,7 @@ interface Selection {
   excluded: string[];
 }
 
-/**
- * `org-export--skip-p`, but for comments, which `pruneList` handles. A source
- * block that exports only its results is skipped too: Babel would have
- * removed it, and the results are in the document already.
- */
+/** `org-export--skip-p`, but for comments, which `pruneList` handles. */
 const skip = (node: ExportNode, info: Info, selection: Selection): boolean => {
   const { options } = info;
   switch (node.type) {
@@ -106,8 +102,6 @@ const skip = (node: ExportNode, info: Info, selection: Selection): boolean => {
       return !isOn(options.withPlanning);
     case "property-drawer":
       return !isOn(options.withProperties);
-    case "src-block":
-      return /(?:^|\s):exports\s+(?:results|none)\b/.test(node.rawValue);
     case "statistics-cookie":
       return !isOn(options.withStatisticsCookies);
     case "table":

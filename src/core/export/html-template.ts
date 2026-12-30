@@ -4,7 +4,6 @@ import { DEFAULT_STYLE, MATHJAX_TEMPLATE, SCRIPTS } from "./html-assets";
 import {
   closeTag,
   encode,
-  isBlank,
   isFancy,
   isHtml5,
   isXhtml,
@@ -12,6 +11,7 @@ import {
   translated,
 } from "./html-common";
 import { isOn, textOf } from "./options";
+import { isBlank } from "./strings";
 import { formatTimeString } from "./time-format";
 
 const DOCTYPES: Record<string, string> = {

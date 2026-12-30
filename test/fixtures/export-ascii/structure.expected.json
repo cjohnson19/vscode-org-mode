@@ -1,0 +1,302 @@
+{
+  "title block": {
+    "ascii": "                              ____________\n\n                               A DOCUMENT\n\n                               An Author\n                              ____________\n\n\n                               2026-01-02\n\n\nTable of Contents\n_________________\n\n\n\n\nText.\n",
+    "latin1": "                              ____________\n\n                               A DOCUMENT\n\n                               An Author\n                              ____________\n\n\n                               2026-01-02\n\n\nTable of Contents\n_________________\n\n\n\n\nText.\n",
+    "utf-8": "                              ━━━━━━━━━━━━\n                               A DOCUMENT\n\n                               An Author\n                              ━━━━━━━━━━━━\n\n\n                               2026-01-02\n\n\nTable of Contents\n─────────────────\n\n\n\n\nText.\n"
+  },
+  "title block with email": {
+    "ascii": "                           __________________\n\n                               A DOCUMENT\n\n                              Test Author\n                            test@example.org\n                           __________________\n\n\nTable of Contents\n_________________\n\n\n\n\nText.\n",
+    "latin1": "                           __________________\n\n                               A DOCUMENT\n\n                              Test Author\n                            test@example.org\n                           __________________\n\n\nTable of Contents\n_________________\n\n\n\n\nText.\n",
+    "utf-8": "                           ━━━━━━━━━━━━━━━━━━\n                               A DOCUMENT\n\n                              Test Author\n                            test@example.org\n                           ━━━━━━━━━━━━━━━━━━\n\n\nTable of Contents\n─────────────────\n\n\n\n\nText.\n"
+  },
+  "title block without author": {
+    "ascii": "                              ____________\n\n                               A DOCUMENT\n                              ____________\n\n\nText.\n",
+    "latin1": "                              ____________\n\n                               A DOCUMENT\n                              ____________\n\n\nText.\n",
+    "utf-8": "                              ━━━━━━━━━━━━\n                               A DOCUMENT\n                              ━━━━━━━━━━━━\n\n\nText.\n"
+  },
+  "title and subtitle": {
+    "ascii": "            _______________________________________________\n\n                               A DOCUMENT\n             With a subtitle that is longer than the title\n\n                              Test Author\n            _______________________________________________\n\n\nText.\n",
+    "latin1": "            _______________________________________________\n\n                               A DOCUMENT\n             With a subtitle that is longer than the title\n\n                              Test Author\n            _______________________________________________\n\n\nText.\n",
+    "utf-8": "            ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n                               A DOCUMENT\n             With a subtitle that is longer than the title\n\n                              Test Author\n            ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n\nText.\n"
+  },
+  "long title is filled": {
+    "ascii": "           __________________________________________________\n\n            A DOCUMENT WITH A TITLE THAT IS MUCH LONGER THAN\n              TWO THIRDS OF THE TEXT WIDTH, SO THAT IT IS\n                                 FILLED\n\n                              Test Author\n           __________________________________________________\n\n\nText.\n",
+    "latin1": "           __________________________________________________\n\n            A DOCUMENT WITH A TITLE THAT IS MUCH LONGER THAN\n              TWO THIRDS OF THE TEXT WIDTH, SO THAT IT IS\n                                 FILLED\n\n                              Test Author\n           __________________________________________________\n\n\nText.\n",
+    "utf-8": "           ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n            A DOCUMENT WITH A TITLE THAT IS MUCH LONGER THAN\n              TWO THIRDS OF THE TEXT WIDTH, SO THAT IT IS\n                                 FILLED\n\n                              Test Author\n           ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n\nText.\n"
+  },
+  "title with markup and a link": {
+    "ascii": "           __________________________________________________\n\n                       THE *BOLD* TITLE OF [ORG]\n                   (<HTTPS://ORGMODE.ORG>) AND `CODE'\n\n                              Test Author\n           __________________________________________________\n\n\nText.\n",
+    "latin1": "           __________________________________________________\n\n                       THE *BOLD* TITLE OF [ORG]\n                   (<HTTPS://ORGMODE.ORG>) AND `CODE'\n\n                              Test Author\n           __________________________________________________\n\n\nText.\n",
+    "utf-8": "           ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n                       THE *BOLD* TITLE OF [ORG]\n                   (<HTTPS://ORGMODE.ORG>) AND `CODE'\n\n                              Test Author\n           ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n\nText.\n"
+  },
+  "title in lower case and with wide characters": {
+    "ascii": "                          ____________________\n\n                          STRASSE ÜBER 日本語\n\n                              Test Author\n                          ____________________\n\n\nText.\n",
+    "latin1": "                          ____________________\n\n                          STRASSE ÜBER 日本語\n\n                              Test Author\n                          ____________________\n\n\nText.\n",
+    "utf-8": "                          ━━━━━━━━━━━━━━━━━━━━\n                          STRASSE ÜBER 日本語\n\n                              Test Author\n                          ━━━━━━━━━━━━━━━━━━━━\n\n\nText.\n"
+  },
+  "no title": {
+    "ascii": "Test Author\n\n\nText.\n",
+    "latin1": "Test Author\n\n\nText.\n",
+    "utf-8": "Test Author\n\n\nText.\n"
+  },
+  "no title but a date": {
+    "ascii": "Test Author                                                   2026-01-02\n\n\nText.\n",
+    "latin1": "Test Author                                                   2026-01-02\n\n\nText.\n",
+    "utf-8": "Test Author                                                   2026-01-02\n\n\nText.\n"
+  },
+  "no title with email and date": {
+    "ascii": "Test Author                                                   2026-01-02\ntest@example.org\n\n\nText.\n",
+    "latin1": "Test Author                                                   2026-01-02\ntest@example.org\n\n\nText.\n",
+    "utf-8": "Test Author                                                   2026-01-02\ntest@example.org\n\n\nText.\n"
+  },
+  "no title, no author, a date": {
+    "ascii": "                                                              2026-01-02\n\n\nText.\n",
+    "latin1": "                                                              2026-01-02\n\n\nText.\n",
+    "utf-8": "                                                              2026-01-02\n\n\nText.\n"
+  },
+  "no title, email and date only": {
+    "ascii": "test@example.org                                              2026-01-02\n\n\nText.\n",
+    "latin1": "test@example.org                                              2026-01-02\n\n\nText.\n",
+    "utf-8": "test@example.org                                              2026-01-02\n\n\nText.\n"
+  },
+  "no title, author and email": {
+    "ascii": "Test Author\ntest@example.org\n\n\nText.\n",
+    "latin1": "Test Author\ntest@example.org\n\n\nText.\n",
+    "utf-8": "Test Author\ntest@example.org\n\n\nText.\n"
+  },
+  "no title, email only": {
+    "ascii": "test@example.org\n\n\nText.\n",
+    "latin1": "test@example.org\n\n\nText.\n",
+    "utf-8": "test@example.org\n\n\nText.\n"
+  },
+  "nothing above the text": {
+    "ascii": "Text.\n",
+    "latin1": "Text.\n",
+    "utf-8": "Text.\n"
+  },
+  "title off": {
+    "ascii": "Test Author\n\n\nText.\n",
+    "latin1": "Test Author\n\n\nText.\n",
+    "utf-8": "Test Author\n\n\nText.\n"
+  },
+  "timestamp as the date": {
+    "ascii": "                             _____________\n\n                                 DATED\n\n                              Test Author\n                             _____________\n\n\n                            <2026-01-02 Fri>\n\n\nText.\n",
+    "latin1": "                             _____________\n\n                                 DATED\n\n                              Test Author\n                             _____________\n\n\n                            <2026-01-02 Fri>\n\n\nText.\n",
+    "utf-8": "                             ━━━━━━━━━━━━━\n                                 DATED\n\n                              Test Author\n                             ━━━━━━━━━━━━━\n\n\n                            <2026-01-02 Fri>\n\n\nText.\n"
+  },
+  "creator": {
+    "ascii": "                             _____________\n\n                                  MADE\n\n                              Test Author\n                             _____________\n\n\nText.\n\n\n\n                                            Emacs 30.2 (Org mode 9.7.11)",
+    "latin1": "                             _____________\n\n                                  MADE\n\n                              Test Author\n                             _____________\n\n\nText.\n\n\n\n                                            Emacs 30.2 (Org mode 9.7.11)",
+    "utf-8": "                             ━━━━━━━━━━━━━\n                                  MADE\n\n                              Test Author\n                             ━━━━━━━━━━━━━\n\n\nText.\n\n\n\n                                            Emacs 30.2 (Org mode 9.7.11)"
+  },
+  "creator keyword": {
+    "ascii": "Text.\n\n\n\n   Somebody's tool, with a creator line that is long enough to be filled\n                                                 over more than one line",
+    "latin1": "Text.\n\n\n\n   Somebody's tool, with a creator line that is long enough to be filled\n                                                 over more than one line",
+    "utf-8": "Text.\n\n\n\n   Somebody's tool, with a creator line that is long enough to be filled\n                                                 over more than one line"
+  },
+  "table of contents": {
+    "ascii": "                             _____________\n\n                                CONTENTS\n\n                              Test Author\n                             _____________\n\n\nTable of Contents\n_________________\n\n1. One\n.. 1. Two                                                          :tag:\n..... 1. Three\n2. TODO Four                                                       :a:b:\n.. 1. Five\n\n\n1 One\n=====\n\n1.1 Two                                                            :tag:\n~~~~~~~\n\n1.1.1 Three\n-----------\n\n\n2 TODO Four                                                        :a:b:\n===========\n\n2.1 Five\n~~~~~~~~\n",
+    "latin1": "                             _____________\n\n                                CONTENTS\n\n                              Test Author\n                             _____________\n\n\nTable of Contents\n_________________\n\n1. One\n.. 1. Two                                                          :tag:\n..... 1. Three\n2. TODO Four                                                       :a:b:\n.. 1. Five\n\n\n1 One\n=====\n\n1.1 Two                                                            :tag:\n~~~~~~~\n\n1.1.1 Three\n-----------\n\n\n2 TODO Four                                                        :a:b:\n===========\n\n2.1 Five\n~~~~~~~~\n",
+    "utf-8": "                             ━━━━━━━━━━━━━\n                                CONTENTS\n\n                              Test Author\n                             ━━━━━━━━━━━━━\n\n\nTable of Contents\n─────────────────\n\n1. One\n.. 1. Two                                                          :tag:\n..... 1. Three\n2. TODO Four                                                       :a:b:\n.. 1. Five\n\n\n1 One\n═════\n\n1.1 Two                                                            :tag:\n───────\n\n1.1.1 Three\n╌╌╌╌╌╌╌╌╌╌╌\n\n\n2 TODO Four                                                        :a:b:\n═══════════\n\n2.1 Five\n────────\n"
+  },
+  "table of contents depth": {
+    "ascii": "Table of Contents\n_________________\n\n1. One\n2. Three\n\n\n1 One\n=====\n\n1.1 Two\n~~~~~~~\n\n\n2 Three\n=======\n",
+    "latin1": "Table of Contents\n_________________\n\n1. One\n2. Three\n\n\n1 One\n=====\n\n1.1 Two\n~~~~~~~\n\n\n2 Three\n=======\n",
+    "utf-8": "Table of Contents\n─────────────────\n\n1. One\n2. Three\n\n\n1 One\n═════\n\n1.1 Two\n───────\n\n\n2 Three\n═══════\n"
+  },
+  "table of contents without numbers": {
+    "ascii": "Table of Contents\n_________________\n\nOne\n.. Two\n..... Three\n\n\nOne\n===\n\nTwo\n~~~\n\nThree\n-----\n",
+    "latin1": "Table of Contents\n_________________\n\nOne\n.. Two\n..... Three\n\n\nOne\n===\n\nTwo\n~~~\n\nThree\n-----\n",
+    "utf-8": "Table of Contents\n─────────────────\n\nOne\n.. Two\n..... Three\n\n\nOne\n═══\n\nTwo\n───\n\nThree\n╌╌╌╌╌\n"
+  },
+  "table of contents with tags left out": {
+    "ascii": "Table of Contents\n_________________\n\n1. One\n\n\n1 One                                                              :tag:\n=====\n",
+    "latin1": "Table of Contents\n_________________\n\n1. One\n\n\n1 One                                                              :tag:\n=====\n",
+    "utf-8": "Table of Contents\n─────────────────\n\n1. One\n\n\n1 One                                                              :tag:\n═════\n"
+  },
+  "table of contents with alt title and markup": {
+    "ascii": "Table of Contents\n_________________\n\n1. Short\n2. Has *bold* and a [link]\n\n\n1 A long title with a footnote[1] and a [link]\n==============================================\n\n\n\n[link] <https://orgmode.org>\n\n\n2 Has *bold* and a [link]\n=========================\n\n\n\n[link] <https://orgmode.org>\n\n\n\nFootnotes\n_________\n\n[1] Note.\n",
+    "latin1": "Table of Contents\n_________________\n\n1. Short\n2. Has *bold* and a [link]\n\n\n1 A long title with a footnote[1] and a [link]\n==============================================\n\n\n\n[link] <https://orgmode.org>\n\n\n2 Has *bold* and a [link]\n=========================\n\n\n\n[link] <https://orgmode.org>\n\n\n\nFootnotes\n_________\n\n[1] Note.\n",
+    "utf-8": "Table of Contents\n─────────────────\n\n1. Short\n2. Has *bold* and a [link]\n\n\n1 A long title with a footnote[1] and a [link]\n══════════════════════════════════════════════\n\n\n\n[link] <https://orgmode.org>\n\n\n2 Has *bold* and a [link]\n═════════════════════════\n\n\n\n[link] <https://orgmode.org>\n\n\n\nFootnotes\n─────────\n\n[1] Note.\n"
+  },
+  "table of contents in german": {
+    "ascii": "Inhaltsverzeichnis\n__________________\n\n1. Eins\n\n\n1 Eins\n======\n\n  Text[1].\n\n\n\nFußnoten\n________\n\n[1] Notiz.\n",
+    "latin1": "Inhaltsverzeichnis\n__________________\n\n1. Eins\n\n\n1 Eins\n======\n\n  Text[1].\n\n\n\nFußnoten\n________\n\n[1] Notiz.\n",
+    "utf-8": "Inhaltsverzeichnis\n──────────────────\n\n1. Eins\n\n\n1 Eins\n══════\n\n  Text[1].\n\n\n\nFußnoten\n────────\n\n[1] Notiz.\n"
+  },
+  "global margin": {
+    "ascii": "                                 _____________\n\n                                     MARGIN\n\n                                  Test Author\n                                 _____________\n\n\n    Table of Contents\n    _________________\n\n    1. One\n    .. 1. Two\n\n\n    Preamble paragraph that is long enough to be broken over more than\n    one line with a margin on the left.\n\n\n    1 One\n    =====\n\n      Text under a heading, long enough to be broken over more than one\n      line with both margins applied.\n      - item\n\n\n    1.1 Two\n    ~~~~~~~\n\n      ,----\n      | echo\n      `----\n      Note[1].\n\n\n\n    Footnotes\n    _________\n\n    [1] The note.\n\n\n\n                                            Emacs 30.2 (Org mode 9.7.11)",
+    "latin1": "                                 _____________\n\n                                     MARGIN\n\n                                  Test Author\n                                 _____________\n\n\n    Table of Contents\n    _________________\n\n    1. One\n    .. 1. Two\n\n\n    Preamble paragraph that is long enough to be broken over more than\n    one line with a margin on the left.\n\n\n    1 One\n    =====\n\n      Text under a heading, long enough to be broken over more than one\n      line with both margins applied.\n      - item\n\n\n    1.1 Two\n    ~~~~~~~\n\n      ,----\n      | echo\n      `----\n      Note[1].\n\n\n\n    Footnotes\n    _________\n\n    [1] The note.\n\n\n\n                                            Emacs 30.2 (Org mode 9.7.11)",
+    "utf-8": "                                 ━━━━━━━━━━━━━\n                                     MARGIN\n\n                                  Test Author\n                                 ━━━━━━━━━━━━━\n\n\n    Table of Contents\n    ─────────────────\n\n    1. One\n    .. 1. Two\n\n\n    Preamble paragraph that is long enough to be broken over more than\n    one line with a margin on the left.\n\n\n    1 One\n    ═════\n\n      Text under a heading, long enough to be broken over more than one\n      line with both margins applied.\n      • item\n\n\n    1.1 Two\n    ───────\n\n      ┌────\n      │ echo\n      └────\n      Note[1].\n\n\n\n    Footnotes\n    ─────────\n\n    [1] The note.\n\n\n\n                                            Emacs 30.2 (Org mode 9.7.11)"
+  },
+  "inner margin": {
+    "ascii": "Before.\n\n\n1 One\n=====\n\n      Text under a heading, long enough to be broken over more than one\n      line with the inner margin applied.\n",
+    "latin1": "Before.\n\n\n1 One\n=====\n\n      Text under a heading, long enough to be broken over more than one\n      line with the inner margin applied.\n",
+    "utf-8": "Before.\n\n\n1 One\n═════\n\n      Text under a heading, long enough to be broken over more than one\n      line with the inner margin applied.\n"
+  },
+  "no inner margin": {
+    "ascii": "1 One\n=====\n\nText.\n",
+    "latin1": "1 One\n=====\n\nText.\n",
+    "utf-8": "1 One\n═════\n\nText.\n"
+  },
+  "headings": {
+    "ascii": "Before.\n\n\n1 First\n=======\n\n  Body.\n\n\n1.1 Second\n~~~~~~~~~~\n\n  Body two.\n\n\n1.1.1 Third\n-----------\n\n  Body three.\n\n\n* 1.1.1.1 Fourth                                                   :tag:\n\n  Body four.\n\n\n  + 1.1.1.1.1 Fifth\n\n    Body five.\n\n\n    - 1.1.1.1.1.1 Sixth\n\n      Body six.\n",
+    "latin1": "Before.\n\n\n1 First\n=======\n\n  Body.\n\n\n1.1 Second\n~~~~~~~~~~\n\n  Body two.\n\n\n1.1.1 Third\n-----------\n\n  Body three.\n\n\n§ 1.1.1.1 Fourth                                                   :tag:\n\n  Body four.\n\n\n  ¶ 1.1.1.1.1 Fifth\n\n    Body five.\n\n\n    § 1.1.1.1.1.1 Sixth\n\n      Body six.\n",
+    "utf-8": "Before.\n\n\n1 First\n═══════\n\n  Body.\n\n\n1.1 Second\n──────────\n\n  Body two.\n\n\n1.1.1 Third\n╌╌╌╌╌╌╌╌╌╌╌\n\n  Body three.\n\n\n◊ 1.1.1.1 Fourth                                                   :tag:\n\n  Body four.\n\n\n  ◊ 1.1.1.1.1 Fifth\n\n    Body five.\n\n\n    ◊ 1.1.1.1.1.1 Sixth\n\n      Body six.\n"
+  },
+  "more heading levels than underlines": {
+    "ascii": "1 One\n=====\n\n1.1 Two\n~~~~~~~\n\n1.1.1 Three\n-----------\n\n1.1.1.1 Four\n\n1.1.1.1.1 Five\n\n1.1.1.1.1.1 Six\n\n  Text.\n",
+    "latin1": "1 One\n=====\n\n1.1 Two\n~~~~~~~\n\n1.1.1 Three\n-----------\n\n1.1.1.1 Four\n\n1.1.1.1.1 Five\n\n1.1.1.1.1.1 Six\n\n  Text.\n",
+    "utf-8": "1 One\n═════\n\n1.1 Two\n───────\n\n1.1.1 Three\n╌╌╌╌╌╌╌╌╌╌╌\n\n1.1.1.1 Four\n┄┄┄┄┄┄┄┄┄┄┄┄\n\n1.1.1.1.1 Five\n┈┈┈┈┈┈┈┈┈┈┈┈┈┈\n\n1.1.1.1.1.1 Six\n\n  Text.\n"
+  },
+  "heading with everything": {
+    "ascii": "1 TODO (#A) The title with *bold*                            :tag1:tag2:\n=================================\n\n\n2 DONE (#B) Wide 日本語 title                                      :tag:\n=============================\n\n\n3 A title that is so long that the tags no longer fit on the line with it at all :verylongtag:\n================================================================================\n",
+    "latin1": "1 TODO (#A) The title with *bold*                            :tag1:tag2:\n=================================\n\n\n2 DONE (#B) Wide 日本語 title                                      :tag:\n=============================\n\n\n3 A title that is so long that the tags no longer fit on the line with it at all :verylongtag:\n================================================================================\n",
+    "utf-8": "1 TODO (#A) The title with *bold*                            :tag1:tag2:\n═════════════════════════════════\n\n\n2 DONE (#B) Wide 日本語 title                                      :tag:\n═════════════════════════════\n\n\n3 A title that is so long that the tags no longer fit on the line with it at all :verylongtag:\n════════════════════════════════════════════════════════════════════════════════\n"
+  },
+  "heading without number has no underline offset": {
+    "ascii": "One\n===\n\nTwo\n~~~\n",
+    "latin1": "One\n===\n\nTwo\n~~~\n",
+    "utf-8": "One\n═══\n\nTwo\n───\n"
+  },
+  "low level headings": {
+    "ascii": "1 One\n=====\n\n1.1 Two\n~~~~~~~\n\n* 1.1.1 First low                                                  :tag:\n\n  Text of the first, long enough to be broken over more than one line\n  under a low level heading.\n\n\n  + 1.1.1.1 Lower\n\n    Text lower.\n\n\n    - 1.1.1.1.1 Lowest\n\n      Text lowest.\n\n\n      * 1.1.1.1.1.1 Deeper than the bullets\n\n        Text.\n\n\n* 1.1.2 TODO Second low\n\n  - item\n",
+    "latin1": "1 One\n=====\n\n1.1 Two\n~~~~~~~\n\n§ 1.1.1 First low                                                  :tag:\n\n  Text of the first, long enough to be broken over more than one line\n  under a low level heading.\n\n\n  ¶ 1.1.1.1 Lower\n\n    Text lower.\n\n\n    § 1.1.1.1.1 Lowest\n\n      Text lowest.\n\n\n      ¶ 1.1.1.1.1.1 Deeper than the bullets\n\n        Text.\n\n\n§ 1.1.2 TODO Second low\n\n  - item\n",
+    "utf-8": "1 One\n═════\n\n1.1 Two\n───────\n\n◊ 1.1.1 First low                                                  :tag:\n\n  Text of the first, long enough to be broken over more than one line\n  under a low level heading.\n\n\n  ◊ 1.1.1.1 Lower\n\n    Text lower.\n\n\n    ◊ 1.1.1.1.1 Lowest\n\n      Text lowest.\n\n\n      ◊ 1.1.1.1.1.1 Deeper than the bullets\n\n        Text.\n\n\n◊ 1.1.2 TODO Second low\n\n  • item\n"
+  },
+  "low level headings unnumbered": {
+    "ascii": "One\n===\n\n* Low\n\n  Text.\n",
+    "latin1": "One\n===\n\n§ Low\n\n  Text.\n",
+    "utf-8": "One\n═══\n\n◊ Low\n\n  Text.\n"
+  },
+  "heading spacing": {
+    "ascii": "Before.\n\n1 One\n=====\n  Text.\n\n1.1 Two\n~~~~~~~\n  Text two.\n\n2 Three\n=======\n",
+    "latin1": "Before.\n\n1 One\n=====\n  Text.\n\n1.1 Two\n~~~~~~~\n  Text two.\n\n2 Three\n=======\n",
+    "utf-8": "Before.\n\n1 One\n═════\n  Text.\n\n1.1 Two\n───────\n  Text two.\n\n2 Three\n═══════\n"
+  },
+  "no heading spacing": {
+    "ascii": "Before.\n1 One\n=====\n\n  Text.\n1.1 Two\n~~~~~~~\n  Text two.\n",
+    "latin1": "Before.\n1 One\n=====\n\n  Text.\n1.1 Two\n~~~~~~~\n  Text two.\n",
+    "utf-8": "Before.\n1 One\n═════\n\n  Text.\n1.1 Two\n───────\n  Text two.\n"
+  },
+  "empty headings in a row": {
+    "ascii": "1 One\n=====\n\n\n2 Two\n=====\n\n2.1 Three\n~~~~~~~~~\n\n\n3 Four\n======\n",
+    "latin1": "1 One\n=====\n\n\n2 Two\n=====\n\n2.1 Three\n~~~~~~~~~\n\n\n3 Four\n======\n",
+    "utf-8": "1 One\n═════\n\n\n2 Two\n═════\n\n2.1 Three\n─────────\n\n\n3 Four\n══════\n"
+  },
+  "heading with only a list": {
+    "ascii": "1 One\n=====\n\n  - item\n  - item\n",
+    "latin1": "1 One\n=====\n\n  - item\n  - item\n",
+    "utf-8": "1 One\n═════\n\n  • item\n  • item\n"
+  },
+  "links are listed after the section": {
+    "ascii": "See [Org] and [Emacs] and [Org] again, and <https://orgmode.org> bare.\n\nSecond paragraph with [a file].\n\n\n[Org] <https://orgmode.org>\n\n[Emacs] <https://www.gnu.org/software/emacs/>\n\n[a file] <file:notes.org>\n",
+    "latin1": "See [Org] and [Emacs] and [Org] again, and <https://orgmode.org> bare.\n\nSecond paragraph with [a file].\n\n\n[Org] <https://orgmode.org>\n\n[Emacs] <https://www.gnu.org/software/emacs/>\n\n[a file] <file:notes.org>\n",
+    "utf-8": "See [Org] and [Emacs] and [Org] again, and <https://orgmode.org> bare.\n\nSecond paragraph with [a file].\n\n\n[Org] <https://orgmode.org>\n\n[Emacs] <https://www.gnu.org/software/emacs/>\n\n[a file] <file:notes.org>\n"
+  },
+  "links are listed per section": {
+    "ascii": "Top [top link].\n\n\n[top link] <https://example.org/top>\n\n\n1 One\n=====\n\n  First [link one].\n\n\n[link one] <https://example.org/one>\n\n1.1 Two\n~~~~~~~\n\n  Second [link two] and [link one].\n\n\n[link two] <https://example.org/two>\n\n[link one] <https://example.org/one>\n\n\n2 Three\n=======\n\n  No link here.\n",
+    "latin1": "Top [top link].\n\n\n[top link] <https://example.org/top>\n\n\n1 One\n=====\n\n  First [link one].\n\n\n[link one] <https://example.org/one>\n\n1.1 Two\n~~~~~~~\n\n  Second [link two] and [link one].\n\n\n[link two] <https://example.org/two>\n\n[link one] <https://example.org/one>\n\n\n2 Three\n=======\n\n  No link here.\n",
+    "utf-8": "Top [top link].\n\n\n[top link] <https://example.org/top>\n\n\n1 One\n═════\n\n  First [link one].\n\n\n[link one] <https://example.org/one>\n\n1.1 Two\n───────\n\n  Second [link two] and [link one].\n\n\n[link two] <https://example.org/two>\n\n[link one] <https://example.org/one>\n\n\n2 Three\n═══════\n\n  No link here.\n"
+  },
+  "links in a heading": {
+    "ascii": "1 A [titled link]\n=================\n\n  Text.\n\n\n[titled link] <https://example.org/title>\n\n\n2 Another [link]\n================\n\n[link] <https://example.org/other>\n\n2.1 Child with [child link]\n~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n[child link] <https://example.org/child>\n",
+    "latin1": "1 A [titled link]\n=================\n\n  Text.\n\n\n[titled link] <https://example.org/title>\n\n\n2 Another [link]\n================\n\n[link] <https://example.org/other>\n\n2.1 Child with [child link]\n~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n[child link] <https://example.org/child>\n",
+    "utf-8": "1 A [titled link]\n═════════════════\n\n  Text.\n\n\n[titled link] <https://example.org/title>\n\n\n2 Another [link]\n════════════════\n\n[link] <https://example.org/other>\n\n2.1 Child with [child link]\n───────────────────────────\n\n[child link] <https://example.org/child>\n"
+  },
+  "long link note is filled": {
+    "ascii": "See [a description that is itself rather long] here.\n\n\n[a description that is itself rather long]\n<https://example.org/a/very/long/address/that/goes/on/and/on/index.html>\n",
+    "latin1": "See [a description that is itself rather long] here.\n\n\n[a description that is itself rather long]\n<https://example.org/a/very/long/address/that/goes/on/and/on/index.html>\n",
+    "utf-8": "See [a description that is itself rather long] here.\n\n\n[a description that is itself rather long]\n<https://example.org/a/very/long/address/that/goes/on/and/on/index.html>\n"
+  },
+  "same link with different descriptions": {
+    "ascii": "[Org] and [Org mode] and [Org mode].\n\n\n[Org] <https://orgmode.org>\n\n[Org mode] <https://orgmode.org>\n",
+    "latin1": "[Org] and [Org mode] and [Org mode].\n\n\n[Org] <https://orgmode.org>\n\n[Org mode] <https://orgmode.org>\n",
+    "utf-8": "[Org] and [Org mode] and [Org mode].\n\n\n[Org] <https://orgmode.org>\n\n[Org mode] <https://orgmode.org>\n"
+  },
+  "internal links are described": {
+    "ascii": "1 First\n=======\n\n   a \n  Table 1: A table\n\n  ,----\n  | echo\n  `----\n  Listing 1: A listing\n\n  A named paragraph with a .\n\n  1. An item with .\n\n\n2 Second\n========\n\n  See [the first], [by id], [the table], [the code], [the paragraph],\n  [the target] and [the item].\n\n  Bare: 1, 1, 1, 1, 1, 1.\n\n\n[the first] See section 1\n\n[by id] See section 1\n\n[the table] See table 1\n\n[the code] See listing 1\n\n[the paragraph] Unknown reference\n\n[the target] See figure (1)\n\n[the item] See figure (1)\n",
+    "latin1": "1 First\n=======\n\n   a \n  Table 1: A table\n\n  ,----\n  | echo\n  `----\n  Listing 1: A listing\n\n  A named paragraph with a .\n\n  1. An item with .\n\n\n2 Second\n========\n\n  See [the first], [by id], [the table], [the code], [the paragraph],\n  [the target] and [the item].\n\n  Bare: 1, 1, 1, 1, 1, 1.\n\n\n[the first] See section 1\n\n[by id] See section 1\n\n[the table] See table 1\n\n[the code] See listing 1\n\n[the paragraph] Unknown reference\n\n[the target] See figure (1)\n\n[the item] See figure (1)\n",
+    "utf-8": "1 First\n═══════\n\n  ━━━\n   a \n  ━━━\n  Table 1: A table\n\n  ┌────\n  │ echo\n  └────\n  Listing 1: A listing\n\n  A named paragraph with a .\n\n  1. An item with .\n\n\n2 Second\n════════\n\n  See [the first], [by id], [the table], [the code], [the paragraph],\n  [the target] and [the item].\n\n  Bare: 1, 1, 1, 1, 1, 1.\n\n\n[the first] See section 1\n\n[by id] See section 1\n\n[the table] See table 1\n\n[the code] See listing 1\n\n[the paragraph] Unknown reference\n\n[the target] See figure (1)\n\n[the item] See figure (1)\n"
+  },
+  "internal links without numbers": {
+    "ascii": "First *bold*\n============\n\n\nSecond\n======\n\n  See [the first] and First *bold*.\n\n\n[the first] See section First *bold*\n",
+    "latin1": "First *bold*\n============\n\n\nSecond\n======\n\n  See [the first] and First *bold*.\n\n\n[the first] See section First *bold*\n",
+    "utf-8": "First *bold*\n════════════\n\n\nSecond\n══════\n\n  See [the first] and First *bold*.\n\n\n[the first] See section First *bold*\n"
+  },
+  "links not to notes": {
+    "ascii": "See [Org] (<https://orgmode.org>) and <https://orgmode.org> and [a file]\n(<file:notes.org>).\n\n\n1 Heading\n=========\n\n  See [the heading] (See section 1) and 1 and [a paper]\n  (<https://doi.org/10.1000/182>).\n",
+    "latin1": "See [Org] (<https://orgmode.org>) and <https://orgmode.org> and [a file]\n(<file:notes.org>).\n\n\n1 Heading\n=========\n\n  See [the heading] (See section 1) and 1 and [a paper]\n  (<https://doi.org/10.1000/182>).\n",
+    "utf-8": "See [Org] (<https://orgmode.org>) and <https://orgmode.org> and [a file]\n(<file:notes.org>).\n\n\n1 Heading\n═════════\n\n  See [the heading] (See section 1) and 1 and [a paper]\n  (<https://doi.org/10.1000/182>).\n"
+  },
+  "other link types": {
+    "ascii": "[Mail] <mailto:me@example.org> <news:comp.emacs>\n<https://doi.org/10.1000/182> [a paper] [Info] <info:emacs> [run] [eval]\n<https://plain.example.org> <https://angle.example.org>.\n\n\n[Mail] <mailto:me@example.org>\n\n[Info] <info:org#Top>\n\n[run] <shell:ls>\n\n[eval] <elisp:(message \"hi\")>\n",
+    "latin1": "[Mail] <mailto:me@example.org> <news:comp.emacs>\n<https://doi.org/10.1000/182> [a paper] [Info] <info:emacs> [run] [eval]\n<https://plain.example.org> <https://angle.example.org>.\n\n\n[Mail] <mailto:me@example.org>\n\n[Info] <info:org#Top>\n\n[run] <shell:ls>\n\n[eval] <elisp:(message \"hi\")>\n",
+    "utf-8": "[Mail] <mailto:me@example.org> <news:comp.emacs>\n<https://doi.org/10.1000/182> [a paper] [Info] <info:emacs> [run] [eval]\n<https://plain.example.org> <https://angle.example.org>.\n\n\n[Mail] <mailto:me@example.org>\n\n[Info] <info:org#Top>\n\n[run] <shell:ls>\n\n[eval] <elisp:(message \"hi\")>\n"
+  },
+  "image links": {
+    "ascii": "<file:img/pic.png> and <https://example.org/a.jpg>.\n\n<file:fig.png>\n\n[described image] and [file:logo.png].\n\n\n[described image] <file:fig.png>\n\n[file:logo.png] <https://orgmode.org>\n",
+    "latin1": "<file:img/pic.png> and <https://example.org/a.jpg>.\n\n<file:fig.png>\n\n[described image] and [file:logo.png].\n\n\n[described image] <file:fig.png>\n\n[file:logo.png] <https://orgmode.org>\n",
+    "utf-8": "<file:img/pic.png> and <https://example.org/a.jpg>.\n\n<file:fig.png>\n\n[described image] and [file:logo.png].\n\n\n[described image] <file:fig.png>\n\n[file:logo.png] <https://orgmode.org>\n"
+  },
+  "radio and coderef links": {
+    "ascii": "A radio target and a radio link.\n\n,----\n| 1  (one)\n| 2  (two)\n`----\nSee 1 and line 2.\n",
+    "latin1": "A radio target and a radio link.\n\n,----\n| 1  (one)\n| 2  (two)\n`----\nSee 1 and line 2.\n",
+    "utf-8": "A radio target and a radio link.\n\n┌────\n│ 1  (one)\n│ 2  (two)\n└────\nSee 1 and line 2.\n"
+  },
+  "broken links": {
+    "ascii": "See [BROKEN LINK: nowhere] and [BROKEN LINK: missing].\n",
+    "latin1": "See [BROKEN LINK: nowhere] and [BROKEN LINK: missing].\n",
+    "utf-8": "See [BROKEN LINK: nowhere] and [BROKEN LINK: missing].\n"
+  },
+  "link in a table and a list": {
+    "ascii": "- Item with [a link]\n [cell] \n\n\n[a link] <https://example.org/item>\n\n[cell] <https://example.org/cell>\n",
+    "latin1": "- Item with [a link]\n [cell] \n\n\n[a link] <https://example.org/item>\n\n[cell] <https://example.org/cell>\n",
+    "utf-8": "• Item with [a link]\n━━━━━━━━\n [cell] \n━━━━━━━━\n\n\n[a link] <https://example.org/item>\n\n[cell] <https://example.org/cell>\n"
+  },
+  "link in a caption": {
+    "ascii": " a \nTable 1: See [the source]\n\n\n[the source] <https://example.org/caption>\n",
+    "latin1": " a \nTable 1: See [the source]\n\n\n[the source] <https://example.org/caption>\n",
+    "utf-8": "━━━\n a \n━━━\nTable 1: See [the source]\n\n\n[the source] <https://example.org/caption>\n"
+  },
+  "footnotes": {
+    "ascii": "First[1] and inline[2] and again[1] and named[3].\n\n\n[link] <https://orgmode.org>\n\n\n\nFootnotes\n_________\n\n[1] A definition with two lines.\n\nAnd a second paragraph with [a link] (<https://example.org/fn>).\n\n[2] An *inline* note with a [link].\n\n[3] Named inline.\n",
+    "latin1": "First[1] and inline[2] and again[1] and named[3].\n\n\n[link] <https://orgmode.org>\n\n\n\nFootnotes\n_________\n\n[1] A definition with two lines.\n\nAnd a second paragraph with [a link] (<https://example.org/fn>).\n\n[2] An *inline* note with a [link].\n\n[3] Named inline.\n",
+    "utf-8": "First[1] and inline[2] and again[1] and named[3].\n\n\n[link] <https://orgmode.org>\n\n\n\nFootnotes\n─────────\n\n[1] A definition with two lines.\n\nAnd a second paragraph with [a link] (<https://example.org/fn>).\n\n[2] An *inline* note with a [link].\n\n[3] Named inline.\n"
+  },
+  "footnote that starts with a list": {
+    "ascii": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] \n- one\n- two\n",
+    "latin1": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] \n- one\n- two\n",
+    "utf-8": "Text[1].\n\n\n\nFootnotes\n─────────\n\n[1] \n• one\n• two\n"
+  },
+  "footnote that starts with a block": {
+    "ascii": "Text[1] and more[2].\n\n\n\nFootnotes\n_________\n\n[1] \n,----\n| code\n`----\n\n[2] Plain.\n",
+    "latin1": "Text[1] and more[2].\n\n\n\nFootnotes\n_________\n\n[1] \n,----\n| code\n`----\n\n[2] Plain.\n",
+    "utf-8": "Text[1] and more[2].\n\n\n\nFootnotes\n─────────\n\n[1] \n┌────\n│ code\n└────\n\n[2] Plain.\n"
+  },
+  "footnote in a footnote": {
+    "ascii": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] Outer[2].\n\n[2] Inner.\n",
+    "latin1": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] Outer[2].\n\n[2] Inner.\n",
+    "utf-8": "Text[1].\n\n\n\nFootnotes\n─────────\n\n[1] Outer[2].\n\n[2] Inner.\n"
+  },
+  "footnotes under headings": {
+    "ascii": "1 One\n=====\n\n  Text[1].\n\n\n2 Two\n=====\n\n  More[2].\n\n\n\nFootnotes\n_________\n\n[1] First note, long enough to be broken over more than one line of\nthe footnotes at the end of the document.\n\n[2] Second.\n",
+    "latin1": "1 One\n=====\n\n  Text[1].\n\n\n2 Two\n=====\n\n  More[2].\n\n\n\nFootnotes\n_________\n\n[1] First note, long enough to be broken over more than one line of\nthe footnotes at the end of the document.\n\n[2] Second.\n",
+    "utf-8": "1 One\n═════\n\n  Text[1].\n\n\n2 Two\n═════\n\n  More[2].\n\n\n\nFootnotes\n─────────\n\n[1] First note, long enough to be broken over more than one line of\nthe footnotes at the end of the document.\n\n[2] Second.\n"
+  },
+  "footnote section heading": {
+    "ascii": "1 One\n=====\n\n  Text[1].\n\n\n\nFootnotes\n_________\n\n[1] The note.\n",
+    "latin1": "1 One\n=====\n\n  Text[1].\n\n\n\nFootnotes\n_________\n\n[1] The note.\n",
+    "utf-8": "1 One\n═════\n\n  Text[1].\n\n\n\nFootnotes\n─────────\n\n[1] The note.\n"
+  },
+  "subtree": {
+    "ascii": "Body of two.\n\n\n1 Child\n=======\n\n  Child text.\n",
+    "latin1": "Body of two.\n\n\n1 Child\n=======\n\n  Child text.\n",
+    "utf-8": "Body of two.\n\n\n1 Child\n═══════\n\n  Child text.\n"
+  },
+  "subtree with a title block": {
+    "ascii": "                             _____________\n\n                                  TWO\n\n                              Test Author\n                             _____________\n\n\nTable of Contents\n_________________\n\n1. Child\n\n\nBody of two with [a link].\n\n\n[a link] <https://orgmode.org>\n\n\n1 Child\n=======\n\n  Child text.\n",
+    "latin1": "                             _____________\n\n                                  TWO\n\n                              Test Author\n                             _____________\n\n\nTable of Contents\n_________________\n\n1. Child\n\n\nBody of two with [a link].\n\n\n[a link] <https://orgmode.org>\n\n\n1 Child\n=======\n\n  Child text.\n",
+    "utf-8": "                             ━━━━━━━━━━━━━\n                                  TWO\n\n                              Test Author\n                             ━━━━━━━━━━━━━\n\n\nTable of Contents\n─────────────────\n\n1. Child\n\n\nBody of two with [a link].\n\n\n[a link] <https://orgmode.org>\n\n\n1 Child\n═══════\n\n  Child text.\n"
+  }
+}

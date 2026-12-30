@@ -1,0 +1,126 @@
+=== unordered list
+- one
+- two
+  continued on a second line
+- three
+
+  second paragraph
+=== bullets of an unordered list
+- minus
++ plus
+
+Text.
+
+ * star
+ * star again
+=== ordered list
+1. one
+2. two
+3. three
+=== ordered list with parentheses
+1) one
+2) two
+=== ordered list is renumbered
+3. three
+1. one
+7. seven
+=== ordered list with counters
+1. one
+5. [@5] five
+6. six
+20. [@20] twenty
+21. twenty-one
+=== alphabetical list
+#+OPTIONS: toc:nil
+a. first
+b. second
+=== wide numbers
+9. [@9] nine
+10. ten is long enough to be broken over more than one line, and the next lines line up under it.
+11. eleven
+=== two blanks after the bullet
+-   wide
+1.  number
+=== nested lists
+- one
+  - inner one
+  - inner two
+    1. deep
+    2. deeper item that is long enough to be broken over more than one line at this depth of nesting.
+- two
+
+  - after a paragraph
+  - more
+
+  trailing paragraph
+- three
+  - last sublist
+=== checkboxes
+- [X] done
+- [ ] todo
+- [-] partial
+  - [X] inner done
+  - [ ] inner todo
+1. [X] numbered and checked, long enough to be broken over more than one line so the lines line up.
+=== description list
+- term :: definition
+- another term :: a definition that is long enough to be broken over more than one line of the list.
+- *bold term* :: with =code=
+- no description ::
+- term with [[https://orgmode.org][a link]] :: text
+=== description list with checkboxes
+- [X] done :: checked term
+- [ ] todo :: unchecked
+=== description with more than a paragraph
+- term :: first paragraph
+
+  second paragraph
+- other ::
+  #+begin_example
+  code
+  #+end_example
+- list ::
+  - inner
+=== item that starts with a block
+- 
+  #+begin_example
+  code
+  #+end_example
+- #+begin_quote
+  quoted
+  #+end_quote
+1. | a | b |
+=== empty items
+- 
+- two
+1. 
+=== item with blocks
+1. First
+
+   #+begin_src sh
+   echo one
+   #+end_src
+
+2. Second
+   #+begin_quote
+   Quoted in an item.
+   #+end_quote
+   After the quote.
+=== list margin | org-ascii-list-margin=3
+Text.
+- one
+  - inner item that is long enough to be broken over more than one line of the list with its margin.
+- two
+=== list in a quote
+#+begin_quote
+- one
+- two is long enough to be broken over more than one line of the list in the quote block.
+#+end_quote
+=== list under a low level heading
+#+OPTIONS: H:1
+* One
+** Low
+- item is long enough to be broken over more than one line under the low level heading with a bullet.
+=== wide characters in items
+- 日本語の項目
+- 2番目 :: 説明

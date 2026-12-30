@@ -1,0 +1,65 @@
+{
+  "source block": {
+    "md": "    def f():\n        return `1`\n\n"
+  },
+  "source block with numbers and references": {
+    "md": "    1  (save-excursion\n    2     (goto-char (point-min))\n\n    12  (more)\n\n"
+  },
+  "source block labels kept": {
+    "md": "    1  (one)      (a)\n    2  (two)\n\n"
+  },
+  "coderef links break": {
+    "md": "    (one)\n\nSee [BROKEN LINK: coderef:a] and [BROKEN LINK: coderef:a].\n\n"
+  },
+  "example blocks and fixed width": {
+    "md": "    indented\n      more\n\n    fixed\n      width\n\n"
+  },
+  "example block in a list": {
+    "md": "-   Item\n    \n        code\n    \n    After.\n-   Next\n\n"
+  },
+  "quote block": {
+    "md": "> A quote\n> on two lines.\n> \n> With a second paragraph.\n\nAfter.\n\n"
+  },
+  "nested quote blocks": {
+    "md": "> Outer.\n> \\#+begin<sub>quote</sub>\n> Inner.\n\n\\#+end<sub>quote</sub>\n\n"
+  },
+  "quote with a list and code": {
+    "md": "> -   one\n> -   two\n> \n>     echo\n\n"
+  },
+  "verse center and special blocks": {
+    "md": "<p class=\"verse\">\nRoses are red<br />\n&#xa0;&#xa0;&#xa0;Violets **are** blue<br />\n</p>\n\n<div class=\"org-center\">\n<p>\nCentered <i>text</i>.\n</p>\n</div>\n\n<div class=\"note\" id=\"orgca731df\">\n<p>\nA <b>note</b> with `backquote`.\n</p>\n\n</div>\n\n"
+  },
+  "table": {
+    "md": "<table id=\"org65518e0\" border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n<caption class=\"t-above\"><span class=\"table-number\">Table 1:</span> Caption with <b>bold</b></caption>\n\n<colgroup>\n<col  class=\"org-left\" />\n\n<col  class=\"org-right\" />\n</colgroup>\n<thead>\n<tr>\n<th scope=\"col\" class=\"org-left\">Name</th>\n<th scope=\"col\" class=\"org-right\">Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class=\"org-left\">a<sub>b</sub></td>\n<td class=\"org-right\">1</td>\n</tr>\n\n<tr>\n<td class=\"org-left\"><b>bold</b></td>\n<td class=\"org-right\">2</td>\n</tr>\n</tbody>\n</table>\n\nSee [1](#org65518e0).\n\n"
+  },
+  "drawers and dynamic blocks": {
+    "md": "Inside the drawer.\n\n<table border=\"2\" cellspacing=\"0\" cellpadding=\"6\" rules=\"groups\" frame=\"hsides\">\n\n\n<colgroup>\n<col  class=\"org-left\" />\n</colgroup>\n<tbody>\n<tr>\n<td class=\"org-left\">a</td>\n</tr>\n</tbody>\n</table>\n\n"
+  },
+  "unordered list": {
+    "md": "-   one\n-   two\n    continued\n-   three\n    \n    second paragraph\n\n"
+  },
+  "ordered list": {
+    "md": "1.  one\n2.  two\n10. ten\n11. eleven\n\n"
+  },
+  "ordered list with parentheses and letters": {
+    "md": "1.  one\n2.  two\n    a. inner\n    b. inner two\n\n"
+  },
+  "descriptive list and checkboxes": {
+    "md": "-   **term:** definition\n-   [X] **done:** checked term\n-   [ ] todo\n-   [-] partial\n-   ****bold term**:** with \\`mark\\`\n\n"
+  },
+  "nested lists": {
+    "md": "-   one\n    -   inner one\n    -   inner two\n        1.  deep\n-   two\n    \n    -   after a paragraph\n    -   more\n    \n    trailing paragraph\n-   three\n    -   last sublist\n\n"
+  },
+  "list item with blocks": {
+    "md": "1.  First\n    \n        echo one\n\n2.  Second\n    \n    > Quoted.\n\n"
+  },
+  "list with a wide number": {
+    "md": "99. ninety-nine\n100. hundred\n1000. thousand\n\n"
+  },
+  "empty item": {
+    "md": "-   \n\n-   two\n\n"
+  },
+  "paragraphs are separated by one blank line": {
+    "md": "One.\nTwo after one line.\n\nThree after three.\n\n    x\n\nFour.\n\n"
+  }
+}

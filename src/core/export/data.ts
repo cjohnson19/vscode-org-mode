@@ -15,7 +15,12 @@ export interface BackendAction {
   key: string;
   label: string;
   target: "file" | "open" | "buffer";
+  /** Options the action sets, as the EXT-PLIST of an Org export command does. */
+  options?: Options;
 }
+
+/** Changes the output of a node, as a `:filter-TYPE` function does. */
+export type Filter = (output: string, info: Info) => string;
 
 /**
  * An export back-end in the shape `org-export-define-backend` gives one: a
@@ -38,6 +43,10 @@ export interface Backend {
   template?: (contents: string, info: Info) => string;
   /** Changes the tree after pruning, as a `:filter-parse-tree` function does. */
   filterTree?: (tree: ExportNode, info: Info) => void;
+  /** Filters by the type of the node whose output they change. */
+  filters?: Partial<Record<NodeType, Filter>>;
+  /** Changes the whole output last of all, as a `:filter-final-output` function does. */
+  finalOutput?: (output: string, info: Info) => string;
 }
 
 /** The communication channel: what transcoders know besides their node. */
@@ -60,6 +69,8 @@ export interface Info {
   /** The file being exported, when there is one. */
   file: { name: string; modified: LocalDateTime | null } | null;
   now: LocalDateTime;
+  /** The home directory `~` stands for, when it is known. */
+  home: string | null;
   /** Values a back-end keeps between transcoder calls. */
   scratch: Record<string, number>;
 }
@@ -193,14 +204,18 @@ const exportNode = (node: ExportNode, info: Info): string => {
   const cached = info.exported.get(node);
   if (cached !== undefined) return cached;
   const results = transcode(node, info);
+  const filter = info.backend.filters?.[node.type] ?? ((output: string) => output);
   const output =
     results === null
       ? keptSpaces(node, info)
       : node.type === "org-data" || node.type === "plain-text"
         ? results
-        : isObject(node)
-          ? results + " ".repeat(node.postBlank)
-          : normalizeString(results) + "\n".repeat(node.postBlank);
+        : filter(
+            isObject(node)
+              ? results + " ".repeat(node.postBlank)
+              : normalizeString(results) + "\n".repeat(node.postBlank),
+            info,
+          );
   info.exported.set(node, output);
   return output;
 };
@@ -211,7 +226,10 @@ export const exportData = (data: ExportNode | ExportNode[], info: Info): string 
     ? data.map((node) => exportNode(node, info)).join("")
     : exportNode(data, info);
 
-/** `org-export-data-with-backend`: the same nodes through other transcoders. */
+/**
+ * `org-export-data-with-backend` for a back-end derived on the spot: the same
+ * nodes through other transcoders.
+ */
 export const exportDataWith = (
   data: ExportNode[],
   transcoders: Partial<Record<NodeType, Transcoder>>,
@@ -225,3 +243,23 @@ export const exportDataWith = (
     },
     exported: new Map(),
   });
+
+/** `org-export-data-with-backend`: nodes and what they hold through `backend`. */
+export const exportDataWithBackend = (
+  data: ExportNode | ExportNode[],
+  backend: Backend,
+  info: Info,
+): string => exportData(data, { ...info, backend, exported: new Map() });
+
+/** `org-export-with-backend`: the transcoder `backend` has for `node`, called on it. */
+export const exportWithBackend = (
+  backend: Backend,
+  node: ExportNode,
+  contents: string | null,
+  info: Info,
+): string | null =>
+  backend.transcoders[node.type]?.(node, contents, {
+    ...info,
+    backend,
+    exported: new Map(),
+  }) ?? null;

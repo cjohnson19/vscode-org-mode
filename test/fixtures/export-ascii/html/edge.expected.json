@@ -1,0 +1,480 @@
+{
+  "smart quotes": {
+    "ascii": "He said \"hello\" and it's 'fine'.\n",
+    "latin1": "He said \"hello\" and it's 'fine'.\n",
+    "utf-8": "He said “hello” and it’s ’fine’.\n"
+  },
+  "citation": {
+    "ascii": "See (??, ????) for details.\n",
+    "latin1": "See (??, ????) for details.\n",
+    "utf-8": "See (??, ????) for details.\n"
+  },
+  "babel call": {
+    "error": "Unknown Babel reference: nothing"
+  },
+  "inline babel call": {
+    "error": "Unknown Babel reference: nothing"
+  },
+  "eval macro": {
+    "ascii": "3\n",
+    "latin1": "3\n",
+    "utf-8": "3\n"
+  },
+  "heading with link to itself and code": {
+    "ascii": "1 Use `org-export' & `verbatim' <now>\n=====================================\n\n  Body.\n",
+    "latin1": "1 Use `org-export' & `verbatim' <now>\n=====================================\n\n  Body.\n",
+    "utf-8": "1 Use `org-export' & `verbatim' <now>\n═════════════════════════════════════\n\n  Body.\n"
+  },
+  "item starting with code block": {
+    "ascii": "- \n  ,----\n  | x\n  `----\n",
+    "latin1": "- \n  ,----\n  | x\n  `----\n",
+    "utf-8": "• \n  ┌────\n  │ x\n  └────\n"
+  },
+  "list after paragraph without blank": {
+    "ascii": "Paragraph\n- item\nMore\n",
+    "latin1": "Paragraph\n- item\nMore\n",
+    "utf-8": "Paragraph\n• item\nMore\n"
+  },
+  "description list term with link": {
+    "ascii": "[Org]\n      site\n`code'\n      thing\n\n\n[Org] <https://orgmode.org>\n",
+    "latin1": "[Org]\n      site\n`code'\n      thing\n\n\n[Org] <https://orgmode.org>\n",
+    "utf-8": "[Org]\n      site\n`code'\n      thing\n\n\n[Org] <https://orgmode.org>\n"
+  },
+  "deeply nested mixed lists": {
+    "ascii": "1. one\n   - a\n     [ ] x[ ] \n           y\n   - b\n2. two\n",
+    "latin1": "1. one\n   - a\n     [ ] x[ ] \n           y\n   - b\n2. two\n",
+    "utf-8": "1. one\n   • a\n     ☐ x☐ \n           y\n   • b\n2. two\n"
+  },
+  "table inside list": {
+    "ascii": "- item\n   a  b \n  ------\n   1  2\n",
+    "latin1": "- item\n   a  b \n  ------\n   1  2\n",
+    "utf-8": "• item\n  ━━━━━━\n   a  b \n  ──────\n   1  2 \n  ━━━━━━\n"
+  },
+  "paragraph ending with link break": {
+    "ascii": "Text <https://orgmode.org> next line.\n",
+    "latin1": "Text <https://orgmode.org> next line.\n",
+    "utf-8": "Text <https://orgmode.org> next line.\n"
+  },
+  "two tables with captions": {
+    "ascii": " a \nTable 1: First\n\n b \nTable 2: Second\n\n c \n",
+    "latin1": " a \nTable 1: First\n\n b \nTable 2: Second\n\n c \n",
+    "utf-8": "━━━\n a \n━━━\nTable 1: First\n\n━━━\n b \n━━━\nTable 2: Second\n\n━━━\n c \n━━━\n"
+  },
+  "short caption": {
+    "ascii": " a \nTable 1: Long caption\n",
+    "latin1": " a \nTable 1: Long caption\n",
+    "utf-8": "━━━\n a \n━━━\nTable 1: Long caption\n"
+  },
+  "multiple caption lines": {
+    "ascii": "<file:a.png>\n",
+    "latin1": "<file:a.png>\n",
+    "utf-8": "<file:a.png>\n"
+  },
+  "verse with indentation and blank lines": {
+    "ascii": "      First\n        Second\n\n      Third \n      Fourth\n",
+    "latin1": "      First\n        Second\n\n      Third \n      Fourth\n",
+    "utf-8": "      First\n        Second\n\n      Third \n      Fourth\n"
+  },
+  "quote with nested list and src": {
+    "ascii": "      - a\n      - b\n\n      ,----\n      | ls\n      `----\n",
+    "latin1": "      - a\n      - b\n\n      ,----\n      | ls\n      `----\n",
+    "utf-8": "      • a\n      • b\n\n      ┌────\n      │ ls\n      └────\n"
+  },
+  "nested blocks": {
+    "ascii": "                                 Inner\n",
+    "latin1": "                                 Inner\n",
+    "utf-8": "                                 Inner\n"
+  },
+  "footnote in heading and table": {
+    "ascii": "1 Head[1]\n=========\n\n   cell[2] \n\n\n\nFootnotes\n_________\n\n[1] One.\n\n[2] Two.\n",
+    "latin1": "1 Head[1]\n=========\n\n   cell[2] \n\n\n\nFootnotes\n_________\n\n[1] One.\n\n[2] Two.\n",
+    "utf-8": "1 Head[1]\n═════════\n\n  ━━━━━━━━━\n   cell[2] \n  ━━━━━━━━━\n\n\n\nFootnotes\n─────────\n\n[1] One.\n\n[2] Two.\n"
+  },
+  "footnote definition with block": {
+    "ascii": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] Intro\n,----\n| ls\n`----\n",
+    "latin1": "Text[1].\n\n\n\nFootnotes\n_________\n\n[1] Intro\n,----\n| ls\n`----\n",
+    "utf-8": "Text[1].\n\n\n\nFootnotes\n─────────\n\n[1] Intro\n┌────\n│ ls\n└────\n"
+  },
+  "anonymous footnotes numbering": {
+    "ascii": "A[1] B[2] C[3] D[3].\n\n\n\nFootnotes\n_________\n\n[1] first\n\n[2] second\n\n[3] third\n",
+    "latin1": "A[1] B[2] C[3] D[3].\n\n\n\nFootnotes\n_________\n\n[1] first\n\n[2] second\n\n[3] third\n",
+    "utf-8": "A[1] B[2] C[3] D[3].\n\n\n\nFootnotes\n─────────\n\n[1] first\n\n[2] second\n\n[3] third\n"
+  },
+  "link to heading with todo and tags": {
+    "error": "Org export aborted.  Unable to resolve link: \"*TODO Target heading\"\nSee ‘org-export-with-broken-links’"
+  },
+  "radio target with markup": {
+    "ascii": "*bold* radio and later *bold* radio.\n",
+    "latin1": "*bold* radio and later *bold* radio.\n",
+    "utf-8": "*bold* radio and later *bold* radio.\n"
+  },
+  "plain link edge characters": {
+    "ascii": "(see <https://example.com/a_(b)>) and <https://example.com/x>, then\n<https://a.b/c d>.\n",
+    "latin1": "(see <https://example.com/a_(b)>) and <https://example.com/x>, then\n<https://a.b/c d>.\n",
+    "utf-8": "(see <https://example.com/a_(b)>) and <https://example.com/x>, then\n<https://a.b/c d>.\n"
+  },
+  "unknown link type": {
+    "error": "Org export aborted.  Unable to resolve link: \"foo:bar\"\nSee ‘org-export-with-broken-links’"
+  },
+  "link abbreviation": {
+    "ascii": "[repo] and <https://github.com/x>.\n\n\n[repo] <https://github.com/org/repo>\n",
+    "latin1": "[repo] and <https://github.com/x>.\n\n\n[repo] <https://github.com/org/repo>\n",
+    "utf-8": "[repo] and <https://github.com/x>.\n\n\n[repo] <https://github.com/org/repo>\n"
+  },
+  "relative file links": {
+    "ascii": "[up] and [sub].\n\n\n[up] <file:../up.org::#id>\n\n[sub] <file:sub/a.org>\n",
+    "latin1": "[up] and [sub].\n\n\n[up] <file:../up.org::#id>\n\n[sub] <file:sub/a.org>\n",
+    "utf-8": "[up] and [sub].\n\n\n[up] <file:../up.org::#id>\n\n[sub] <file:sub/a.org>\n"
+  },
+  "attach and shell links": {
+    "ascii": "[run] [eval] [help].\n\n\n[run] <shell:ls>\n\n[eval] <elisp:(message \"x\")>\n\n[help] <help:org-mode>\n",
+    "latin1": "[run] [eval] [help].\n\n\n[run] <shell:ls>\n\n[eval] <elisp:(message \"x\")>\n\n[help] <help:org-mode>\n",
+    "utf-8": "[run] [eval] [help].\n\n\n[run] <shell:ls>\n\n[eval] <elisp:(message \"x\")>\n\n[help] <help:org-mode>\n"
+  },
+  "entity forms": {
+    "ascii": "Alphabeta alpha- \\alphabet \\{ \\% [therefore].\n",
+    "latin1": "Alphabeta    alpha- \\alphabet \\{ \\% [therefore].\n",
+    "utf-8": "Αβ    α- \\alphabet  \\{ \\% ∴.\n"
+  },
+  "subscript after entity and braces": {
+    "ascii": "alpha_i x_{a b} y^{(n)} z_{*} w^* v_-1 u_1.5 t_a,b.\n",
+    "latin1": "alpha_i x_{a b} y^{(n)} z_{*} w^* v_-1 u_1.5 t_a,b.\n",
+    "utf-8": "α_i x_{a b} y^{(n)} z_{*} w^* v_-1 u_1.5 t_a,b.\n"
+  },
+  "emphasis boundaries": {
+    "ascii": "*a*. (*b*) \"*c*\" '*d*' *e*f g*h* -*i*- {*j*} *k l* *m n*\n",
+    "latin1": "*a*. (*b*) \"*c*\" '*d*' *e*f g*h* -*i*- {*j*} *k l* *m n*\n",
+    "utf-8": "*a*. (*b*) \"*c*\" '*d*' *e*f g*h* -*i*- {*j*} *k l* *m n*\n"
+  },
+  "nested emphasis and verbatim markers": {
+    "ascii": "/italic with *bold* and `verb' and `code' inside/ and _+both+_.\n",
+    "latin1": "/italic with *bold* and `verb' and `code' inside/ and _+both+_.\n",
+    "utf-8": "/italic with *bold* and `verb' and `code' inside/ and _+both+_.\n"
+  },
+  "code spanning lines": {
+    "ascii": "A `code that spans' lines and `verb too'.\n",
+    "latin1": "A `code that spans' lines and `verb too'.\n",
+    "utf-8": "A `code that spans' lines and `verb too'.\n"
+  },
+  "empty document": {
+    "ascii": "",
+    "latin1": "",
+    "utf-8": ""
+  },
+  "only keywords": {
+    "ascii": "",
+    "latin1": "",
+    "utf-8": ""
+  },
+  "blank lines only": {
+    "ascii": "",
+    "latin1": "",
+    "utf-8": ""
+  },
+  "heading only": {
+    "ascii": "1 Heading\n=========\n",
+    "latin1": "1 Heading\n=========\n",
+    "utf-8": "1 Heading\n═════════\n"
+  },
+  "trailing blank lines": {
+    "ascii": "Text.\n",
+    "latin1": "Text.\n",
+    "utf-8": "Text.\n"
+  },
+  "windows style content": {
+    "ascii": "Line one line two with trailing spaces\n",
+    "latin1": "Line one line two with trailing spaces\n",
+    "utf-8": "Line one line two with trailing spaces\n"
+  },
+  "tabs": {
+    "ascii": "Tabbed paragraph\n- item with tab\n a\tb  c \n",
+    "latin1": "Tabbed paragraph\n- item with tab\n a\tb  c \n",
+    "utf-8": "Tabbed paragraph\n• item with tab\n━━━━━━━━━━━━━━━\n a\tb  c \n━━━━━━━━━━━━━━━\n"
+  },
+  "long ordered list alphabetical": {
+    "ascii": "a. one b. two\n",
+    "latin1": "a. one b. two\n",
+    "utf-8": "a. one b. two\n"
+  },
+  "ordered list parens": {
+    "ascii": "1) one\n2) two\n   1) nested\n",
+    "latin1": "1) one\n2) two\n   1) nested\n",
+    "utf-8": "1) one\n2) two\n   1) nested\n"
+  },
+  "fixed width then example": {
+    "ascii": ",----\n| one\n`----\n\n,----\n| two\n`----\n,----\n| three\n`----\n",
+    "latin1": ",----\n| one\n`----\n\n,----\n| two\n`----\n,----\n| three\n`----\n",
+    "utf-8": "┌────\n│ one\n└────\n\n┌────\n│ two\n└────\n┌────\n│ three\n└────\n"
+  },
+  "latex with special characters": {
+    "ascii": "$a<b$ & \\(x>y\\) and $1 and $2.\n",
+    "latin1": "$a<b$ & \\(x>y\\) and $1 and $2.\n",
+    "utf-8": "$a<b$ & \\(x>y\\) and $1 and $2.\n"
+  },
+  "src with html special chars and tabs": {
+    "ascii": ",----\n| <div class=\"a\">\t&amp;</div>\n`----\n",
+    "latin1": ",----\n| <div class=\"a\">\t&amp;</div>\n`----\n",
+    "utf-8": "┌────\n│ <div class=\"a\">\t&amp;</div>\n└────\n"
+  },
+  "example with trailing blank lines": {
+    "ascii": ",----\n| one\n| \n`----\n",
+    "latin1": ",----\n| one\n| \n`----\n",
+    "utf-8": "┌────\n│ one\n│ \n└────\n"
+  },
+  "src block blank lines numbering": {
+    "ascii": ",----\n| 1  a\n| 2  \n| 3  b\n`----\n",
+    "latin1": ",----\n| 1  a\n| 2  \n| 3  b\n`----\n",
+    "utf-8": "┌────\n│ 1  a\n│ 2  \n│ 3  b\n└────\n"
+  },
+  "headline with only tags": {
+    "ascii": "1                                                                  :tag:\n==\n\n\n2 TODO \n=======\n",
+    "latin1": "1                                                                  :tag:\n==\n\n\n2 TODO \n=======\n",
+    "utf-8": "1                                                                  :tag:\n══\n\n\n2 TODO \n═══════\n"
+  },
+  "inlinetask like deep heading": {
+    "ascii": "1 Deep\n======\n\n  Text.\n",
+    "latin1": "1 Deep\n======\n\n  Text.\n",
+    "utf-8": "1 Deep\n══════\n\n  Text.\n"
+  },
+  "timestamp with time range and repeater": {
+    "ascii": "<2026-03-04 Wed 10:00-11:00 +1w> and <2026-03-04 Wed 10:00>--<2026-03-04\nWed 11:00>.\n",
+    "latin1": "<2026-03-04 Wed 10:00-11:00 +1w> and <2026-03-04 Wed 10:00>--<2026-03-04\nWed 11:00>.\n",
+    "utf-8": "<2026-03-04 Wed 10:00-11:00 +1w> and <2026-03-04 Wed 10:00>–<2026-03-04\nWed 11:00>.\n"
+  },
+  "planning without options": {
+    "ascii": "1 Task\n======\n\n  Body.\n",
+    "latin1": "1 Task\n======\n\n  Body.\n",
+    "utf-8": "1 Task\n══════\n\n  Body.\n"
+  },
+  "property drawer hidden by default": {
+    "ascii": "1 Task\n======\n\n  Body.\n",
+    "latin1": "1 Task\n======\n\n  Body.\n",
+    "utf-8": "1 Task\n══════\n\n  Body.\n"
+  },
+  "document property drawer": {
+    "ascii": "A: 1\nText.\n",
+    "latin1": "A: 1\nText.\n",
+    "utf-8": "A: 1\nText.\n"
+  },
+  "html head not in body": {
+    "ascii": "",
+    "latin1": "",
+    "utf-8": ""
+  },
+  "toc keyword tables and listings": {
+    "ascii": "List of Tables\n______________\n\nTable 1: T\nList of Listings\n________________\n a \nTable 1: T\n",
+    "latin1": "List of Tables\n______________\n\nTable 1: T\nList of Listings\n________________\n a \nTable 1: T\n",
+    "utf-8": "List of Tables\n──────────────\n\nTable 1: T\nList of Listings\n────────────────\n━━━\n a \n━━━\nTable 1: T\n"
+  },
+  "center and quote in list item": {
+    "ascii": "- item\n                                    c\n",
+    "latin1": "- item\n                                    c\n",
+    "utf-8": "• item\n                                    c\n"
+  },
+  "keyword macros in options": {
+    "ascii": "A & B\n",
+    "latin1": "A & B\n",
+    "utf-8": "A & B\n"
+  },
+  "select tags keyword": {
+    "ascii": "1 A                                                               :keep:\n===\n",
+    "latin1": "1 A                                                               :keep:\n===\n",
+    "utf-8": "1 A                                                               :keep:\n═══\n"
+  },
+  "exclude wins over select": {
+    "ascii": "1 B                                                             :export:\n===\n",
+    "latin1": "1 B                                                             :export:\n===\n",
+    "utf-8": "1 B                                                             :export:\n═══\n"
+  },
+  "tag inheritance for select": {
+    "ascii": "1 A\n===\n",
+    "latin1": "1 A\n===\n",
+    "utf-8": "1 A\n═══\n"
+  },
+  "noexport child of selected": {
+    "ascii": "1 A                                                             :export:\n===\n\n1.1 C\n~~~~~\n",
+    "latin1": "1 A                                                             :export:\n===\n\n1.1 C\n~~~~~\n",
+    "utf-8": "1 A                                                             :export:\n═══\n\n1.1 C\n─────\n"
+  },
+  "todo keyword with fast key and done class": {
+    "ascii": "1 OPEN Item\n===========\n\n\n2 CLOSED Item\n=============\n",
+    "latin1": "1 OPEN Item\n===========\n\n\n2 CLOSED Item\n=============\n",
+    "utf-8": "1 OPEN Item\n═══════════\n\n\n2 CLOSED Item\n═════════════\n"
+  },
+  "priority off by default": {
+    "ascii": "1 Heading\n=========\n",
+    "latin1": "1 Heading\n=========\n",
+    "utf-8": "1 Heading\n═════════\n"
+  },
+  "entities in headings and toc": {
+    "ascii": "1 alpha & betas\n===============\n",
+    "latin1": "1 alpha & betas\n===============\n",
+    "utf-8": "1 α & βs\n════════\n"
+  },
+  "star not at heading": {
+    "ascii": "* not a heading\n*not either\n",
+    "latin1": "* not a heading\n*not either\n",
+    "utf-8": "‣ not a heading\n*not either\n"
+  },
+  "line break at paragraph end": {
+    "ascii": "Text\n",
+    "latin1": "Text\n",
+    "utf-8": "Text\n"
+  },
+  "footnote reference at start": {
+    "ascii": "",
+    "latin1": "",
+    "utf-8": ""
+  },
+  "footnote only definitions": {
+    "ascii": "Text.\n",
+    "latin1": "Text.\n",
+    "utf-8": "Text.\n"
+  },
+  "description item with double colons": {
+    "ascii": "a :: b\n      c\n\n      ::\n",
+    "latin1": "a :: b\n      c\n\n      ::\n",
+    "utf-8": "a :: b\n      c\n\n      ::\n"
+  },
+  "literal examples in items": {
+    "ascii": "- one\n  ,----\n  | fixed\n  `----\n- two\n",
+    "latin1": "- one\n  ,----\n  | fixed\n  `----\n- two\n",
+    "utf-8": "• one\n  ┌────\n  │ fixed\n  └────\n• two\n"
+  },
+  "strike and underline nesting": {
+    "ascii": "+struck _under_ *bold*+ plain.\n",
+    "latin1": "+struck _under_ *bold*+ plain.\n",
+    "utf-8": "+struck _under_ *bold*+ plain.\n"
+  },
+  "url with ampersand in text and description": {
+    "ascii": "[A & B] <https://example.com/?a=1&b=2>\n\n\n[A & B] <https://example.com/?a=1&b=2>\n",
+    "latin1": "[A & B] <https://example.com/?a=1&b=2>\n\n\n[A & B] <https://example.com/?a=1&b=2>\n",
+    "utf-8": "[A & B] <https://example.com/?a=1&b=2>\n\n\n[A & B] <https://example.com/?a=1&b=2>\n"
+  },
+  "image with link description image": {
+    "ascii": "[file:thumb.png]\n\n\n[file:thumb.png] <file:big.png>\n",
+    "latin1": "[file:thumb.png]\n\n\n[file:thumb.png] <file:big.png>\n",
+    "utf-8": "[file:thumb.png]\n\n\n[file:thumb.png] <file:big.png>\n"
+  },
+  "svg and attributes": {
+    "ascii": "<file:pic.svg>\n",
+    "latin1": "<file:pic.svg>\n",
+    "utf-8": "<file:pic.svg>\n"
+  },
+  "image link in heading": {
+    "ascii": "1 Head <file:a.png>\n===================\n",
+    "latin1": "1 Head <file:a.png>\n===================\n",
+    "utf-8": "1 Head <file:a.png>\n═══════════════════\n"
+  },
+  "mixed attr lines": {
+    "ascii": "<file:a.png>\n",
+    "latin1": "<file:a.png>\n",
+    "utf-8": "<file:a.png>\n"
+  },
+  "table header only": {
+    "ascii": " a  b \n------\n",
+    "latin1": " a  b \n------\n",
+    "utf-8": "━━━━━━\n a  b \n━━━━━━\n"
+  },
+  "table with only rules": {
+    "ascii": "",
+    "latin1": "",
+    "utf-8": ""
+  },
+  "table uneven rows": {
+    "ascii": " a  b  c \n d \n",
+    "latin1": " a  b  c \n d \n",
+    "utf-8": "━━━━━━━━━\n a  b  c \n d \n━━━\n"
+  },
+  "table column group alignment mix": {
+    "ascii": " N | Name  Val |\n---+-----------+\n 1 | x     2.5 |\n",
+    "latin1": " N | Name  Val |\n---+-----------+\n 1 | x     2.5 |\n",
+    "utf-8": "━━━┯━━━━━━━━━━━┑\n N │ Name  Val │\n───┼───────────┤\n 1 │ x     2.5 │\n━━━┷━━━━━━━━━━━┙\n"
+  },
+  "table formula line": {
+    "ascii": " 1  2 \n",
+    "latin1": " 1  2 \n",
+    "utf-8": "━━━━━━\n 1  2 \n━━━━━━\n"
+  },
+  "subtree at first heading": {
+    "ascii": "Body.\n\n\n1 Child\n=======\n",
+    "latin1": "Body.\n\n\n1 Child\n=======\n",
+    "utf-8": "Body.\n\n\n1 Child\n═══════\n"
+  },
+  "subtree with tags and select": {
+    "ascii": "Text.\n",
+    "latin1": "Text.\n",
+    "utf-8": "Text.\n"
+  },
+  "subtree export_file_name ignored": {
+    "ascii": "                             _____________\n\n                                 CUSTOM\n\n                              Test Author\n                             _____________\n\n\nTable of Contents\n_________________\n\n\n\n\nText.\n",
+    "latin1": "                             _____________\n\n                                 CUSTOM\n\n                              Test Author\n                             _____________\n\n\nTable of Contents\n_________________\n\n\n\n\nText.\n",
+    "utf-8": "                             ━━━━━━━━━━━━━\n                                 CUSTOM\n\n                              Test Author\n                             ━━━━━━━━━━━━━\n\n\nTable of Contents\n─────────────────\n\n\n\n\nText.\n"
+  },
+  "smart quotes nested": {
+    "ascii": "She said \"it's a 'nested' quote\" and 'not nested' here. \"Don't 'stop'.\"\n",
+    "latin1": "She said \"it's a 'nested' quote\" and 'not nested' here. \"Don't 'stop'.\"\n",
+    "utf-8": "She said “it’s a ‘nested’ quote” and ’not nested’ here. “Don’t ‘stop’.”\n"
+  },
+  "smart quotes across markup": {
+    "ascii": "A \"quote with *bold* inside\" and \"'/italic/' start\" and \"end `code''s\"\nand \"a 'b'\".\n",
+    "latin1": "A \"quote with *bold* inside\" and \"'/italic/' start\" and \"end `code''s\"\nand \"a 'b'\".\n",
+    "utf-8": "A “quote with *bold* inside” and “‘/italic/’ start” and “end `code'’s”\nand “a ‘b’”.\n"
+  },
+  "smart quotes unbalanced": {
+    "ascii": "An \"unbalanced quote with 'inner' text.\n\nBalanced \"one\" then \"open 'x y.\n",
+    "latin1": "An \"unbalanced quote with 'inner' text.\n\nBalanced \"one\" then \"open 'x y.\n",
+    "utf-8": "An \"unbalanced quote with ’inner’ text.\n\nBalanced “one” then \"open ’x y.\n"
+  },
+  "smart quotes french": {
+    "ascii": "Il dit \"bonjour 'toi'\" et l'ami.\n",
+    "latin1": "Il dit \"bonjour 'toi'\" et l'ami.\n",
+    "utf-8": "Il dit « bonjour “toi” » et l’ami.\n"
+  },
+  "smart quotes unknown language": {
+    "ascii": "A \"quote\" and it's.\n",
+    "latin1": "A \"quote\" and it's.\n",
+    "utf-8": "A \"quote\" and it's.\n"
+  },
+  "smart quotes in heading and list": {
+    "ascii": "1 A \"quoted\" heading\n====================\n\n  item \"one\"\n        desc 'two'\n   \"cell\" \n",
+    "latin1": "1 A \"quoted\" heading\n====================\n\n  item \"one\"\n        desc 'two'\n   \"cell\" \n",
+    "utf-8": "1 A “quoted” heading\n════════════════════\n\n  item “one”\n        desc ’two’\n  ━━━━━━━━\n   “cell” \n  ━━━━━━━━\n"
+  },
+  "smart quotes with special characters": {
+    "ascii": "\"<tag> & 'x'\" and 5' 6\" tall and \"a\"-\"b\" (\"c\") 'tis \"'tis\".\n",
+    "latin1": "\"<tag> & 'x'\" and 5' 6\" tall and \"a\"-\"b\" (\"c\") 'tis \"'tis\".\n",
+    "utf-8": "“<tag> & ‘x’” and 5’ 6“ tall and ”a“-”b“ (”c“) ’tis ”’tis\".\n"
+  },
+  "toc with a target": {
+    "ascii": ".. 1. One one\n.. 1. Two one\n\n\n1 One\n=====\n\n1.1 One one\n~~~~~~~~~~~\n\n1.1.1 Deep\n----------\n\n\n2 Two\n=====\n\n2.1 Two one\n~~~~~~~~~~~\n",
+    "latin1": ".. 1. One one\n.. 1. Two one\n\n\n1 One\n=====\n\n1.1 One one\n~~~~~~~~~~~\n\n1.1.1 Deep\n----------\n\n\n2 Two\n=====\n\n2.1 Two one\n~~~~~~~~~~~\n",
+    "utf-8": ".. 1. One one\n.. 1. Two one\n\n\n1 One\n═════\n\n1.1 One one\n───────────\n\n1.1.1 Deep\n╌╌╌╌╌╌╌╌╌╌\n\n\n2 Two\n═════\n\n2.1 Two one\n───────────\n"
+  },
+  "toc with an unknown target": {
+    "error": "Unable to resolve link; aborting: \"*Nowhere\""
+  },
+  "toc with an unknown target where broken links are marked": {
+    "error": "Unable to resolve link; aborting: \"nowhere\""
+  },
+  "toc with the name of a table as its target": {
+    "ascii": "1 One\n=====\n\n1.1 Two\n~~~~~~~\n\n   a \n\n\n1.1.1 Three\n-----------\n\n\n2 Four\n======\n\n  ..... 1. Three\n",
+    "latin1": "1 One\n=====\n\n1.1 Two\n~~~~~~~\n\n   a \n\n\n1.1.1 Three\n-----------\n\n\n2 Four\n======\n\n  ..... 1. Three\n",
+    "utf-8": "1 One\n═════\n\n1.1 Two\n───────\n\n  ━━━\n   a \n  ━━━\n\n\n1.1.1 Three\n╌╌╌╌╌╌╌╌╌╌╌\n\n\n2 Four\n══════\n\n  ..... 1. Three\n"
+  },
+  "paths from the root and from home": {
+    "ascii": "<file:~/x.txt> [notes] <~/a/../b.org> <file:/abs/./c//d.txt>\n<file:/abs/..> <file:~> <file:~/pic.png> <file:/a/../pic.png>\n<file:../up.txt>\n\n\n[notes] <file:~/notes.org>\n",
+    "latin1": "<file:~/x.txt> [notes] <~/a/../b.org> <file:/abs/./c//d.txt>\n<file:/abs/..> <file:~> <file:~/pic.png> <file:/a/../pic.png>\n<file:../up.txt>\n\n\n[notes] <file:~/notes.org>\n",
+    "utf-8": "<file:~/x.txt> [notes] <~/a/../b.org> <file:/abs/./c//d.txt>\n<file:/abs/..> <file:~> <file:~/pic.png> <file:/a/../pic.png>\n<file:../up.txt>\n\n\n[notes] <file:~/notes.org>\n"
+  },
+  "short captions in the lists": {
+    "ascii": "List of Tables\n______________\n\nTable 1: short *table*\nTable 2: No short one\nList of Listings\n________________\n\nListing 1: short\n\n a \nTable 1: A long table caption\n\n b \nTable 2: No short one\n\n,----\n| ls\n`----\nListing 1: A long listing caption\n",
+    "latin1": "List of Tables\n______________\n\nTable 1: short *table*\nTable 2: No short one\nList of Listings\n________________\n\nListing 1: short\n\n a \nTable 1: A long table caption\n\n b \nTable 2: No short one\n\n,----\n| ls\n`----\nListing 1: A long listing caption\n",
+    "utf-8": "List of Tables\n──────────────\n\nTable 1: short *table*\nTable 2: No short one\nList of Listings\n────────────────\n\nListing 1: short\n\n━━━\n a \n━━━\nTable 1: A long table caption\n\n━━━\n b \n━━━\nTable 2: No short one\n\n┌────\n│ ls\n└────\nListing 1: A long listing caption\n"
+  },
+  "properties without a value": {
+    "ascii": "1 One\n=====\n\n  EMPTY: \n  FULL: x\n  Text\n",
+    "latin1": "1 One\n=====\n\n  EMPTY: \n  FULL: x\n  Text\n",
+    "utf-8": "1 One\n═════\n\n  EMPTY: \n  FULL: x\n  Text\n"
+  }
+}

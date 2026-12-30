@@ -131,7 +131,21 @@ export const cellAlignment = (cell: ExportNode, info: Info): Alignment => {
   return alignment;
 };
 
-type Border = "top" | "above" | "bottom" | "below" | "left" | "right";
+/** `org-export-table-cell-width`: the width the last cookie of the column asks for. */
+export const cellWidthCookie = (cell: ExportNode): number | null => {
+  const row = cell.parent as ExportNode;
+  const table = row.parent as ExportNode;
+  const column = row.children.indexOf(cell);
+  return table.children
+    .filter(isSpecialRow)
+    .map((special) => WIDTH_COOKIE.exec(cellText(special.children[column]) ?? "")?.[2])
+    .reduce<number | null>(
+      (width, digits) => (digits === undefined ? width : Number(digits)),
+      null,
+    );
+};
+
+export type Border = "top" | "above" | "bottom" | "below" | "left" | "right";
 
 /**
  * The border on one side of a row: `far` when only rules and special rows
