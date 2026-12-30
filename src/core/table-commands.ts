@@ -489,7 +489,15 @@ const afterFormulas =
 
 export const alignTable = tableCommand(align);
 /** C-c C-c in a table: aligns it, after the formulas of a line marked for them. */
-export const alignTableAfterFormulas = afterFormulas(align);
+export const alignTableAfterFormulas = afterFormulas((state) => {
+  const aligned = align(state);
+  const { line, column } = aligned.point;
+  const text = lineAtPoint(aligned);
+  // Inside a rule Org comes back no further than its first bar.
+  const pastLastBar = lineAtPoint(state).slice(state.point.column).trim() === "";
+  if (DATA_LINE.test(text) || pastLastBar) return aligned;
+  return { ...aligned, point: { line, column: Math.min(column, text.indexOf("|") + 1) } };
+});
 export const nextTableField = afterFormulas(nextField);
 export const previousTableField = afterFormulas(previousField);
 export const nextTableRow = afterFormulas(nextRow);

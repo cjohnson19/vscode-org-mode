@@ -580,6 +580,28 @@ export const applyFormulaLine: CoreCommand = (ctx) => {
   return { changes, ...(message === undefined ? {} : { message }) };
 };
 
+const PLOT_LINE = /^[ \t]*#\+plot:/i;
+
+/**
+ * C-c C-c at the very start of a table, or on a `#+NAME:` line or its like
+ * above one. There the table itself is at the cursor, not one of its lines,
+ * and Org recalculates all of it. Undefined when it has no formulas.
+ */
+export const recalculateTableFromStart: CoreCommand = (ctx) => {
+  const { src, tree, cursor } = ctx;
+  const line = lineAt(src, cursor);
+  const table = elementPathAt(src, tree, cursor).find(
+    (element) => element.type === "table" && element.tableType === "org",
+  );
+  if (table === undefined || PLOT_LINE.test(src.lines[line])) return undefined;
+  const first = lineAt(src, table.postAffiliated);
+  const atStart = line < first || cursor === src.starts[first];
+  const block = atStart ? orgTableAt(ctx, first) : undefined;
+  if (block === undefined || formulaLineOf(ctx, block) === undefined) return undefined;
+  const result = recalculateTable({ ...ctx, cursor: src.starts[first] });
+  return result && { ...result, cursor: undefined };
+};
+
 /** The Org tables of the text, by their first lines. */
 const tablesOf = (ctx: CommandContext): Block[] =>
   ctx.src.lines
@@ -681,7 +703,7 @@ const alignedEdit = (
       .filter((change) => change.start !== change.end || change.text !== ""),
     cursor: replaced
       ? text(0, at + 1).length
-      : text(0, at).length + columnAfter(src.lines[at], lines[at], column),
+      : text(0, at).length + columnAfter(src.lines[at] ?? "", lines[at] ?? "", column),
     ...(message === undefined ? {} : { message }),
   };
 };

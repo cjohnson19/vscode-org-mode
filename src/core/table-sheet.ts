@@ -43,10 +43,12 @@ export const markOf = (row: Row): string => row?.[0] ?? "";
 
 const columnNames = (rows: Row[]): Map<string, number> => {
   const names = rows.find((row) => markOf(row) === "!") ?? [];
+  // Two columns of one name: the name is the first one's.
   return withEntries(
     names
       .map((name, index): [string, number] => [name, index + 1])
-      .filter(([name], index) => index > 0 && isName(name)),
+      .filter(([name], index) => index > 0 && isName(name))
+      .reverse(),
   );
 };
 

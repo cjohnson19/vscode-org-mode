@@ -41,7 +41,7 @@ import {
   moveTableRowDown,
   moveTableRowUp,
 } from "./table-commands";
-import { applyFormulaLine } from "./table-recalc";
+import { applyFormulaLine, recalculateTableFromStart } from "./table-recalc";
 import { tableAt } from "./table-state";
 import {
   normalizeTimestamp,
@@ -186,7 +186,9 @@ export const shiftRight: CoreCommand = firstOf(
 export const ctrlCCtrlCInText: CoreCommand = firstOf(
   applyFormulaLine,
   normalizeTimestamp,
-  updateStatisticsAtCookie,
+  // Org knows no cookies in a table field: C-c C-c there is for the table.
+  (ctx) => (tableAt(ctx) ? undefined : updateStatisticsAtCookie(ctx)),
+  recalculateTableFromStart,
   alignTableAfterFormulas,
 );
 
