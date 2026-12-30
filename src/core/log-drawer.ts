@@ -200,7 +200,12 @@ const underHeading = (ctx: CommandContext, headline: Headline): LogSpot => {
     at: Math.max(src.starts[line], end),
     indent,
   });
-  if (logStatesOrderReversed(ctx)) return spot(first, metaDataColumn(src, headline));
+  if (logStatesOrderReversed(ctx)) {
+    // With only blanks left Org is at the start of the line the text ends
+    // in, which is a line of blanks when the text has no final newline.
+    const onLastLine = first === src.lines.length && !src.text.endsWith("\n");
+    return spot(onLastLine ? first - 1 : first, metaDataColumn(src, headline));
+  }
   const list = entryElements(headline).find(
     (element): element is PlainList =>
       element.type === "plain-list" && lineAt(src, element.begin) === first,

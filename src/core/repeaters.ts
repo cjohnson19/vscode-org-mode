@@ -192,8 +192,9 @@ export const stateAfterRepeat = (
 ): string | null => {
   const { todo } = ctx.settings;
   const setting = ctx.config.get<boolean | string>("todoRepeatToState", false);
+  // A property with no value still counts as set, and is no keyword.
   const wanted =
-    entryProperty(ctx, headline, "REPEAT_TO_STATE") ||
+    entryProperty(ctx, headline, "REPEAT_TO_STATE") ??
     (typeof setting === "string" ? setting : setting ? from : null);
   if (wanted && todo.all.includes(wanted)) return wanted;
   const sequence = todo.sequences.find(({ keywords }) =>

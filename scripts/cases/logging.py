@@ -259,4 +259,155 @@ for kind, (_, option) in PLANS.items():
     dated("region", region, kind, "2027-04-01", **{option: "time"})
     undated("region", region, kind, **{option: "time"})
 
+todo("multi-byte heading and body", ENTER + "* TODO Tâche 日本語 😀‸\ncorps é\n", "WAIT")
+todo("multi-byte note", BOTH + "* TODO Task‸\nbody\n", "WAIT", "日本語のメモ 😀\nzweite Zeile ü")
+todo("multi-byte keyword", "#+TODO: À_FAIRE(!) ATTENTE(!) | FAIT(!)\n* À_FAIRE Tâche‸\n", "ATTENTE")
+todo("wide keyword is padded by its width", "#+TODO: 待办(!) 等待(!) | 完成(!)\n* 待办 任务‸\n", "等待")
+todo("multi-byte text before the entry", "😀😀 intro é\n" + ENTER + "* TODO Task‸\nbody\n", "WAIT")
+add("multi-byte, in a drawer", "* Tâche‸ 😀\n", "ノート", drawer=True)
+
+todo("#+SEQ_TODO", "#+SEQ_TODO: A(a!) B(b@/!) | C(c@)\n* A Task‸\n", "B", "n")
+todo("#+TYP_TODO", "#+TYP_TODO: Fred(f!) Sara(s!) | DONE(d!)\n* Fred Task‸\n", "Sara")
+todo("note on leaving", "#+TODO: A(a/@) B | C\n* A Task‸\n", "B", "left")
+todo("time on entering and on leaving", "#+TODO: A(a!/!) B | C\n* B Task‸\n", "A")
+todo("note marker and closed", BOTH + "* TODO Task‸\nbody\n", "DONE", "n", done="time")
+todo("time marker over the done note", BOTH + "* TODO Task‸\nbody\n", "DROPPED", done="note")
+todo("marker without a key", "#+TODO: A B(@) | C\n* A Task‸\n", "B", "x")
+todo("key that is a digit", "#+TODO: A(1!) B(2!) | C(3)\n* A Task‸\n", "B")
+todo("marker in a second sequence", "#+TODO: A B(b!) | C(c!)\n#+TODO: X(x@) | Y\n* A Task‸\n", "X", "n")
+
+OLD = "- State \"WAIT\"       from \"TODO\"       [2027-01-04 Mon 10:00]"
+OLDER = "- State \"TODO\"       from              [2027-01-03 Sun 10:00]"
+CLOCKED = "CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00"
+MORE_SHAPES = [
+    ("clock under the heading", f"* TODO Task‸\n{CLOCKED}\nbody\n", {}),
+    ("indented clock under the heading", f"* TODO Task‸\n  {CLOCKED}\n  body\n", {}),
+    ("drawer after the body", "* TODO Task‸\nbody\n:LOGBOOK:\n- old\n:END:\nmore\n", {"drawer": True}),
+    ("drawer in lower case", "* TODO Task‸\n:logbook:\n- old\n:end:\n", {"drawer": True}),
+    ("drawer with a clock and a note, oldest first", f"* TODO Task‸\n:LOGBOOK:\n{CLOCKED}\n- old\n:END:\n", {"drawer": True, "reversed": False}),
+    ("another drawer first", "* TODO Task‸\n:NOTES:\nx\n:END:\nbody\n", {}),
+    ("another drawer first, into a drawer", "* TODO Task‸\n:NOTES:\nx\n:END:\nbody\n", {"drawer": True}),
+    ("table first", "* TODO Task‸\n| a | b |\n", {}),
+    ("indented table first", "* TODO Task‸\n  | a | b |\n", {}),
+    ("block first", "* TODO Task‸\n#+begin_src sh\necho\n#+end_src\n", {}),
+    ("indented block first", "* TODO Task‸\n   #+begin_src sh\n   echo\n   #+end_src\n", {}),
+    ("state notes between other items, oldest first", f"* TODO Task‸\n{OLD}\n- other item\n{OLDER}\nbody\n", {"reversed": False}),
+    ("state note with a list in it, oldest first", f"* TODO Task‸\n{OLD} \\\\\n  why\n  - sub\n  - sub2\n{OLDER}\n\nbody\n", {"reversed": False}),
+    ("indented state notes, oldest first", f"* TODO Task‸\n   {OLD}\n   {OLDER}\n", {"reversed": False}),
+    ("state notes, a blank line and a list, oldest first", f"* TODO Task‸\n{OLD}\n\n- separate\n", {"reversed": False}),
+    ("text before the state notes, oldest first", f"* TODO Task‸\npara\n{OLD}\n", {"reversed": False}),
+    ("numbered list first", "* TODO Task‸\n1. one\n2. two\n", {}),
+    ("numbered list first, oldest first", "* TODO Task‸\n1. one\n2. two\n", {"reversed": False}),
+    ("indented numbered list first", "* TODO Task‸\n   1. one\n   2. two\n", {}),
+    ("deep heading", "*** TODO Task‸\nbody\n", {}),
+    ("deep heading, drawer", "*** TODO Task‸\nbody\n", {"drawer": True}),
+    ("indented properties", "* TODO Task‸\n  :PROPERTIES:\n  :K: v\n  :END:\n  body\n", {}),
+    ("indented properties, drawer", "* TODO Task‸\n  :PROPERTIES:\n  :K: v\n  :END:\n  body\n", {"drawer": True}),
+    ("planning, a blank line and body", "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue>\n\nbody\n", {}),
+    ("last line of blanks", "* TODO Task‸\n   ", {}),
+    ("last line of blanks, drawer", "* TODO Task‸\n   ", {"drawer": True}),
+    ("last line of blanks, oldest first", "* TODO Task‸\n   ", {"reversed": False}),
+    ("fixed width first", "* TODO Task‸\n: fixed\n", {}),
+    ("comment first", "* TODO Task‸\n# comment\n", {}),
+    ("affiliated keyword first", "* TODO Task‸\n#+NAME: x\n| a |\n", {}),
+    ("child after a blank line, drawer", "* TODO Task‸\n\n** Child\n", {"drawer": True}),
+    ("body indented with a tab", "* TODO Task‸\n\tbody\n", {}),
+    ("text then an item, oldest first", "* TODO Task‸\n  body\n- item\n", {"reversed": False}),
+    ("cursor at the end of the body", "* TODO Task\nbody‸\n", {}),
+    ("cursor at the start of the body", "* TODO Task\n‸body\n", {}),
+    ("cursor at the start of the body, drawer", "* TODO Task\n‸body\n", {"drawer": True}),
+    ("cursor on a blank line", "* TODO Task\n‸\nbody\n", {}),
+    ("cursor at the end after a blank line", "* TODO Task\n\n‸", {}),
+    ("cursor on the empty last line", "* TODO Task\n‸", {}),
+    ("cursor on the empty last line, drawer", "* TODO Task\n‸", {"drawer": True}),
+    ("cursor in the drawer", "* TODO Task\n:LOGBOOK:\n‸- old\n:END:\n", {"drawer": True}),
+    ("cursor on the drawer's end, oldest first", "* TODO Task\n:LOGBOOK:\n- old\n‸:END:\n", {"drawer": True, "reversed": False}),
+]
+for label, text, options in MORE_SHAPES:
+    todo(f"shape: {label}", ENTER + text, "WAIT", **options)
+
+add("lines that look like headings and items", "* Task‸\n", "* star\n** two\n- item\n1. num")
+add("tabs", "* Task‸\n", "a\tb\n\tindented")
+add("spaces at the ends of lines", "* Task‸\n", "text   \nmore  ")
+add("only comment lines", "* Task‸\n", "# c1\n# c2\n")
+add("comment lines, blank lines and text", "* Task‸\n", "# c1\n\n\ntext")
+add("a hash without a space", "* Task‸\n", "#hashtag first\ntext")
+add("backslashes", "* Task‸\n", "a \\\\\nb")
+add("heading with a keyword, cookies and tags", "* TODO [#A] Task‸ [1/2] :tag:\nbody\n", "x")
+NOTED = "- Note taken on [2027-01-04 Mon 10:00] \\\\\n  old\n"
+add("above an earlier note", "* Task‸\n" + NOTED, "new")
+add("below an earlier note is not where it goes", "* Task‸\n" + NOTED, "new", reversed=False)
+add("after the state notes and before a note", f"* Task‸\n{OLD}\n" + NOTED, "new", reversed=False)
+add("in a child", "* Parent\nbody\n** Child‸\n", "x")
+add("under a very deep heading", "* Parent\n*************** TODO deep‸\n", "x")
+
+todo("#+STARTUP words in upper case", "#+startup: LOGDONE\n* TODO Task‸\n", "DONE")
+todo("a later #+STARTUP line wins", "#+STARTUP: logdone\n#+STARTUP: nologdone\n* TODO Task‸\n", "DONE")
+todo("#+STARTUP with several words", "#+STARTUP: overview lognotedone logdrawer nologstatesreversed\n* TODO Task‸\n:LOGBOOK:\n- old\n:END:\n", "DONE", "n")
+todo("#+STARTUP below the heading", "* TODO Task‸\n#+STARTUP: logdone\n", "DONE")
+todo("LOGGING in lower case", "* TODO Task‸\n:PROPERTIES:\n:logging: DONE(!)\n:END:\n")
+todo("LOGGING with nil and a marker", ENTER + "* TODO Task‸\n:PROPERTIES:\n:LOGGING: nil WAIT(!)\n:END:\n", "WAIT")
+todo("LOGGING without a value", ENTER + "* TODO Task‸\n:PROPERTIES:\n:LOGGING:\n:END:\n", "WAIT")
+todo("LOGGING of the entry over its parent's", ENTER + "* P\n" + LOCAL % "nil" + "** TODO Task‸\n" + LOCAL % "WAIT(@)", "WAIT", "n")
+todo("LOGGING+ adds to it", ENTER + "* TODO Task‸\n:PROPERTIES:\n:LOGGING: logdone\n:LOGGING+: DONE(@)\n:END:\n", "DONE", "n")
+todo("LOGGING with two words", "* TODO Task‸\n" + LOCAL % "logrepeat lognotedone", "DONE", "n")
+todo("closed removed and the way back logged", "#+TODO: TODO(!) | DONE\n* DONE Task‸\nCLOSED: [2026-12-01 Tue 08:00]\nbody\n", "TODO", done="time")
+todo("closed removed from a line with another date", "#+TODO: TODO(!) | DONE\n* DONE Task‸\nCLOSED: [2026-12-01 Tue 08:00] SCHEDULED: <2027-01-06 Wed>\nbody\n", "TODO", done="time")
+todo("closed before an indented date, state line in a drawer", ENTER + "* TODO Task‸\n  SCHEDULED: <2027-01-06 Wed>\n  body\n", "DONE", done="time", drawer=True)
+todo("closed and a state line, cursor at the start of the body", ENTER + "* TODO Task\n‸body\n", "DONE", done="time")
+todo("closed and a state line, cursor on the empty last line", ENTER + "* TODO Task\n‸", "DONE", done="time")
+todo("done note, cursor at the start of the body", "* TODO Task\n‸body\n", "DONE", "bye", done="note")
+
+forced("over a note marker", BOTH + "* TODO Task‸\n", "x")
+forced("empty note", "* TODO Task‸\n", "")
+forced("with the done note on", "* TODO Task‸\n", "x", done="note")
+forced("in a drawer", "* TODO Task‸\nbody\n", "x", drawer=True)
+forced("region", "⁁* TODO A\n* TODO B\n‸* C\n", "x")
+SETS = "#+TODO: TODO(!) | DONE(!)\n#+TODO: BUG(!) | FIXED(!)\n"
+action("previous set logs nothing", SETS + "* TODO Task‸\n", "'previousset", "previousset")
+action("none", ENTER + "* WAIT Task‸\n", "'none", "none")
+action("done", ENTER + "* WAIT Task‸\n", "'done", "done")
+action("by number", ENTER + "* TODO Task‸\n", "2", {"index": 2})
+action("done over an old closed stamp", ENTER + "* TODO Task‸\nCLOSED: [2026-12-01 Tue 08:00]\n", "'done", "done", done="time")
+
+clock_out("note and a state that asks for one", BOTH + RUNNING, "work", clock_out=True, clock_out_state="WAIT", drawer=True)
+clock_out("state note without a clock note", BOTH + RUNNING, "why", clock_out_state="WAIT", drawer=True)
+clock_out("multi-byte note", RUNNING.replace("Task", "Tâche 😀"), "日本 😀\nline", clock_out=True)
+clock_out("note under a loose clock before the body", "* Task‸\nCLOCK: [2027-01-05 Tue 08:00]\nbody\n", "work", clock_out=True)
+clock_out("note under a loose clock before a heading", "* Task‸\nCLOCK: [2027-01-05 Tue 08:00]\n* Next\n", "work", clock_out=True)
+clock_out("note, cursor after the clock", "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]\n‸:END:\n", "work", clock_out=True)
+clock_out("note, cursor on the clock", "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]‸\n:END:\n", "work", clock_out=True)
+clock_out("note, heading with cookies and tags", "* TODO [#B] Do [1/2] it‸ :x:y:\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]\n:END:\n", "work", clock_out=True)
+clock_out("note, commented heading", "* COMMENT Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 08:00]\n:END:\n", "work", clock_out=True)
+clock_out("note and a done state that logs", "#+TODO: TODO | DONE(d!)\n" + RUNNING, "work", clock_out=True, clock_out_state="DONE", drawer=True)
+clock_out("state logged, line removed", ENTER + "* TODO Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n", clock_out_state="WAIT", zero=True, drawer=True)
+clock_in("done state with closed", "* TODO Task‸\nbody\n", clock_state="DONE", done="time")
+clock_in("state note abandoned", BOTH + "* TODO Task‸\nbody\n", clock_state="WAIT")
+clock_in("both entries change state", ENTER + RUNNING.replace("‸", "") + "* TODO Other‸\n", running=True, clock_state="WAIT", clock_out_state="DONE", drawer=True)
+clock_in("clock note of the entry below, state logged here", ENTER + "* TODO Other‸\n" + RUNNING.replace("‸", ""), "work", running=True, clock_out=True, clock_state="WAIT")
+
+for kind, (_, option) in PLANS.items():
+    text = f"* TODO Task‸\n{kind}: <2027-03-10 Wed>\nbody\n"
+    both = text.replace(f"{kind}:", "DEADLINE: <2027-03-12 Fri> SCHEDULED:" if kind == "SCHEDULED" else "SCHEDULED: <2027-03-12 Fri> DEADLINE:")
+    dated("only the time changes", text.replace("Wed>", "Wed 10:00>"), kind, "2027-03-10 11:00", **{option: "time"})
+    dated("the time goes", text.replace("Wed>", "Wed 10:00>"), kind, "2027-03-10", **{option: "time"})
+    dated("old date with a warning", text.replace("Wed>", "Wed -2d>"), kind, "2027-04-01", **{option: "time"})
+    dated("old date with a repeater, note", text.replace("Wed>", "Wed ++1m>"), kind, "2027-04-01", "because", **{option: "note"})
+    dated("old date inactive", text.replace("<2027-03-10 Wed>", "[2027-03-10 Wed]"), kind, "2027-04-01", **{option: "time"})
+    dated("old date without a day name", text.replace(" Wed>", ">"), kind, "2027-04-01", **{option: "time"})
+    dated("multi-byte", text.replace("Task", "Tâche 😀"), kind, "2027-04-01", "ノート", **{option: "note"})
+    dated("cursor in the body", text.replace("‸", "").replace("body", "bo‸dy"), kind, "2027-04-01", **{option: "time"})
+    dated("cursor at the start of the date line", text.replace("‸", "").replace(f"\n{kind}", f"\n‸{kind}"), kind, "2027-04-01", **{option: "time"})
+    dated("cursor at the start of the body", text.replace("‸", "").replace("\nbody", "\n‸body"), kind, "2027-04-01", **{option: "time"})
+    dated("cursor at the start of the body, drawer", text.replace("‸", "").replace("\nbody", "\n‸body"), kind, "2027-04-01", drawer=True, **{option: "time"})
+    dated("below the state notes", text.replace("body", OLD + "\nbody"), kind, "2027-04-01", reversed=False, **{option: "time"})
+    dated("properties and a drawer", text.replace("body", ":PROPERTIES:\n:K: v\n:END:\n:LOGBOOK:\n- old\n:END:\nbody"), kind, "2027-04-01", drawer=True, **{option: "time"})
+    dated("three dates on the line", f"* DONE Task‸\nCLOSED: [2027-01-04 Mon 10:00] DEADLINE: <2027-03-12 Fri> SCHEDULED: <2027-03-10 Wed>\n", kind, "2027-04-01", **{option: "time"})
+    dated("body on the last line", text.rstrip("\n"), kind, "2027-04-01", **{option: "time"})
+    undated("the last line", text.replace("\nbody\n", ""), kind, **{option: "time"})
+    undated("the other date stays", both, kind, **{option: "time"})
+    undated("note in a drawer", text, kind, "gone", drawer=True, **{option: "note"})
+    undated("indented", text.replace(kind, f"  {kind}").replace("body", "  body"), kind, **{option: "time"})
+    undated("cursor at the start of the body", text.replace("‸", "").replace("\nbody", "\n‸body"), kind, **{option: "time"})
+
 json.dump(cases, sys.stdout, ensure_ascii=False, indent=1)

@@ -436,4 +436,83 @@ shift("in the total", "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11
 shift("not a clock line", "* Task\nSCHEDULED: <2027-01-04 Mon 1‸0:00>\n")
 shift("stamp in text", "* Task\nmet [2027-01-04 Mon 1‸0:00]--[2027-01-04 Mon 11:00]\n")
 
+clock_in("multi-byte heading", "* Tâche 😀 日本‸\ncorps é\n")
+clock_in("multi-byte text before", "😀 é\n* Tâche‸\n")
+clock_in("before a table", "* Task‸\n| a |\n")
+clock_in("before a block", "* Task‸\n#+begin_src sh\necho\n#+end_src\n")
+STATE_NOTE = "- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\n"
+clock_in("before state notes", "* Task‸\n" + STATE_NOTE + "body\n")
+clock_in("no drawer: before state notes", "* Task‸\n" + STATE_NOTE + "body\n", into=False)
+clock_in("wrap: clock after state notes", "* Task‸\n" + STATE_NOTE + C1 + "body\n")
+clock_in("no drawer: clock after state notes", "* Task‸\n" + STATE_NOTE + C1 + "body\n", into=False)
+clock_in("wrap: clock in a list item", "* Task‸\n- item\n  " + C1 + "body\n")
+clock_in("deep heading", "*** Task‸\nbody\n")
+clock_in("last line of blanks", "* Task‸\n   ")
+clock_in("blank lines to the end", "* Task‸\n\n\n")
+clock_in("from 2 clocks: drawer with notes only", "* Task‸\n:LOGBOOK:\n- note\n:END:\nbody\n", into=2)
+clock_in("from 2 clocks: one in the drawer, one loose", "* Task‸\n:LOGBOOK:\n" + C1 + ":END:\n" + C2 + "body\n", into=2)
+clock_in("drawer: after a loose clock", "* Task‸\n" + C1 + ":LOGBOOK:\n" + C2 + ":END:\nbody\n")
+clock_in("drawer: not closed", "* Task‸\n:LOGBOOK:\n" + C1 + "body\n")
+clock_in("drawer: its end on the last line", "* Task‸\n:LOGBOOK:\n" + C1 + ":END:")
+clock_in("heading without a title", "* ‸\n")
+clock_in("very deep heading", "* Task\n*************** inline‸\n*************** END\nbody\n")
+clock_in("property: in lower case", "* Task‸\n:PROPERTIES:\n:clock_into_drawer: nil\n:END:\nbody\n")
+clock_in("state: done with closed", KEYWORDS + "* TODO Task‸\nbody\n", in_state="DONE", log_done="time")
+clock_in("from 0 clocks: one", "* Task‸\n" + C1, into=0)
+
+clock_out("multi-byte", "* Tâche 😀‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\ncorps é\n")
+clock_out("indented with a tab", "* Task‸\n\tCLOCK: [2027-01-05 Tue 09:05]\n")
+clock_out("two open clocks", "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-05 Tue 08:05]\n")
+clock_out("a day exactly", "* Task‸\nCLOCK: [2027-01-04 Mon 10:15]\n")
+clock_out("over a thousand hours", "* Task‸\nCLOCK: [2026-11-01 Sun 08:00]\n")
+clock_out("zero: drawer kept for a note", "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:15]\n- note\n:END:\n", zero=True)
+clock_out("zero: indented drawer", "* Task‸\n  :LOGBOOK:\n  CLOCK: [2027-01-05 Tue 10:15]\n  :END:\n  body\n", zero=True)
+clock_out("zero: drawer on the last lines", "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:15]\n:END:", zero=True)
+clock_out("state: tags realigned", KEYWORDS + "* TODO Task‸ :a:b:\nCLOCK: [2027-01-05 Tue 09:05]\n", out_state="DONE")
+clock_out("cursor on the empty last line", "* Task\nCLOCK: [2027-01-05 Tue 09:05]\n‸")
+clock_out("cursor before the first heading", "‸intro\n* Task\nCLOCK: [2027-01-05 Tue 09:05]\n")
+cancel("multi-byte", "* Tâche 😀‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\ncorps é\n")
+cancel("drawer on the last lines", "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:")
+cancel("drawer kept for a note", "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n- note\n:END:\n")
+cancel("cursor on the empty last line", "* Task\nCLOCK: [2027-01-05 Tue 09:05]\n‸")
+interrupt("loose clocks wrapped below the stopped one", "* A\nCLOCK: [2027-01-05 Tue 09:05]\n" + C1 + "* B‸\n" + C2)
+interrupt("a child, from its body", RUNNING + "** Child\nte‸xt\n")
+interrupt("no time spent, entry after", "* A‸\n* B\nCLOCK: [2027-01-05 Tue 10:15]\n", zero=True)
+todo("no time spent, drawer kept, closed", "* TODO Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:15]\n" + C1 + ":END:\n", zero=True, log_done="time")
+update("multi-byte line before", "* Tâche 😀\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30] =>  1:00‸\n")
+update("active stamps", "* Task\nCLOCK: <2027-01-04 Mon 10:00>--<2027-01-04 Mon 11:30> =>  1:00‸\n")
+update("one dash", "* Task\nCLOCK: [2027-01-04 Mon 10:00]-[2027-01-04 Mon 11:30] =>  1:00‸\n")
+update("lower case", "* Task\nclock: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30] =>  1:00‸\n")
+update("no space after the colon", "* Task\nCLOCK:[2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30] =>  1:00‸\n")
+update("stamps with seconds", "* Task\nCLOCK: [2027-01-04 Mon 10:00:30]--[2027-01-04 Mon 11:30:10] =>  1:00‸\n")
+update("cursor at the start of the first line", "‸CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30] =>  1:00\n")
+update("over years", "* Task\nCLOCK: [2025-01-04 Sat 10:00]--[2027-01-04 Mon 11:30] =>  1:00‸\n")
+update("time range in the first stamp", "* Task\nCLOCK: [2027-01-04 Mon 10:00-10:30]--[2027-01-04 Mon 11:30] =>  1:00‸\n")
+
+MIXED = (
+    "* A‸\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n"
+    "** B :tag:\nCLOCK: [2027-01-05 Tue 23:00]--[2027-01-06 Wed 01:00] =>  2:00\n"
+    "*** C\n- note\nCLOCK: [2027-01-04 Mon 23:00]--[2027-01-05 Tue 01:00] =>  2:00\n"
+    "* D\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:15] =>  0:15\n:END:\n"
+    "#+begin_example\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n#+end_example\n"
+    "* E [1/2] [[https://x.org][link]] *bold*\nCLOCK: [2027-01-03 Sun 08:00]--[2027-01-04 Mon 09:30] => 25:30\n"
+    "  CLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 08:01]\n"
+    "* F\nclock: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n"
+)
+[display(f"mixed entries, {name or 'default'}", MIXED, name) for name in
+ [None, "today", "yesterday", "thisweek", "all", "thismonth", "untilnow"]]
+display("a running clock beside a closed one", "* A‸\nCLOCK: [2027-01-05 Tue 08:00]\n* B\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:00] =>  1:00\n", "today")
+display("long heading with tags", "* " + "x" * 90 + " :tag:‸\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:00] =>  1:00\n", "today")
+display("outermost heading below level 1", "********* Deep‸\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:00] =>  1:00\n", "today")
+display("outermost headings of several levels", "** A‸\n" + C1 + "*** B\n" + C2 + "* C\n" + C3 + "** D\n" + C1, "all")
+display("over a hundred hours", "* A‸\nCLOCK: [2027-01-01 Fri 00:00]--[2027-01-05 Tue 10:00] => 106:00\n", "all")
+display("only a naked time", "* A‸\nCLOCK: => 3:30\n", "all")
+WEEKEND = "* A‸\nCLOCK: [2027-01-03 Sun 23:00]--[2027-01-04 Mon 01:00] =>  2:00\n"
+NEW_YEAR = "* A‸\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 01:00] =>  2:00\n"
+display("clock over the start of this week", WEEKEND, "thisweek")
+display("clock over the end of last week", WEEKEND, "lastweek")
+display("clock over the start of this month", NEW_YEAR, "thismonth")
+display("clock over the end of last month", NEW_YEAR, "lastmonth")
+display("clock over the end of last year", NEW_YEAR, "lastyear")
+
 json.dump(cases, sys.stdout, ensure_ascii=False, indent=1)

@@ -2414,5 +2414,1764 @@
     "cancelRepeater": true
    }
   ]
+ },
+ {
+  "name": "deadline <2027-01-05 Tue 09:05 ++1h>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-01-05 Tue 09:05 ++1h>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2027-01-05 Tue 09:06 ++1h>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-01-05 Tue 09:06 ++1h>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2027-01-05 Tue 09:04 ++1h>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-01-05 Tue 09:04 ++1h>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2027-01-05 Tue 09:05 .+1h>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-01-05 Tue 09:05 .+1h>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2027-01-05 Tue 09:05 +1h>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-01-05 Tue 09:05 +1h>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2027-01-05 Tue 00:00 ++1d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-01-05 Tue 00:00 ++1d>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2027-01-05 Tue 23:59 ++1d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-01-05 Tue 23:59 ++1d>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2027-01-06 Wed ++1d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-01-06 Wed ++1d>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2027-01-06 Wed .+1d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-01-06 Wed .+1d>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2027-01-06 Wed +1d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-01-06 Wed +1d>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2027-01-05 Tue ++2w>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-01-05 Tue ++2w>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2026-01-05 Mon ++1y>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-01-05 Mon ++1y>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2026-01-31 Sat ++1m>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-01-31 Sat ++1m>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2026-03-31 Tue +1m>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-03-31 Tue +1m>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2027-01-29 Fri .+1m>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-01-29 Fri .+1m>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2027-01-31 Sun .+1m>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-01-31 Sun .+1m>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2024-02-29 Thu ++1y>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2024-02-29 Thu ++1y>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2024-02-29 Thu .+1y>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2024-02-29 Thu .+1y>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2026-12-31 Thu +1d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-31 Thu +1d>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2026-12-31 Thu 23:30 +1h>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-31 Thu 23:30 +1h>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2027-01-05 Tue 10:00-11:00 ++1d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-01-05 Tue 10:00-11:00 ++1d>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2027-01-05 Tue 23:00-23:30 +2h>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-01-05 Tue 23:00-23:30 +2h>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2027-01-05 Tue 23:00-23:30 .+2h>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2027-01-05 Tue 23:00-23:30 .+2h>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2026-12-01 Tue +1w -1d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-01 Tue +1w -1d>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2026-12-01 Tue ++1w -1w>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-01 Tue ++1w -1w>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2026-12-01 Tue .+1w/2w>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-01 Tue .+1w/2w>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2026-12-01 Tue +1w/2w -1d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-01 Tue +1w/2w -1d>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2026-12-01 Tue 10:00 +1w --1d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-01 Tue 10:00 +1w --1d>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2026-12-01 Tue +12m>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-01 Tue +12m>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2026-12-01 Tue +100d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-01 Tue +100d>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2026-12-01 Tue ++100d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-01 Tue ++100d>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2026-12-01 Tue +2y>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-01 Tue +2y>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2026-12-01 Tue  10:00 +1w>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-01 Tue  10:00 +1w>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2026-12-01 tue +1w>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-01 tue +1w>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2026-12-01 Tue 7:30 ++1d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-01 Tue 7:30 ++1d>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2026-12-01 Tue 07:30AM +1d>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-01 Tue 07:30AM +1d>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2026-12-01 Tue +1d +1w>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-01 Tue +1d +1w>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2026-12-01 Tue +1w>--<2026-12-03 Thu>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-01 Tue +1w>--<2026-12-03 Thu>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2026-12-01 Mardi +1w>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-01 Mardi +1w>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "deadline <2026-12-01 火 +1w>",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-01 火 +1w>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "at midnight",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue ++1d>\n",
+  "time": "2027-01-05 00:00",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "hours from just before midnight",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue 23:00 .+2h>\n",
+  "time": "2027-01-05 23:59",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "hours caught up just before midnight",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue 23:00 ++2h>\n",
+  "time": "2027-01-05 23:59",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: deep heading, indented planning and properties",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "*** TODO Task‸\n    SCHEDULED: <2026-12-01 Tue +1w>\n    :PROPERTIES:\n    :K: v\n    :END:\n    body\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: deep heading, indented planning and properties, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "*** TODO Task‸\n    SCHEDULED: <2026-12-01 Tue +1w>\n    :PROPERTIES:\n    :K: v\n    :END:\n    body\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: planning indented with a tab",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n\tSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: planning indented with a tab, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n\tSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: LAST_REPEAT before another property",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2026-12-01 Tue 08:00]\n:OTHER: x\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: LAST_REPEAT before another property, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2026-12-01 Tue 08:00]\n:OTHER: x\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: last_repeat in lower case",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:last_repeat: [2026-12-01 Tue 08:00]\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: last_repeat in lower case, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:last_repeat: [2026-12-01 Tue 08:00]\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: in a drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n:NOTES:\n<2026-12-01 Tue +1w>\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: in a drawer, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n:NOTES:\n<2026-12-01 Tue +1w>\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: in a quote block",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n#+begin_quote\n<2026-12-01 Tue +1w>\n#+end_quote\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: in a quote block, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n#+begin_quote\n<2026-12-01 Tue +1w>\n#+end_quote\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: in a verse block",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n#+begin_verse\n<2026-12-01 Tue +1w>\n#+end_verse\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: in a verse block, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n#+begin_verse\n<2026-12-01 Tue +1w>\n#+end_verse\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: in a center block",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n#+begin_center\n<2026-12-01 Tue +1w>\n#+end_center\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: in a center block, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n#+begin_center\n<2026-12-01 Tue +1w>\n#+end_center\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: in a source block",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n#+begin_src org\n<2026-12-01 Tue +1w>\n#+end_src\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: in a source block, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n#+begin_src org\n<2026-12-01 Tue +1w>\n#+end_src\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: in an item's tag",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n- <2026-12-01 Tue +1w> :: desc\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: in an item's tag, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n- <2026-12-01 Tue +1w> :: desc\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: in a nested item",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n- a\n  - <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: in a nested item, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n- a\n  - <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: in a footnote",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n[fn:1] <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: in a footnote, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n[fn:1] <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: in a keyword",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n#+FOO: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: in a keyword, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n#+FOO: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: in a fixed-width line",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: in a fixed-width line, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: in a link's description",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n[[https://x.org][<2026-12-01 Tue +1w>]]\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: in a link's description, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n[[https://x.org][<2026-12-01 Tue +1w>]]\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: in bold text",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n*<2026-12-01 Tue +1w>*\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: in bold text, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n*<2026-12-01 Tue +1w>*\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: in a clock line",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nCLOCK: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: in a clock line, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nCLOCK: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: in a logged note",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n:LOGBOOK:\n- Rescheduled from \"[2026-11-01 Sun +1w]\" on [2026-12-01 Tue 08:00]\n- note <2026-12-01 Tue +1w>\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: in a logged note, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n:LOGBOOK:\n- Rescheduled from \"[2026-11-01 Sun +1w]\" on [2026-12-01 Tue 08:00]\n- note <2026-12-01 Tue +1w>\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: in a heading with tags",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO <2026-12-01 Tue +1w> Task‸ :a:b:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: in a heading with tags, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO <2026-12-01 Tue +1w> Task‸ :a:b:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: two dates after closed",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nCLOSED: [2026-11-30 Mon 08:00] DEADLINE: <2026-12-03 Thu +1w> SCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: two dates after closed, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nCLOSED: [2026-11-30 Mon 08:00] DEADLINE: <2026-12-03 Thu +1w> SCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: scheduled without a repeater, deadline on the next line",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue>\nDEADLINE: <2026-12-03 Thu +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: scheduled without a repeater, deadline on the next line, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue>\nDEADLINE: <2026-12-03 Thu +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: the word SCHEDULED in the body",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-03 Thu +1w>\nSCHEDULED: <2026-12-01 Tue>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: the word SCHEDULED in the body, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nDEADLINE: <2026-12-03 Thu +1w>\nSCHEDULED: <2026-12-01 Tue>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: multi-byte heading and body",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Tâche 😀‸\nSCHEDULED: <2026-12-01 Tue +1w>\ncorps é 日本\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: multi-byte heading and body, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Tâche 😀‸\nSCHEDULED: <2026-12-01 Tue +1w>\ncorps é 日本\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: multi-byte text before",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "😀 é\n* TODO Tâche 😀‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: multi-byte text before, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "😀 é\n* TODO Tâche 😀‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: a blank line before the body",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: a blank line before the body, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: body on the last line",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\nbody",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: body on the last line, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\nbody",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: a child that repeats too",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n** TODO Child\nSCHEDULED: <2026-12-01 Tue +1d>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: a child that repeats too, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n** TODO Child\nSCHEDULED: <2026-12-01 Tue +1d>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: a log drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2026-12-01 Tue 08:00]\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: a log drawer, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2026-12-01 Tue 08:00]\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: properties and a log drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2026-12-01 Tue 08:00]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2026-12-01 Tue 08:00]\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: properties and a log drawer, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:LAST_REPEAT: [2026-12-01 Tue 08:00]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2026-12-01 Tue 08:00]\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: cursor at the start of the planning line",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task\n‸SCHEDULED: <2026-12-01 Tue +1w>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: cursor at the start of the planning line, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task\n‸SCHEDULED: <2026-12-01 Tue +1w>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: cursor on a blank line after the planning line",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task\nSCHEDULED: <2026-12-01 Tue +1w>\n‸\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: cursor on a blank line after the planning line, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task\nSCHEDULED: <2026-12-01 Tue +1w>\n‸\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: cursor on the empty last line",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task\nSCHEDULED: <2026-12-01 Tue +1w>\n‸",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: cursor on the empty last line, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task\nSCHEDULED: <2026-12-01 Tue +1w>\n‸",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: cursor in a property",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:K: ‸v\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: cursor in a property, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:K: ‸v\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: cursor behind the keyword",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO‸ Task\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: cursor behind the keyword, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO‸ Task\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: cursor at the start of the heading",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "‸* TODO Task\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: cursor at the start of the heading, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "‸* TODO Task\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: cursor in the stars",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "*‸* TODO Task\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "place: cursor in the stars, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "*‸* TODO Task\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: in a caption",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\n#+CAPTION: <2026-12-01 Tue +1w>\n| a |\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "differs": true
+ },
+ {
+  "name": "place: heading on the last line, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task <2026-12-01 Tue +1w>‸",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: no log, cursor at the start of the body",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task\nSCHEDULED: <2026-12-01 Tue +1w>\n‸body\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "place: closed on, drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-done": "'time",
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logDone": "time",
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: done note in a drawer",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"n\") (org-store-log-note)))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "n",
+   "done"
+  ],
+  "vars": {
+   "org-log-done": "'note",
+   "org-log-into-drawer": "t"
+  },
+  "config": {
+   "logDone": "note",
+   "logIntoDrawer": true
+  }
+ },
+ {
+  "name": "place: multi-byte repeat note",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"日本 😀\") (org-store-log-note)))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\nbody\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "日本 😀",
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "'note"
+  },
+  "config": {
+   "logRepeat": "note"
+  }
+ },
+ {
+  "name": "to the previous state, which is none",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-todo-repeat-to-state": "t"
+  },
+  "config": {
+   "todoRepeatToState": true
+  }
+ },
+ {
+  "name": "to a state from the settings that is no keyword",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* WAIT Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-todo-repeat-to-state": "\"NOPE\""
+  },
+  "config": {
+   "todoRepeatToState": "NOPE"
+  }
+ },
+ {
+  "name": "repeat_to_state in lower case",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* WAIT Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:repeat_to_state: NEXT\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "REPEAT_TO_STATE is nil",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* WAIT Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:REPEAT_TO_STATE: nil\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-todo-repeat-to-state": "\"NEXT\""
+  },
+  "config": {
+   "todoRepeatToState": "NEXT"
+  }
+ },
+ {
+  "name": "REPEAT_TO_STATE without a value",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n* WAIT Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n:PROPERTIES:\n:REPEAT_TO_STATE:\n:END:\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-todo-repeat-to-state": "\"NEXT\""
+  },
+  "config": {
+   "todoRepeatToState": "NEXT"
+  }
+ },
+ {
+  "name": "only done keywords",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "#+TODO: | DONE\n* Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "types, from no state",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "#+TYP_TODO: Fred Sara | DONE\n* Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "done state of a second sequence, from no state",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo \"FIXED\")) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "#+TODO: TODO NEXT WAIT | DONE DROPPED\n#+TODO: BUG | FIXED\n* Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   {
+    "keyword": "FIXED"
+   }
+  ]
+ },
+ {
+  "name": "the way back is not logged by the file's markers",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "#+TODO: TODO(!) | DONE\n* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ]
+ },
+ {
+  "name": "leaving marker of the done state",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "#+TODO: TODO | DONE(/!)\n* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "done"
+  ],
+  "vars": {
+   "org-log-repeat": "nil"
+  },
+  "config": {
+   "logRepeat": "none"
+  }
+ },
+ {
+  "name": "note marker of the done state",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'done)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (goto-char (point-max)) (insert \"n\") (org-store-log-note)))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "#+TODO: TODO | DONE(@)\n* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   "n",
+   "done"
+  ]
+ },
+ {
+  "name": "by number",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 2)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* TODO Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   {
+    "index": 2
+   }
+  ]
+ },
+ {
+  "name": "by going left from no state",
+  "command": "todo",
+  "form": "(let ((buffer (current-buffer)) (newline (eq (char-before (point-max)) ?\\n)) (org-use-fast-todo-selection nil) value) (setq org-log-setup nil org-log-post-message nil) (cl-letf (((symbol-function 'y-or-n-p) (lambda (&rest _) t))) (org-todo 'left)) (when org-log-setup (org-add-log-note) (when (get-buffer \"*Org Note*\") (with-current-buffer \"*Org Note*\" (setq value (buffer-string)) (let ((org-note-abort t)) (org-store-log-note))))) (set-buffer buffer) (when newline (save-excursion (goto-char (point-max)) (unless (bolp) (insert \"\\n\")))) value)",
+  "input": "* Task‸\nSCHEDULED: <2026-12-01 Tue +1w>\n",
+  "time": "2027-01-05 09:05",
+  "args": [
+   null,
+   "left"
+  ]
  }
 ]

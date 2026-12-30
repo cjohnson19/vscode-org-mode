@@ -47,11 +47,15 @@ const lastWord = <T>(given: string[], values: Record<string, T>): T | undefined 
     .slice(-1)
     .map((word) => values[word])[0];
 
-/** What the file's `#+STARTUP:` words say, as one of `values`; undefined when they say nothing of it. */
+/** What the file's `#+STARTUP:` words say, as one of `values`; undefined when they say nothing of it. Their case does not matter. */
 export const startupOption = <T>(
   ctx: CommandContext,
   values: Record<string, T>,
-): T | undefined => lastWord(ctx.settings.startup, values);
+): T | undefined =>
+  lastWord(
+    ctx.settings.startup.map((word) => word.toLowerCase()),
+    values,
+  );
 
 /** A setting that is "none", "time" or "note", which the `#+STARTUP:` words `values` override. */
 const howSetting = (

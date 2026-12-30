@@ -1228,5 +1228,286 @@
   "shift: stamp in text": {
     "output": "* Task\nmet [2027-01-04 Mon 1‸0:00]--[2027-01-04 Mon 11:00]\n",
     "error": "Not at a clock log"
+  },
+  "in: multi-byte heading": {
+    "output": "* Tâche 😀 日本‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\ncorps é\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: multi-byte text before": {
+    "output": "😀 é\n* Tâche‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: before a table": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n| a |\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: before a block": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n#+begin_src sh\necho\n#+end_src\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: before state notes": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: no drawer: before state notes": {
+    "output": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: wrap: clock after state notes": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: no drawer: clock after state notes": {
+    "output": "* Task‸\n- State \"DONE\"       from \"TODO\"       [2027-01-04 Mon 10:00]\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: wrap: clock in a list item": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n- item\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: deep heading": {
+    "output": "*** Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: last line of blanks": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n   ",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: blank lines to the end": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n\n\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: from 2 clocks: drawer with notes only": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n- note\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: from 2 clocks: one in the drawer, one loose": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: drawer: after a loose clock": {
+    "output": "* Task‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: drawer: not closed": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n:LOGBOOK:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: drawer: its end on the last line": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: heading without a title": {
+    "output": "* ‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: very deep heading": {
+    "output": "* Task\n*************** inline‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n*************** END\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: property: in lower case": {
+    "output": "* Task‸\n:PROPERTIES:\n:clock_into_drawer: nil\n:END:\nCLOCK: [2027-01-05 Tue 09:05]\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: state: done with closed": {
+    "output": "#+TODO: TODO STARTED | DONE\n* DONE Task‸\nCLOSED: [2027-01-05 Tue 09:05]\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\nbody\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "in: from 0 clocks: one": {
+    "output": "* Task‸\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 09:05]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 09:05] - showing entire task time."
+  },
+  "out: multi-byte": {
+    "output": "* Tâche 😀‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\ncorps é\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: indented with a tab": {
+    "output": "* Task‸\n\tCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: two open clocks": {
+    "output": "* Task‸\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\nCLOCK: [2027-01-05 Tue 08:05]\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: a day exactly": {
+    "output": "* Task‸\nCLOCK: [2027-01-04 Mon 10:15]--[2027-01-05 Tue 10:15] => 24:00\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1d 0:00"
+  },
+  "out: over a thousand hours": {
+    "output": "* Task‸\nCLOCK: [2026-11-01 Sun 08:00]--[2027-01-05 Tue 10:15] => 1562:15\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 65d 2:15"
+  },
+  "out: zero: drawer kept for a note": {
+    "output": "* Task‸\n:LOGBOOK:\n- note\n:END:\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 0:00 => LINE REMOVED"
+  },
+  "out: zero: indented drawer": {
+    "output": "* Task‸\n  body\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 0:00 => LINE REMOVED"
+  },
+  "out: zero: drawer on the last lines": {
+    "output": "* Task‸\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 0:00 => LINE REMOVED"
+  },
+  "out: state: tags realigned": {
+    "output": "#+TODO: TODO STARTED | DONE\n* DONE Task‸                                                             :a:b:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: cursor on the empty last line": {
+    "output": "* Task\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n‸",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "out: cursor before the first heading": {
+    "output": "‸intro\n* Task\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 1:10"
+  },
+  "cancel: multi-byte": {
+    "output": "* Tâche 😀‸\ncorps é\n",
+    "message": "Clock canceled"
+  },
+  "cancel: drawer on the last lines": {
+    "output": "* Task‸\n",
+    "message": "Clock canceled"
+  },
+  "cancel: drawer kept for a note": {
+    "output": "* Task‸\n:LOGBOOK:\n- note\n:END:\n",
+    "message": "Clock canceled"
+  },
+  "cancel: cursor on the empty last line": {
+    "output": "* Task\n‸",
+    "message": "Clock canceled"
+  },
+  "interrupt: loose clocks wrapped below the stopped one": {
+    "output": "* A\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n* B‸\n:LOGBOOK:\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\nCLOCK: [2027-01-05 Tue 10:15]\n:END:\n",
+    "message": "Clock starts at [2027-01-05 Tue 10:15] - showing entire task time."
+  },
+  "interrupt: a child, from its body": {
+    "output": "* Task\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 09:05]--[2027-01-05 Tue 10:15] =>  1:10\n:END:\nbody\n** Child\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:15]\n:END:\nte‸xt\n",
+    "message": "Clock starts at [2027-01-05 Tue 10:15] - showing entire task time."
+  },
+  "interrupt: no time spent, entry after": {
+    "output": "* A‸\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:15]\n:END:\n* B\n",
+    "message": "Clock starts at [2027-01-05 Tue 10:15] - showing entire task time."
+  },
+  "todo: no time spent, drawer kept, closed": {
+    "output": "* DONE Task‸\nCLOSED: [2027-01-05 Tue 10:15]\n:LOGBOOK:\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n:END:\n",
+    "message": "Clock stopped at [2027-01-05 Tue 10:15] after 0:00 => LINE REMOVED"
+  },
+  "update: multi-byte line before": {
+    "output": "* Tâche 😀\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30]‸ =>  1:30\n"
+  },
+  "update: active stamps": {
+    "output": "* Task\nCLOCK: <2027-01-04 Mon 10:00>--<2027-01-04 Mon 11:30>‸ =>  1:30\n"
+  },
+  "update: one dash": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:00]-[2027-01-04 Mon 11:30]‸ =>  1:30\n"
+  },
+  "update: lower case": {
+    "output": "* Task\nclock: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30]‸ =>  1:30\n"
+  },
+  "update: no space after the colon": {
+    "output": "* Task\nCLOCK:[2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30]‸ =>  1:30\n"
+  },
+  "update: stamps with seconds": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30]‸ =>  1:30\n"
+  },
+  "update: cursor at the start of the first line": {
+    "output": "‸CLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:30] =>  1:30\n"
+  },
+  "update: over years": {
+    "output": "* Task\nCLOCK: [2025-01-04 Sat 10:00]--[2027-01-04 Mon 11:30]‸ => 17521:30\n"
+  },
+  "update: time range in the first stamp": {
+    "output": "* Task\nCLOCK: [2027-01-04 Mon 10:00-10:30]--[2027-01-04 Mon 11:30]‸ =>  1:30\n"
+  },
+  "display: mixed entries, default": {
+    "output": "* A‸\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n** B :tag:\nCLOCK: [2027-01-05 Tue 23:00]--[2027-01-06 Wed 01:00] =>  2:00\n*** C\n- note\nCLOCK: [2027-01-04 Mon 23:00]--[2027-01-05 Tue 01:00] =>  2:00\n* D\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:15] =>  0:15\n:END:\n#+begin_example\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n#+end_example\n* E [1/2] [[https://x.org][link]] *bold*\nCLOCK: [2027-01-03 Sun 08:00]--[2027-01-04 Mon 09:30] => 25:30\n  CLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 08:01]\n* F\nclock: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n",
+    "message": "Total file time: 1d 8:46 (32 hours and 46 minutes)",
+    "value": "1|A·························································      5:30 \n3|B························································      4:00 \n5|C·······················································      2:00 \n8|D·························································      0:15 \n15|E [1/2] [[https://x.org][link]] *bold*····················   1d 1:31 \n18|F·························································      1:30 "
+  },
+  "display: mixed entries, today": {
+    "output": "* A‸\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n** B :tag:\nCLOCK: [2027-01-05 Tue 23:00]--[2027-01-06 Wed 01:00] =>  2:00\n*** C\n- note\nCLOCK: [2027-01-04 Mon 23:00]--[2027-01-05 Tue 01:00] =>  2:00\n* D\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:15] =>  0:15\n:END:\n#+begin_example\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n#+end_example\n* E [1/2] [[https://x.org][link]] *bold*\nCLOCK: [2027-01-03 Sun 08:00]--[2027-01-04 Mon 09:30] => 25:30\n  CLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 08:01]\n* F\nclock: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n",
+    "message": "Total file time for today: 5:16 (5 hours and 16 minutes)",
+    "value": "1|A·························································      3:30 \n3|B························································      2:00 \n5|C·······················································      1:00 \n8|D·························································      0:15 \n15|E [1/2] [[https://x.org][link]] *bold*····················      0:01 \n18|F·························································      1:30 "
+  },
+  "display: mixed entries, yesterday": {
+    "output": "* A‸\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n** B :tag:\nCLOCK: [2027-01-05 Tue 23:00]--[2027-01-06 Wed 01:00] =>  2:00\n*** C\n- note\nCLOCK: [2027-01-04 Mon 23:00]--[2027-01-05 Tue 01:00] =>  2:00\n* D\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:15] =>  0:15\n:END:\n#+begin_example\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n#+end_example\n* E [1/2] [[https://x.org][link]] *bold*\nCLOCK: [2027-01-03 Sun 08:00]--[2027-01-04 Mon 09:30] => 25:30\n  CLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 08:01]\n* F\nclock: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n",
+    "message": "Total file time (custom): 10:30 (10 hours and 30 minutes)",
+    "value": "1|A·························································      1:00 \n3|B························································      1:00 \n5|C·······················································      1:00 \n15|E [1/2] [[https://x.org][link]] *bold*····················      9:30 "
+  },
+  "display: mixed entries, thisweek": {
+    "output": "* A‸\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n** B :tag:\nCLOCK: [2027-01-05 Tue 23:00]--[2027-01-06 Wed 01:00] =>  2:00\n*** C\n- note\nCLOCK: [2027-01-04 Mon 23:00]--[2027-01-05 Tue 01:00] =>  2:00\n* D\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:15] =>  0:15\n:END:\n#+begin_example\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n#+end_example\n* E [1/2] [[https://x.org][link]] *bold*\nCLOCK: [2027-01-03 Sun 08:00]--[2027-01-04 Mon 09:30] => 25:30\n  CLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 08:01]\n* F\nclock: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n",
+    "message": "Total file time (custom): 16:46 (16 hours and 46 minutes)",
+    "value": "1|A·························································      5:30 \n3|B························································      4:00 \n5|C·······················································      2:00 \n8|D·························································      0:15 \n15|E [1/2] [[https://x.org][link]] *bold*····················      9:31 \n18|F·························································      1:30 "
+  },
+  "display: mixed entries, all": {
+    "output": "* A‸\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n** B :tag:\nCLOCK: [2027-01-05 Tue 23:00]--[2027-01-06 Wed 01:00] =>  2:00\n*** C\n- note\nCLOCK: [2027-01-04 Mon 23:00]--[2027-01-05 Tue 01:00] =>  2:00\n* D\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:15] =>  0:15\n:END:\n#+begin_example\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n#+end_example\n* E [1/2] [[https://x.org][link]] *bold*\nCLOCK: [2027-01-03 Sun 08:00]--[2027-01-04 Mon 09:30] => 25:30\n  CLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 08:01]\n* F\nclock: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n",
+    "message": "Total file time: 1d 8:46 (32 hours and 46 minutes)",
+    "value": "1|A·························································      5:30 \n3|B························································      4:00 \n5|C·······················································      2:00 \n8|D·························································      0:15 \n15|E [1/2] [[https://x.org][link]] *bold*····················   1d 1:31 \n18|F·························································      1:30 "
+  },
+  "display: mixed entries, thismonth": {
+    "output": "* A‸\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n** B :tag:\nCLOCK: [2027-01-05 Tue 23:00]--[2027-01-06 Wed 01:00] =>  2:00\n*** C\n- note\nCLOCK: [2027-01-04 Mon 23:00]--[2027-01-05 Tue 01:00] =>  2:00\n* D\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:15] =>  0:15\n:END:\n#+begin_example\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n#+end_example\n* E [1/2] [[https://x.org][link]] *bold*\nCLOCK: [2027-01-03 Sun 08:00]--[2027-01-04 Mon 09:30] => 25:30\n  CLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 08:01]\n* F\nclock: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n",
+    "message": "Total file time (custom): 1d 8:46 (32 hours and 46 minutes)",
+    "value": "1|A·························································      5:30 \n3|B························································      4:00 \n5|C·······················································      2:00 \n8|D·························································      0:15 \n15|E [1/2] [[https://x.org][link]] *bold*····················   1d 1:31 \n18|F·························································      1:30 "
+  },
+  "display: mixed entries, untilnow": {
+    "output": "* A‸\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n** B :tag:\nCLOCK: [2027-01-05 Tue 23:00]--[2027-01-06 Wed 01:00] =>  2:00\n*** C\n- note\nCLOCK: [2027-01-04 Mon 23:00]--[2027-01-05 Tue 01:00] =>  2:00\n* D\n:LOGBOOK:\nCLOCK: [2027-01-05 Tue 10:00]--[2027-01-05 Tue 10:15] =>  0:15\n:END:\n#+begin_example\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n#+end_example\n* E [1/2] [[https://x.org][link]] *bold*\nCLOCK: [2027-01-03 Sun 08:00]--[2027-01-04 Mon 09:30] => 25:30\n  CLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 08:01]\n* F\nclock: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:30] =>  1:30\n",
+    "message": "Total file time (custom): 1d 6:46 (30 hours and 46 minutes)",
+    "value": "1|A·························································      3:30 \n3|B························································      2:00 \n5|C·······················································      2:00 \n8|D·························································      0:15 \n15|E [1/2] [[https://x.org][link]] *bold*····················   1d 1:31 \n18|F·························································      1:30 "
+  },
+  "display: a running clock beside a closed one": {
+    "output": "* A‸\nCLOCK: [2027-01-05 Tue 08:00]\n* B\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:00] =>  1:00\n",
+    "message": "Total file time for today: 1:00 (1 hours and 0 minutes)",
+    "value": "3|B·························································      1:00 "
+  },
+  "display: long heading with tags": {
+    "output": "* xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx :tag:‸\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:00] =>  1:00\n",
+    "message": "Total file time for today: 1:00 (1 hours and 0 minutes)",
+    "value": "1|xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx      1:00 "
+  },
+  "display: outermost heading below level 1": {
+    "output": "********* Deep‸\nCLOCK: [2027-01-05 Tue 08:00]--[2027-01-05 Tue 09:00] =>  1:00\n",
+    "message": "Total file time for today: 1:00 (1 hours and 0 minutes)",
+    "value": "1|Deep··············································      1:00 "
+  },
+  "display: outermost headings of several levels": {
+    "output": "** A‸\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n*** B\nCLOCK: [2027-01-03 Sun 10:00]--[2027-01-03 Sun 11:00] =>  1:00\n* C\nCLOCK: [2027-01-02 Sat 10:00]--[2027-01-02 Sat 11:00] =>  1:00\n** D\nCLOCK: [2027-01-04 Mon 10:00]--[2027-01-04 Mon 11:00] =>  1:00\n",
+    "message": "Total file time: 4:00 (4 hours and 0 minutes)",
+    "value": "1|A························································      2:00 \n3|B·······················································      1:00 \n5|C·························································      2:00 \n7|D························································      1:00 "
+  },
+  "display: over a hundred hours": {
+    "output": "* A‸\nCLOCK: [2027-01-01 Fri 00:00]--[2027-01-05 Tue 10:00] => 106:00\n",
+    "message": "Total file time: 4d 10:00 (106 hours and 0 minutes)",
+    "value": "1|A·························································  4d 10:00 "
+  },
+  "display: only a naked time": {
+    "output": "* A‸\nCLOCK: => 3:30\n",
+    "message": "Total file time: 3:30 (3 hours and 30 minutes)",
+    "value": "1|A·························································      3:30 "
+  },
+  "display: clock over the start of this week": {
+    "output": "* A‸\nCLOCK: [2027-01-03 Sun 23:00]--[2027-01-04 Mon 01:00] =>  2:00\n",
+    "message": "Total file time (custom): 1:00 (1 hours and 0 minutes)",
+    "value": "1|A·························································      1:00 "
+  },
+  "display: clock over the end of last week": {
+    "output": "* A‸\nCLOCK: [2027-01-03 Sun 23:00]--[2027-01-04 Mon 01:00] =>  2:00\n",
+    "message": "Total file time (custom): 1:00 (1 hours and 0 minutes)",
+    "value": "1|A·························································      1:00 "
+  },
+  "display: clock over the start of this month": {
+    "output": "* A‸\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 01:00] =>  2:00\n",
+    "message": "Total file time (custom): 1:00 (1 hours and 0 minutes)",
+    "value": "1|A·························································      1:00 "
+  },
+  "display: clock over the end of last month": {
+    "output": "* A‸\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 01:00] =>  2:00\n",
+    "message": "Total file time (custom): 1:00 (1 hours and 0 minutes)",
+    "value": "1|A·························································      1:00 "
+  },
+  "display: clock over the end of last year": {
+    "output": "* A‸\nCLOCK: [2026-12-31 Thu 23:00]--[2027-01-01 Fri 01:00] =>  2:00\n",
+    "message": "Total file time (custom): 1:00 (1 hours and 0 minutes)",
+    "value": "1|A·························································      1:00 "
   }
 }

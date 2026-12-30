@@ -188,4 +188,86 @@ case("cancel: body", "* TODO Task‸\n<2026-12-01 Tue .+12w>\n", "-1", "cycle", 
 case("cancel: first stamp does not repeat", f"* TODO Task‸\nSCHEDULED: <2026-12-01 Tue> {D}\n", "-1", "cycle", todo_options={"cancelRepeater": True})
 case("cancel: no stamp", "* TODO Task‸\nbody +3d\n", "-1", "cycle", todo_options={"cancelRepeater": True})
 
+MORE_STAMPS = [
+    "<2027-01-05 Tue 09:05 ++1h>", "<2027-01-05 Tue 09:06 ++1h>", "<2027-01-05 Tue 09:04 ++1h>",
+    "<2027-01-05 Tue 09:05 .+1h>", "<2027-01-05 Tue 09:05 +1h>", "<2027-01-05 Tue 00:00 ++1d>", "<2027-01-05 Tue 23:59 ++1d>",
+    "<2027-01-06 Wed ++1d>", "<2027-01-06 Wed .+1d>", "<2027-01-06 Wed +1d>", "<2027-01-05 Tue ++2w>", "<2026-01-05 Mon ++1y>",
+    "<2026-01-31 Sat ++1m>", "<2026-03-31 Tue +1m>", "<2027-01-29 Fri .+1m>", "<2027-01-31 Sun .+1m>", "<2024-02-29 Thu ++1y>",
+    "<2024-02-29 Thu .+1y>", "<2026-12-31 Thu +1d>", "<2026-12-31 Thu 23:30 +1h>", "<2027-01-05 Tue 10:00-11:00 ++1d>",
+    "<2027-01-05 Tue 23:00-23:30 +2h>", "<2027-01-05 Tue 23:00-23:30 .+2h>", "<2026-12-01 Tue +1w -1d>", "<2026-12-01 Tue ++1w -1w>",
+    "<2026-12-01 Tue .+1w/2w>", "<2026-12-01 Tue +1w/2w -1d>", "<2026-12-01 Tue 10:00 +1w --1d>", "<2026-12-01 Tue +12m>",
+    "<2026-12-01 Tue +100d>", "<2026-12-01 Tue ++100d>", "<2026-12-01 Tue +2y>", "<2026-12-01 Tue  10:00 +1w>", "<2026-12-01 tue +1w>",
+    "<2026-12-01 Tue 7:30 ++1d>", "<2026-12-01 Tue 07:30AM +1d>", "<2026-12-01 Tue +1d +1w>", "<2026-12-01 Tue +1w>--<2026-12-03 Thu>",
+    "<2026-12-01 Mardi +1w>", "<2026-12-01 火 +1w>",
+]
+for stamp in MORE_STAMPS:
+    case(f"deadline {stamp}", f"* TODO Task‸\nDEADLINE: {stamp}\nbody\n")
+case("at midnight", "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue ++1d>\n", time="2027-01-05 00:00")
+case("hours from just before midnight", "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue 23:00 .+2h>\n", time="2027-01-05 23:59")
+case("hours caught up just before midnight", "* TODO Task‸\nSCHEDULED: <2027-01-05 Tue 23:00 ++2h>\n", time="2027-01-05 23:59")
+
+STAMP = "<2026-12-01 Tue +1w>"
+MORE_PLACES = [
+    ("deep heading, indented planning and properties", f"*** TODO Task‸\n    {S}\n    :PROPERTIES:\n    :K: v\n    :END:\n    body\n"),
+    ("planning indented with a tab", f"* TODO Task‸\n\t{S}\n"),
+    ("LAST_REPEAT before another property", f"* TODO Task‸\n{S}\n:PROPERTIES:\n:LAST_REPEAT: [2026-12-01 Tue 08:00]\n:OTHER: x\n:END:\n"),
+    ("last_repeat in lower case", f"* TODO Task‸\n{S}\n:PROPERTIES:\n:last_repeat: [2026-12-01 Tue 08:00]\n:END:\n"),
+    ("in a drawer", f"* TODO Task‸\n:NOTES:\n{STAMP}\n:END:\n"),
+    ("in a quote block", f"* TODO Task‸\n#+begin_quote\n{STAMP}\n#+end_quote\n"),
+    ("in a verse block", f"* TODO Task‸\n#+begin_verse\n{STAMP}\n#+end_verse\n"),
+    ("in a center block", f"* TODO Task‸\n#+begin_center\n{STAMP}\n#+end_center\n"),
+    ("in a source block", f"* TODO Task‸\n#+begin_src org\n{STAMP}\n#+end_src\n"),
+    ("in an item's tag", f"* TODO Task‸\n- {STAMP} :: desc\n"),
+    ("in a nested item", f"* TODO Task‸\n- a\n  - {STAMP}\n"),
+    ("in a footnote", f"* TODO Task‸\n[fn:1] {STAMP}\n"),
+    ("in a keyword", f"* TODO Task‸\n#+FOO: {STAMP}\n"),
+    ("in a fixed-width line", f"* TODO Task‸\n: {STAMP}\n"),
+    ("in a link's description", f"* TODO Task‸\n[[https://x.org][{STAMP}]]\n"),
+    ("in bold text", f"* TODO Task‸\n*{STAMP}*\n"),
+    ("in a clock line", f"* TODO Task‸\nCLOCK: {STAMP}\n"),
+    ("in a logged note", f"* TODO Task‸\n:LOGBOOK:\n- Rescheduled from \"[2026-11-01 Sun +1w]\" on [2026-12-01 Tue 08:00]\n- note {STAMP}\n:END:\n"),
+    ("in a heading with tags", f"* TODO {STAMP} Task‸ :a:b:\n"),
+    ("two dates after closed", f"* TODO Task‸\nCLOSED: [2026-11-30 Mon 08:00] {D} {S}\n"),
+    ("scheduled without a repeater, deadline on the next line", f"* TODO Task‸\nSCHEDULED: <2026-12-01 Tue>\nDEADLINE: <2026-12-03 Thu +1w>\n"),
+    ("the word SCHEDULED in the body", f"* TODO Task‸\n{D}\nSCHEDULED: <2026-12-01 Tue>\n"),
+    ("multi-byte heading and body", f"* TODO Tâche 😀‸\n{S}\ncorps é 日本\n"),
+    ("multi-byte text before", f"😀 é\n* TODO Tâche 😀‸\n{S}\n"),
+    ("a blank line before the body", f"* TODO Task‸\n{S}\n\nbody\n"),
+    ("body on the last line", f"* TODO Task‸\n{S}\nbody"),
+    ("a child that repeats too", f"* TODO Task‸\n{S}\n** TODO Child\nSCHEDULED: <2026-12-01 Tue +1d>\n"),
+    ("a log drawer", f"* TODO Task‸\n{S}\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2026-12-01 Tue 08:00]\n:END:\n"),
+    ("properties and a log drawer", f"* TODO Task‸\n{S}\n:PROPERTIES:\n:LAST_REPEAT: [2026-12-01 Tue 08:00]\n:END:\n:LOGBOOK:\n- State \"DONE\"       from \"TODO\"       [2026-12-01 Tue 08:00]\n:END:\n"),
+    ("cursor at the start of the planning line", f"* TODO Task\n‸{S}\nbody\n"),
+    ("cursor on a blank line after the planning line", f"* TODO Task\n{S}\n‸\nbody\n"),
+    ("cursor on the empty last line", f"* TODO Task\n{S}\n‸"),
+    ("cursor in a property", f"* TODO Task\n{S}\n:PROPERTIES:\n:K: ‸v\n:END:\n"),
+    ("cursor behind the keyword", f"* TODO‸ Task\n{S}\n"),
+    ("cursor at the start of the heading", f"‸* TODO Task\n{S}\n"),
+    ("cursor in the stars", f"*‸* TODO Task\n{S}\n"),
+]
+for label, text in MORE_PLACES:
+    case(f"place: {label}", text)
+    case(f"place: {label}, drawer", text, drawer=True)
+# Org reads a caption's text and so finds the stamp; the port does not, and the task stays done.
+case("place: in a caption", f"* TODO Task‸\n#+CAPTION: {STAMP}\n| a |\n", differs=True)
+case("place: heading on the last line, drawer", f"* TODO Task {STAMP}‸", drawer=True)
+case("place: no log, cursor at the start of the body", f"* TODO Task\n{S}\n‸body\n", repeat="none")
+case("place: closed on, drawer", f"* TODO Task‸\n{S}\nbody\n", done="time", drawer=True)
+case("place: done note in a drawer", f"* TODO Task‸\n{S}\nbody\n", done="note", drawer=True, note="n")
+case("place: multi-byte repeat note", f"* TODO Task‸\n{S}\nbody\n", repeat="note", note="日本 😀")
+
+case("to the previous state, which is none", f"* Task‸\n{S}\n", to_state=True)
+case("to a state from the settings that is no keyword", SEQ + f"* WAIT Task‸\n{S}\n", to_state="NOPE")
+case("repeat_to_state in lower case", SEQ + f"* WAIT Task‸\n{S}\n:PROPERTIES:\n:repeat_to_state: NEXT\n:END:\n")
+case("REPEAT_TO_STATE is nil", SEQ + f"* WAIT Task‸\n{S}\n{STATE % 'nil'}", to_state="NEXT")
+case("REPEAT_TO_STATE without a value", SEQ + f"* WAIT Task‸\n{S}\n:PROPERTIES:\n:REPEAT_TO_STATE:\n:END:\n", to_state="NEXT")
+case("only done keywords", f"#+TODO: | DONE\n* Task‸\n{S}\n")
+case("types, from no state", f"#+TYP_TODO: Fred Sara | DONE\n* Task‸\n{S}\n")
+case("done state of a second sequence, from no state", SEQ + f"#+TODO: BUG | FIXED\n* Task‸\n{S}\n", '"FIXED"', {"keyword": "FIXED"})
+case("the way back is not logged by the file's markers", "#+TODO: TODO(!) | DONE\n" + f"* TODO Task‸\n{S}\n")
+case("leaving marker of the done state", "#+TODO: TODO | DONE(/!)\n" + f"* TODO Task‸\n{S}\n", repeat="none")
+case("note marker of the done state", "#+TODO: TODO | DONE(@)\n" + f"* TODO Task‸\n{S}\n", note="n")
+case("by number", f"* TODO Task‸\n{S}\n", "2", {"index": 2})
+case("by going left from no state", f"* Task‸\n{S}\n", "'left", "left")
+
 json.dump(cases, sys.stdout, ensure_ascii=False, indent=1)

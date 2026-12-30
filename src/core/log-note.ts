@@ -9,6 +9,7 @@ import { LogSpot, logBeginning } from "./log-drawer";
 import { LogHow } from "./log-settings";
 import { entryAtCursor } from "./selection";
 import { indentation, lineAt, lineEnd } from "./source";
+import { displayWidth } from "./table";
 import { LocalDateTime, formatTimestamp, timestampOf } from "./timestamp";
 
 export type NotePurpose =
@@ -41,6 +42,10 @@ export interface LogNote {
 const quoted = (value: string | null): string =>
   value === null ? "" : /^<\d{4}-/.test(value) ? `"[${value.slice(1, -1)}]"` : `"${value}"`;
 
+/** `text` with spaces up to `width` columns, as `%-12s' pads: a wide character takes two. */
+const padded = (text: string, width: number): string =>
+  text + " ".repeat(Math.max(width - displayWidth(text), 0));
+
 /** `org-log-note-headings', filled in. */
 const noteHeading = ({ purpose, state, previous, time }: LogNote): string => {
   const stamp = formatTimestamp(timestampOf(time, { active: false, time }));
@@ -48,7 +53,7 @@ const noteHeading = ({ purpose, state, previous, time }: LogNote): string => {
     case "done":
       return `CLOSING NOTE ${stamp}`;
     case "state":
-      return `State ${quoted(state).padEnd(12)} from ${quoted(previous).padEnd(12)} ${stamp}`;
+      return `State ${padded(quoted(state), 12)} from ${padded(quoted(previous), 12)} ${stamp}`;
     case "note":
       return `Note taken on ${stamp}`;
     case "reschedule":

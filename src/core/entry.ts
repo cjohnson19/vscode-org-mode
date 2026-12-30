@@ -10,7 +10,7 @@ import {
 import { HeadingLine, parseHeadingLine } from "./heading-line";
 import { findIndexFrom } from "./iterate";
 import { COMMENT, escapeRegExp } from "./patterns";
-import { Source, lineAt, lineEnd } from "./source";
+import { Source, indentation, lineAt, lineEnd } from "./source";
 import { TodoKeywords } from "./todo-keywords";
 import { elementsAt } from "./traverse";
 
@@ -248,7 +248,9 @@ export const setProperty = (
   if (drawer === null) {
     const line = drawerInsertion(src, owner);
     const planning = owner.type === "headline" ? planningOf(owner) : null;
-    const indent = planning ? indentOf(src.lines[lineAt(src, planning.begin)]) : "";
+    const indent = planning
+      ? " ".repeat(indentation(src.lines[lineAt(src, planning.begin)]))
+      : "";
     const block = [":PROPERTIES:", text, ":END:"].map((part) => indent + part).join("\n");
     if (line === 0) return [{ start: 0, end: 0, text: `${block}\n` }];
     // Org adds the drawer to the end of the line before, so a cursor at the

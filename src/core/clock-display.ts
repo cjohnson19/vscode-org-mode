@@ -100,8 +100,9 @@ export const clockDisplay = (ctx: CommandContext, range?: ClockRangeName): Clock
   const totals = allHeadlines(ctx.tree)
     .map((headline) => ({ headline, minutes: clockSum(headline, from, to) }))
     .filter(({ minutes }) => minutes > 0);
+  // The outermost headings need not be of level 1.
   const fileMinutes = totals
-    .filter(({ headline }) => headline.level === 1)
+    .filter(({ headline }) => ctx.tree.children.includes(headline))
     .reduce((sum, { minutes }) => sum + minutes, 0);
   const hours = Math.floor(fileMinutes / 60);
   return {
