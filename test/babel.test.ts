@@ -21,6 +21,11 @@ function moveTo(editor: vscode.TextEditor, line: number, column = 0): void {
   editor.selection = new vscode.Selection(position, position);
 }
 
+const placeOf = ({ selection }: vscode.TextEditor): [number, number] => [
+  selection.active.line,
+  selection.active.character,
+];
+
 /** Waits, for up to five seconds, until `done` holds; saving writes back after `save` returns. */
 async function waitFor(done: () => boolean, tries = 100): Promise<void> {
   if (done() || tries === 0) return;
@@ -235,16 +240,17 @@ suite("Babel commands", function () {
 
   test("editing a block opens its code in an editor of its language", async () => {
     const editor = await openOrg(EDITED);
-    moveTo(editor, 3);
+    moveTo(editor, 3, 5);
     await vscode.commands.executeCommand("org.editSpecial");
     const edit = vscode.window.activeTextEditor;
     assert.ok(edit && edit.document !== editor.document);
     assert.strictEqual(edit.document.getText(), "x = 1\nif x:\n    print(x)\n");
     assert.strictEqual(edit.document.languageId, "python");
-    assert.strictEqual(edit.selection.active.line, 1);
+    assert.deepStrictEqual(placeOf(edit), [1, 3]);
     await vscode.commands.executeCommand("org.editSrcAbort");
     assert.strictEqual(editor.document.getText(), EDITED);
     assert.strictEqual(vscode.window.activeTextEditor?.document, editor.document);
+    assert.deepStrictEqual(placeOf(vscode.window.activeTextEditor), [2, 0]);
   });
 
   test("leaving the edit writes the code back with the block's indentation", async () => {
@@ -263,6 +269,7 @@ suite("Babel commands", function () {
         "    ,* not a heading\n    y = 2\n  #+end_src\n",
     );
     assert.strictEqual(vscode.window.activeTextEditor?.document, editor.document);
+    assert.deepStrictEqual(placeOf(vscode.window.activeTextEditor), [2, 4]);
   });
 
   test("saving the edit writes back and saves the Org file", async () => {

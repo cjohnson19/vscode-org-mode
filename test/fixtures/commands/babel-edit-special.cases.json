@@ -75,121 +75,109 @@
   "name": "write back: plain block",
   "command": "writeBack",
   "args": [
-   "y = 2\nif y:\n    print(y)\n"
+   "y = 2\nif y:\n    print(y)\n‸"
   ],
   "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
-  "cursor": false,
-  "form": "(progn (org-edit-special) (erase-buffer) (insert \"y = 2\nif y:\n    print(y)\n\") (org-edit-src-exit))"
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"y = 2\nif y:\n    print(y)\n\") (save-excursion (insert \"\")) (org-edit-src-exit))"
  },
  {
   "name": "write back: without a final newline",
   "command": "writeBack",
   "args": [
-   "y = 2"
+   "y = 2‸"
   ],
   "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
-  "cursor": false,
-  "form": "(progn (org-edit-special) (erase-buffer) (insert \"y = 2\") (org-edit-src-exit))"
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"y = 2\") (save-excursion (insert \"\")) (org-edit-src-exit))"
  },
  {
   "name": "write back: empty",
   "command": "writeBack",
   "args": [
-   ""
+   "‸"
   ],
   "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
-  "cursor": false,
-  "form": "(progn (org-edit-special) (erase-buffer) (insert \"\") (org-edit-src-exit))"
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"\") (save-excursion (insert \"\")) (org-edit-src-exit))"
  },
  {
   "name": "write back: blank lines stay empty",
   "command": "writeBack",
   "args": [
-   "a\n\n    \nb\n"
+   "a\n\n    \nb\n‸"
   ],
   "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
-  "cursor": false,
-  "form": "(progn (org-edit-special) (erase-buffer) (insert \"a\n\n    \nb\n\") (org-edit-src-exit))"
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"a\n\n    \nb\n\") (save-excursion (insert \"\")) (org-edit-src-exit))"
  },
  {
   "name": "write back: needs escaping",
   "command": "writeBack",
   "args": [
-   "* heading\n#+key: v\n,* comma\n  * indented star\n"
+   "* heading\n#+key: v\n,* comma\n  * indented star\n‸"
   ],
   "input": "#+begin_src org\n‸text\n#+end_src\n",
-  "cursor": false,
-  "form": "(progn (org-edit-special) (erase-buffer) (insert \"* heading\n#+key: v\n,* comma\n  * indented star\n\") (org-edit-src-exit))"
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"* heading\n#+key: v\n,* comma\n  * indented star\n\") (save-excursion (insert \"\")) (org-edit-src-exit))"
  },
  {
   "name": "write back: indented block",
   "command": "writeBack",
   "args": [
-   "def f():\n    return 1\n"
+   "def f():\n    return 1\n‸"
   ],
   "input": "- item\n  #+begin_src python\n    ‸x = 1\n  #+end_src\n- next\n",
-  "cursor": false,
-  "form": "(progn (org-edit-special) (erase-buffer) (insert \"def f():\n    return 1\n\") (org-edit-src-exit))"
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"def f():\n    return 1\n\") (save-excursion (insert \"\")) (org-edit-src-exit))"
  },
  {
   "name": "write back: preserved with -i",
   "command": "writeBack",
   "args": [
-   "def f():\n    return 1\n"
+   "def f():\n    return 1\n‸"
   ],
   "input": "#+begin_src python -i\n‸x = 1\n#+end_src\n",
-  "cursor": false,
-  "form": "(progn (org-edit-special) (erase-buffer) (insert \"def f():\n    return 1\n\") (org-edit-src-exit))"
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"def f():\n    return 1\n\") (save-excursion (insert \"\")) (org-edit-src-exit))"
  },
  {
   "name": "write back: example block",
   "command": "writeBack",
   "args": [
-   "new\n  text\n"
+   "new\n  text\n‸"
   ],
   "input": "#+begin_example\n‸old\n#+end_example\n",
-  "cursor": false,
-  "form": "(progn (org-edit-special) (erase-buffer) (insert \"new\n  text\n\") (org-edit-src-exit))"
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"new\n  text\n\") (save-excursion (insert \"\")) (org-edit-src-exit))"
  },
  {
   "name": "write back: export block",
   "command": "writeBack",
   "args": [
-   "<i>new</i>\n  <p>x</p>\n"
+   "<i>new</i>\n  <p>x</p>\n‸"
   ],
   "input": "  #+begin_export html\n  ‸<b>old</b>\n  #+end_export\n",
-  "cursor": false,
-  "form": "(progn (org-edit-special) (erase-buffer) (insert \"<i>new</i>\n  <p>x</p>\n\") (org-edit-src-exit))"
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"<i>new</i>\n  <p>x</p>\n\") (save-excursion (insert \"\")) (org-edit-src-exit))"
  },
  {
   "name": "write back: block followed by text",
   "command": "writeBack",
   "args": [
-   "z = 3\n"
+   "z = 3\n‸"
   ],
   "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n\nafter\n",
-  "cursor": false,
-  "form": "(progn (org-edit-special) (erase-buffer) (insert \"z = 3\n\") (org-edit-src-exit))"
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"z = 3\n\") (save-excursion (insert \"\")) (org-edit-src-exit))"
  },
  {
   "name": "write back: tabs in the code",
   "command": "writeBack",
   "args": [
-   "if x:\n\treturn 1\n"
+   "if x:\n\treturn 1\n‸"
   ],
   "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
-  "cursor": false,
-  "form": "(progn (org-edit-special) (erase-buffer) (insert \"if x:\n\treturn 1\n\") (org-edit-src-exit))"
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"if x:\n\treturn 1\n\") (save-excursion (insert \"\")) (org-edit-src-exit))"
  },
  {
   "name": "write back: content indentation zero",
   "command": "writeBack",
   "args": [
-   "y = 2\n"
+   "y = 2\n‸"
   ],
   "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
-  "cursor": false,
-  "form": "(progn (org-edit-special) (erase-buffer) (insert \"y = 2\n\") (org-edit-src-exit))",
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"y = 2\n\") (save-excursion (insert \"\")) (org-edit-src-exit))",
   "vars": {
    "org-edit-src-content-indentation": "0"
   },
@@ -201,16 +189,330 @@
   "name": "write back: preserve indentation setting",
   "command": "writeBack",
   "args": [
-   "y = 2\n  z = 3\n"
+   "y = 2\n  z = 3\n‸"
   ],
   "input": "  #+begin_src python\n  ‸x = 1\n  #+end_src\n",
-  "cursor": false,
-  "form": "(progn (org-edit-special) (erase-buffer) (insert \"y = 2\n  z = 3\n\") (org-edit-src-exit))",
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"y = 2\n  z = 3\n\") (save-excursion (insert \"\")) (org-edit-src-exit))",
   "vars": {
    "org-src-preserve-indentation": "t"
   },
   "config": {
    "src.preserveIndentation": true
   }
+ },
+ {
+  "name": "cursor: in a word",
+  "command": "cursor",
+  "input": "#+begin_src python\nx = 1\nif x:\n    pr‸int(x)\n#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "cursor: at the start of the body",
+  "command": "cursor",
+  "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "cursor: at the end of a line",
+  "command": "cursor",
+  "input": "#+begin_src python\nx = 1‸\nif x:\n    print(x)\n#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "cursor: at the end of the body",
+  "command": "cursor",
+  "input": "#+begin_src python\nx = 1\nif x:\n    print(x)‸\n#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "cursor: on the begin line",
+  "command": "cursor",
+  "input": "#+begin_src py‸thon\nx = 1\nif x:\n    print(x)\n#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "cursor: on the end line",
+  "command": "cursor",
+  "input": "#+begin_src python\nx = 1\nif x:\n    print(x)\n#+end‸_src\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "cursor: before the end line",
+  "command": "cursor",
+  "input": "#+begin_src python\nx = 1\nif x:\n    print(x)\n‸#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "cursor: on a name line",
+  "command": "cursor",
+  "input": "#+name: block\n‸#+begin_src python\nx = 1\n#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "cursor: in an indented block",
+  "command": "cursor",
+  "input": "- item\n  #+begin_src python\n    x = 1\n    if x:\n        p‸rint(x)\n  #+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "cursor: in the indentation that is removed",
+  "command": "cursor",
+  "input": "- item\n  #+begin_src python\n ‸   x = 1\n    if x:\n        print(x)\n  #+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "cursor: in the indentation that is kept",
+  "command": "cursor",
+  "input": "- item\n  #+begin_src python\n    x = 1\n    if x:\n      ‸  print(x)\n  #+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "cursor: on a blank line",
+  "command": "cursor",
+  "input": "#+begin_src python\nx = 1\n‸\ny = 2\n#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "cursor: after a protecting comma",
+  "command": "cursor",
+  "input": "#+begin_src org\n,* hea‸ding\n,#+key: value\n#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "cursor: before a protecting comma",
+  "command": "cursor",
+  "input": "#+begin_src org\n,* heading\n‸,#+key: value\n#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "cursor: in an empty block",
+  "command": "cursor",
+  "input": "#+begin_src python‸\n#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "cursor: in a block of one blank line",
+  "command": "cursor",
+  "input": "#+begin_src python\n‸\n#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "cursor: with indentation preserved",
+  "command": "cursor",
+  "input": "#+begin_src python -i\n    x = 1\n  y ‸= 2\n#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "cursor: in an example block",
+  "command": "cursor",
+  "input": "#+begin_example\n  some\n    te‸xt\n#+end_example\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "cursor: in an export block",
+  "command": "cursor",
+  "input": "#+begin_export html\n  <b>bo‸ld</b>\n#+end_export\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "cursor: a selection in the body",
+  "command": "cursor",
+  "input": "#+begin_src python\nx ⁁= 1\nif x:\n    pr‸int(x)\n#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "cursor: a selection made backward",
+  "command": "cursor",
+  "input": "#+begin_src python\nx ‸= 1\nif x:\n    pr⁁int(x)\n#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "cursor: a selection from the begin line",
+  "command": "cursor",
+  "input": "#+begin⁁_src python\nx = 1\nif ‸x:\n#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "cursor: a selection from the end of the body",
+  "command": "cursor",
+  "input": "#+begin_src python\nx = 1\nif ‸x:\n⁁#+end_src\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "cursor: a selection from past the block",
+  "command": "cursor",
+  "input": "#+begin_src python\nx = 1\nif ‸x:\n#+end_src\nafter⁁\n",
+  "form": "(progn (org-edit-special) (prog1 (let ((mark (and (region-active-p) (copy-marker (mark))))) (insert \"‸\") (when mark (save-excursion (goto-char mark) (insert \"⁁\"))) (buffer-string)) (org-edit-src-abort)))"
+ },
+ {
+  "name": "write back: cursor in a word",
+  "command": "writeBack",
+  "args": [
+   "y = 2\nif y:\n    pr‸int(y)\n"
+  ],
+  "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"y = 2\nif y:\n    pr\") (save-excursion (insert \"int(y)\n\")) (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: cursor at the start",
+  "command": "writeBack",
+  "args": [
+   "‸y = 2\nif y:\n"
+  ],
+  "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"\") (save-excursion (insert \"y = 2\nif y:\n\")) (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: cursor at the end of a line",
+  "command": "writeBack",
+  "args": [
+   "y = 2‸\nif y:\n"
+  ],
+  "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"y = 2\") (save-excursion (insert \"\nif y:\n\")) (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: cursor at the start of a line",
+  "command": "writeBack",
+  "args": [
+   "y = 2\n‸if y:\n"
+  ],
+  "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"y = 2\n\") (save-excursion (insert \"if y:\n\")) (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: cursor before the final newline",
+  "command": "writeBack",
+  "args": [
+   "y = 2\nif y:‸\n"
+  ],
+  "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"y = 2\nif y:\") (save-excursion (insert \"\n\")) (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: cursor on a blank line",
+  "command": "writeBack",
+  "args": [
+   "a\n‸\nb\n"
+  ],
+  "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"a\n\") (save-excursion (insert \"\nb\n\")) (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: cursor on a line of spaces",
+  "command": "writeBack",
+  "args": [
+   "a\n  ‸  \nb\n"
+  ],
+  "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"a\n  \") (save-excursion (insert \"  \nb\n\")) (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: cursor on a last line without a newline",
+  "command": "writeBack",
+  "args": [
+   "y = 2\nif ‸y:"
+  ],
+  "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"y = 2\nif \") (save-excursion (insert \"y:\")) (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: cursor on a line that gets a comma",
+  "command": "writeBack",
+  "args": [
+   "* hea‸ding\n#+key: v\n"
+  ],
+  "input": "#+begin_src org\n‸text\n#+end_src\n",
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"* hea\") (save-excursion (insert \"ding\n#+key: v\n\")) (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: cursor before what gets a comma",
+  "command": "writeBack",
+  "args": [
+   "text\n‸* heading\n"
+  ],
+  "input": "#+begin_src org\n‸text\n#+end_src\n",
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"text\n\") (save-excursion (insert \"* heading\n\")) (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: cursor in an indented block",
+  "command": "writeBack",
+  "args": [
+   "def f():\n    ret‸urn 1\n"
+  ],
+  "input": "- item\n  #+begin_src python\n    ‸x = 1\n  #+end_src\n- next\n",
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"def f():\n    ret\") (save-excursion (insert \"urn 1\n\")) (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: cursor with indentation preserved",
+  "command": "writeBack",
+  "args": [
+   "def f():\n  ‸  return 1\n"
+  ],
+  "input": "#+begin_src python -i\n‸x = 1\n#+end_src\n",
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"def f():\n  \") (save-excursion (insert \"  return 1\n\")) (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: cursor in an export block",
+  "command": "writeBack",
+  "args": [
+   "<i>n‸ew</i>\n"
+  ],
+  "input": "  #+begin_export html\n  ‸<b>old</b>\n  #+end_export\n",
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"<i>n\") (save-excursion (insert \"ew</i>\n\")) (org-edit-src-exit))"
+ },
+ {
+  "name": "write back: cursor with content indentation zero",
+  "command": "writeBack",
+  "args": [
+   "y ‸= 2\n"
+  ],
+  "input": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"y \") (save-excursion (insert \"= 2\n\")) (org-edit-src-exit))",
+  "vars": {
+   "org-edit-src-content-indentation": "0"
+  },
+  "config": {
+   "src.contentIndentation": 0
+  }
+ },
+ {
+  "name": "write back: cursor in a block that was empty",
+  "command": "writeBack",
+  "args": [
+   "x‸ = 1\n"
+  ],
+  "input": "#+begin_src python‸\n#+end_src\n",
+  "form": "(progn (org-edit-special) (erase-buffer) (insert \"x\") (save-excursion (insert \" = 1\n\")) (org-edit-src-exit))"
+ },
+ {
+  "name": "abort: from the body",
+  "command": "abort",
+  "input": "#+begin_src python\nx = 1\nif x:\n    pr‸int(x)\n#+end_src\n",
+  "form": "(progn (org-edit-special) (org-edit-src-abort))"
+ },
+ {
+  "name": "abort: from the begin line",
+  "command": "abort",
+  "input": "#+begin_src py‸thon\nx = 1\n#+end_src\n",
+  "form": "(progn (org-edit-special) (org-edit-src-abort))"
+ },
+ {
+  "name": "abort: from the end line",
+  "command": "abort",
+  "input": "#+begin_src python\nx = 1\n#+end‸_src\n",
+  "form": "(progn (org-edit-special) (org-edit-src-abort))"
+ },
+ {
+  "name": "abort: in an indented block",
+  "command": "abort",
+  "input": "- item\n  #+begin_src python\n    x = 1\n    if x:\n        p‸rint(x)\n  #+end_src\n",
+  "form": "(progn (org-edit-special) (org-edit-src-abort))"
+ },
+ {
+  "name": "abort: in an empty block",
+  "command": "abort",
+  "input": "#+begin_src python‸\n#+end_src\n",
+  "form": "(progn (org-edit-special) (org-edit-src-abort))"
  }
 ]

@@ -524,16 +524,30 @@ const EDITS: Edit[] = [
     shows: "* TODO O‸ne\n",
   },
   {
+    name: "C-c ' keeps the cursor's place in the code",
+    text: "- item\n  #+begin_src nolang\n    first\n    sec‸ond\n  #+end_src\n",
+    steps: ["C-c '"],
+    shows: "first\nsec‸ond\n",
+    language: "plaintext",
+  },
+  {
+    name: "C-c ' keeps what is selected in the code",
+    text: "#+begin_src nolang\nfi⁁rst\nsec‸ond\n#+end_src\n",
+    steps: ["C-c '"],
+    shows: "fi⁁rst\nsec‸ond\n",
+    language: "plaintext",
+  },
+  {
     name: "C-c ' opens a block for editing and C-c ' writes it back",
     text: "#+begin_src nolang\nco‸de\n#+end_src\n",
-    steps: ["C-c '", { press: "end" }, { type: "X" }, "C-c '"],
-    shows: "#+begin_src nolang\n  codeX\n#+end_src\n",
+    steps: ["C-c '", { type: "X" }, "C-c '"],
+    shows: "#+begin_src nolang\n  coX‸de\n#+end_src\n",
   },
   {
     name: "C-c C-k leaves the block as it was",
     text: "#+begin_src nolang\nco‸de\n#+end_src\n",
     steps: ["C-c '", { type: "X" }, "C-c C-k"],
-    shows: "#+begin_src nolang\ncode\n#+end_src\n",
+    shows: "#+begin_src nolang\n‸code\n#+end_src\n",
   },
   {
     name: "C-c / t shows only the TODO entries",

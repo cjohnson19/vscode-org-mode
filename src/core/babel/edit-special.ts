@@ -58,6 +58,77 @@ export const bodyRange = (
 });
 
 /**
+ * `org-src--coordinates`: a place in an area of text as its line and how far
+ * it is from that line's end. Measured from the end, it holds while lines
+ * gain or lose indentation and protecting commas in front.
+ */
+type Place = "end" | { line: number; beforeLineEnd: number };
+
+const lineEndIn = (text: string, offset: number, end: number): number => {
+  const newline = text.indexOf("\n", offset);
+  return newline === -1 ? end : Math.min(newline, end);
+};
+
+const placeOf = (text: string, offset: number, start: number, end: number): Place => {
+  if (offset >= end) return "end";
+  const at = Math.max(start, offset);
+  return {
+    line: text.slice(start, at).split("\n").length - 1,
+    beforeLineEnd: lineEndIn(text, at, end) - at,
+  };
+};
+
+/** `org-src--goto-coordinates`: the offset of `place` in the area from `start` to `end`. */
+const offsetOf = (text: string, place: Place, start: number, end: number): number => {
+  if (place === "end") return Math.max(end - 1, start);
+  const lineStart = text
+    .slice(start)
+    .split("\n")
+    .slice(0, place.line)
+    .reduce((offset, line) => Math.min(offset + line.length + 1, text.length), start);
+  return Math.max(lineStart, lineEndIn(text, lineStart, end) - place.beforeLineEnd);
+};
+
+/** A cursor and the other end of its selection: the same offset when nothing is selected. */
+export interface Ends {
+  anchor: number;
+  active: number;
+}
+
+/**
+ * What `org-edit-src-code` selects in the edit buffer: the cursor goes where
+ * it is in the block, and the other end of a selection too when that lies in
+ * the body.
+ */
+export const editSelection = (
+  doc: BabelDocument,
+  block: EditableBlock,
+  { anchor, active }: Ends,
+): Ends => {
+  const { start, end } = bodyRange(doc.src, block);
+  const contents = editContents(doc, block);
+  const inEdit = (offset: number): number =>
+    offsetOf(contents, placeOf(doc.src.text, offset, start, end), 0, contents.length);
+  const cursor = inEdit(active);
+  const selects = anchor !== active && anchor >= start && anchor <= end;
+  return { anchor: selects ? inEdit(anchor) : cursor, active: cursor };
+};
+
+/**
+ * Where `org-edit-src-exit` leaves the cursor: where `offset` was in the
+ * edit buffer, in the block that `contents` has been written back to.
+ */
+export const blockOffset = (
+  doc: BabelDocument,
+  block: EditableBlock,
+  contents: string,
+  offset: number,
+): number => {
+  const { start, end } = bodyRange(doc.src, block);
+  return offsetOf(doc.src.text, placeOf(contents, offset, 0, contents.length), start, end);
+};
+
+/**
  * `org-src--contents-for-write-back` and the end of `org-edit-src-exit`:
  * the edited code escaped, every line that is not empty moved right by the
  * block's indentation plus, in source and example blocks,

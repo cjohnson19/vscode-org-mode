@@ -95,5 +95,175 @@
   "write back: preserve indentation setting": {
     "output": "  #+begin_src python\ny = 2\n  z = 3‸\n  #+end_src\n",
     "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "cursor: in a word": {
+    "output": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+    "value": "x = 1\nif x:\n    pr‸int(x)\n"
+  },
+  "cursor: at the start of the body": {
+    "output": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+    "value": "‸x = 1\nif x:\n    print(x)\n"
+  },
+  "cursor: at the end of a line": {
+    "output": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+    "value": "x = 1‸\nif x:\n    print(x)\n"
+  },
+  "cursor: at the end of the body": {
+    "output": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+    "value": "x = 1\nif x:\n    print(x)‸\n"
+  },
+  "cursor: on the begin line": {
+    "output": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+    "value": "‸x = 1\nif x:\n    print(x)\n"
+  },
+  "cursor: on the end line": {
+    "output": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+    "value": "x = 1\nif x:\n    print(x)‸\n"
+  },
+  "cursor: before the end line": {
+    "output": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+    "value": "x = 1\nif x:\n    print(x)‸\n"
+  },
+  "cursor: on a name line": {
+    "output": "#+name: block\n#+begin_src python\n‸x = 1\n#+end_src\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "‸x = 1\n"
+  },
+  "cursor: in an indented block": {
+    "output": "- item\n  #+begin_src python\n‸    x = 1\n    if x:\n        print(x)\n  #+end_src\n",
+    "value": "x = 1\nif x:\n    p‸rint(x)\n"
+  },
+  "cursor: in the indentation that is removed": {
+    "output": "- item\n  #+begin_src python\n‸    x = 1\n    if x:\n        print(x)\n  #+end_src\n",
+    "value": "‸x = 1\nif x:\n    print(x)\n"
+  },
+  "cursor: in the indentation that is kept": {
+    "output": "- item\n  #+begin_src python\n‸    x = 1\n    if x:\n        print(x)\n  #+end_src\n",
+    "value": "x = 1\nif x:\n  ‸  print(x)\n"
+  },
+  "cursor: on a blank line": {
+    "output": "#+begin_src python\n‸x = 1\n\ny = 2\n#+end_src\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "x = 1\n‸\ny = 2\n"
+  },
+  "cursor: after a protecting comma": {
+    "output": "#+begin_src org\n‸,* heading\n,#+key: value\n#+end_src\n",
+    "value": "* hea‸ding\n#+key: value\n"
+  },
+  "cursor: before a protecting comma": {
+    "output": "#+begin_src org\n‸,* heading\n,#+key: value\n#+end_src\n",
+    "value": "* heading\n‸#+key: value\n"
+  },
+  "cursor: in an empty block": {
+    "output": "#+begin_src python\n‸#+end_src\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "‸"
+  },
+  "cursor: in a block of one blank line": {
+    "output": "#+begin_src python\n‸\n#+end_src\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "‸\n"
+  },
+  "cursor: with indentation preserved": {
+    "output": "#+begin_src python -i\n‸    x = 1\n  y = 2\n#+end_src\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "    x = 1\n  y ‸= 2\n"
+  },
+  "cursor: in an example block": {
+    "output": "#+begin_example\n‸  some\n    text\n#+end_example\n",
+    "value": "some\n  te‸xt\n"
+  },
+  "cursor: in an export block": {
+    "output": "#+begin_export html\n‸  <b>bold</b>\n#+end_export\n",
+    "value": "<b>bo‸ld</b>\n"
+  },
+  "cursor: a selection in the body": {
+    "output": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+    "value": "x ⁁= 1\nif x:\n    pr‸int(x)\n"
+  },
+  "cursor: a selection made backward": {
+    "output": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n",
+    "value": "x ‸= 1\nif x:\n    pr⁁int(x)\n"
+  },
+  "cursor: a selection from the begin line": {
+    "output": "#+begin_src python\n‸x = 1\nif x:\n#+end_src\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "x = 1\nif ‸x:\n"
+  },
+  "cursor: a selection from the end of the body": {
+    "output": "#+begin_src python\n‸x = 1\nif x:\n#+end_src\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "x = 1\nif ‸x:⁁\n"
+  },
+  "cursor: a selection from past the block": {
+    "output": "#+begin_src python\n‸x = 1\nif x:\n#+end_src\nafter\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4",
+    "value": "x = 1\nif ‸x:\n"
+  },
+  "write back: cursor in a word": {
+    "output": "#+begin_src python\n  y = 2\n  if y:\n      pr‸int(y)\n#+end_src\n"
+  },
+  "write back: cursor at the start": {
+    "output": "#+begin_src python\n  ‸y = 2\n  if y:\n#+end_src\n"
+  },
+  "write back: cursor at the end of a line": {
+    "output": "#+begin_src python\n  y = 2‸\n  if y:\n#+end_src\n"
+  },
+  "write back: cursor at the start of a line": {
+    "output": "#+begin_src python\n  y = 2\n  ‸if y:\n#+end_src\n"
+  },
+  "write back: cursor before the final newline": {
+    "output": "#+begin_src python\n  y = 2\n  if y:‸\n#+end_src\n"
+  },
+  "write back: cursor on a blank line": {
+    "output": "#+begin_src python\n  a\n‸\n  b\n#+end_src\n"
+  },
+  "write back: cursor on a line of spaces": {
+    "output": "#+begin_src python\n  a\n    ‸  \n  b\n#+end_src\n"
+  },
+  "write back: cursor on a last line without a newline": {
+    "output": "#+begin_src python\n  y = 2\n  if ‸y:\n#+end_src\n"
+  },
+  "write back: cursor on a line that gets a comma": {
+    "output": "#+begin_src org\n  ,* hea‸ding\n  ,#+key: v\n#+end_src\n"
+  },
+  "write back: cursor before what gets a comma": {
+    "output": "#+begin_src org\n  text\n  ,‸* heading\n#+end_src\n"
+  },
+  "write back: cursor in an indented block": {
+    "output": "- item\n  #+begin_src python\n    def f():\n        ret‸urn 1\n  #+end_src\n- next\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "write back: cursor with indentation preserved": {
+    "output": "#+begin_src python -i\ndef f():\n  ‸  return 1\n#+end_src\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "write back: cursor in an export block": {
+    "output": "  #+begin_export html\n  <i>n‸ew</i>\n  #+end_export\n"
+  },
+  "write back: cursor with content indentation zero": {
+    "output": "#+begin_src python\ny ‸= 2\n#+end_src\n"
+  },
+  "write back: cursor in a block that was empty": {
+    "output": "#+begin_src python\n  x‸ = 1\n#+end_src\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "abort: from the body": {
+    "output": "#+begin_src python\n‸x = 1\nif x:\n    print(x)\n#+end_src\n"
+  },
+  "abort: from the begin line": {
+    "output": "#+begin_src python\n‸x = 1\n#+end_src\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "abort: from the end line": {
+    "output": "#+begin_src python\n‸x = 1\n#+end_src\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
+  },
+  "abort: in an indented block": {
+    "output": "- item\n  #+begin_src python\n‸    x = 1\n    if x:\n        print(x)\n  #+end_src\n"
+  },
+  "abort: in an empty block": {
+    "output": "#+begin_src python\n‸#+end_src\n",
+    "message": "Can’t guess python-indent-offset, using defaults: 4"
   }
 }
