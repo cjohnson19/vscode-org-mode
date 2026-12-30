@@ -28,6 +28,7 @@ import { findEntryById, linksAtCursor, registerLinkCommands } from "./link-comma
 import { registerLinkDisplay } from "./link-display";
 import { editorConfig, parseText } from "./org-document";
 import { editFile } from "./org-workspace";
+import { pickByKey } from "./pick-by-key";
 import { ensureFile, registerRefile } from "./refile-commands";
 
 /** An entry of the `org.captureTemplates` setting. */
@@ -90,15 +91,14 @@ async function chooseTemplate(key?: string): Promise<CaptureTemplate | undefined
     }
     return named;
   }
-  const picked = await vscode.window.showQuickPick(
+  return pickByKey(
+    "Select a capture template",
     templates.map((template) => ({
-      label: template.key,
-      description: template.description,
-      template,
+      label: template.description ?? template.key,
+      key: template.key,
+      value: template,
     })),
-    { placeHolder: "Select a capture template", matchOnDescription: true },
   );
-  return picked?.template;
 }
 
 /** What the template's escapes stand for, taken from the editor capture starts in. */

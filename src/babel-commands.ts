@@ -41,6 +41,7 @@ import { SrcBlock } from "./core/element-types";
 import { headlineAt } from "./core/entry";
 import { editorConfig, parsedDocument } from "./org-document";
 import { editFile } from "./org-workspace";
+import { pickByKey } from "./pick-by-key";
 
 const temporary = new TemporaryDirectory();
 
@@ -252,19 +253,17 @@ async function tangleDocument(editor: vscode.TextEditor): Promise<void> {
   }
 }
 
+/**
+ * Org's menu of block types, each chosen by its one key. SPC asks for a
+ * type by name, as it does in Org beside TAB and RET, which a pick list
+ * keeps for itself.
+ */
 async function chooseStructureType(): Promise<string | undefined> {
-  const other = "Other…";
-  const picked = await vscode.window.showQuickPick(
-    [
-      ...STRUCTURE_TEMPLATES.map(({ key, type }) => ({ label: type, description: key })),
-      { label: other, description: "TAB" },
-    ],
-    { placeHolder: "Select a structure type" },
-  );
-  if (picked === undefined) return undefined;
-  return picked.label === other
-    ? vscode.window.showInputBox({ prompt: "Structure type" })
-    : picked.label;
+  const picked = await pickByKey<string | null>("Select a structure type", [
+    ...STRUCTURE_TEMPLATES.map(({ key, type }) => ({ label: type, key, value: type })),
+    { label: "Write the block's name", key: " ", value: null },
+  ]);
+  return picked === null ? vscode.window.showInputBox({ prompt: "Structure type" }) : picked;
 }
 
 async function insertTemplate(editor: vscode.TextEditor, type?: string): Promise<boolean> {

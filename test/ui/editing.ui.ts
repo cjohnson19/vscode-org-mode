@@ -468,8 +468,14 @@ const EDITS: Edit[] = [
   {
     name: "C-c C-, inserts the block chosen",
     text: "‸\n",
-    steps: ["C-c C-,", { answer: "src\n" }],
+    steps: ["C-c C-,", { answer: "s" }],
     shows: "#+begin_src ‸\n#+end_src\n",
+  },
+  {
+    name: "C-c C-, SPC asks for the block's name",
+    text: "‸\n",
+    steps: ["C-c C-,", { answer: " " }, { answer: "aside\n" }],
+    shows: "#+begin_aside\n#+end_aside\n",
   },
   {
     name: "C-c C-x C-f puts the selection in the emphasis typed",
@@ -577,7 +583,7 @@ const EDITS: Edit[] = [
   {
     name: "C-c c t captures a task that C-c C-c files",
     text: "* O‸ne\n",
-    steps: ["C-c c", { answer: "t\n" }, { type: "Buy milk" }, "C-c C-c"],
+    steps: ["C-c c", { answer: "t" }, { type: "Buy milk" }, "C-c C-c"],
     shows: "* O‸ne\n",
     files: { "notes.org": /^\*\* TODO Buy milk$/m },
   },
