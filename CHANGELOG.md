@@ -15,6 +15,13 @@ All notable changes to VS Code Org Mode will be documented in this file.
 - Store and insert links, `id:` links, descriptive link display
 - Agenda: day and week views, TODO list, tag and property matches, custom commands
 - HTML export and the export dispatcher
+- Markdown and plain text export (ASCII, Latin-1 or UTF-8)
+- Clocking: one running clock shown in the status bar and kept across window reloads, clock cancel, clock history, totals per heading, `CLOCK` lines in a `LOGBOOK` drawer, and clocking out when a task is done
+- Repeating tasks move to their next date when marked done
+- Logging of state changes, rescheduling and deadline changes with a timestamp or a note, and `C-c C-z` to add a note to an entry
+- Cut, copy and paste subtrees, sort entries, list items and table rows, sparse trees, turning lines into headings or list items, list bullet cycling, and drawer insertion
+- Table formulas: `#+TBLFM:` lines are recalculated for a row, a table or the whole file, with references, ranges, remote references, named fields, durations and formats. `C-c +` sums a column.
+- Angle-bracket and plain links can be followed
 - Emphasis command that replaces and removes markers, and strike-through
 - Highlighting for priorities, tags, cookies, planning lines, drawers, tables, lists and blocks
 ### Changed
@@ -22,7 +29,10 @@ All notable changes to VS Code Org Mode will be documented in this file.
 - `org.timestamp` asks for a date instead of inserting today's
 - The emphasis commands insert an empty pair when nothing is selected
 - "Org: Verbose" is now titled "Org: Verbatim"
+- `org.clockin`, `org.clockout` and `org.updateclock` act on the entry the cursor is in, where they used to type a timestamp at the cursor. The total is now right for a clock that crosses midnight.
 - Requires VS Code 1.87 or later
+### Removed
+- The settings `org.clockInOutSeparator`, `org.clockTotalSeparator` and `org.addLeftZero`. Clock lines are now written in Org's own format.
 
 ## [1.0.0]
 ### Added

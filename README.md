@@ -63,15 +63,17 @@ Add comments:
 ### More of Org
 
 - **Folding**: `TAB` rotates a subtree through folded, children and all; `S-TAB` rotates the whole file through overview, contents and all. `#+STARTUP:` and `org.startupFolded` set how a file opens.
-- **Structure**: insert, promote, demote and move headings and subtrees; insert, move, indent and renumber list items.
-- **Tasks**: TODO sequences per file (`#+TODO:`), fast state selection, priorities, tags, properties, checkboxes and `[n/m]` cookies, `CLOSED` timestamps.
+- **Structure**: insert, promote, demote and move headings and subtrees; insert, move, indent and renumber list items. Cut, copy and paste subtrees with their levels adjusted. Sort entries, list items and table rows. Turn lines into headings or list items and back, cycle list bullets, and insert drawers.
+- **Sparse trees**: `C-c /` folds the file down to the entries that match a regexp, a TODO state, a tag or property search, or a date check.
+- **Tasks**: TODO sequences per file (`#+TODO:`), fast state selection, priorities, tags, properties, checkboxes and `[n/m]` cookies, `CLOSED` timestamps. A repeating task moves to its next date when you mark it done. State changes can be logged with a timestamp or a note (`!` and `@` on a keyword in `#+TODO:`, or `#+STARTUP: logdone`), and `C-c C-z` adds a note to an entry. A note is finished with `C-c C-c` and abandoned with `C-c C-k`.
 - **Dates**: Org's date prompt (`+2d`, `fri`, `12/25 10am`), timestamps you can shift field by field, `SCHEDULED` and `DEADLINE`.
-- **Tables**: alignment, cell motion, and row, column and rule editing.
+- **Clocking**: clock in and out of a task from anywhere in it, with one running clock shown in the status bar. There is a clock history, totals per heading, and `CLOCK` lines are kept in a `LOGBOOK` drawer.
+- **Tables**: alignment, cell motion, and row, column and rule editing. `#+TBLFM:` formulas are recalculated with `C-c *` and `C-c C-c`, with references, ranges, durations, formats and the common Calc functions (arithmetic, `vsum` and the other vector functions, `if`, rounding, `sin`, `cos`, `tan`, `exp` and `ln`). A formula outside that set, such as an Emacs Lisp formula, leaves the table as it is and says what it could not do.
 - **Source blocks**: run a block and insert its results, tangle, edit a block in an editor of its own language. Running code asks first; see `org.babel.confirmEvaluate`.
 - **Capture, refile and archive**, with templates in `org.captureTemplates`.
-- **Links**: store and insert links, `id:` links, descriptive link display.
+- **Links**: store and insert links, follow bracket, angle and plain links, `id:` links, descriptive link display.
 - **Agenda**: day and week views, the TODO list, tag and property matches, custom commands, over the files in `org.agendaFiles`.
-- **Export**: HTML, through the export dispatcher.
+- **Export**: HTML, Markdown and plain text (ASCII, Latin-1 or UTF-8), through the export dispatcher.
 
 ## Settings
 
@@ -107,6 +109,8 @@ Org's `C-c` prefix is `ctrl+c` on macOS. On Windows and Linux, where `ctrl+c` co
 | `C-c C-c` | Org: Finalize Capture | `ctrl+alt+o ctrl+c`, `ctrl+c ctrl+c` (macOS) |
 | `C-c C-k` | Org: Abort Capture | `ctrl+alt+o ctrl+k`, `ctrl+c ctrl+k` (macOS) |
 | `C-c C-t` | Org: Change TODO State | `ctrl+alt+o ctrl+t`, `ctrl+c ctrl+t` (macOS) |
+| `C-c C-z` | Org: Add Note | `ctrl+alt+o ctrl+z`, `ctrl+c ctrl+z` (macOS) |
+| `C-c C-k (writing a note)` | Org: Abort Note | `ctrl+alt+o ctrl+k`, `ctrl+c ctrl+k` (macOS) |
 | `C-c C-s` | Org: Schedule | `ctrl+alt+o ctrl+s`, `ctrl+c ctrl+s` (macOS) |
 | `C-c C-d` | Org: Deadline | `ctrl+alt+o ctrl+d`, `ctrl+c ctrl+d` (macOS) |
 | `C-c .` | Org: Timestamp | `ctrl+alt+o .`, `ctrl+c .` (macOS) |
@@ -127,12 +131,32 @@ Org's `C-c` prefix is `ctrl+c` on macOS. On Windows and Linux, where `ctrl+c` co
 | `C-c C-f` | Org: Forward Heading Same Level | `ctrl+alt+o ctrl+f`, `ctrl+c ctrl+f` (macOS) |
 | `C-c C-b` | Org: Backward Heading Same Level | `ctrl+alt+o ctrl+b`, `ctrl+c ctrl+b` (macOS) |
 | `C-c C-u` | Org: Outline Up Heading | `ctrl+alt+o shift+u`, `ctrl+c ctrl+u` (macOS) |
-| `C-c C-x C-i` | Org: Clock In | `ctrl+c ctrl+x ctrl+i` (macOS) |
-| `C-c C-x C-o` | Org: Clock Out | `ctrl+c ctrl+x ctrl+o` (macOS) |
-| `C-c C-y` | Org: Update Clock Total | `ctrl+c ctrl+y` (macOS) |
+| `C-c @` | Org: Mark Subtree | `ctrl+alt+o shift+2`, `ctrl+c shift+2` (macOS) |
+| `C-c C-x C-w` | Org: Cut Subtree | `ctrl+alt+o ctrl+x ctrl+w`, `ctrl+c ctrl+x ctrl+w` (macOS) |
+| `C-c C-x M-w` | Org: Copy Subtree | `ctrl+alt+o ctrl+x alt+w`, `ctrl+c ctrl+x alt+w` (macOS) |
+| `C-c C-x C-y` | Org: Paste Subtree | `ctrl+alt+o ctrl+x ctrl+y`, `ctrl+c ctrl+x ctrl+y` (macOS) |
+| `C-c ^` | Org: Sort | `ctrl+alt+o shift+6`, `ctrl+c shift+6` (macOS) |
+| `C-c *` | Org: Ctrl-C Star | `ctrl+alt+o shift+8`, `ctrl+c shift+8` (macOS) |
+| `C-c - (outside a table)` | Org: Ctrl-C Minus | `ctrl+alt+o -`, `ctrl+c -` (macOS) |
+| `C-c C-x d` | Org: Insert Drawer | `ctrl+alt+o ctrl+x d`, `ctrl+c ctrl+x d` (macOS) |
+| `C-c /` | Org: Sparse Tree | `ctrl+alt+o /`, `ctrl+c /` (macOS) |
+| `C-c \` | Org: Sparse Tree of Tags and Property Matches | `ctrl+alt+o \`, `ctrl+c \` (macOS) |
+| `M-g n` | Org: Next Sparse Tree Match | `alt+g n` |
+| `M-g p` | Org: Previous Sparse Tree Match | `alt+g p` |
+| `C-c C-x C-i` | Org: Clock In | `ctrl+alt+o ctrl+i`, `ctrl+c ctrl+x ctrl+i` (macOS) |
+| `C-c C-x C-o` | Org: Clock Out | `ctrl+alt+o ctrl+o`, `ctrl+c ctrl+x ctrl+o` (macOS) |
+| `C-c C-x C-q` | Org: Clock Cancel | `ctrl+alt+o ctrl+x ctrl+q`, `ctrl+c ctrl+x ctrl+q` (macOS) |
+| `C-c C-x C-j` | Org: Clock Goto | `ctrl+alt+o ctrl+x ctrl+j`, `ctrl+c ctrl+x ctrl+j` (macOS) |
+| `C-c C-x C-x` | Org: Clock In Last | `ctrl+alt+o ctrl+x ctrl+x`, `ctrl+c ctrl+x ctrl+x` (macOS) |
+| `C-c C-x C-d` | Org: Clock Display | `ctrl+alt+o ctrl+x ctrl+d`, `ctrl+c ctrl+x ctrl+d` (macOS) |
+| `C-c C-y` | Org: Update Clock Total | `ctrl+alt+o ctrl+u`, `ctrl+c ctrl+y` (macOS) |
+| `C-S-UP` | Org: Clock Timestamps Up | `ctrl+shift+up` |
+| `C-S-DOWN` | Org: Clock Timestamps Down | `ctrl+shift+down` |
 | `C-c \|` | Org: Create Table Or Convert Region | `ctrl+alt+o shift+\`, `ctrl+c shift+\` (macOS) |
 | `C-c -` | Org: Insert Table Horizontal Line | `ctrl+alt+o -`, `ctrl+c -` (macOS) |
 | `C-c RET` | Org: Insert Table Horizontal Line And Move | `ctrl+alt+o enter`, `ctrl+c enter` (macOS) |
+| `C-c +` | Org: Sum Table Column Or Rectangle | `ctrl+alt+o shift+=`, `ctrl+c shift+=` (macOS) |
+| `C-#` | Org: Rotate Table Recalculation Marks | `ctrl+shift+3` |
 | `C-c [` | Org: Agenda File To Front | `ctrl+alt+o [`, `ctrl+c [` (macOS) |
 | `C-c ]` | Org: Remove File | `ctrl+alt+o ]`, `ctrl+c ]` (macOS) |
 | `C-c a` | Org: Agenda | `ctrl+alt+o a`, `ctrl+c a` (macOS) |
@@ -156,6 +180,8 @@ Org's `C-c` prefix is `ctrl+c` on macOS. On Windows and Linux, where `ctrl+c` co
 The agenda view has Org's single-letter keys: `n` and `p` to move, `RET` and `TAB` to visit an entry, `t` to change its TODO state, `S-arrows` for priority and date, `f` and `b` to move through time, `d` and `w` for day and week, `r` to refresh and `q` to quit.
 
 With `org.supportShiftSelect` you choose where the shifted arrow keys select text and where they change Org values.
+
+Org's prefix argument has no key here. Where `C-u` changes what a command does, the variant is a command of its own in the Command Palette. For example, Org: Recalculate Table and Org: Iterate Table stand in for `C-u C-c *` and `C-u C-u C-c *`, and Org: Clock In Recent Task for `C-u C-c C-x C-i`.
 
 All of these can be changed in your `keybindings.json` file.
 
